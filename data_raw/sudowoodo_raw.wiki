@@ -1,0 +1,848 @@
+{{PokémonPrevNext/Head|type=Rock}}
+{{PokémonPrevNext/GO|species=Sudowoodo}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0184|prev=Azumarill|nextnum=0186|next=Politoed|round=none}}
+{{PokémonPrevNext/Disambig|species=Sudowoodo}}
+|}
+{{Pokémon Infobox
+|name=Sudowoodo
+|jname=ウソッキー
+|jtranslit=Usokkī
+|tmname=Usokkie
+|ndex=0185
+|typebox=1
+|type1=Rock
+|category=Imitation
+|height-ftin=3'11"
+|height-m=1.2
+|weight-lbs=83.8
+|weight-kg=38.0
+|abilityn=d
+|ability1=Sturdy
+|ability2=Rock Head
+|abilityd=Rattled
+|egggroupn=1
+|egggroup1=Mineral
+|eggcycles=20
+|evtotal=2
+|evde=2
+|expyield=144
+|oldexp=135
+|lv100exp=1,000,000
+|gendercode=127
+|color=Brown
+|catchrate=65
+|body=12
+|generation=2
+|friendship=70
+}}
+'''Sudowoodo''' ([[List of Japanese Pokémon names|Japanese]]: '''ウソッキー''' ''Usokkie'') is a {{type|Rock}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s from {{p|Bonsly}} when [[level]]ed up while knowing {{m|Mimic}}.
+
+In [[Generation II]], its [[Pokémon HeartGold and SoulSilver Versions|remakes]], and {{game|Emerald}}, {{pkmn2|wild}} Sudowoodo can be found blocking the road in inconvenient locations in [[Johto]] and [[Hoenn]]. In order to engage it in battle, a {{pkmn|Trainer}} must first squirt it with water from either a [[Squirt Bottle]] or [[Wailmer Pail]].
+
+==Biology==
+Sudowoodo is a {{OBP|Pokémon|species}} that has a brown, log-shaped body with yellow spots. It has short legs with toeless feet, and thin forelegs with three green spheres at the ends of its fingers. It has a forked "branch" on top of its head, which is shorter on the female than on the male. Despite its appearance, Sudowoodo's composition is closer to a rock than a {{t|Grass|plant}}. This stony composition grants it a {{a|Sturdy|durable physique}}.
+
+Sudowoodo disguises itself as a tree and stands along paths to avoid being attacked. Sudowoodo's camouflage fails in the winter, as its forelegs remain green, unlike real trees. Sudowoodo is very weak to water and hates it, so whenever it starts to rain, it will break their disguise and flee to the nearest source of shelter. Because it holds its position for so long, its arms have become supple yet strong. It is popular with the elderly, with available magazines and fans devoted to its arm angle and length. Sudowoodo can be found living {{DL|List of Pokémon by habitat|in forests}}, sometimes [[Kalos Route 20|sharing a habitat]] with {{p|Trevenant}}. As mentioned in {{g|Sleep}}, Sudowoodo is known to keep its tree mimicry even when sleeping.<ref>[[Sleep style|Sleep Style Dex]]</ref> However, it will occasionally retire this stance and instead sleep on the ground.
+
+In [[Generation II]], {{m|Mimic}} was its [[signature move]], but other Pokémon could still inherit it via {{pkmn|breeding}}.
+
+<gallery>
+SudowoodoPaldeaEvolved219.jpg|Sudowoodo disguising itself as a tree
+SudowoodoMegaRising125 artwork.png|Sudowoodo living among Trevenant
+</gallery>
+
+===Evolution===
+Sudowoodo evolves from {{p|Bonsly}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Rock
+|pictype=art
+|no1=0438
+|name1=Bonsly
+|type1-1=Rock
+|breed=
+|evo1=
+|no2=0185
+|name2=Sudowoodo
+|type1-2=Rock}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Rock}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=106}}
+{{Dex/Entry1|v=Gold|entry=Although it always pretends to be a tree, its composition appears to be closer to a rock than a plant.}}
+{{Dex/Entry1|v=Silver|entry=It disguises itself as a tree to avoid attack. It hates water, so it will disappear if it starts raining.}}
+{{Dex/Entry1|v=Crystal|entry=If a tree branch shakes when there is no wind, it's a <sc>Sudowoodo</sc>, not a tree. It hides from the rain.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=Although it always pretends to be a tree, its composition appears to be closer to a rock than a plant. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>It disguises itself as a tree to avoid attack. It hates water, so it will disappear if it starts raining. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Sudowoodo</sc> camouflages itself as a tree to avoid being attacked by enemies. However, because the forelegs remain green throughout the year, the {{ScPkmn}} is easily identified as a fake during the winter.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=It mimics a tree to avoid being attacked by enemies. But since its forelegs remain green throughout the year, it is easily identified as a fake in the winter.}}
+{{Dex/Entry1|v=FireRed|entry=It disguises itself as a tree to avoid attack. It hates water, so it will disappear if it starts raining.}}
+{{Dex/Entry1|v=LeafGreen|entry=Although it always pretends to be a tree, its composition appears to be closer to a rock than a plant.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=093|reg2=Johto|num2=107}}
+{{Dex/Entry1|v=Diamond|entry=Despite appearing to be a tree, its body is closer to rocks and stones. It is very weak to water.}}
+{{Dex/Entry1|v=Pearl|entry=It stands along paths pretending to be a tree. If it starts raining, it seems to disappear.}}
+{{Dex/Entry1|v=Platinum|entry=To avoid being attacked, it does nothing but mimic a tree. It hates water and flees from rain.}}
+{{Dex/Entry1|v=HeartGold|entry=Although it always pretends to be a tree, its composition appears more similar to rock than to vegetation.}}
+{{Dex/Entry1|v=SoulSilver|entry=It disguises itself as a tree to avoid attack. It hates water, so it will disappear if it starts raining.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=To avoid being attacked, it does nothing but mimic a tree. It hates water and flees from rain.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=To avoid being attacked, it does nothing but mimic a tree. It hates water and flees from rain.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=130|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Although it always pretends to be a tree, its composition appears more similar to rock than to vegetation.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It disguises itself as a tree to avoid attack. It hates water, so it will disappear if it starts raining.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Sudowoodo camouflages itself as a tree to avoid being attacked by enemies. However, because its hands remain green throughout the year, the Pokémon is easily identified as a fake during the winter.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=031|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=038|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=To avoid attack, it mimics a tree. It will run off if splashed with water, which it hates.}}
+{{Dex/Entry1|v=Moon|entry=Apparently, the larger the green parts of this Pokémon, the more collectors value it. It's a particular favorite among elderly people.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It's so popular with the elderly that there's a magazine devoted to this Pokémon. Fans obsess over the particular length and angle of its arms.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=The result of its holding the same pose all the time is arms that have become supple yet strong.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=253|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|num4=093|reg5=Hisui|num5=124}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=If a tree branch shakes when there is no wind, it's a Sudowoodo, not a tree. It hides from the rain.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It disguises itself as a tree to avoid attack. It hates water, so it will disappear if it starts raining.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=Though it looks like a tree, its body is actually more like rock or stone. The Pokémon is very weak to water.}}
+{{Dex/Entry1|v=Shining Pearl|entry=It stands along paths pretending to be a tree. If it starts raining, it seems to disappear.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Though it pretends to be a tree, it fails to fool even children. To the touch, its body feels more like rock than tree bark. Sudowoodo's extreme aversion to water merits special note.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=88|reg2=Kitakami|num2=84|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Although it always pretends to be a tree, its composition appears more similar to rock than to vegetation.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=To avoid being attacked, it does nothing but mimic a tree. It hates water and flees from rain.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=166}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=Although it always pretends to be a tree, its composition appears more similar to rock than to vegetation.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{rock color dark}}; background:#{{rock color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="{{roundy|20px}} border:2px solid #{{rock color dark}}; background:#{{rock color light}};" | [[File:Pokédex Image Sudowoodo SM.png|x200px]]
+| style="{{roundy|20px}} border:2px solid #{{rock color dark}}; background:#{{rock color light}};" | [[File:Pokédex Image Sudowoodo-Female SM.png|x200px]]
+|-
+| Male Sudowoodo in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Female Sudowoodo in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|-
+| style="border:2px solid #{{rock color dark}}; background:#{{rock color light}}; {{roundy|5px}};" | [[File:Pokédex Image Sudowoodo SV.png|x200px]]
+| style="border:2px solid #{{rock color dark}}; background:#{{rock color light}}; {{roundy|5px}};" | [[File:Pokédex Image Sudowoodo SV Kitakami.png|x200px]]
+|-
+| Sudowoodo in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Sudowoodo in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Rock}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area={{rt|36|Johto}} ([[List of in-game event Pokémon in Generation II#Sudowoodo|Only one]])}}
+{{Availability/Entry1|v=Crystal|area={{rt|36|Johto}} ([[List of in-game event Pokémon in Generation II#Sudowoodo|Only one]])}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1|v=Emerald|t=FFF|area={{gdis|Battle Frontier|III}} ([[List of in-game event Pokémon in Pokémon Emerald#Sudowoodo|Only one]])}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen}}
+{{Availability/Entry1|v=Colosseum|area={{DL|Pyrite Cave|Miror's Hideout}} {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry1|v=Diamond|area=[[Evolution|Evolve]] {{p|Bonsly}}}}
+{{Availability/Entry1|v=Pearl|area=[[Route]]s {{rtn|214|Sinnoh}} and {{rtn|221|Sinnoh}}}}
+{{Availability/Entry1|v=Platinum|area={{rt|221|Sinnoh}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{rt|36|Johto}} ([[List of in-game event Pokémon in Pokémon HeartGold and SoulSilver#Sudowoodo|Only one]]){{tt|*|Respawns after beating the Elite Four}}}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2/None|v=Black|v2=White}}
+{{Availability/Entry1|v=Black 2|t=fff|area={{rt|20|Unova}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry1/None|v=White 2}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Pleasant Forest}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|20|Kalos}} ([[Horde Encounter|Mixed Horde]] with {{p|Trevenant}})}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Route]]s {{rtn|1|Alola}} and {{rtn|5|Alola}}, [[Lush Jungle]] ([[SOS Battle]])}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Route]]s {{rtn|1|Alola}} and {{rtn|5|Alola}}, [[Lush Jungle]] ([[SOS Battle]])}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Bridge Field]], [[Dusty Bowl]], [[Hammerlocke Hills]], [[Motostoke Outskirts]], [[Motostoke Riverbank]]<br>[[Giant's Seat/Dens|Giant's Seat]]{{sup/8|Sw}}, [[Rolling Fields/Dens|Rolling Fields]], [[Stony Wilderness/Dens|Stony Wilderness]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Fields of Honor/Dens|Fields of Honor]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry1|2|v=Brilliant Diamond|area=[[Evolution|Evolve]] {{p|Bonsly}}}}
+{{Availability/Entry1|v=Shining Pearl|area=[[Route]]s {{rtn|214|Sinnoh}} and {{rtn|221|Sinnoh}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Crimson Mirelands]]:''' [[Cloudpool Ridge]] and nearby, massive [[mass outbreak]]s<br>'''[[Coronet Highlands]]:''' [[Celestica Ruins]] and nearby}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=West Province: [[West Province (Area Three)|Area Three]]<br>North Province: [[Socarrat Trail]]<br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Paldea)|Sudowoodo|3★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Oni Mountain]], [[Wistful Fields]], [[Paradise Barrens]], [[Kitakami Wilds]], [[Timeless Woods]]}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Rock}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Channel|color={{water color}}|area=[[Mt. Snowfall]]}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Secret Storage 4]], Trozei Battle, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Sinister Woods]] (1F-4F)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Shimmer Desert]] (1F-9F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Shimmer Desert]] (1F-9F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|color={{SoA color}}|link=Pokémon Ranger: Shadows of Almia|area=[[Chroma Road]], [[Haruba Village]]}}
+<!--{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=}}-->
+{{Availability/Entry1|v=PokéPark Wii|color={{grass color}}|link=PokéPark Wii: Pikachu's Adventure|area=[[Meadow Zone]], [[Cavern Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Sophian Road]], [[Forest Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Autumnwood: [[Volcanic Slope]]}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{Grass color}}|area=[[Arbor Area]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Adventure Area#Unexpected Land|Adventure Area: Unexpected Land]], [[Verdant Plaza#Green Hide-and-Seek|Verdant Plaza: Green Hide-and-Seek]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Thursday Stage 3|Safari Jungle: Stage 3]]{{dotw|Th}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Diamond Crater#Thorny Heath|Diamond Crater: Thorny Heath]] <small>(All Areas)</small>, [[Fairy Land#Guardian's Peak|Fairy Land: Guardian's Peak]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete Sudowoodo's [[Connection Orb]] mission}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 25|Area 25: Stage 11]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Pinsir Sea]], [[Entei Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Arceus Sea]], [[Jirachi Sea]]<sup>Final</sup>, [[Entei Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Sinister Woods]] (1F-4F), [[Purity Forest]] (17F-19F)<br/>Mystery House: [[Stormy Sea]], [[Silver Trench]], [[Buried Relic]], [[Solar Cave]], [[Waterfall Pond]]<br/>[[Mystery_dungeon#Strong_Foes|Strong Foe]]: [[Desert Region]] (5F-13F, 15F-19F){{shinystar}}}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Laboratory of Ecology and Natural Sciences|Research Camp]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Basic 3)<br>[[Cyan Beach]], [[Lapis Lakeside]], [[Greengrass Isle]]<sup>Expert</sup> (from Basic 1)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Silbern Museum|Silbern Museum: Stage 93]]}}
+{{Availability/Entry1|1|v=Café ReMix|color={{cool color}}|area=Complete Eiscue Caprese Salad recipe}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=EX Fair [[sync pair scout]]: {{sync|Brassius|Sudowoodo}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Rock}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Substitute Sudowoodo|English|United States|5|February 21 to 27, 2003|link=List of PCNY event Pokémon distributions in Generation II#Substitute Sudowoodo}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Rock}}
+{{HeldItems/Games1|Colosseum|Pokémon Colosseum}}
+{{HeldItems/Items1|Hard Stone|100}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Black Tumblestone|35|Ball of Mud|15|Exp. Candy M|100|Seed of Mastery|20}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Rock
+|HP=70
+|Attack=100
+|Defense=115
+|SpAtk=30
+|SpDef=65
+|Speed=30}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Rock
+|Speed=2
+|SpeedMax=2
+|Power=3
+|PowerMax=4
+|Technique=3
+|TechniqueMax=4
+|Stamina=4
+|StaminaMax=5
+|Jump=2
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Rock
+|Normal=50
+|Fighting=200
+|Flying=50
+|Poison=50
+|Ground=200
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=200
+|Fire=50
+|Water=200
+|Grass=200
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100}}
+
+===Learnset===
+Sudowoodo is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Sudowoodo|Rock|Rock|2}}
+{{learnlist/level9|1|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/level9|1|Hammer Arm|Fighting|Physical|100|90|10}}
+{{learnlist/level9|1|Wood Hammer|Grass|Physical|120|100|15}}
+{{learnlist/level9|1|Fake Tears|Dark|Status|—|100|20}}
+{{learnlist/level9|1|Copycat|Normal|Status|—|—|20}}
+{{learnlist/level9|1|Flail|Normal|Physical|—|100|15}}
+{{learnlist/level9|1|Rock Throw|Rock|Physical|50|90|15||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Slam|Normal|Physical|80|75|20}}
+{{learnlist/level9|12|Block|Normal|Status|—|—|5}}
+{{learnlist/level9|16|Mimic|Normal|Status|—|—|10}}
+{{learnlist/level9|20|Rock Tomb|Rock|Physical|60|95|15||'''}}
+{{learnlist/level9|24|Tearful Look|Normal|Status|—|—|20}}
+{{learnlist/level9|28|Sucker Punch|Dark|Physical|70|100|5}}
+{{learnlist/level9|32|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/level9|36|Low Kick|Fighting|Physical|—|100|20}}
+{{learnlist/level9|40|Counter|Fighting|Physical|—|100|20}}
+{{learnlist/level9|44|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/level9|48|Head Smash|Rock|Physical|150|80|5||'''}}
+{{learnlist/levelf/9|Sudowoodo|Rock|Rock|2}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Sudowoodo|Rock|Rock|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM003|Fake Tears|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15||'''}}
+{{learnlist/tm9|TM039|Low Sweep|Fighting|Physical|65|100|20}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM051|Sandstorm|Rock|Status|—|—|10}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm9|TM062|Foul Play|Dark|Physical|95|100|15}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM073|Drain Punch|Fighting|Physical|75|100|10}}
+{{learnlist/tm9|TM076|Rock Blast|Rock|Physical|25|90|10||'''}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM089|Body Press|Fighting|Physical|80|100|10}}
+{{learnlist/tm9|TM090|Spikes|Ground|Status|—|—|20}}
+{{learnlist/tm9|TM101|Power Gem|Rock|Special|80|100|20||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/tm9|TM116|Stealth Rock|Rock|Status|—|—|20}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10}}
+{{learnlist/tm9|TM150|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM176|Sand Tomb|Ground|Physical|35|85|15}}
+{{learnlist/tm9|TM179|Smack Down|Rock|Physical|50|100|15||'''}}
+{{learnlist/tm9|TM186|High Horsepower|Ground|Physical|95|95|10}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM220|Meteor Beam|Rock|Special|120|90|10||'''}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Sudowoodo|Rock|Rock|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Sudowoodo|Rock|Rock|2}}
+{{learnlist/breed9|{{MSP/H|0712|Bergmite}}{{MSP/H|0713|Avalugg}}{{MSP/H|0713|Avalugg|form=-Hisui}}|Curse|Ghost|Status|—|—|10}}
+{{learnlist/breed9|{{MSP/H|0074|Geodude}}{{MSP/H|0074-Alola|Geodude}}{{MSP/H|0075|Graveler}}{{MSP/H|0075-Alola|Graveler}}{{MSP/H|0076|Golem}}{{MSP/H|0076-Alola|Golem}}|Defense Curl|Normal|Status|—|—|40|}}
+{{learnlist/breed9|{{MSP/H|0299|Nosepass}}{{MSP/H|0712|Bergmite}}{{MSP/H|0713|Avalugg}}{{MSP/H|0713|Avalugg|form=-Hisui}}{{MSP/H|0932|Nacli}}{{MSP/H|0933|Naclstack}}{{MSP/H|0934|Garganacl}}{{MSP/H|0969|Glimmet}}{{MSP/H|0970|Glimmora}}|Harden|Normal|Status|—|—|30}}
+{{learnlist/breed9|{{MSP/H|0361|Snorunt}}{{MSP/H|0362|Glalie}}{{MSP/H|0932|Nacli}}{{MSP/H|0933|Naclstack}}{{MSP/H|0934|Garganacl}}{{MSP/H|0965|Varoom}}{{MSP/H|0966|Revavroom}}|Headbutt|Normal|Physical|70|100|15}}
+{{learnlist/breed9|{{MSP/H|0074|Geodude}}{{MSP/H|0074-Alola|Geodude}}{{MSP/H|0075|Graveler}}{{MSP/H|0075-Alola|Graveler}}{{MSP/H|0076|Golem}}{{MSP/H|0076-Alola|Golem}}{{MSP/H|0837|Rolycoly}}{{MSP/H|0838|Carkol}}{{MSP/H|0839|Coalossal}}{{MSP/H|0874|Stonjourner}}{{MSP/H|0932|Nacli}}{{MSP/H|0933|Naclstack}}{{MSP/H|0934|Garganacl}}{{MSP/H|0969|Glimmet}}{{MSP/H|0970|Glimmora}}|Rock Polish|Rock|Status|—|—|20}}
+{{learnlist/breed9|{{MSP/H|0074|Geodude}}{{MSP/H|0074-Alola|Geodude}}{{MSP/H|0075|Graveler}}{{MSP/H|0075-Alola|Graveler}}{{MSP/H|0878|Cufant}}{{MSP/H|0879|Copperajah}}|Rollout|Rock|Physical|30|90|20||'''}}
+{{learnlist/breedf/9|Sudowoodo|Rock|Rock|2}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Sudowoodo|Rock|Rock|2}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Sudowoodo|Rock|Rock|2}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg fighting color}}; border: 3px solid #{{tcg fighting color dark}}"
+|-
+! style="background: #{{tcg fighting color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg fighting color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Karate Chop}}
+| style="background:#fff; {{roundybr|5px}}" | [[Sudowoodo (EX Unseen Forces 15)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Rock}}
+{{Spindata/Trozei|col=6|type=Rock|ndex=185|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Rock|ndex=185
+|body=1
+|rate=10.4
+|area=Overgrown Forest
+|P1=I'm not a liar. I'm just a very good mimic!
+|P2=Oh, oh, oh? I have only half my HP left.
+|P3=It's over... I don't have the energy to mimic anyone.
+|PL=I leveled up! And that's no lie!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Rock|ndex=185
+|body=1
+|rate=0.5
+|IQ=E
+}}
+|-
+{{Spindata/PSMD|col=6|type=Rock|ndex=185
+|coset=2
+|conto={{p|Aipom}}, {{p|Whismur}}, {{p|Mime Jr.}}
+|recruitment=Visit Sudowoodo's secret base
+|P1=Pseudo! ♪ Lies ♪ All lies! ♪ You should be more careful!
+|P2=I'm about to faint... I wouldn't lie...
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Rock
+|group=Rock
+|assist=Rock
+|field=Crush
+|fieldpower=2
+|num=031
+|browser=It attacks by dropping rocks every so often.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Rock
+|group=Rock
+|assist=Rock
+|field=Crush
+|fieldpower=2
+|num=099
+|pastnum=025
+|browser=It triggers rockfalls around itself that make Pokémon Tired.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Rock
+|att=3
+|def=4
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Rock|ndex=185 f
+|walk=1.75
+|hp=53
+|attack=75
+|defense=57
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Rock|ndex=185
+|Pad=Sudowoodo hone their Hide-and-Seek skills in the [[Meadow Zone]] or [[Cavern Zone]]! Their favorite Attraction is {{DL|Attraction (PokéPark)|Bastiodon's Block Barrage}}.
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Rock|ndex=185
+|pad=He is good hearted and serious. But he really wants to pretend to be a tree and surprise everyone.
+}}
+|-
+{{Spindata/Picross|col=6|type=Rock|pokemon=Sudowoodo
+|skill=Slash Reveal
+|maxsize=10
+|rank=Normal
+|activation=Anytime
+|recovery=01:00
+|effect=It reveals squares horizontally, centering around the activation square.
+|uses=1
+|activationsquare=Random
+|size=2 squares wide
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Rock|ndex=185
+|power=2
+}}
+{{Spindata/Shuffle|col=6|type=Rock|ndex=185|num=022
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Opportunist
+|skilldesc=Rarely increases damage.
+|swapper={{sk|Flash Mob}}
+}}
+|-
+{{Spindata/GO|col=6|type=Rock|ndex=185
+|hatch=N/A
+|buddy=5
+|candy=Sudowoodo
+|evolution=N/A
+|stamina=172|attack=167|defense=176
+|fast={{m|Rock Throw}}, {{m|Counter}}
+|special={{m|Stone Edge}}, {{m|Earthquake}}, {{m|Rock Slide}}, {{m|Rock Tomb}}{{tt|*|From November 29, 2021 onward}}, {{m|Meteor Beam}}{{tt|*|From December 1, 2022 onward}}, {{m|Trailblaze}}{{tt|*|From September 1, 2023 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Rock|ndex=185|pdex=039
+|dex=Sudowoodo often comes to the [[Laboratory of Ecology and Natural Sciences|research camp]]. I think it wants to be friends with the other Pokémon here. It tried to get closer by pretending to be a tree, but it ran away when it got startled.}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0185
+|sleeptype=Slumbering
+|type=Rock
+|dexentry=It seems this Pokémon keeps up its tree mimicry in its sleep to avoid being attacked. But apparently, once in a long while, it lets itself go and sleeps laid out on the ground.
+|sleepstyle1=Pseudo-Wood Sleep
+|sleepstyle2=Pseudo-Slacking Sleep
+|sleepstyle3=Seriously Slacking Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=7
+|specialty=Skills
+|evolution=
+|pokemon=Sudowoodo
+|candyNum=
+|berry=Sitrus
+|ingredient1=Snoozy Tomato
+|ingredient2=Greengrass Soybeans
+|ingredient3=Tasty Mushroom
+|carrylimit=16
+|skillname=Charge Strength M
+|skilldesc=Increases Snorlax's Strength by 880.
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Rock
+|ndex=0185
+|dex=Default
+|pokodex=166
+|specialty1=Trade
+|habitatdex=Default
+|habitat1=123
+|habitat1name=House party
+|habitat2=099
+|habitat2name=Tree-shaded red tall grass
+|idealhabitat=Dry
+|flavor=Dry
+|favorite1=Stone stuff
+|favorite2=Hard stuff
+|favorite3=Lots of nature
+|favorite4=Wooden stuff
+|favorite5=Watching stuff
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Rock
+|pictype=art
+|no1=0438
+|name1=Bonsly
+|type1-1=Rock
+|breed={{bag/s|Rock Incense|SV}}<br>{{color2|000|Pokémon breeding|Breed}}<br>holding {{color2|000|Rock Incense}}<br><small>({{color2|000|Generation IV|IV}}–{{color2|000|Generation VIII|VIII}})</small>
+|evo1={{bag/s|Rare Candy|SV}} + [[File:Bag TM Normal SV Sprite.png|40px|link=Mimic (move)]]<br>{{color2|000|Level|Level up}}<br>knowing {{color2|000|Mimic (move)|Mimic}}
+|no2=0185
+|name2=Sudowoodo
+|type1-2=Rock}}
+
+===Sprites===
+{{Spritebox/Header|type=rock}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=185}}
+{{Spritebox/3|ndex=185}}
+{{Spritebox/4/Gender|ndex=185}}
+{{Spritebox/5/Gender|ndex=185|no_v2=y}}
+{{Spritebox/6/Gender|ndex=185|crop=67}}
+{{Spritebox/7/Gender|ndex=185|crop=67}}
+{{Spritebox/8/GenderLA|ndex=185|LAcrop=145}}
+<!--{{Spritebox/9|ndex=0185}}-->
+{{Spritebox/HOME/Gender|ndex=0185}}
+{{Spritebox/Footer|185|Sudowoodo}}
+
+==In animation==
+===Main series===
+[[File:Brassius Sudowoodo.png|thumb|250px|Sudowoodo in {{aniseries|HZ}}]]
+[[File:Brassius Sudowoodo Terastal.png|thumb|250px|{{Tera}}stallized Sudowoodo in ''Pokémon Horizons: The Series'']]
+====Major appearances====
+=====[[Brock's Sudowoodo]]=====
+{{an|Brock}}'s Bonsly [[Evolution|evolved]] into a Sudowoodo in ''[[DP014|Leave It To Brocko!]]''. Although he was needy and easily distressed as a Bonsly, Sudowoodo proved a strong and reliable partner.
+
+=====Other=====
+Sudowoodo debuted in ''[[EP162|Type Casting]]''. Two Pokémon researchers, [[Marie]] and [[Pierre]], were arguing over the issue of whether Sudowoodo as a species is a {{t|Grass}}- or {{type|Rock}} Pokémon. As a result, they pursued one in order to prove their own points to each other.
+
+In ''[[PK11|Camp Pikachu]]'', a Sudowoodo pretended to be part of a tree and hoarded grapes for itself rather than share them with the [[Pichu Brothers]].
+
+In ''[[AG173|All That Glitters is Not Golden!]]'', [[Keenan]] owns a {{DL|List of alternately colored Pokémon in animation|Sudowoodo|golden Sudowoodo}}. He experimented on it with the hopes of giving it resistance against {{type|Water}} Pokémon, but he made it turn golden in color in the process. Sudowoodo, however, was unhappy with the change and was eventually reverted to its previous type and color scheme.
+
+In ''[[PK27|Pikachu and the Pokémon Music Squad]]'', a Sudowoodo noticed the fight among {{MTR}}, {{TP|Clemont|Chespin}}, and a {{p|Torchic}} over a [[Pecha Berry]].
+
+In ''[[M21|The Power of Us]]'', [[Callahan]] saved a Sudowoodo by catching the {{p|Golduck}} that was chasing it. Afterwards, it followed Callahan around before being caught by him.
+
+A Sudowoodo appeared in ''[[HZ010|Nemona and Brassius and…]]'', under the ownership of [[Brassius]]. It battled against [[Roy's Fuecoco]] and won after {{Tera}}stallizing into a Grass [[type]], despite its newly acquired type disadvantage. In ''[[HZ049|Dot and Nidothing]]'', Sudowoodo was used by Brassius for [[Roy]]'s [[Tera Training]] battle. This time, both parties Terastallized, and Fuecoco was to one to emerge victorious.
+
+====Minor appearances====
+A Sudowoodo appeared in ''[[AG011|A Bite to Remember]]''.
+
+A Sudowoodo appeared in [[PK13]].
+
+A {{pkmn|Coordinator}}'s Sudowoodo appeared in ''[[AG121|Hi Ho Silver Wind!]]''.
+
+In ''[[XY038|Forging Forest Friendships!]]'', a Sudowoodo was ensnared with a {{p|Bonsly}} in a net by {{TRT}}. They were eventually freed by Ash when a {{p|Trevenant}} asked for his help.
+
+A Sudowoodo appeared in ''[[SM001|Alola to New Adventure!]]''.
+
+A {{pkmn|Trainer}}'s Sudowoodo appeared in ''[[SM004|First Catch in Alola, Ketchum-Style!]]''.
+
+Two Trainers' Sudowoodo appeared in ''[[SM006|A Shocking Grocery Run!]]''.
+
+In ''[[SM008|Lillie's Egg-xhilarating Challenge!]]'', a Sudowoodo played in {{an|Lillie}}'s garden.
+
+In ''[[SM013|Racing to a Big Event!]]'', a Trainer's Sudowoodo competed in the [[Pokémon Pancake Race]].
+
+In ''[[SM015|Rocking Clawmark Hill!]]'', two Sudowoodo were training on [[Clawmark Hill]].
+
+A Trainer's Sudowoodo appeared in ''[[SM023|Getting the Band Back Together!]]''.
+
+A Sudowoodo appeared in a fantasy in ''[[SM046|Deceiving Appearances!]]''. It and five others physically appeared in ''[[SM096|Don't Ignore the Small Stufful!]]''.
+
+In ''[[SM066|Smashing with Sketch!]]'', a Trainer's Sudowoodo competed in the [[Pokémon Ping-Pong tournament]].
+
+In ''[[SM090|Securing the Future!]]'', multiple Trainers' Sudowoodo joined the rest of [[Alola]] in showering {{an|Necrozma}} with light so it could return to its {{DL|List of Pokémon with form differences|Necrozma|true form}}.
+
+A Trainer's Sudowoodo appeared in ''[[SM099|We Know Where You're Going, Eevee!]]''.
+
+Four Sudowoodo appeared in ''[[SM125|A Timeless Encounter!]]''. In [[SM126|the next episode]], [[Ash's Pikachu]] and {{AP|Lycanroc}} tackled one of them after they mistook it for their Trainer, due to it wearing [[Ash's hat]].
+
+In ''[[SM129|Battle Royal 151!]]'', a Trainer's Sudowoodo competed in the [[Battle Royal]] preliminary round of the [[Manalo Conference]], but it was defeated by Ash's Pikachu.
+
+In ''[[JN002|Legend? Go! Friends? Go!]]'', a Trainer's Sudowoodo participated in a [[Raid Battle (GO)#In animation|Raid Battle]] against a {{p|Lugia}}.
+
+A Trainer's Sudowoodo appeared in ''[[JN025|A Festival Reunion!]]''.
+
+A Trainer's Sudowoodo appeared in ''[[JN030|Betrayed, Bothered, and Beleaguered!]]''.
+
+A Sudowoodo appeared in a flashback in ''[[JN032|Time After Time!]]''.
+
+An old man's Sudowoodo appeared ''[[JN083|Star Night, Star Flight!]]''
+
+A Student's Sudowoodo appeared in ''[[HZ067|Shine on, Terastallization! Liko vs. Roy!]]''.
+
+A Sudowoodo appeared in ''[[HZ092|Following Traces of Laquium]]''.
+
+A Trainer's Sudowoodo appeared in ''[[HZ095|The Strong Sphere]]''.
+
+A Trainer's Sudowoodo appeared in [[HZ141]].
+
+A Sudowoodo appeared in [[HZ146]], where it were among the Pokémon living on [[Greengrass Isle]].
+
+====Pokédex entries====
+{{Animedexheader|Johto}}
+{{Animedexbody|EP162|Sudowoodo|Ash's Pokédex|Sudowoodo, the Imitation Pokémon. This rare Pokémon hides in trees to avoid capture.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Emerald}}
+{{Animedexbody|AG173|Sudowoodo|Ash's Pokédex|Sudowoodo, the Imitation Pokémon. Although it camouflages itself as a tree in order to avoid being attacked, its body is actually more like a rock than like a plant. It hates water and disappears whenever it rains.}}
+{{Animedexfooter/Pokémon|Emerald}}
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP014|Sudowoodo|Dawn's Pokédex|Sudowoodo, the Imitation Pokémon. Disguised as a tree, it's the evolved form of {{p|Bonsly}}.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+{{Animedexheader|Alola}}
+{{Animedexbody|SM103|Sudowoodo|Rotom Dex|Sudowoodo, the Imitation Pokémon. A {{t|Rock}} type. Sudowoodo imitates a tree to avoid enemy attacks, but its body is more like rock. It's weak against water, and when faced with rain, runs away.}}
+{{Animedexfooter/Pokémon|Alola}}
+
+===Pokémon: Twilight Wings===
+[[File:Sudowoodo TW.png|thumb|250px|Sudowoodo in [[Pokémon: Twilight Wings]]]]
+In ''[[TW05|Assistant]]'', an {{tc|Office Worker}}'s Sudowoodo served as a potted plant in [[Macro Cosmos]]'s office.
+
+===Pokémon Evolutions===
+In ''[[PE07|The Show]]'', a Sudowoodo briefly appeared under the ownership of a {{pkmn|Trainer}} in [[Ecruteak City]].
+
+===POKÉTOON===
+A Sudowoodo appeared in ''[[PT12|My Gogoat Journey]]''.
+
+A Sudowoodo living at a [[Safari Zone]] appeared in ''[[PT14|The Chansey Chase]]''.
+{{-}}
+
+==In the manga==
+[[File:Emerald Sudowoodo.png|thumb|200px|Sudowoodo in [[Pokémon Adventures]]]]
+[[File:Brassius Terastallized Sudowoodo Adventures.png|thumb|200px|{{Tera}}stallized Sudowoodo in [[Pokémon Adventures]]]]
+===Ash & Pikachu===
+A Sudowoodo appeared in ''[[SP27|Tale Of The Friendship Between Pikachu And Meowth]]''.
+
+===Magical Pokémon Journey===
+In ''[[PPP45|Pikachu and Clefairy's Heroic Tales]]'', {{MPJ|Pikachu}} and {{MPJ|Clefairy}} battle a Prince Sudowoodo of the Stone Kingdom because he has ordered his underlings to kidnap {{p|Bellossom|Princess Bellossom}} of the Flower Kingdom, as he intends to marry her. At the end, Bellossom agrees to become friends with him, but not to marry him right away.
+
+===Pocket Monsters HGSS===
+[[Professor Elm]] was revealed to have a Sudowoodo in [[PMHGSS01]].
+
+===Pokémon Adventures===
+===={{MangaArc|Gold, Silver & Crystal}}====
+{{main|Sudobo}}
+In ''[[PS105|Smeargle Smudge]]'', a Sudowoodo disguises himself as a tree in the middle of {{rt|37|Johto}}, hiding from a {{p|Rhydon}}. In ''[[PS106|How Do You Do, Sudowoodo]]'', he revealed himself to {{adv|Gold}} after being hit with [[Polibo]]'s {{m|Water Gun}}. Gold convinced Sudowoodo not to run away from his problems, and Sudowoodo went on to defeat Rhydon in hand-to-hand combat. He soon joined Gold's team with the [[nickname]] Sudobo and participated in his friendly match against Silver, and later the [[Masked Man]].
+
+===={{MangaArc|Emerald}}====
+{{main|Emerald's Sudowoodo}}
+In ''[[PS303|Never Spritz a Knotty Sudowoodo]]'', {{adv|Emerald}} {{pkmn2|caught}} a Sudowoodo. [[Todd Snap|The Reporter]] speculates that Sudowoodo is female due to her maternal nature towards Emerald. At the end of the {{MangaArc|Emerald}}, she appeared to have developed a romantic relationship with Sudobo.
+
+===={{MangaArc|HeartGold & SoulSilver}}====
+A Sudowoodo appeared in ''[[PS442|Out-Odding Oddish]]'', under the ownership of a [[Pokéathlon]] participant.
+
+===={{MangaArc|X & Y}}====
+A Sudowoodo appeared with a pair of {{tc|Twins}} at the Mini-game Corner in ''[[PS553|Sylveon Enchants]]''.
+
+===={{MangaArc|Sun, Moon, Ultra Sun & Ultra Moon}}====
+A Sudowoodo belonging to the [[Aether Foundation]] appeared in a flashback in ''[[PASM25|Summon the Emissaries of the Moon and the Sun]]''.
+
+===={{MangaArc|Scarlet & Violet}}====
+A Sudowoodo belonging to [[Brassius]] appeared in ''[[PASV09|Challenge! The Avant-Garde Gym Leader!!]]''. Sudowoodo was used in a Gym Battle against {{Scarlet}}. It was shown to be able to {{Tera}}stallize into a {{t|Grass}} type.
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS106]]|Its forte is disguising itself as a tree. However, it will reveal its real identity if splashed with water or drenched by rain.{{tt|*|Chuang Yi's translation}}}}
+{{Mangadexfooter}}
+
+===Pokémon Gold & Silver: The Golden Boys===
+[[File:Gold Sudowoodo Golden Boys.png|thumb|200px|Sudowoodo in Golden Boys]]
+{{GnB|Gold}} and [[Whitney]] battle a {{pkmn2|giant}} Sudowoodo, which is blocking {{rt|36|Johto}} in ''[[GB10|A Huge Mysterious Tree!!]]''. After defeating it in battle, Gold finds out that it had just covered itself in mud to look bigger and catches it, making it one of his party members.
+
+===Pokémon Pocket Monsters===
+A Sudowoodo blocking the way of {{PPM|Red}} and his Pokémon in ''[[PM087|Sudowoodo's Toll Charges]]'' while they were trying to cross a bridge. With the help of {{TP|Red|Clefairy}}, Sudowoodo was able to get its act together until the bridge collapsed, which caused it to walk away sadly.
+
+===Pokémon Ruby-Sapphire===
+A Sudowoodo appeared in ''[[PMRS05|Let's Try To Be Idols!!]]''.
+{{-}}
+
+==In the TCG==
+{{main|Sudowoodo (TCG)}}
+
+==Other appearances==
+===[[Super Smash Bros. Melee]]===
+Sudowoodo appears on the [[Poké Floats]] stage as a Poké Float. After {{p|Wooper}} first appears, it will move down the right of the screen while Sudowoodo is on the left. Unlike most of the Poké Floats, players are not required to ever go on Sudowoodo. A trophy of Sudowoodo can be obtained after playing on the Poké Floats stage.
+
+====Trophy information====
+''"An imitation {{OBP|Pokémon|species}} with an aversion to battle, Sudowoodo always poses as a tree in order to avoid being attacked. Despite their arboreal appearance, these Pokémon are actually Rock-types, and therefore highly vulnerable to water. When it begins to rain, they vanish. A Sudowoodo can be found blocking {{rt|36|Johto}} in [[Johto]]."''
+
+===[[Super Smash Bros. Ultimate]]===
+Sudowoodo appears as a {{sbw|Spirit}}. The corresponding Spirit Battle occurs on the hazardless version of {{sbw|Green Greens}} and is against two orange {{sbw|Ridley}}s and a green Ridley, although only the green Ridley needs to be defeated to win. All three Ridleys favor their smash attacks, which they gain super armor for charging.
+
+==Trivia==
+* In [[Generation II]], only one Sudowoodo appears (from being sprayed with water from a [[Squirt Bottle|SquirtBottle]]). Similarly, in [[Generation III]], only one Sudowoodo appears—this time as the result of a spray from the [[Wailmer Pail]]. However, in [[Generation IV]], the {{player}} can get multiple wild Sudowoodo by evolving {{p|Bonsly}} or by catching it in [[tall grass]].
+* Sudowoodo's habit of disguising itself as a tree has been occasionally shown in the games.
+** In the Pokémon Mystery Dungeon series, Sudowoodo stand still in dungeons, in a similar manner to the Sudowoodo in [[Johto]].
+** In {{g|X and Y}}, a Sudowoodo can be encountered in a [[Horde Encounter]] with four {{p|Trevenant}}.
+** Starting in [[Generation VI]], Sudowoodo stand still when idle.
+** [[Brassius]], the {{type|Grass}} [[Paldea]] [[Gym Leader]], uses a Sudowoodo with a Grass [[Terastal phenomenon|Tera Type]].
+*When playing as [[Lucas (game)|Lucas]], Sudowoodo weighs the same amount as the character. It shares this trait with [[Fearow (Pokémon)|Fearow]], [[Yanma (Pokémon)|Yanma]], [[Skuntank (Pokémon)|Skuntank]], and [[Togekiss (Pokémon)|Togekiss]].
+
+===Concept and development===
+Sudowoodo was designed by [[Ken Sugimori]]. It was created to serve as an obstacle in the overworld.<ref>http://www.nintendo.co.jp/nom/0007/gfreak/page06.html</ref>
+
+===Origin===
+Sudowoodo may be based on {{wp|faux bois}} (French for ''false wood''), the art of imitating wood in various media—often concrete. It may also be based on the concept of biological {{wp|mimicry}}, its antennae-like horn giving it some resemblance to {{wp|Phasmatodea|stick insects}}.
+
+====Name origin====
+Sudowoodo is a corruption of ''pseudo'' (false) and ''wood''.
+
+Usokkie is derived from 嘘 ''uso'' (false) possibly in combination with 木 ''ki'' (''wood'' or ''tree''). It could also derive from 嘘つき ''usotsuki'' (liar).
+
+This is referenced by [[Brassius]] referring to his Grass-type Terastallized Sudowoodo as '''Truleewoodo''' (Japanese: '''ウソから出た{{tt|実|まこと}}''' ''truth from lies'').
+
+==In other languages==
+{{Other languages|type=rock|type2=rock
+|ja=ウソッキー ''Usokkie''|jameaning=From 嘘 ''uso'' (lie), 木 ''ki'' (wood, tree), and 嘘つき ''usotsuki'' (liar)
+|fr=Simularbre|frmeaning=From ''simulacre'' (sham) and ''arbre'' (tree)
+|es=Sudowoodo|esmeaning=Same as English name
+|de=Mogelbaum|demeaning=From ''mogeln'' (to cheat) and ''Baum'' (tree)
+|it=Sudowoodo|itmeaning=Same as English name
+|ko=꼬지모 ''Kkojimo''|komeaning=From 거짓 ''geojit'' (lie, falsehood) and 목 (木) ''mok'' (tree)
+|zh_cmn=樹才怪 / 树才怪 ''Shùcáiguài''{{tt|*|Games}}<br>胡說樹 / 胡说树 ''Húshuōshù''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 樹 / 树 ''shù'' (tree), 才怪 ''cáiguài'' (expression to indicate something farfetched, equivalent to the slang expression ''as-if''), and 怪 ''guài'' (monster)<br>From 胡說 / 胡说 ''húshuō'' (to spout nonsense) and 樹 / 树 ''shù'' (tree)
+|zh_yue=樹才怪 ''Syuhchòihgwaai''{{tt|*|Games}}<br>鬍說樹 / 鬍說樹 ''Wùhseuisyuh''|zh_yuemeaning=From 樹 ''syuh'' (tree) and 怪 ''guài'' (monster)<br>From 胡說 ''wùhseui'' (to spout nonsense) and 樹 ''syuh'' (tree)
+|pt_br=Sudowoodo|pt_brmeaning=Same as English name
+|he=סודוודו ''Sudowudo''|hemeaning=Transcription of English name
+|hi=नकलिट्री ''Naklitree''|himeaning=From नकली ''Nakli'' (Fake) and ''tree''
+|ru=Судовудо ''Sudovudo''|rumeaning=Transcription of English name
+|th=อุซกกี ''Usokki''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Brock's Sudowoodo]]
+* [[Sudobo]]
+* [[Emerald's Sudowoodo]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/2|ndex=0185|name=Sudowoodo|url=sudowoodo}}
+*{{wp|Sudowoodo|Article on Wikipedia}}
+
+{{PokémonPrevNext/Head|type=Rock}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0184|prev=Azumarill|nextnum=0186|next=Politoed}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category:Pokémon in the Lental Photodex]]
+[[Category:Shadow Pokémon in Pokémon Colosseum]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Super Smash Bros. spirits]]
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Mogelbaum]]
+[[es:Sudowoodo]]
+[[fr:Simularbre]]
+[[it:Sudowoodo]]
+[[ja:ウソッキー]]
+[[zh:树才怪]]

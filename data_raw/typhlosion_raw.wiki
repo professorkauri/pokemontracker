@@ -1,0 +1,910 @@
+{{PokémonPrevNext/Head|type=Fire}}
+{{PokémonPrevNext/GO|species=Typhlosion}}
+{{PokémonPrevNext/Pokémon|type=Fire|species=Typhlosion|prevnum=0156|prev=Quilava|nextnum=0158|next=Totodile|round=none}}
+{{PokémonPrevNext/Disambig|species=Typhlosion}}
+|}
+{{Pokémon Infobox
+|name=Typhlosion
+|jname=バクフーン
+|jtranslit=Bakufūn
+|tmname=Bakphoon
+|category={{tt|Volcano|Typhlosion}} Pokémon<br/>{{tt|Ghost Flame|Hisuian Form}}
+|ndex=0157
+|forme=2
+|form2=Hisuian Form
+|image2=0157Typhlosion-Hisui.png
+|type1=Fire
+|form2type1=Fire
+|form2type2=Ghost
+|abilityn=2d
+|ability1=Blaze
+|abilitylayout=1+2
+|abilityd=Flash Fire
+|abilitydcaption=Typhlosion
+|abilityd2=Frisk
+|abilityd2caption=Hisuian Form
+|height-ftin=5'07"
+|height-m=1.7
+|height-ftin2=5'03"
+|height-m2=1.6
+|weight-lbs=175.3
+|weight-kg=79.5
+|weight-lbs2=153.9
+|weight-kg2=69.8
+|egggroupn=1
+|egggroup1=Field
+|gendercode=31
+|eggcycles=20
+|evtotal=3
+|evsa=3
+|expyield=240
+|oldexp=209
+|lv100exp=1,059,860
+|color=Yellow
+|catchrate=45
+|body=08
+|generation=2
+|friendship=70
+}}
+'''Typhlosion''' ([[List of Japanese Pokémon names|Japanese]]: '''バクフーン''' ''Bakphoon'') is a {{type|Fire}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolves]] from {{p|Quilava}} starting at [[level]] 36. It is the final form of {{p|Cyndaquil}}.
+
+In [[Hisui]], Typhlosion has a dual-type {{2t|Fire|Ghost}} [[regional form]], '''{{rf|Hisuian}} Typhlosion'''. It evolves from Quilava starting at level 36. It is the final form of Cyndaquil in the Hisui region.
+
+==Biology==
+[[File:Jimmy Typhlosion.png|thumb|200px|left|Typhlosion without its flames lit]]
+Typhlosion is a bulky mammalian {{OBP|Pokémon|species}} with a long, yet agile body. It is classified as a quadruped, but it is capable of bipedal movement. Most of its body is cream-colored, but its back and the top of its head are a dark green-blue. It has a short, rounded snout and small, triangular eyes and ears. When its mouth is open, its sharp canine teeth and thick tongue are visible. Each of its paws has five digits and there is a coarse, spiky fringe of fur along its rear. Across the back of its neck, several red spots can produce fire.
+
+Typhlosion is capable of making anything go up in flames when angered and creating explosions by rubbing its fur together. The heat it generates when ready for battle creates a shimmering haze that can also be used to hide itself. When fully enraged, anything Typhlosion touches instantly goes up in flames. Though it is rare in the wild, it can be found living on {{DL|List of Pokémon by habitat|Grassland Pokémon|grasslands}}. As mentioned in {{g|Sleep}}, Typhlosion is known to toss and turn while sleeping. Because this behavior causes its fur to rub together, creating accidental explosions, it is recommended to avoid a sleeping Typhlosion.<ref>[[Sleep style|Sleep Style Dex]]</ref> 
+
+===Forms===
+[[File:HisuianTyphlosionVAstralRadiance53.jpg|thumb|150px|Hisuian Typhlosion's ghost flames]]
+Typhlosion has a [[regional form]]: {{rf|Hisuian}} Typhlosion.
+
+Hisuian Typhlosion's appearance is believed to have been influenced by the energy emanating from [[Mount Coronet]] at the center of the [[Hisui]] region. Its ears droop beside its head. The fur on its back is a purplish-blue color, and extends to the front of its neck, forming a collar pattern. It has fire-producing spots all around its neck, covering the collar pattern, and these spots produce flames that wisp in a bright magenta red color.
+
+Hisuian Typhlosion has graceful and refined movements, and a gentler, more pacifistic nature compared to Johtonian Typhlosion. It can often be seen staring into space; it is assumed that as Hisuian Typhlosion does this, it looks at the flow of life energy and searches for wayward spirits and lost souls to eat. It is believed that Hisuian Typhlosion purifies spirits with its flames as it eats them before it guides them back to the afterlife where they belong. Despite its peaceful nature, Hisuian Typhlosion can lose control of its emotions when sufficiently angered and can unleash ghost flames that can incinerate its opponents until nothing remains. It can emit a total of 108 ghost flames from the spots on its neck. Once unleashed, every single ghost flame attacks its opponents while taking on the appearance of ferocious beasts.<ref>[https://legends.arceus.pokemon.com/en-us/pokemon/typhlosion/ Hisuian Typhlosion | Pokémon Legends: Arceus]</ref>
+
+Hisuian Typhlosion is the [[signature move|only known Pokémon]] capable of learning the [[move]] {{m|Infernal Parade}}.
+
+===Evolution===
+Typhlosion evolves from {{p|Quilava}} and is the final form of {{p|Cyndaquil}}.
+
+In [[Hisui]], Typhlosion has a [[regional form]] that evolves from Quilava and is the final form of Cyndaquil.
+
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox/2branch2
+|type1=Fire
+|no1=0155
+|name1=Cyndaquil
+|type1-1=Fire
+|evo1=
+|no2=0156
+|name2=Quilava
+|type1-2=Fire
+|evo2a=
+|no3a=0157
+|name3a=Typhlosion
+|type1-3a=Fire
+|evo2b=
+|no3b=0157
+|name3b=Typhlosion
+|art3b=0157Typhlosion-Hisui
+|type1-3b=Fire
+|type2-3b=Ghost
+|form3b=Hisuian Form
+}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=fire}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=006}}
+{{Dex/Entry1|v=Gold|entry=If its rage peaks, it becomes so hot that anything that touches it will instantly go up in flames.}}
+{{Dex/Entry1|v=Silver|entry=It has a secret, devastating move. It rubs its blazing fur together to cause huge explosions.}}
+{{Dex/Entry1|v=Crystal|entry=When heat from its body causes the air around it to shimmer, this is a sign that it is ready to battle.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=If its rage peaks, it becomes so hot that anything that touches it will instantly go up in flames. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>It has a secret, devastating move. It rubs its blazing fur together to cause huge explosions. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Typhlosion</sc> obscures itself behind a shimmering heat haze that it creates using its intensely hot flames. This {{ScPkmn}} creates blazing explosive blasts that burn everything to cinders.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=It can hide behind a shimmering heat haze that it creates using its intense flames. <sc>Typhlosion</sc> create blazing explosive blasts that burn everything to cinders.}}
+{{Dex/Entry1|v=FireRed|entry=It has a secret, devastating move. It rubs its blazing fur together to cause huge explosions.}}
+{{Dex/Entry1|v=LeafGreen|entry=If its rage peaks, it becomes so hot that anything that touches it will instantly go up in flames.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=006}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=It attacks using blasts of fire. It creates heat shimmers with intense fire to hide itself.}}
+{{Dex/Entry1|v=HeartGold|entry=If its rage peaks, it becomes so hot that anything that touches it will instantly go up in flames.}}
+{{Dex/Entry1|v=SoulSilver|entry=It has a secret, devastating move. It rubs its blazing fur together to cause huge explosions.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It attacks using blasts of fire. It creates heat shimmers with intense fire to hide itself.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It attacks using blasts of fire. It creates heat shimmers with intense fire to hide itself.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=If its rage peaks, it becomes so hot that anything that touches it will instantly go up in flames.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It has a secret, devastating move. It rubs its blazing fur together to cause huge explosions.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Typhlosion obscures itself behind a shimmering heat haze that it creates using its intensely hot flames. This Pokémon creates blazing explosive blasts that burn everything to cinders.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=006}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword and Shield]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It attacks using blasts of fire. It creates heat shimmers with intense fire to hide itself.}}
+{{Dex/Form|Hisuian Form}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Said to purify lost, forsaken souls with its flames and guide them to the afterlife. I believe its form has been influenced by the energy of the sacred mountain towering at Hisui's center.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=178|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It has a secret, devastating move. It rubs its blazing fur to cause huge explosions.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=If its rage peaks, it becomes so hot that anything that touches it will instantly go up in flames.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=226}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=It has a secret, devastating move. It rubs its blazing fur to cause huge explosions.}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{fire color dark}}; background:#{{fire color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{fire color dark}}; background:#{{fire color light}}; {{roundy|5px}};" | [[File:Pokédex Image Typhlosion SV Blueberry.png|x200px]]
+|-
+| Typhlosion in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=fire}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+{{Availability/Entry1|v=Crystal|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|v=Emerald|t=FFF|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|v=Colosseum|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2/None|v=Diamond|v2=Pearl}}
+{{Availability/Entry1/None|v=Platinum}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|land}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Field}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2/None|v=Black|v2=White|area=[[Poké Transfer]]}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2|area=[[Poké Transfer]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2/None|v=X|v2=Y|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Crimson Mirelands]]:''' [[Space-time distortion]]s (after completing [[Task (Legends: Arceus)|Mission]] 18), massive [[mass outbreak]]s (after completing Request 102) <small>('''Hisuian Form''')</small><br>Unobtainable <small>('''Johtonian Form''')</small>}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]], [[#Poké Portal News|Poké Portal News]] <small>('''Johtonian Form''')</small><br>{{g|HOME}}, [[#Poké Portal News|Poké Portal News]] <small>('''Hisuian Form''')</small>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Evolution|Evolve]] {{p|Quilava}} <small>('''Johtonian Form''')</small> <br> [[Evolution|Evolve]] {{p|Quilava}} in {{g|Legends: Arceus}} via {{g|HOME}} <small>('''Hisuian Form''')</small>}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fire}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 52, Forever Level 2, Pair Trozei, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Lyra Forest]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=Deep [[Dark Crater]] (B6F-B9F, B11F-B14F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=Deep [[Dark Crater]] (B6F-B9F, B11F-B14F)}}
+{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=[[Evolution|Evolve]] {{p|Quilava}}}}
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Rand's House]], [[Fire Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Lava: [[Firebreathing Mountain]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Dream Gate#Flame Dance|Dream Gate: Flame Dance]] <small>(Reward)</small>, [[Aquatic Hill#The Floors Are Hot!|Aquatic Hill: The Floors Are Hot!]] <small>(Boss)</small>,<br>[[Variety Battle#A Battle in the Tower|Variety Battle: A Battle in the Tower]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Pitch-Black Cavern#Stage 5|Pitch-Black Cavern: Stage 5]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Gold Plateau#Revival Mountain|Gold Plateau: Revival Mountain]] <small>(Back Boss)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=[[Serene Village]] or [[Lively Town]]}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 19|Area 19: Stage 10]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Entei Sea]], [[Lugia Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Entei Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Mt. Faraway]] (20F-30F), [[Murky Cave]] (7F-12F)}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Fireflow Volcano]]<sup><span style="color:#067162;">Level 2</span>+</sup>}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Master 5)<br>[[Taupe Hollow]] (from Master 1)<br>[[Greengrass Isle]]<sup>Expert</sup> (from Great 4)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Great Challenge|Typhlosion Appears]]''}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Evolution]]: {{sync|Ethan|Quilava}} <small>('''Johtonian Form''')</small><br>Costume [[sync pair scout]]: {{sync|Morty|Typhlosion|Academy}} <small>('''Hisuian Form''')</small><br>EX Master Fair sync pair scout: {{sync|Irida|Typhlosion|Anniversary 2025}} <small>('''Hisuian Form''')</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====Typhlosion=====
+{{eventAvail/h|type=fire}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Typhlosion|English|United States|40{{shinystar|II}}|December 6 to 12, 2002|link=List of PCNY event Pokémon distributions in Generation II#Shiny Typhlosion}}
+{{eventAvail|{{gameabbrev3|RSEFRLG}}|Journey Across America Typhlosion|English|United States|70|February 25 to July 23, 2006|link=List of Journey Across America event Pokémon distributions#Typhlosion}}
+{{eventAvail|{{gameabbrev3|RSEFRLG}}|Party of the Decade Typhlosion|English|United States|70|August 8, 2006|link=List of Party of the Decade event Pokémon distributions#Typhlosion}}
+|}
+
+=====Hisuian Typhlosion=====
+{{eventAvail/h|Language/Region|type=Fire|type2=Ghost}}
+{{eventAvail|{{gameabbrev9|SV}}|Yuma Kinugawa's Hisuian Typhlosion|All|Online|50|February 13 to 20, 2026|link=List of event Pokémon distributions in Pokémon Scarlet and Violet#Yuma Kinugawa's Hisuian Typhlosion}}
+|}
+
+=====In-game events=====
+{{eventAvail/h|Region|type=fire|lochide=yes}}
+{{eventAvail|{{gameabbrev6|XYORAS}}|Hidden Ability Pokémon Bank Typhlosion|Japanese, American, PAL, and Korean|hide|50|February 27 to November 30, 2015|link=List of game-based Pokémon distributions in Generation VI#Typhlosion}}
+|}
+<!--
+===Held items===-->
+
+=====[[Poké Portal News]]=====
+;Typhlosion
+{{eventAvail/h|Tera Type|type=Fire|lochide=yes}}
+{{eventAvail|{{gameabbrev9|SV}}|Typhlosion the Unrivaled|Ghost|hide|100|April 14 to 16, 2023<br>April 21 to 23, 2023<br>February 6 to 12, 2026|link=Poké Portal News#April 14 to 16 & April 21 to 23, 2023}}
+|}
+
+;Hisuian Typhlosion
+{{eventAvail/h|Tera Type|type=Fire|type2=Ghost|lochide=yes}}
+{{eventAvail|{{gameabbrev9|SV}}|Typhlosion the Unrivaled|Fire|hide|100|November 3 to 5, 2023<br>November 10 to 12, 2023<br>July 3 to 9, 2026|link=Poké Portal News/2023#November 3 to 5 & 10 to 12, 2023}}
+|}
+
+===Held items===
+====Hisuian Typhlosion====
+{{HeldItems/header|type=Fire|type2=Ghost}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Sitrus Berry|35|King's Leaf|15|Exp. Candy L|100|Seed of Mastery|40}}
+|}
+===Stats===
+====Base stats====
+=====Typhlosion=====
+{{BaseStats
+|type=Fire
+|HP=78
+|Attack=84
+|Defense=78
+|SpAtk=109
+|SpDef=85
+|Speed=100}}
+
+=====Hisuian Typhlosion=====
+{{BaseStats
+|type=Fire
+|type2=Ghost
+|HP=73
+|Attack=84
+|Defense=78
+|SpAtk=119
+|SpDef=85
+|Speed=95}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Fire
+|Speed=2
+|SpeedMax=4
+|Power=5
+|PowerMax=5
+|Technique=2
+|TechniqueMax=3
+|Stamina=4
+|StaminaMax=5
+|Jump=2
+|JumpMax=3
+}}
+
+===Type effectiveness===
+====Typhlosion====
+{{TypeEffectiveness
+|type1=fire
+|Normal=100
+|Fighting=100
+|Flying=100
+|Poison=100
+|Ground=200
+|Rock=200
+|Bug=50
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=200
+|Grass=50
+|Electric=100
+|Psychic=100
+|Ice=50
+|Dragon=100
+|Dark=100
+|Fairy=50
+|notes=yes
+|flashfire=maybe
+}}
+
+====Hisuian Typhlosion====
+{{TypeEffectiveness
+|type1=Fire
+|type2=Ghost
+|Normal=0
+|Fighting=0
+|Flying=100
+|Poison=50
+|Ground=200
+|Rock=200
+|Bug=25
+|Ghost=200
+|Steel=50
+|Fire=50
+|Water=200
+|Grass=50
+|Electric=100
+|Psychic=100
+|Ice=50
+|Dragon=100
+|Dark=200
+|Fairy=50
+|notes=yes
+|ghost=yes
+|newnormal=1
+|newfighting=1
+}}
+
+===Learnset===
+Typhlosion and Hisuian Typhlosion are available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+=====Typhlosion=====
+{{learnlist/levelh/9|Typhlosion|Fire|Fire|2}}
+{{learnlist/level9|1|Eruption|Fire|Special|150|100|5||'''}}
+{{learnlist/level9|1|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/level9|1|Gyro Ball|Steel|Physical|—|100|5}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Smokescreen|Normal|Status|—|100|20}}
+{{learnlist/level9|1|Ember|Fire|Special|40|100|25||'''}}
+{{learnlist/level9|13|Quick Attack|Normal|Physical|40|100|30}}
+{{learnlist/level9|20|Flame Wheel|Fire|Physical|60|100|25||'''}}
+{{learnlist/level9|24|Defense Curl|Normal|Status|—|—|40}}
+{{learnlist/level9|31|Swift|Normal|Special|60|—|20}}
+{{learnlist/level9|35|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/level9|43|Lava Plume|Fire|Special|80|100|15||'''}}
+{{learnlist/level9|48|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/level9|56|Inferno|Fire|Special|100|50|5||'''}}
+{{learnlist/level9|61|Rollout|Rock|Physical|30|90|20}}
+{{learnlist/level9|74|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/levelf/9|Typhlosion|Fire|Fire|2}}
+
+=====Hisuian Typhlosion=====
+{{learnlist/levelh/9|Typhlosion|Fire|Ghost|8}}
+{{learnlist/level9|1|Eruption|Fire|Special|150|100|5||'''}}
+{{learnlist/level9|1|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/level9|1|Gyro Ball|Steel|Physical|—|100|5}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Smokescreen|Normal|Status|—|100|20}}
+{{learnlist/level9|1|Ember|Fire|Special|40|100|25||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Infernal Parade|Ghost|Special|60|100|15||'''}}
+{{learnlist/level9|13|Quick Attack|Normal|Physical|40|100|30}}
+{{learnlist/level9|20|Flame Wheel|Fire|Physical|60|100|25||'''}}
+{{learnlist/level9|24|Defense Curl|Normal|Status|—|—|40}}
+{{learnlist/level9|31|Swift|Normal|Special|60|—|20}}
+{{learnlist/level9|35|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/level9|43|Lava Plume|Fire|Special|80|100|15||'''}}
+{{learnlist/level9|48|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/level9|56|Inferno|Fire|Special|100|50|5||'''}}
+{{learnlist/level9|61|Rollout|Rock|Physical|30|90|20}}
+{{learnlist/level9|74|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/levelf/9|Typhlosion|Fire|Ghost|8}}
+
+====By [[TM]]====
+=====Typhlosion=====
+{{learnlist/tmh/9|Typhlosion|Fire|Fire|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15||'''}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20}}
+{{learnlist/tm9|TM024|Fire Spin|Fire|Special|35|85|15||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15}}
+{{learnlist/tm9|TM038|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM061|Shadow Claw|Ghost|Physical|70|100|15}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10}}
+{{learnlist/tm9|TM099|Iron Head|Steel|Physical|80|100|15}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM107|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tm9|TM118|Heat Wave|Fire|Special|95|90|10||'''}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/tm9|TM127|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/tm9|TM141|Fire Blast|Fire|Special|110|85|5||'''}}
+{{learnlist/tm9|TM144|Fire Pledge|Fire|Special|80|100|10||'''}}
+{{learnlist/tm9|TM147|Wild Charge|Electric|Physical|90|100|15}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM153|Blast Burn|Fire|Special|150|90|5||'''}}
+{{learnlist/tm9|TM157|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM165|Flare Blitz|Fire|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM172|Roar|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM180|Gyro Ball|Steel|Physical|—|100|5}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20}}
+{{learnlist/tm9|TM195|Burning Jealousy|Fire|Special|70|100|5||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM207|Temper Flare|Fire|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM215|Scorching Sands|Ground|Special|70|100|10}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Typhlosion|Fire|Fire|2}}
+
+=====Hisuian Typhlosion=====
+{{learnlist/tmh/9|Typhlosion|Fire|Ghost|8}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15||'''}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM024|Fire Spin|Fire|Special|35|85|15||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20}}
+{{learnlist/tm9|TM029|Hex|Ghost|Special|65|100|10||'''}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM038|Flame Charge|Fire|Physical|50|100|20}}
+{{learnlist/tm9|TM042|Night Shade|Ghost|Special|—|100|15}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM061|Shadow Claw|Ghost|Physical|70|100|15||'''}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10}}
+{{learnlist/tm9|TM099|Iron Head|Steel|Physical|80|100|15}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM107|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15||'''}}
+{{learnlist/tm9|TM118|Heat Wave|Fire|Special|95|90|10||'''}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/tm9|TM127|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/tm9|TM141|Fire Blast|Fire|Special|110|85|5||'''}}
+{{learnlist/tm9|TM144|Fire Pledge|Fire|Special|80|100|10||'''}}
+{{learnlist/tm9|TM147|Wild Charge|Electric|Physical|90|100|15}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM153|Blast Burn|Fire|Special|150|90|5||'''}}
+{{learnlist/tm9|TM157|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM165|Flare Blitz|Fire|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM172|Roar|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM177|Spite|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM180|Gyro Ball|Steel|Physical|—|100|5}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20}}
+{{learnlist/tm9|TM195|Burning Jealousy|Fire|Special|70|100|5||'''}}
+{{learnlist/tm9|TM198|Poltergeist|Ghost|Physical|110|90|5||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM207|Temper Flare|Fire|Physical|75|100|10||'''}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Typhlosion|Fire|Ghost|8}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Typhlosion|Fire|Fire|2}}
+{{learnlist/breed9|{{MSP/H|0056|Mankey}}{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0216|Teddiursa}}{{MSP/H|0217|Ursaring}}{{MSP/H|0901|Ursaluna}}{{MSP/H|0287|Slakoth}}{{MSP/H|0289|Slaking}}{{MSP/H|0677|Espurr}}{{MSP/H|0678|Meowstic}}{{MSP/H|0820|Greedent}}{{MSP/H|0915|Lechonk}}{{MSP/H|0916|Oinkologne}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}|Covet|Normal|Physical|60|100|25}}
+{{learnlist/breed9|{{MSP/H|0322|Numel}}{{MSP/H|0323|Camerupt}}{{MSP/H|0324|Torkoal}}{{MSP/H|0335|Zangoose}}{{MSP/H|0570-Hisui|Zorua}}{{MSP/H|0571-Hisui|Zoroark}}|Curse|Ghost|Status|—|—|10}}
+{{learnlist/breed9|{{MSP/H|0128|Tauros|form=-Paldea Combat}}{{MSP/H|0128|Tauros|form=-Paldea Blaze}}{{MSP/H|0128|Tauros|form=-Paldea Aqua}}{{MSP/H|0135|Jolteon}}{{MSP/H|0256|Combusken}}{{MSP/H|0257|Blaziken}}{{MSP/H|0335|Zangoose}}{{MSP/H|0585|Deerling}}{{MSP/H|0586|Sawsbuck}}{{MSP/H|0725|Litten}}{{MSP/H|0726|Torracat}}{{MSP/H|0727|Incineroar}}{{MSP/H|0749|Mudbray}}{{MSP/H|0750|Mudsdale}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}|Double Kick|Fighting|Physical|30|100|30}}
+{{learnlist/breed9|{{MSP/H|0037|Vulpix}}{{MSP/H|0037-Alola|Vulpix}}{{MSP/H|0038|Ninetales}}{{MSP/H|0038-Alola|Ninetales}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}|Extrasensory|Psychic|Special|80|100|20}}
+{{learnlist/breed9|{{MSP/H|0058|Growlithe}}{{MSP/H|0058-Hisui|Growlithe}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059-Hisui|Arcanine}}{{MSP/H|0228|Houndour}}{{MSP/H|0229|Houndoom}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0653|Fennekin}}{{MSP/H|0654|Braixen}}{{MSP/H|0655|Delphox}}{{MSP/H|0744|Rockruff}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}|Howl|Normal|Status|—|—|40}}
+{{learnlist/breed9|{{MSP/H|0058|Growlithe}}{{MSP/H|0058-Hisui|Growlithe}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059-Hisui|Arcanine}}{{MSP/H|0255|Torchic}}{{MSP/H|0256|Combusken}}{{MSP/H|0257|Blaziken}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0448|Lucario}}{{MSP/H|0619|Mienfoo}}{{MSP/H|0620|Mienshao}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}{{MSP/H|0766|Passimian}}{{MSP/H|0942|Maschiff}}{{MSP/H|0943|Mabosstiff}}|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/breedf/9|Typhlosion|Fire|Fire|2}}
+
+====By a prior [[Evolution]]====
+=====Typhlosion=====
+{{learnlist/prevoh/9|Typhlosion|Fire|Fire|2}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Typhlosion|Fire|Fire|2}}
+
+=====Hisuian Typhlosion=====
+{{learnlist/prevoh/9|Typhlosion|Fire|Ghost|8}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Typhlosion|Fire|Ghost|8}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg fire color}}; border: 3px solid #{{tcg fire color dark}}"
+|-
+! style="background: #{{tcg fire color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg fire color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Rage}}
+| style="background:#fff; {{roundybr|5px}}" | [[Typhlosion (EX Unseen Forces 17)]]
+|}
+
+===Side game data===
+====Typhlosion====
+{{Spindata/Head|type=Fire}}
+{{Spindata/Trozei|col=6|type=Fire|ndex=157|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Fire|ndex=157
+|body=1
+|rate=Evolve
+|area=Scorched Plains
+|P1=Anything touches me, it gets burned to a cinder!
+|P2=Blast it... My health is down to half already?
+|P3=I'm cooked... The fire's burning down...
+|PL=I leveled up! I can feel my explosive power building!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Fire|ndex=157
+|body=1
+|rate=-12
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Fire|ndex=157
+|coset=1
+|conto={{p|Meganium|Meganium (♂)}}, {{p|Quilava}}, {{p|Croconaw}}
+|recruitment=Talk to in [[Serene Village]] or [[Lively Town]]
+|P1=My rage is my fire! I'll burn everything!
+|P2=Tough, but not too tough...
+|protag=1
+}}
+|-
+{{Spindata/Ranger|col=6|type=Fire
+|group=Fire
+|assist=Fire
+|fieldpower=3
+|field=Burn
+|loop=8
+|MinEXP=122
+|MaxEXP=177
+|num=021
+|browser=Typhlosion blasts intense flames from its back that can melt even scrap metal.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Fire
+|group=Fire
+|assist=Fire
+|field=Tackle
+|fieldpower=1
+|num=159
+|pastnum=079
+|browser=It attacks by launching fire and causing powerful explosions.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Fire
+|att=4
+|def=3
+|speed=4
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Fire|ndex=157
+|walk=1.19
+|hp=55
+|attack=81
+|defense=56
+|speed=70
+}}
+|-
+{{Spindata/Picross|col=6|type=Fire|pokemon=Typhlosion
+|skill=Cross Reveal
+|maxsize=15
+|rank=Expert
+|activation=At Start
+|recovery=02:00
+|effect=It reveals squares in a cross shape, centering around the activation square.
+|uses=1
+|activationsquare=Random
+|size=3 squares wide
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Fire|ndex=157
+|power=3
+|skill=True Strength
+|skilldesc=Increases damage dealt when energy levels are half or less.
+}}
+{{Spindata/Shuffle|col=3|type=Fire|ndex=157|num=584
+|min=70
+|max=140
+|raisemaxlevel=20
+|skill=Hyper Punch
+|skilldesc=Sometimes deals even more damage.
+|swapper={{sk|Rock Shot}}
+|amelia=1
+|psb=[[Great Challenge#Week 1|Great Challenge (Week 1)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Fire|ndex=157
+|hatch=N/A
+|buddy=3
+|candy=Cyndaquil
+|evolution=N/A
+|stamina=186
+|attack=223
+|defense=173
+|fast={{m|Ember}}, {{m|Shadow Claw}}, {{m|Incinerate}}{{tt|*|From November 9, 2020 onward}}
+|special={{m|Fire Blast}}, {{m|Overheat}}, {{m|Solar Beam}}, {{m|Thunder Punch}}{{tt|*|From June 3, 2024 onward}}, {{m|Blast Burn}}{{tt|†|Event-exclusive from Cyndaquil Community Day}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Fire|ndex=157|pdex=151
+|dex=Typhlosion can cause huge explosions by rubbing its blazing fur. It’s a rather violent Pokémon—anything it doesn’t recognize, it burns to charcoal.}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0157
+|sleeptype=Snoozing
+|type=Fire
+|dexentry=It's said that when Typhlosion tosses and turns in its sleep, its fur rubs together and occasionally produces blasts of fire. Take care not to venture near a sleeping Typhlosion by accident!
+|sleepstyle1=Arm-Pillow Sleep
+|sleepstyle2=Self-Grooming Sleep
+|sleepstyle3=Flame-Spouting Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=20
+|specialty=Berries
+|evolution=
+|pokemon=Cyndaquil
+|candyNum=
+|berry=Leppa
+|ingredient1=Warming Ginger
+|ingredient2=Fiery Herb
+|ingredient3=Pure Oil
+|carrylimit=23
+|skillname=Charge Strength S
+|skilldesc=Increases Snorlax's Strength by anywhere from 200 to 800.
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Fire
+|ndex=0157
+|dex=Default
+|pokodex=226
+|specialty1=Burn
+|specialty2=Trade
+|habitatdex=Default
+|habitat1=183
+|habitat1name=Top pop
+|habitat2=150
+|habitat2name=Fireplace nap spot
+|idealhabitat=Warm
+|flavor=Dry
+|favorite1=Lots of fire
+|favorite2=Fabric
+|favorite3=Slender objects
+|favorite4=Metal stuff
+|favorite5=Rides
+}}
+|}
+
+====Hisuian Typhlosion====
+{{Spindata/Head|type=Fire|type2=Ghost}}
+{{Spindata/GO|col=6|type=Fire|ndex=0157H
+|hatch=N/A
+|buddy=3
+|candy=Cyndaquil
+|evolution=N/A
+|stamina=177
+|attack=238
+|defense=172
+|fast={{m|Ember}}, {{m|Hex}}
+|special={{m|Fire Punch}}, {{m|Overheat}}, {{m|Shadow Ball}}, {{m|Wild Charge}}, {{m|Night Shade}}{{tt|*|From September 3, 2024 onward}}
+}}
+|}
+
+===Evolution data===
+{{Evobox/2branch2
+|type1=Fire
+|no1=0155
+|name1=Cyndaquil
+|type1-1=Fire
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 14}}<br><small>(17 in {{gameIcon|LA}})</small>
+|no2=0156
+|name2=Quilava
+|type1-2=Fire
+|evo2a={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 36}}<br>outside of {{color2|000|Hisui}}
+|no3a=0157
+|name3a=Typhlosion
+|type1-3a=Fire
+|evo2b={{Bag/s|Rare Candy|SV}} + [[File:Hisui Ribbon IX.png|40px|link=Hisui]]<br>{{color2|000|Level|Level 36}}<br>in {{color2|000|Hisui}}
+|no3b=0157
+|name3b=Typhlosion
+|art3b=0157Typhlosion-Hisui
+|type1-3b=Fire
+|type2-3b=Ghost
+|form3b=Hisuian Form
+}}
+
+===Sprites===
+{{Spritebox/Header|type=fire}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=157}}
+{{Spritebox/3|ndex=157}}
+{{Spritebox/4|ndex=157}}
+{{Spritebox/5|ndex=157}}
+{{Spritebox/6|ndex=157|crop=95}}
+{{Spritebox/7|ndex=157|crop=96}}
+{{Spritebox/8/HOME<!--BDSP-->/LAForm|ndex=157|form1=H|LAcrop=146}}
+<!--{{Spritebox/9/2Forms|ndex=0157|form1=H}}-->
+{{Spritebox/HOME/2Forms|ndex=0157|form1=H}}
+{{Spritebox/Footer|157|Typhlosion}}
+
+==In animation==
+===Main series===
+[[File:Typhlosion anime.png|250px|thumb|Typhlosion in ''[[M21|The Power of Us]]'']]
+====Major appearances====
+=====[[Jimmy's Typhlosion]]=====
+Typhlosion debuted in ''[[The Legend of Thunder!]]'', where it was {{jo|Jimmy}}'s [[first partner Pokémon]], which he got as a {{p|Cyndaquil}} from [[Professor Elm]].
+
+=====Other=====
+In ''[[AG055|Poetry Commotion!]]'', [[Mr. Moore]] sent out a Typhlosion to stop {{TRT}} from making off with [[Flannery]]'s {{p|Torkoal}}.
+
+====Minor appearances====
+Typhlosion made its main series debut in ''[[AG015|Gonna Rule The School!]]'', where the [[Pokémon Trainers' School]] lent one to a student for use during a {{pkmn|battle}} with a {{p|Feraligatr}}.
+
+In ''[[M21|The Power of Us]]'', a Typhlosion was among the Pokémon that could be caught during the [[Pokémon Catch Race]]. Another was seen during a flashback.
+
+A Trainer's Typhlosion appeared in ''[[JN102|Battling in the Freezing Raid!]]''.
+
+A Trainer's Typhlosion appeared in ''[[HZ130|Hamber's Moonlight Battle]]'', during a fantasy.
+
+===GOTCHA!===
+A Typhlosion briefly appeared in [[GOTCHA!]], under the ownership of {{ga|Silver}}.
+
+==In the manga==
+[[File:Exbo.png|thumb|220px|Typhlosion in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+{{main|Exbo}}
+{{adv|Gold}}'s Quilava, [[nickname]]d Exbo, evolved into a Typhlosion in ''[[PS148|Lively Lugia (Part 3)]]'' to protect {{adv|Silver}}, {{adv|Crystal}}, and himself from {{p|Lugia}}. Afterwards, his larger size allowed him to be a method of faster travel (akin to Crystal's [[Archy|Arcanine]]), and with his increased power allowed Gold to hold his own and even overpower the [[Masked Man]].
+
+A Typhlosion appeared in ''[[PS272|Old Ultima Puts Them to the Test]]'', under the ownership of [[Ultima]]. He was first seen displaying his {{a|Blaze}} [[Ability]] alongside her {{p|Meganium}} and his {{a|Overgrow}} Ability. However, this act damaged much of the surrounding landscape, as well as a large portion of the ship nearby, earning the old woman much ire.
+
+A Typhlosion appeared in ''[[PS442|Out-Odding Oddish]]'', under the ownership of a [[Pokéathlon]] participant.
+
+===Pokémon: Yeah! I Got Pokémon!===
+A Typhlosion appeared in [[GDZ67]], under the ownership of a {{OBP|monk|GDZ}}.
+
+==In the TCG==
+{{main|Typhlosion (TCG)}}
+
+==Other appearances==
+[[File:UNITE Typhlosion.png|200px|thumb|Typhlosion in Pokémon UNITE]]
+===[[Pokémon UNITE]]===
+{{main|Typhlosion (UNITE)}}
+Typhlosion is playable through obtaining a Unite License. It is a ranged attacker that starts as Cyndaquil and evolves into Quilava at level 5, which evolves into Typhlosion at level 7.
+{{-}}
+
+==Trivia==
+* Johtonian Typhlosion shares its {{pkmn|category}} with {{p|Quilava}} and {{p|Entei}}. They are all known as the Volcano Pokémon.
+** Additionally, they are all capable of learning {{m|Eruption}}.
+* In {{g|Legends: Arceus}}'s internal code, Hisuian Typhlosion's Hidden Ability is {{a|Flash Fire}} instead of {{a|Frisk}}.
+* Typhlosion is the only fully evolved form of one of the [[Johto first partner Pokémon]] to have a [[regional form]] as opposed to a [[Mega Evolution|Mega-Evolved form]].
+* Johtonian Typhlosion and {{p|Charizard}}, along with their respective evolutionary lines, have exactly the same base stats in the same distribution.
+* Typhlosion and {{p|Togetic}} are the only Pokémon officially introduced in [[Generation II]] not to appear in the {{pkmn|animated series}} until the next [[generation]].
+
+===Origin===
+Typhlosion's body shape is similar to that of animals of the {{wp|Mustelidae}} family, particularly {{wp|badger}}s and {{wp|wolverine}}s, while the flames on its body closely resemble the quills found in {{wp|porcupine}}s, {{Wp|hedgehog}}s, and {{Wp|echidna}}s. It may also be based on volcanoes, which is reflected in its {{pkmn|category}}, [[Pokédex entry|Pokédex entries]], triangular volcano-like shape while standing up, and the ability to learn {{m|Smokescreen}} and {{m|Eruption}}. It may also be based on the {{wp|Mujina}}, a shapeshifting yokai occasionally described as resembling a badger, with similar abilities to that of a {{wp|Bake-danuki|Tanuki}} (and occasionally identified as being or confused with the mythological tanuki). Mujina are able to summon ghost-fire called ''tanuki-bi'' (狸火), resembling will-o-wisps. Hisuian Typhlosion's design and Fire/Ghost typing may be based on the ''tanuki-bi'' of Mujina.
+
+Hisuian Typhlosion appears to be based on {{wp|psychopomp}} figures, common in many mythologies. More specifically, it may be based on {{wp|Kamuy-huci}}, the {{wp|Ainu people|Ainu}} goddess of fire and the hearth, whose fire is said to act as a gateway between the human world and the spirit world. The ghost flames on its neck are reminiscent of a necklace of {{wp|magatama}} beads, which are associated with various spiritual beliefs, including the ancient Japanese practice of burying them in graves along with the deceased as offerings for the gods. Like {{p|Spiritomb}}, the specific amount of its ghost flames, {{wp|108 (number)|108}}, is considered sacred in Buddhist numerology and coincides with the number of beads in a {{wp|Japamala}}. Hisuian Typhlosion's coloration may be a reference to Johtonian Typhlosion's {{Shiny}} coloration in [[Generation II]]; conversely, Hisuian Typhlosion's Shiny coloration is similar to Johtonian Typhlosion's normal one.
+
+====Name origin====
+Typhlosion may be a combination of ''{{wp|typhoon}}'' and ''explosion''. It could also derive from ''{{wp|Typhon}}'', a monster in Greek mythology who was said to be buried under the volcano {{wp|Mount Etna}} after his defeat and who also had a mate named {{wp|Echidna (mythology)|Echidna}}; or ''{{wp|Eulipotyphla}}'', a mammalian order containing shrews, hedgehogs, moles, and solenodons.
+
+Bakphoon may be a combination of [[wiktionary:爆風#Japanese|爆風]] ''bakufū'' (blast from an explosion) and ''typhoon''.
+
+==In other languages==
+{{Other languages|type=fire|type2=fire
+|ja=バクフーン ''Bakphoon''|jameaning=From 爆風 ''bakufū'' (blast) and ''typhoon''
+|fr=Typhlosion|frmeaning=Same as English name
+|es=Typhlosion|esmeaning=Same as English name
+|de=Tornupto|demeaning=From ''Tornado'' and ''Eruption''
+|it=Typhlosion|itmeaning=Same as English name
+|ko=블레이범 ''Bleibeom''|komeaning=From ''blaze'' and 범 ''beom'' (tiger)
+|zh_cmn=火爆獸 / 火暴兽 ''Huŏbàoshòu''{{tt|*|Games}}<br>火暴獸 ''Huŏbàoshòu''{{tt|*|Pre-Gen VII media (Taiwan)}}|zh_cmnmeaning=From 火 ''huŏ'' (fire), 火爆 / 火暴 ''huŏbào'' (fiery), 爆 ''bào'' (burst), and 獸 / 兽 ''shòu'' (beast)
+|zh_yue=火爆獸 ''Fóbaausau''{{tt|*|Games}}<br>火暴獸 ''Fóbouhsau''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 火 ''fó'' (fire), 火爆 ''fóbaau'' (fiery), 爆 ''baau'' (burst), and 獸 ''sau'' (beast)
+|pt_br=Typhlosion|pt_brmeaning=Same as English name
+|hi=विसफ़ान ''Visfaan''|himeaning=From विस्फोट ''visphot'' (blast/exlposion) and तूफान ''toofan'' (storm/hurricane/typhoon)
+|ru=Тайфложн ''Tayflozhn''|rumeaning=Transcription of English name
+|th=บาคุฟูน ''Bakhufun''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+
+==See also==
+* [[Exbo]]
+* [[Jimmy's Typhlosion]]
+* [[Typhlosion (UNITE)]]
+* [[First partner Pokémon]]
+* [[Regional form]]
+
+==References==
+<references />
+
+==External links==
+{{Links/2|ndex=0157|name=Typhlosion|url=typhlosion}}
+*{{wp|Typhlosion|Article on Wikipedia}}
+
+{{Hisuian forms}}
+{{PokémonPrevNext/Head|type=Fire}}
+{{PokémonPrevNext/Pokémon|type=Fire|species=Typhlosion|prevnum=0156|prev=Quilava|nextnum=0158|next=Totodile|round=yes}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Tornupto]]
+[[es:Typhlosion]]
+[[fr:Typhlosion]]
+[[it:Typhlosion]]
+[[ja:バクフーン]]
+[[zh:火暴兽]]

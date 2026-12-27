@@ -1,0 +1,823 @@
+{{PokémonPrevNext/Head|type=Grass|type2=Poison}}
+{{PokémonPrevNext/GO|species=Ivysaur}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0001|prev=Bulbasaur|nextnum=0003|next=Venusaur|round=none}}
+{{PokémonPrevNext/Disambig|species=Ivysaur}}
+|}
+{{Pokémon Infobox
+|name=Ivysaur
+|jname=フシギソウ
+|jtranslit=Fushigisō
+|tmname=Fushigisou
+|ndex=0002
+|typebox=1
+|type1=Grass
+|type2=Poison
+|category=Seed
+|height-ftin=3'03"
+|height-m=1.0
+|weight-lbs=28.7
+|weight-kg=13.0
+|abilityn=d
+|ability1=Overgrow
+|abilityd=Chlorophyll
+|egggroupn=2
+|egggroup1=Monster
+|egggroup2=Grass
+|eggcycles=20
+|evtotal=2
+|evsa=1
+|evsd=1
+|expyield=142
+|oldexp=141
+|lv100exp=1,059,860
+|gendercode=31
+|color=Green
+|catchrate=45
+|body=08
+|generation=1
+|friendship=70
+}}
+'''Ivysaur''' ([[List of Japanese Pokémon names|Japanese]]: '''フシギソウ''' ''Fushigisou'') is a dual-type {{2t|Grass|Poison}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+It [[Evolution|evolves]] from {{p|Bulbasaur}} starting at [[level]] 16 and evolves into {{p|Venusaur}} starting at level 32.
+
+==Biology==
+Ivysaur is a quadrupedal {{wp|amphibian}} {{OBP|Pokémon|species}} that has blue-green skin with darker patches. On top of its head are pointed ears with black insides, and it has narrow red eyes. Ivysaur has a short, rounded snout with a wide mouth and two pointed teeth in its upper jaw. Each of its feet has three claws on them. The bulb on its back has bloomed into a giant pink bud. A short brown trunk surrounded by leafy green fronds supports the bud.
+
+The weight of the plant prevents Ivysaur from running fast and standing on its hind legs, forcing its legs to grow sturdy. When its flower is ready to bloom, it gives off a distinct, sweet-smelling aroma and starts swelling. Ivysaur will also start spending more time in sunlight in preparation for its upcoming [[Evolution]]. Exposure to sunlight adds to the strength of both Ivysaur and its plant. Ivysaur is typically found in {{DL|List of Pokémon by habitat|Grassland Pokémon|plains}}. As shown in [[Pokémon Sleep]], Ivysaur is known to sleep in sunny spots while undergoing its photosynthesis process. Researchers cannot decide if it is awake or asleep during this process.<ref>[[Sleep style|Sleep Style Dex]]</ref>
+
+===Evolution===
+Ivysaur evolves from {{p|Bulbasaur}} and evolves into {{p|Venusaur}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Grass
+|type2=Poison
+|pictype=art
+|no1=0001
+|name1=Bulbasaur
+|type1-1=Grass
+|type2-1=Poison
+|evo1=
+|no2=0002
+|name2=Ivysaur
+|type1-2=Grass
+|type2-2=Poison
+|evo2=
+|no3=0003
+|name3=Venusaur
+|type1-3=Grass
+|type2-3=Poison}}
+</div>
+
+==Game data==
+===NPC appearances===
+* If the player chose {{p|Squirtle}}, the player's [[rival]], {{ga|Blue}}, will pick {{p|Bulbasaur}} in [[Generation I]] and {{g|FireRed and LeafGreen}}. This Bulbasaur will eventually evolve into Ivysaur, which Blue will use in battles against the player on the [[S.S. Anne]] and in the [[Pokémon Tower]] before it further evolves into {{p|Venusaur}}.
+
+===Pokédex entries===
+{{Dex/Header|type=Grass|type2=Poison}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=002}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.}}
+{{Dex/Entry1|v=Yellow|entry=The bulb on its back grows by drawing energy. It gives off an aroma when it is ready to bloom.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=The bud on its back apparently draws energy from its body. The bud is said to open into a large flower when fully grown.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=227}}
+{{Dex/Entry1|v=Gold|entry=Exposure to sunlight adds to its strength. Sunlight also makes the bud on its back grow larger.}}
+{{Dex/Entry1|v=Silver|entry=If the bud on its back starts to smell sweet, it is evidence that the large flower will soon bloom.}}
+{{Dex/Entry1|v=Crystal|entry=The bulb on its back grows as it absorbs nutrients. The bulb gives off a pleasant aroma when it blooms.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=Exposure to sunlight adds to its strength. Sunlight also makes the bud on its back grow larger. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>If the bud on its back starts to smell sweet, it is evidence that the large flower will soon bloom. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto|num2=002}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=There is a bud on this {{ScPkmn}}'s back. To support its weight, <sc>Ivysaur</sc>'s legs and trunk grow thick and strong. If it starts spending more time lying in the sunlight, it's a sign that the bud will bloom into a large flower soon.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=To support its bulb, <sc>Ivysaur</sc>'s legs grow sturdy. If it spends more time lying in the sunlight, the bud will soon bloom into a large flower.}}
+{{Dex/Entry1|v=FireRed|entry=There is a plant bulb on its back. When it absorbs nutrients, the bulb is said to blossom into a large flower.}}
+{{Dex/Entry1|v=LeafGreen|entry=When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=232}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=When the bud on its back starts swelling, a sweet aroma wafts to indicate the flower's coming bloom.}}
+{{Dex/Entry1|v=HeartGold|entry=Exposure to sunlight adds to its strength. Sunlight also makes the bud on its back grow larger.}}
+{{Dex/Entry1|v=SoulSilver|entry=If the bud on its back starts to smell sweet, it is evidence that the large flower will soon bloom.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=When the bud on its back starts swelling, a sweet aroma wafts to indicate the flower's coming bloom.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=When the bud on its back starts swelling, a sweet aroma wafts to indicate the flower's coming bloom.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=081|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=There is a plant bulb on its back. When it absorbs nutrients, the bulb is said to blossom into a large flower.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=When the bud on its back starts swelling, a sweet aroma wafts to indicate the flower's coming bloom.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=There is a bud on this Pokémon's back. To support its weight, Ivysaur's legs and trunk grow thick and strong. If it starts spending more time lying in the sunlight, it's a sign that the bud will bloom into a large flower soon.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto|num2=002}}
+{{Dex/NE|[[Pokémon Sun and Moon|Sun, Moon]], [[Pokémon Ultra Sun and Ultra Moon|Ultra Sun, and Ultra Moon]]}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=The bud on its back grows by drawing energy. It gives off an aroma when it is ready to bloom.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=069|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Exposure to sunlight adds to its strength. Sunlight also makes the bud on its back grow larger.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=When the bud on its back starts swelling, a sweet aroma wafts to indicate the flower's coming bloom.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=165|reg4=Lumiose|num4=149|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The more sunlight Ivysaur bathes in, the more strength wells up within it, allowing the bud on its back to grow larger.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=The bulb on its back grows as it absorbs nutrients. The bulb gives off a pleasant aroma when it blooms.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=There is a plant bulb on its back. When it absorbs nutrients, the bulb is said to blossom into a large flower.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=002}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=The bulb on its back grows as it absorbs nutrients. The bulb gives off a pleasant aroma when it blooms.}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; padding: 1px; border:3px solid #{{poison color dark}}; background:#{{grass color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{poison color dark}}; background:#{{grass color light}}; {{roundy|5px}};" | [[File:Pokédex Image Ivysaur SV Blueberry.png|x200px]]
+|-
+| Ivysaur in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Grass|type2=Poison}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry2|v=Red|v2=Blue|t2=fff|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+{{Availability/Entry1|v=Blue|ex=(Japan)|t=fff|link=Pokémon Blue Version (Japanese)|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+{{Availability/Entry1|v=Yellow|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2/None|v=Gold|v2=Silver|area=[[Time Capsule]]}}
+{{Availability/Entry1/None|v=Crystal|area=[[Time Capsule]]}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1/None|v=Emerald}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2/None|v=Diamond|v2=Pearl}}
+{{Availability/Entry1/None|v=Platinum}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+{{Availability/Entry1|v=Pal Park|color=A2E0A3|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Field}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2/None|v=Black|v2=White|area=[[Poké Transfer]]}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2|area=[[Poké Transfer]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Grass-type Safari|Grass]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Wild Area News]], [[Evolution|Evolve]] [[Pokémon HOME]] event {{p|Bulbasaur}}<br>[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 3.0.0+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (3★ & 4★ [[List of Grass-type hyperspace wild zones|Grass-type]] & [[List of Poison-type hyperspace wild zones|Poison-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Grass|type2=Poison}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Secret Storage 2]], [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Western Cave]] (B19F-B27F)}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Lyra Forest]], [[Kisara Plain]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Mystifying Forest]] (B1-B13), {{OBP|Mystery Jungle|Explorers of Time, Darkness, and Sky}} (B1-B29)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Mystifying Forest]] (B1-B13), [[Sky Peak]] (1st Station Pass 1F-6th Station Pass 3F), {{OBP|Mystery Jungle|Explorers of Time, Darkness, and Sky}} (B1-B29)}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Silent Forest]] <small>(Normal Mode C & A)</small>}}
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Hinder Cape]], [[Forest Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Forest: [[Everspring Valley]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Model Train Room#All Aboard!|Model Train Room: All Aboard!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Blade-and-Shield Path#Stage 1|Blade-and-Shield Path: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Origin Hideaway#Old-Growth Woods|Origin Hideaway: Old-Growth Woods]] <small>(All Areas, Entrance Boss)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete Ivysaur's [[Connection Orb]] mission}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=Tutorial, [[Charizard Sea]]<sup>2019</sup>, [[Gengar Sea]], [[Castform Sea]], [[Mimikyu Sea]], [[Mewtwo Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Bulbasaur Sea]], [[Charizard Sea]]<sup>Final</sup>, [[Mimikyu Sea]]<sup>Final</sup>, [[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Evolution|Evolve]] {{p|Bulbasaur}}}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Great 4)<br>[[Lapis Lakeside]] (from Basic 3)<br>[[Greengrass Isle]]<sup>Expert</sup> (from Basic 5)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Rainbow Park|Rainbow Park: Stage 59]]<br>[[Blau Salon|Blau Salon: Stage 436]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Evolution]]: {{sync/player|egg|Bulbasaur}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Grass|type2=Poison|lochide=yes}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|50|February 27 to March 1, 2020|link=Wild Area News/2020#February 27 to March 1, 2020}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|17, 30|June 4 to 6, 2021|link=Wild Area News/2021#June 4 to 6, 2021}}
+|}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=Grass|type2=Poison}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Bitter Berry|100|rows=2|image=None.png}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Grass
+|type2=Poison
+|HP=60
+|Attack=62
+|Defense=63
+|SpAtk=80
+|SpDef=80
+|Speed=60
+|Special=80
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Grass
+|type2=Poison
+|Speed=2
+|SpeedMax=2
+|Power=2
+|PowerMax=3
+|Technique=4
+|TechniqueMax=5
+|Stamina=4
+|StaminaMax=5
+|Jump=3
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Grass
+|type2=Poison
+|Normal=100
+|Fighting=50
+|Flying=200
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=50
+|Grass=25
+|Electric=50
+|Psychic=200
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=50
+|notes=yes
+|gen1poison=yes
+|oldbug=4
+}}
+
+===Learnset===
+Ivysaur is available in {{pkmn|Scarlet and Violet}} Version 3.0.0+ and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Ivysaur|Grass|Poison|1}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Growl|Normal|Status|—|100|40}}
+{{learnlist/level9|1|Vine Whip|Grass|Physical|45|100|25||'''}}
+{{learnlist/level9|1|Growth|Normal|Status|—|—|20}}
+{{learnlist/level9|9|Leech Seed|Grass|Status|—|90|10}}
+{{learnlist/level9|12|Razor Leaf|Grass|Physical|55|95|25||'''}}
+{{learnlist/level9|15|Poison Powder|Poison|Status|—|75|35}}
+{{learnlist/level9|15|Sleep Powder|Grass|Status|—|75|15}}
+{{learnlist/level9|20|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/level9|25|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/level9|30|Sweet Scent|Normal|Status|—|100|20}}
+{{learnlist/level9|35|Synthesis|Grass|Status|—|—|5}}
+{{learnlist/level9|40|Worry Seed|Grass|Status|—|100|10}}
+{{learnlist/level9|45|Power Whip|Grass|Physical|120|85|10||'''}}
+{{learnlist/level9|50|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/levelf/9|Ivysaur|Grass|Poison|1}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Ivysaur|Grass|Poison|1}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Growl|Normal|Status|—|6}}
+{{learnlist/levelZA|3|6|Vine Whip|Grass|Physical|45|6||'''}}
+{{learnlist/levelZA|6|9|Growth|Grass|Status|—|15}}
+{{learnlist/levelZA|9|12|Leech Seed|Grass|Status|—|12}}
+{{learnlist/levelZA|12|15|Razor Leaf|Grass|Physical|55|6||'''}}
+{{learnlist/levelZA|15|18|Poison Powder|Poison|Status|—|10}}
+{{learnlist/levelZA|15|18|Sleep Powder|Grass|Status|—|10}}
+{{learnlist/levelZA|25|28|Take Down|Normal|Physical|90|8}}
+{{learnlist/levelZA|30|33|Magical Leaf|Grass|Special|60|6||'''}}
+{{learnlist/levelZA|35|38|Synthesis|Grass|Status|—|15}}
+{{learnlist/levelZA|40|43|Amnesia|Psychic|Status|—|9}}
+{{learnlist/levelZA|42|45|Sludge Wave|Poison|Special|95|8||'''}}
+{{learnlist/levelZA|45|48|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/levelZA|55|58|Solar Beam|Grass|Special|120|12||'''}}
+{{learnlist/levelf/9|Ivysaur|Grass|Poison|1}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Ivysaur|Grass|Poison|1}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM013|Acid Spray|Poison|Special|40|100|20||'''}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/tm9|TM045|Venoshock|Poison|Special|65|100|10||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM056|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm9|TM057|False Swipe|Normal|Physical|40|100|40}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM137|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tm9|TM146|Grass Pledge|Grass|Special|80|100|10||'''}}
+{{learnlist/tm9|TM148|Sludge Bomb|Poison|Special|90|100|10||'''}}
+{{learnlist/tm9|TM159|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM172|Roar|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM175|Toxic|Poison|Status|—|90|10}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20}}
+{{learnlist/tm9|TM193|Weather Ball|Normal|Special|50|100|10}}
+{{learnlist/tm9|TM194|Grassy Glide|Grass|Physical|55|100|20||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Ivysaur|Grass|Poison|1}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Ivysaur|Grass|Poison|1}}
+{{learnlist/tmZA|TM005|Roar|Normal|Status|—|6}}
+{{learnlist/tmZA|TM007|Toxic|Poison|Status|—|10}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8||'''}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM040|Bullet Seed|Grass|Physical|15|6||'''}}
+{{learnlist/tmZA|TM042|Giga Drain|Grass|Special|75|9||'''}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM053|Sludge Bomb|Poison|Special|90|7||'''}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12||'''}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM112|Acid Spray|Poison|Special|40|7||'''}}
+{{learnlist/tmZA|TM115|Trailblaze|Grass|Physical|40|6||'''}}
+{{learnlist/tmZA|TM122|False Swipe|Normal|Physical|40|6}}
+{{learnlist/tmZA|TM128|Seed Bomb|Grass|Physical|35|7||'''}}
+{{learnlist/tmZA|TM151|Petal Dance|Grass|Special|40|10||'''}}
+{{learnlist/tmf/9|Ivysaur|Grass|Poison|1}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Ivysaur|Grass|Poison|2}}
+{{learnlist/breed9|{{MSP/H|0079|Slowpoke}}{{MSP/H|0079-Galar|Slowpoke}}{{MSP/H|0080|Slowbro}}{{MSP/H|0080-Galar|Slowbro}}{{MSP/H|0199|Slowking}}{{MSP/H|0199-Galar|Slowking}}{{MSP/H|0387|Turtwig}}{{MSP/H|0388|Grotle}}{{MSP/H|0389|Torterra}}{{MSP/H|0708|Phantump}}{{MSP/H|0709|Trevenant}}{{MSP/H|0712|Bergmite}}{{MSP/H|0713|Avalugg}}{{MSP/H|0713-Hisui|Avalugg}}{{MSP/H|0842|Appletun}}{{MSP/H|0946|Bramblin}}{{MSP/H|0947|Brambleghast}}|Curse|Ghost|Status|—|—|10}}
+{{learnlist/breed9|{{MSP/H|0192|Sunflora}}{{MSP/H|0331|Cacnea}}{{MSP/H|0332|Cacturne}}{{MSP/H|0459|Snover}}{{MSP/H|0460|Abomasnow}}{{MSP/H|0590|Foongus}}{{MSP/H|0591|Amoonguss}}{{MSP/H|0708|Phantump}}{{MSP/H|0709|Trevenant}}{{MSP/H|0753|Fomantis}}{{MSP/H|0754|Lurantis}}|Ingrain|Grass|Status|—|—|20}}
+{{learnlist/breed9|{{MSP/H|0003|Venusaur}}{{MSP/H|0043|Oddish}}{{MSP/H|0044|Gloom}}{{MSP/H|0045|Vileplume}}{{MSP/H|0182|Bellossom}}{{MSP/H|0154|Meganium}}{{MSP/H|0192|Sunflora}}{{MSP/H|0764|Comfey}}{{MSP/H|0930|Arboliva}}|Petal Dance|Grass|Special|120|100|10||'''}}
+{{learnlist/breed9|{{MSP/H|0043|Oddish}}{{MSP/H|0044|Gloom}}{{MSP/H|0045|Vileplume}}{{MSP/H|0182|Bellossom}}{{MSP/H|0199-Galar|Slowking}}{{MSP/H|0285|Shroomish}}{{MSP/H|0286|Breloom}}{{MSP/H|0590|Foongus}}{{MSP/H|0591|Amoonguss}}{{MSP/H|0757|Salandit}}|Toxic|Poison|Status|—|90|10}}
+{{learnlist/breedf/9|Ivysaur|Grass|Poison|2}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Ivysaur|Grass|Poison|1}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Ivysaur|Grass|Poison|1}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg grass color}}; border: 3px solid #{{tcg grass color dark}}"
+|-
+! style="background: #{{tcg grass color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg grass color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Stomp}}
+| style="background:#fff; {{roundybr|5px}}" | [[Ivysaur (T Promo 10)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Grass|type2=Poison}}
+{{Spindata/Pinball|col=3|type=Grass|ndex=002|acquisition=Evolve|evolved=yes}}
+{{Spindata/Trozei|col=3|type=Grass|ndex=002|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Grass|ndex=002
+|body=1
+|rate=-19
+|area=Beau Plains
+|P1=My big flower is ready to bloom!
+|P2=My HP is down to half.
+|P3=I'm ready to keel over...
+|PL=My level went up! The bud is getting bigger, too!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Grass|ndex=002
+|body=1
+|rate=-10
+|IQ=F
+}}
+|-
+{{Spindata/PSMD|col=6|type=Grass|ndex=002
+|coset=2
+|conto={{p|Spiritomb}}
+|recruitment=Escort to open the locked door at [[Sunny Spot Hill]]
+|P1=Large bulbs inspire happiness!
+|P2=I…need help!
+|protag=1
+}}
+|-
+{{Spindata/Ranger|col=6|type=Grass
+|group=Grass
+|assist=Grass
+|fieldpower=1
+|field=Cross
+|loop=6
+|MinEXP=36
+|MaxEXP=50
+|num=002
+|browser=Ivysaur's powerful vines can be used to lasso a Post and cross a gap.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Grass
+|group=Grass
+|assist=Grass
+|field=Cut
+|fieldpower=2
+|num=015
+|pastnum=005
+|browser=It attacks by shooting seeds.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Grass
+|att=2
+|def=3
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Grass
+|att=2
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Grass|ndex=002
+|walk=1.25
+|hp=51
+|attack=74
+|defense=53
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Grass|ndex=002
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Grass|ndex=002|num=002
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Vitality Drain
+|skilldesc=Damage varies depending on the opponent's remaining HP.
+|amelia=1
+|psb=[[Blau Salon|Main stage 436]]
+}}
+|-
+{{Spindata/GO|col=6|type=Grass|ndex=002
+|hatch=N/A
+|buddy=3
+|candy=Bulbasaur
+|evocandy=100
+|stamina=155
+|attack=151
+|defense=143
+|fast={{m|Razor Leaf}}, {{m|Vine Whip}}
+|special={{m|Sludge Bomb}}, {{m|Solar Beam}}, {{m|Power Whip}}, {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]], {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]]
+}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0002
+|pokemon=Bulbasaur
+|sleeptype=Dozing
+|type=Grass
+|dexentry=It sits still and basks in sunny spots, undergoing photosynthesis. Researchers are divided on whether it is awake or asleep while this happens.
+|sleepstyle1=Sunbathing Sleep
+|sleepstyle2=Sturdy Sleep
+|sleepstyle3=Vines-Out Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=12
+|specialty=Ingredients
+|candyNum=80
+|evolution=Lv. 24
+|berry=Durin
+|ingredient1=Honey
+|ingredient2=Snoozy Tomato
+|ingredient3=Soft Potato
+|carrylimit=14
+|skillname=Ingredient Magnet S
+|skilldesc=Gets you 6 ingredients chosen at random.
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Grass
+|type2=Poison
+|ndex=0002
+|dex=Default
+|pokodex=002
+|specialty1=Grow
+|habitatdex=Default
+|habitat1=011
+|habitat1name=Field of flowers
+|habitat2=022
+|habitat2name=Bench with greenery
+|idealhabitat=Bright
+|flavor=Sour
+|favorite1=Lots of nature
+|favorite2=Soft stuff
+|favorite3=Cute stuff
+|favorite4=Pretty flowers
+|favorite5=Colorful stuff
+}}
+|}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Grass
+|type2=Poison
+|pictype=art
+|no1=0001
+|name1=Bulbasaur
+|type1-1=Grass
+|type2-1=Poison
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 16}}
+|no2=0002
+|name2=Ivysaur
+|type1-2=Grass
+|type2-2=Poison
+|evo2={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 32}}
+|no3=0003
+|name3=Venusaur
+|type1-3=Grass
+|type2-3=Poison}}
+
+===Sprites===
+{{Spritebox/Header|type=Grass|type2=Poison}}
+{{Spritebox/1|ndex=002}}
+{{Spritebox/2|ndex=002}}
+{{Spritebox/3|ndex=002}}
+{{Spritebox/4|ndex=002}}
+{{Spritebox/5|ndex=002|no_v2=y}}
+{{Spritebox/6|ndex=002|crop=83}}
+{{Spritebox/7/PE|ndex=002|crop=80|PEcrop=168}}
+{{Spritebox/8|ndex=002|crop=186}}
+<!--{{Spritebox/9|ndex=0002}}-->
+{{Spritebox/HOME|ndex=002}}
+{{Spritebox/Footer|002|Ivysaur}}
+
+==In animation==
+===Main series===
+[[File:Ivysaur anime.png|thumb|250px|Ivysaur in {{aniseries|JN}}]]
+====Major appearances====
+=====[[Shauna's Ivysaur]]=====
+{{an|Shauna}}'s Bulbasaur was revealed to have evolved into an Ivysaur in ''[[XY090|Tag Team Battle Inspiration!]]''.
+
+=====Other=====
+In ''[[EP051|Bulbasaur's Mysterious Garden]]'', multiple Ivysaur evolved from a group of Bulbasaur during an Evolution ceremony at the [[Mysterious Garden]].
+
+In ''[[EP080|Friends to the End]]'', [[Assunta]]'s Ivysaur battled and defeated [[Ritchie]]'s [[Sparky|Pikachu]] in the [[Indigo Plateau Conference]].
+
+In ''[[HS15|Putting the Air Back in Aerodactyl!]]'', {{OBP|Crystal|HS15}}'s Ivysaur was used to attack [[Butch]], [[Cassidy]], and their Pokémon as they were trying to steal an {{p|Aerodactyl}} on [[Sayda Island]]. With Ivysaur's assistance, Aerodactyl was able to send Butch and Cassidy blasting off.
+
+In ''[[AG092|Judgment Day!]]'', {{OBP|Jimmy|AG092}}'s Ivysaur was targeted by {{TRT}} in one of their schemes, but it was rescued by Jimmy's newly evolved {{p|Blastoise}}.
+
+In ''[[JN003|Ivysaur's Mysterious Tower!]]'', multiple Ivysaur and Bulbasaur traveled to a {{OBP|Gym|GO}} that was under construction in [[Vermilion City]]. Ash and [[Goh]], who were investigating the [[mass outbreak]], followed them to the Gym and realized the Ivysaur needed to go there to absorb the sunlight necessary to evolve into Venusaur. The Seed Pokémon eventually accomplished this task. They reappeared in a flashback in ''[[JN046|Getting More Than You Battled For!]]''.
+
+====Minor appearances====
+Ivysaur debuted in ''[[EP047|A Chansey Operation]]'', where it was one of the injured Pokémon brought to the clinic.
+
+In ''[[EP056|The Ultimate Test]]'', [[James]] used a {{pkmn2|rental}} Ivysaur during the [[Pokémon League Admissions Exam]].
+
+An Ivysaur appeared in ''[[M02|The Power of One]]'', where it was among the numerous Pokémon who sensed the disturbance caused by [[Lawrence III]].
+
+Multiple Ivysaur appeared in the opening sequence of ''[[M07|Destiny Deoxys]]''.
+
+An Ivysaur appeared in a flashback in ''[[AG151|Weekend Warrior]]'', under the ownership of {{OBP|Jeremy|AG151}}. In the present day, it is now a Venusaur.
+
+A {{pkmn|Coordinator}}'s Ivysaur appeared in ''[[DP162|Playing the Performance Encore!]]'', where it was participating in the [[Contest Battle|Battle Stage]] of the {{to|Daybreak}} {{pkmn|Contest}} along with a {{p|Togetic}}.
+
+In ''[[M20|I Choose You!]]'', {{OBP|Ash's Pikachu|M20|Pikachu}} met a {{pkmn|Trainer}}'s Ivysaur at a [[Pokémon Center]] while {{OBP|Ash Ketchum|M20|Ash}} was calling to [[Delia Ketchum#In I Choose You!|his mother]]. Pikachu proceeded to make faces at it.
+
+In ''[[SM044|A Dream Encounter!]]'', an Ivysaur starred in a video advertising [[Aether Paradise]], where it resides and is studied. It reappeared in ''[[SM046|Deceiving Appearances!]]'' and ''[[SM096|Don't Ignore the Small Stufful!]]''.
+
+A Trainer's Ivysaur appeared in ''[[JN136|This Could be the Start of Something Big!]]''.
+
+Two Ivysaur appeared in ''[[HZ085|The Pokémon Paradise of Laqua!]]'', among the Pokémon living in [[Laqua]].
+
+A Student's Ivysaur appeared in ''[[HZ090|Eyes to the Skies Once Again (Part One)]]''.
+
+====Pokédex entries====
+{{Animedexheader|Kanto}}
+{{Animedexbody|EP051|Ivysaur|Ash's Pokédex|The Seed Pokémon, Ivysaur, {{p|Bulbasaur}}'s evolved form. The bulb on its back absorbs nourishment and blooms into a large flower.}}
+{{Animedexfooter/Pokémon|Kanto}}
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY090|Ivysaur|Serena's Pokédex|Ivysaur, the Seed Pokémon. As Ivysaur takes in nutrients, a large flower blooms from the bulb on its back.}}
+{{Animedexfooter/Pokémon|Kalos}}
+{{Animedexheader|Galar}}
+{{Animedexbody|JN003|Ivysaur|Goh's Rotom Phone|Ivysaur, the Seed Pokémon. A {{t|Grass}} and {{t|Poison}} type. The stronger the sunlight it absorbs, the stronger this Pokémon becomes and the larger its flower bud grows.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===Pokémon Origins===
+In ''[[PO01|File 1: Red]]'', an Ivysaur was one of the Pokémon seen in [[Professor Oak]]'s introduction.
+
+==In the manga==
+[[File:Saur Ivysaur.png|thumb|200px|Ivysaur in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+====Major appearances====
+=====[[Saur]]=====
+{{adv|Red}} had an Ivysaur [[nickname]]d Saur that evolved from his Bulbasaur upon his arrival at [[Celadon City]] in ''[[PS015|Wartortle Wars]]''. He evolved into {{p|Venusaur}} during a battle with {{DL|Legendary birds (Adventures)|Thu-Fi-Zer|the legendary bird hybrid}} at [[Silph Co.]] in ''[[PS033|The Winged Legends]]''.
+
+====Minor appearances====
+In ''[[PS306|Pinsir Me, I Must Be Dreaming]]'', {{adv|Emerald}} rented an Ivysaur during his {{gdis|Battle Factory|III}} challenge.
+
+The Battle Factory rented an Ivysaur, which was stolen by [[Guile Hideout]] in ''[[PS315|Skirting Around Surskit I]]''.
+
+In ''[[PS327|Facing Gulpin Is Hard to Swallow]]'', an Ivysaur was a rental Pokémon for the Battle Factory.
+
+In ''[[PS422|Interrupting Ivysaur]]'', an Ivysaur under the ownership of a {{tc|Pokémon Breeder}} named Leonardo appeared during {{adv|Platinum}}'s challenge at the [[Battle Arcade]].
+
+===The Electric Tale of Pikachu===
+In ''[[ET09|I'm Your Venusaur]]'', [[Ash's Bulbasaur]] and {{AP|Pikachu}} befriend a {{pkmn2|wild}} Ivysaur who tells them the legend of a 300-year-old Venusaur, who is the local guardian. Together they search for the Venusaur and defeat {{TRT}}, who attempted to steal it.
+
+===Pokémon: Yeah! I Got Pokémon!===
+An Ivysaur appeared in a background collage in ''[[GDZ09|Catch the Poliwag!]]''.
+
+==In the TCG==
+{{main|Ivysaur (TCG)}}
+
+==Other appearances==
+===[[Super Smash Bros. Brawl]]===
+[[File:SSBB Vine Whip.png|right|200px|thumb|Ivysaur using {{m|Vine Whip}} to hold onto the edge in [[Super Smash Bros. Brawl]]]]
+
+{{sbw|Ivysaur (SSBB)|Ivysaur}} is a playable Pokémon used by the {{SSB|Pokémon Trainer}} alongside {{p|Squirtle}} and {{p|Charizard}}. It can use the moves {{m|Bullet Seed}} as a rapid aerial striking move and {{m|Vine Whip}} as a recovery move where the vine is shot out to latch onto the edges of a stage and pulled back up again. It also uses the projectile attack {{m|Razor Leaf}}. Ivysaur is a Middleweight and uses mostly physical {{type|Grass}} attacks. It uses {{m|SolarBeam}} in the Pokémon Trainer's Final Smash, {{DL|Final Smash|Triple Finish}}.
+
+{{SmashMoves|type=Grass|type2=Poison|game=Brawl|Spe=Bullet Seed|SpeM=yes|SpeS=Razor Leaf|SpeSM=yes|SpeU=Vine Whip|SpeUM=yes|SpeD=Pokémon Change|FS=Triple Finish|FS2=SolarBeam}}
+
+====Trophy information====
+''"A Seed Pokémon that is the evolved form of Bulbasaur. It has a flower bulb on its back, the weight of which has made it develop strong legs and hips. If the blossom gets too big, it can't stand on two legs alone. At a certain level, it evolves into Venusaur. When this happens, the bulb absorbs nutrients and blossoms into a large-petaled flower."''
+
+===[[Super Smash Bros. for Nintendo 3DS/Wii U]]===
+[[File:Ivysaur_3DS_trophy_SSB4.png|thumb|150px|Ivysaur trophy in ''Super Smash Bros. for 3DS'']]
+Ivysaur does not appear as a playable character in either version in the game, relegated to a trophy appearance in both versions.
+
+====Trophy information====
+'''NA''': ''Watching your starter Pokémon evolve is an unforgettable experience. For many trainers, that first happened when Bulbasaur became Ivysaur. It might be difficult to say good-bye to cute little Bulbasaur, but before they know it, they'll be saying bye to Ivysaur, too, as it turns into a fully grown Venusaur!''
+
+'''PAL''': ''Watching your starter Pokémon evolve is an unforgettable experience. For many trainers, that first happens when watching Bulbasaur become Ivysaur. It might be difficult for them to say goodbye to cute little Bulbasaur, but before they know it, they'll be saying bye to Ivysaur, too, when it turns into a fully-grown Venusaur!''
+{{-}}
+===[[Super Smash Bros. Ultimate]]===
+[[File:Ivysaur SSBU.png|right|200px|thumb|Ivysaur from ''Super Smash Bros. Ultimate'']]
+Ivysaur appears once again as a playable Pokémon fighter used by the Pokémon Trainer.
+{{clear}}
+
+==Merchandise==
+Ivysaur was featured as:
+* the Ivysaur Squirter and as a [[Pokémon Trading Card Game|TCG]] card in the [[1998 KFC promotional Pokémon toys]]. 
+
+==Trivia==
+* In the {{pmin|Brazil|Brazilian Portuguese}} [[dub]] of the {{pkmn|animated series}}, Ivysaur is intentionally referred to as "Ivyssauro", despite its name still maintaining the English spelling in written media. The same is true for its evolutionary relatives.
+* Ivysaur shares its {{pkmn|category}} with its evolutionary relatives and {{p|Sunkern}}. They are all known as the Seed Pokémon.
+* Ivysaur's numbers in the [[National Pokédex]] and the [[List of Pokémon by Fiore Browser number|Fiore Browser]] are the same: 002.
+* Ivysaur's evolutionary line is the only first partner Pokémon evolutionary line to be {{type|Poison}}.
+** Ivysaur's evolutionary line is also the only first partner Pokémon evolutionary line to have each member appear at least once in the [[Super Smash Bros. series]].
+*** In addition, Ivysaur is the only {{OBP|Pokémon|species}} in the Super Smash Bros. series that {{SSB|Pokémon Trainer}} uses that does not know an HM move; {{p|Squirtle}} uses {{m|Waterfall}}, while {{p|Charizard}} uses {{m|Rock Smash}} and {{m|Fly}}.
+* Ivysaur is the only second stage form of a dual-type {{2t|Grass|Poison}} Pokémon that does not require an [[Evolution stone]] to reach its final form.
+** Ivysaur is also the only second stage form of [[Kanto first partner Pokémon]] that evolves at level 32. {{p|Charmeleon}} and {{p|Wartortle}} evolve at level 36.
+* Due to [[List of censored words in Generation V|the censor]] that prevents Pokémon with offensive [[nickname]]s being traded on the [[GTS]], an Ivysaur with an English name couldn't be traded on the GTS without a nickname in {{game|Black and White|s}} prior to the [[Nintendo Wi-Fi Connection]]'s shutdown.
+* Ivysaur is never seen losing a battle on-screen in any animated media.
+
+===Concept and development===
+Ivysaur was designed by [[Ken Sugimori]].<ref>[https://www.gamespot.com/articles/how-pokemon-cards-are-made/1100-6459450/ How Pokemon Cards Are Made - GameSpot]</ref>
+
+Of its evolutionary line, Ivysaur was the first to be created, years before Bulbasaur, Venusaur or the concept of [[Evolution]] was conceived, as it was one of the original monsters created for the [[Capsule Monsters]] pitch.<ref name=CapsuleMonsters>[https://tcrf.net/Prerelease:Pok%C3%A9mon_Red_and_Blue#Capsule_Monster_Pitch Prerelease:Pokémon Red and Blue - The Cutting Room Floor]</ref> Venusaur and Bulbasaur's designs were created afterward;<ref name=CapsuleMonsters/> the latter was created by [[Atsuko Nishida]] by working backward from Venusaur's design.<ref name=CreatorsOfPikachu />
+
+===Origin===
+Ivysaur's [[List of Pokémon by evolutionary line|evolutionary line]] is inspired by {{wp|frog}}s.<ref name=CreatorsOfPikachu>[https://web.archive.org/web/20211108083831/https://www.pokemon.com/us/pokemon-news/creator-profile-the-creators-of-pikachu/ Creator Profile: The Creators of Pikachu - Pokémon.com] (archived)</ref> In particular, its short legs, stout appearance, and ear-like protrusions on its head make it resemble {{wp|Ceratophrys|horned frogs}}. The bud on its back resembles a ''{{wp|Rafflesia}}'' flower, and the leaves around the bud resemble {{wp|Arecaceae|palms}}.
+
+====Name origin====
+Ivysaur may be a combination of ''{{wp|ivy}}'' (woody climbing or trailing plant genus) and ''{{wp|dinosaur}}'' or ''[[Wiktionary:-saurus|&#8209;saurus]]'' (common suffix used in the names of extinct reptilian creatures, derived from the Ancient Greek word for {{wp|lizard}}), and may also incorporate ''{{wp|poison ivy}}'' (referring to its Grass/Poison-type designation).
+
+Fushigisou may be a combination of {{wp|wiktionary:不思議|不思議}} ''fushigi'' (strange; mysterious) and {{wp|wiktionary:草#Japanese|草}} ''sō'' (grass), as well as a pun of the phrase 不思議そう ''Fushigi sō'' ("It seems strange").
+
+==In other languages==
+{{Other languages|type=Grass|type2=Poison
+|ja=フシギソウ ''Fushigisou''|jameaning=From 不思議 ''fushigi'' (strange, mysterious) and 草 ''sō'' (grass), as well as a pun of 不思議そう ''Fushigi sō'' (It seems strange)
+|fr=Herbizarre|frmeaning=From ''herbe'' (grass) and ''bizarre'', as well as a pun of ''{{tt|air bizarre|strange look}}''
+|es=Ivysaur|esmeaning=Same as English name
+|de=Bisaknosp|demeaning=From ''bizarr'' (bizarre), ''Saurier'' (saurian), and ''Knospe'' (bulb)
+|it=Ivysaur|itmeaning=Same as English name
+|ko=이상해풀 ''Isanghepul''|komeaning=From 이상하다 ''isanghada'' (to be strange or abnormal) and 풀 ''pul'' (grass)
+|zh_cmn=妙蛙草 ''Miàowācǎo''|zh_cmnmeaning=From 妙 ''miào'' (wonderful), 蛙 ''wā'' (frog), and 草 ''cǎo'' (grass)
+|zh_yue=妙蛙草 ''Miuhwāchóu''{{tt|*|Games}}<br>奇異草 ''Kèihyihchóu''{{tt|*|Pre-Gen VII Media}}|zh_yuemeaning=From 妙 ''miuh'' (wonderful), 蛙 ''wā'' (frog), and 草 ''chóu'' (grass)<br>From 奇異 ''kèihyih'' (strange) and 草 ''chóu'' (grass)
+|pt_br=Ivysaur|pt_brmeaning=Same as English name
+|bg=Айвизор ''Ayvizor''|bgmeaning=Transcription of English name
+|he=אייביזור ''Ayviyzor''|hemeaning=Transcription of English name
+|hi={{tt|आइवीसॉर|Āivīsŏr}} ''Ivysaur''|himeaning=Transcription of English name
+|lt=Avizauras|ltmeaning=From English name
+|ru=Айвизавр ''Ayvizavr''|rumeaning=Transcription of English name
+|th=ฟุชิกิโซ ''Fuchikiso''|thmeaning=Transcription of Japanese name}}
+
+==See also==
+* [[Saur]]
+* [[May's Ivysaur]]
+* [[Shauna's Ivysaur]]
+* [[Pokémon Trainer (Super Smash Bros.)]]
+* [[Venusaur (UNITE)]]
+* [[First partner Pokémon]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/1|ndex=0002|name=Ivysaur|url=ivysaur}}
+
+{{Smash Bros.}}
+{{PokémonPrevNext/Head|type=Grass|type2=Poison}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0001|prev=Bulbasaur|nextnum=0003|next=Venusaur|round=yes}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon that are part of a three-stage evolutionary line]]
+[[Category:Super Smash Bros. spirits]]
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Bisaknosp]]
+[[es:Ivysaur]]
+[[fr:Herbizarre]]
+[[it:Ivysaur]]
+[[ja:フシギソウ]]
+[[zh:妙蛙草]]

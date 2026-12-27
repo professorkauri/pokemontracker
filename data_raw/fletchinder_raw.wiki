@@ -1,0 +1,501 @@
+{{PokémonPrevNext/Head|type=Fire|type2=Flying}}
+{{PokémonPrevNext/GO|species=Fletchinder}}
+{{PokémonPrevNext/Pokémon|type=Fire|prevnum=0661|prev=Fletchling|nextnum=0663|next=Talonflame|round=none}}
+{{PokémonPrevNext/Disambig|species=Fletchinder}}
+|}
+{{Pokémon Infobox
+|name=Fletchinder
+|jname=ヒノヤコマ
+|tmname=Hinoyakoma
+|category=Ember
+|typebox=1
+|type1=Fire
+|type2=Flying
+|abilityn=d
+|ability1=Flame Body
+|abilityd=Gale Wings
+|ndex=0662
+|height-ftin=2'04"
+|height-m=0.7
+|weight-lbs=35.3
+|weight-kg=16.0
+|egggroupn=1
+|egggroup1=Flying
+|gendercode=127
+|eggcycles=15
+|expyield=134
+|lv100exp=1,059,860
+|color=Red
+|catchrate=120
+|evtotal=2
+|evsp=2
+|body=09
+|generation=6
+|friendship=70
+}}
+'''Fletchinder''' ([[List of Japanese Pokémon names|Japanese]]: '''ヒノヤコマ''' ''Hinoyakoma'') is a dual-type {{2t|Fire|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] from {{p|Fletchling}} starting at [[level]] 17 and evolves into {{p|Talonflame}} starting at level 35.
+
+==Biology==
+Fletchinder is an avian {{OBP|Pokémon|species}} with predominantly orange and black plumage. It has a sharp, black beak, black eyes with yellow, mask-like markings behind them, and a small, pointed crest on the back of its head. Its upper side is reddish-orange and its belly is gray. There is a flame pattern on its breast where the two colors meet. The tips and undersides of its pointed, black wings are yellow. Its legs are also black with sharp talons and two toes facing forward and one back. Two white, V-shaped markings are located near the tip of its long black tail-feathers. Its tail ends in two points and has another feather sticking out of the base on each side, resembling the {{wp|fletching}} on the end of an arrow.
+
+Fletchinder has a flame sac in its belly. It hunts by igniting tall grass and swooping down on bug Pokémon that attempt to escape the blaze. Once captured, the prey is cooked before being consumed. As its internal fire gradually heats up, it can fly at increasingly faster speeds. It is aggressive and territorial, even against its own kind. It often fights with its own kind for the right to feeding grounds. Its territory range has a radius of over one mile, or around 2-3 km.<!--as mentioned in the non-English versions of the Violet dex entry-->
+
+Fletchinder and its evolutionary relatives are the [[Signature Ability|only known Pokémon]] that can have {{a|Gale Wings}} as an [[Ability]].
+
+===Evolution===
+Fletchinder evolves from {{p|Fletchling}} and evolves into {{p|Talonflame}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=fire
+|type2=flying
+|pictype=art
+|no1=0661
+|name1=Fletchling
+|type1-1=Normal
+|type2-1=Flying
+|evo1=
+|no2=0662
+|name2=Fletchinder
+|type1-2=Fire
+|type2-2=Flying
+|evo2=
+|no3=0663
+|name3=Talonflame
+|type1-3=Fire
+|type2-3=Flying}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fire|type2=Flying}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=015|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=From its beak, it expels embers that set the tall grass on fire. Then it pounces on the bewildered prey that pop out of the grass.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=The hotter the flame sac on its belly, the faster it can fly, but it takes some time to get the fire going.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=From its beak, it expels embers that set the tall grass on fire. Then it pounces on the bewildered prey that pop out of the grass.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=The hotter the flame sac on its belly, the faster it can fly, but it takes some time to get the fire going.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=159|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=193|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=From its beak, it fires embers at its prey. Once it has caught them, it grills them at high heat before feasting upon them.}}
+{{Dex/Entry1|v=Moon|entry=It will not tolerate other Fletchinder entering its territory, which has a radius of several miles.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It scatters embers in the tall grass. Then bug Pokémon, frightened by the flames, come flying out, and Fletchinder gobbles them up.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Its speed right after takeoff already puts it in the top speed class of all bird Pokémon.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=023|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Fletchinder launches embers into the den of its prey. When the prey comes leaping out, Fletchinder's sharp talons finish it off.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Fletchinder are exceedingly territorial and aggressive. These Pokémon fight among themselves over feeding grounds.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=20|reg2=Kitakami|reg3=Blueberry|num3=88|reg4=Lumiose|num4=011|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Fletchinder scatters embers in tall grass where bug Pokémon might be hiding and then catches them as they come leaping out.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Its territory has a radius of just over a mile. If any bird Pokémon should enter, it will show them no mercy.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The hotter the flame sac in its belly, the faster it can fly, but it takes some time to get the fire going.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{flying color dark}}; background:#{{fire color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{flying color dark}}; background:#{{fire color light}}| [[File:Pokédex Image Fletchinder SM.png|x200px]]
+|style="border:2px solid #{{fire color light}}; background:#{{fire color light}} | [[File:Pokédex Image Fletchinder SV.png|x200px]]
+|style="border:2px solid #{{fire color light}}; background:#{{fire color light}} | [[File:Pokédex Image Fletchinder SV Blueberry.png|x200px]]
+|-
+| Fletchinder in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Fletchinder in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Fletchinder in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=fire|type2=flying}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Fire-type Safari|Fire]] and [[Friend Safari#Flying-type Safari|Flying]])}}
+{{Availability/Entry2/None||v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area={{rt|8|Alola}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area={{rt|8|Alola}}, [[Wela Volcano Park]] ([[SOS Battle]])}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Workout Sea]], [[Loop Lagoon]], [[Stepping-Stone Sea]], [[Insular Sea]], [[Honeycalm Island]], [[Honeycalm Sea]]<br>[[Fields of Honor]], [[Soothing Wetlands]], [[Training Lowlands]] ([[Wanderer]])<br>[[Fields of Honor/Dens|Fields of Honor]], [[Loop Lagoon/Dens|Loop Lagoon]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area One)|Area One]], [[South Province (Area Three)|Area Three]], [[South Province (Area Four)|Area Four]], [[South Province (Area Five)|Area Five]]<br>East Province: [[East Province (Area One)|Area One]]<br>West Province: [[West Province (Area One)|Area One]], [[West Province (Area Three)|Area Three]]<br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Paldea)|Fletchinder|3★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Coastal Biome]], [[Torchlit Labyrinth]], [[Canyon Biome]]}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Vert District]]:''' [[Vert Sector 2]], [[Vert Sector 4]]<br>'''[[Magenta District]]:''' [[Magenta Sector 6]], [[Wild Zone 7]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]], [[Wild Zone 9]]<br>'''[[Rouge District]]:''' [[Rouge Sector 3]], [[Rouge Sector 8]]<br>'''[[Jaune District]]:''' [[Jaune Street]]‚ [[Jaune Sector 10]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (3★ & 4★ [[List of Flying-type hyperspace wild zones|Flying-type]] & [[List of Fire-type hyperspace wild zones|Fire-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fire|type2=Flying}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Island of Haste#Stage 3|Island of Haste: Stage 3]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Ember Mountains#Fireweed Field|Ember Mountains: Fireweed Field]] <small>(All Areas, Entrance Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Snorlax Sea]], [[Entei Sea]], [[Aegislash Sea]], [[Greninja Sea]], [[Entei Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: [[Pokémon Safari/2015-Feb. 2018#Fifth release|''Pokémon Safari'']] <small>(Fifth release)</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Fire
+|type2=Flying
+|HP=62
+|Attack=73
+|Defense=55
+|SpAtk=56
+|SpDef=52
+|Speed=84}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=fire
+|type2=flying
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=100
+|Ground=0
+|Rock=400
+|Bug=25
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=200
+|Grass=25
+|Electric=200
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=50
+|notes=yes
+|flying=ironball
+|newground=2}}
+
+===Learnset===
+Fletchinder is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Fletchinder|Fire|Flying|6}}
+{{learnlist/level9|1|Feint|Normal|Physical|30|100|10}}
+{{learnlist/level9|1|Peck|Flying|Physical|35|100|35||'''}}
+{{learnlist/level9|1|Growl|Normal|Status|—|100|40}}
+{{learnlist/level9|1|Quick Attack|Normal|Physical|40|100|30}}
+{{learnlist/level9|1|Ember|Fire|Special|40|100|25||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/level9|15|Flail|Normal|Physical|—|100|15}}
+{{learnlist/level9|22|Acrobatics|Flying|Physical|55|100|15||'''}}
+{{learnlist/level9|29|Agility|Psychic|Status|—|—|30}}
+{{learnlist/level9|36|Aerial Ace|Flying|Physical|60|—|20||'''}}
+{{learnlist/level9|43|Tailwind|Flying|Status|—|—|15}}
+{{learnlist/level9|50|Steel Wing|Steel|Physical|70|90|25}}
+{{learnlist/level9|57|Roost|Flying|Status|—|—|5}}
+{{learnlist/level9|64|Fly|Flying|Physical|90|95|15||'''}}
+{{learnlist/levelf/9|Fletchinder|Fire|Flying|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Fletchinder|Fire|Flying|6}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|20|Wing Attack|Flying|Physical|60|6||'''}}
+{{learnlist/levelZA|1|10|Growl|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Peck|Flying|Physical|35|6||'''}}
+{{learnlist/levelZA|8|11|Quick Attack|Normal|Physical|30|3}}
+{{learnlist/levelZA|12|15|Ember|Fire|Special|40|6||'''}}
+{{learnlist/levelZA|16|19|Feather Dance|Flying|Status|—|10}}
+{{learnlist/levelZA|20|23|Whirlwind|Normal|Status|—|7}}
+{{learnlist/levelZA|25|28|Flame Wheel|Fire|Physical|60|6||'''}}
+{{learnlist/levelZA|30|33|Steel Wing|Steel|Physical|70|7}}
+{{learnlist/levelZA|35|38|Air Slash|Flying|Special|75|7||'''}}
+{{learnlist/levelZA|40|43|Agility|Psychic|Status|—|12}}
+{{learnlist/levelZA|45|48|Flare Blitz|Fire|Physical|120|8||'''}}
+{{learnlist/levelf/9|Fletchinder|Fire|Flying|6}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Fletchinder|Fire|Flying|6}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM014|Acrobatics|Flying|Physical|55|100|15||'''}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM024|Fire Spin|Fire|Special|35|85|15||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20||'''}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM038|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM040|Air Cutter|Flying|Special|60|95|25||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM060|U-turn|Bug|Physical|70|100|20}}
+{{learnlist/tm9|TM065|Air Slash|Flying|Special|75|95|15||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM097|Fly|Flying|Physical|90|95|15||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM107|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/tm9|TM113|Tailwind|Flying|Status|—|—|15}}
+{{learnlist/tm9|TM118|Heat Wave|Fire|Special|95|90|10||'''}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/tm9|TM141|Fire Blast|Fire|Special|110|85|5||'''}}
+{{learnlist/tm9|TM157|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/tm9|TM160|Hurricane|Flying|Special|110|70|10||'''}}
+{{learnlist/tm9|TM164|Brave Bird|Flying|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM165|Flare Blitz|Fire|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM197|Dual Wingbeat|Flying|Physical|40|90|10||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM207|Temper Flare|Fire|Physical|75|100|10||'''}}
+{{learnlist/tm9|TM216|Feather Dance|Flying|Status|—|100|15}}
+{{learnlist/tmf/9|Fletchinder|Fire|Flying|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Fletchinder|Fire|Flying|6}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM022|Aerial Ace|Flying|Physical|60|9||'''}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM038|Fire Blast|Fire|Special|110|10||'''}}
+{{learnlist/tmZA|TM043|Fly|Flying|Physical|90|12||'''}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM050|Overheat|Fire|Special|130|10||'''}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM062|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/tmZA|TM068|Heat Wave|Fire|Special|95|9||'''}}
+{{learnlist/tmZA|TM072|Fire Spin|Fire|Special|20|7||'''}}
+{{learnlist/tmZA|TM079|Hurricane|Flying|Special|110|10||'''}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM094|Whirlwind|Normal|Status|—|7}}
+{{learnlist/tmZA|TM104|Flare Blitz|Fire|Physical|120|8||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM114|Flame Charge|Fire|Physical|50|6||'''}}
+{{learnlist/tmZA|TM134|Dual Wingbeat|Flying|Physical|45|6||'''}}
+{{learnlist/tmZA|TM150|Vacuum Wave|Fighting|Special|40|3}}
+{{learnlist/tmf/9|Fletchinder|Fire|Flying|6}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Fletchinder|Fire|Flying|6}}
+{{learnlist/breed9|{{MSP/H|0163|Hoothoot}}{{MSP/H|0164|Noctowl}}{{MSP/H|0580|Ducklett}}{{MSP/H|0581|Swanna}}{{MSP/H|0627|Rufflet}}{{MSP/H|0628|Braviary}}{{MSP/H|0628-Hisui|Braviary}}{{tt|*|Noctowl could not learn Defog via level-up prior to Version 3.0.0}}|Defog|Flying|Status|—|—|15|grid=8}}
+{{learnlist/breed9|{{MSP/H|0662|Fletchinder}}{{MSP/H|0663|Talonflame}}|Flame Charge|Fire|Physical|50|100|20||'''|grid=8}}
+{{learnlist/breed9|{{MSP/H|0701|Hawlucha}}|Quick Guard|Fighting|Status|—|—|15|*|grid=8}}
+{{learnlist/breedf/9|Fletchinder|Fire|Flying|6}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Fletchinder|Fire|Flying|6}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Fletchinder|Fire|Flying|6}}
+
+===Side game data===
+{{Spindata/Head|type=Fire|type2=Flying}}
+{{Spindata/PSMD|col=6|type=Fire|ndex=662
+|coset=3
+|conto={{p|Cherrim}}
+|recruitment=Traveling Pokémon
+|P1=Do as I say, or I'll shoot fire from my beak!
+|P2=Ack… I've got nothing left…
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Fire|ndex=662
+|walk=1.45
+|hp=51
+|attack=73
+|defense=49
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Fire|ndex=662
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Fire|ndex=662|num=372
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Swap+
+|skilldesc=Sometimes replaces three disruptions with this Pokémon.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Fire|ndex=662
+|hatch=N/A
+|buddy=1
+|candy=Fletchling
+|evocandy=100
+|stamina=158
+|attack=145
+|defense=110
+|fast={{m|Peck}}, {{m|Ember}}, {{m|Steel Wing}}
+|special={{m|Aerial Ace}}, {{m|Heat Wave}}, {{m|Flame Charge}}, {{m|Fly}}{{tt|*|From December 1, 2023 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=fire
+|type2=flying
+|pictype=art
+|no1=0661
+|name1=Fletchling
+|type1-1=Normal
+|type2-1=Flying
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 17}}
+|no2=0662
+|name2=Fletchinder
+|type1-2=Fire
+|type2-2=Flying
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 35}}
+|no3=0663
+|name3=Talonflame
+|type1-3=Fire
+|type2-3=Flying}}
+
+===Sprites===
+{{Spritebox/Header|type=fire|type2=flying}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6|ndex=662|crop=98}}
+{{Spritebox/7|ndex=662|crop=85}}
+{{Spritebox/8|ndex=662}}
+<!--{{Spritebox/9|ndex=0662}}-->
+{{Spritebox/HOME|ndex=0662}}
+{{Spritebox/Footer|662|Fletchinder}}
+
+==In animation==
+[[File:Ash Fletchinder.png|thumb|250px|Fletchinder in {{aniseries|XY}}]]
+===Main series===
+====Major appearances====
+=====[[Ash's Fletchinder]]=====
+{{Ash}}'s Fletchling [[Evolution|evolved]] into a Fletchinder in ''[[XY036|Battles in the Sky!]]''. It later evolved into a Talonflame in ''[[XY086|A Legendary Photo Op!]]''.
+
+=====Other=====
+Fletchinder debuted in ''[[XY020|Breaking Titles at the Chateau!]]'', under the ownership of [[Nico]]. Nico used Fletchinder in a hard {{pkmn|battle}} against [[Farrell]]'s {{p|Dusknoir}} at the [[Battle Chateau]] and defeated it.
+
+====Minor appearances====
+Multiple Fletchinder appeared in ''[[M17|Diancie and the Cocoon of Destruction]]''.
+
+A {{pkmn2|wild}} Fletchinder appeared during a flashback in ''[[XYS05|The Legend of X, Y, and Z!]]''.
+
+A {{pkmn|Trainer}}'s Fletchinder appeared in ''[[SM034|A Crowning Moment of Truth!]]''. It was among the Pokémon attending the [[Wela Fire Festival]].
+
+A Fletchinder appeared in ''[[JN046|Getting More Than You Battled For!]]''.
+
+A Student's Fletchinder appeared in ''[[HZ067|Shine on, Terastallization! Liko vs. Roy!]]''.
+
+Three Fletchinder appeared in ''[[HZ085|The Pokémon Paradise of Laqua!]]'', among the Pokémon living in [[Laqua]].
+
+Two Fletchinder appeared in ''[[HZ089|Where the Adventure Leads]]''.
+
+A Trainer's Fletchinder appeared in ''[[HZ112|Mega Evolution - Roy]]''.
+
+====Pokédex entries====
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY020|Fletchinder|Ash's Pokédex|Fletchinder, the Ember Pokémon, and the evolved form of Fletchling. Fletchinder flies faster and faster as the flame sac on its stomach gradually heats up.}}
+{{Animedexbody|XY036|Fletchinder|Ash's Pokédex|Fletchinder, the Ember Pokémon. Once in flight, Fletchinder can reach its top speed extremely quickly, giving it the edge in battle by attacking is opponents before they can get prepared.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===POKÉTOON===
+A Fletchinder appeared in ''[[PT12|My Gogoat Journey]]''.
+
+==In the manga==
+[[File:Y Fletchy Fletchinder.png|thumb|200px|Fletchinder in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+{{main|Fletchy}}
+A Fletchinder appeared with its {{pkmn|Trainer}} at the Mini-game Corner in the ''[[PS553|Sylveon Enchants]]''.
+
+{{adv|Y}} owns a Fletchinder [[nickname]]d Fletchy that evolved from her {{p|Fletchling}} during a {{pkmn|battle}} with some {{tc|Sky Trainer}}s that were controlled by [[Celosia]]'s {{p|Aegislash}} in ''[[PS571|Burning Fletchinder]]''.
+{{-}}
+
+==In the TCG==
+{{main|Fletchinder (TCG)}}
+
+==Trivia==
+<!--Fletchinder does NOT have the longest name. Crabominable has the longest name and its trivia already says so.-->
+* Fletchinder is the first Pokémon, and the only Pokémon in [[Generation VI]], to have an English name more than 10 letters long.
+** This is because games from previous generations had a ten-character limit on English Pokémon names, which can be seen in the shortening of ''gator'' to ''gatr'' in {{p|Feraligatr}}'s name.
+* Fletchinder shares its {{pkmn|category}} with {{p|Simisear}}. They are both known as the Ember Pokémon.
+** In Japanese, the two Pokémon also share their category with {{p|Charcadet}}, namely ひのこポケモン ''Hinoko Pokémon'' (Sparks Pokémon).
+* Fletchinder is the [[List of Pokémon with unique base stat totals|only Pokémon]] with a base stat total of 382.
+
+===Origin===
+Fletchinder appears to be a cross between a {{wp|Japanese robin}} and a {{wp|waxwing}}. Its {{t|Fire}} type may be a reference to the {{wp|flame robin}}.
+
+====Name origin====
+Fletchinder may be a combination of ''{{wp|fletching}}'' and ''tinder'' or ''cinder''.
+
+Hinoyakoma may be a combination of 火の粉 ''hinoko'' (sparks), 矢 ''ya'' (arrow), and 駒鳥 ''komadori'' ({{wp|Japanese robin}}).
+
+==In other languages==
+{{Other languages|type=fire|type2=flying
+|ja=ヒノヤコマ ''Hinoyakoma''|jameaning=From 火の粉 ''hinoko'' (sparks), 矢 ''ya'' (arrow), and 駒鳥 ''komadori'' (Japanese Robin)
+|fr=Braisillon|frmeaning=From ''braise'' (ember) and ''oisillon'' (young bird)
+|es=Fletchinder|esmeaning=Same as English name
+|de=Dartignis|demeaning=From ''Dart'' and ''ignis'' (Latin for "flame")
+|it=Fletchinder|itmeaning=Same as English name
+|ko=불화살빈 ''Bulhwasalbin''|komeaning=From 불 ''bul'' (fire), 화살 ''hwasal'' (arrow), and ''robin''
+|zh_cmn=火箭雀 ''Huǒjiànquè''|zh_cmnmeaning=From 火 ''huǒ'' (fire), 箭 ''jiàn'' (arrow), 火箭 ''huǒjiàn'' (rocket), and 雀 ''què'' (sparrow)
+|zh_yue=火箭雀 ''Fójinjeuk''|zh_yuemeaning=From 火 ''fó'' (fire), 箭 ''jin'' (arrow), 火箭 ''fójin'' (rocket), and 雀 ''jeuk'' (sparrow)
+|pt_br=Fletchinder|pt_brmeaning=Same as English name
+|hi=फ़्लेरोबिन ''Flarobin''|himeaning=From ''flame'' or ''flare'' and ''robin''
+|ru=Флетчиндер ''Fletchinder''{{tt|*|Pokémon GO (since version 0.347.0)}}<br>Флетчлиндер ''Fletchlinder''{{tt|*|TCG, Pokémon GO (prior to version 0.347.0), Pokémon UNITE}}|rumeaning=Transcription of English name
+|th=ฮิโนยาโคมะ ''Hinoyakhoma''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Ash's Fletchinder]]
+* [[Fletchy]]
+* [[Talonflame (UNITE)]]
+
+==External links==
+{{Links/6|ndex=0662|name=Fletchinder|url=fletchinder}}
+
+{{PokémonPrevNext/Head|type=Fire |type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Fire|prevnum=0661|prev=Fletchling|nextnum=0663|next=Talonflame}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Akala Pokédex]]
+
+[[de:Dartignis]]
+[[es:Fletchinder]]
+[[fr:Braisillon]]
+[[it:Fletchinder]]
+[[ja:ヒノヤコマ]]
+[[zh:火箭雀]]

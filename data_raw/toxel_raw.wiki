@@ -1,0 +1,384 @@
+{{PokémonPrevNext/Head|type=Electric|type2=Poison}}
+{{PokémonPrevNext/GO|species=Toxel}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0847|prev=Barraskewda|nextnum=0849|next=Toxtricity|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Toxel
+|jname=エレズン
+|jtranslit=Erezun
+|tmname=Eleson
+|ndex=0848
+|type1=Electric
+|type2=Poison
+|category=Baby
+|height-ftin=1'04"
+|height-m=0.4
+|weight-lbs=24.3
+|weight-kg=11.0
+|abilityn=d
+|ability1=Rattled
+|ability2=Static
+|abilityd=Klutz
+|egggroupn=1
+|egggroup1=No Eggs Discovered
+|eggcycles=25
+|evtotal=1
+|evsa=1
+|expyield=48
+|lv100exp=1,059,860
+|gendercode=127
+|color=Purple
+|catchrate=75
+|body=06
+|generation=8
+|friendship=50
+}}
+'''Toxel''' ([[List of Japanese Pokémon names|Japanese]]: '''エレズン''' ''Eleson'') is a dual-type {{2t|Electric|Poison}} [[baby Pokémon]] introduced in [[Generation VIII]].
+
+It [[Evolution|evolves]] into {{p|Toxtricity}} starting at [[level]] 30. The [[Toxtricity (Pokémon)#Form data|form]] it evolves into depends on its [[Nature]] ([[Mint]]s only change the effect of a Nature rather than changing the Nature, and therefore do not change the Evolution).
+* Toxel evolves into Toxtricity '''Amped Form''' if its Nature is Hardy, Brave, Adamant, Naughty, Docile, Impish, Lax, Hasty, Jolly, Naive, Rash, Sassy, or Quirky.
+* Toxel evolves into Toxtricity '''Low Key Form''' if its Nature is Lonely, Bold, Relaxed, Timid, Serious, Modest, Mild, Quiet, Bashful, Calm, Gentle, or Careful.
+
+==Biology==
+Toxel is a small, quadrupedal, purple, lizard-like [[Baby Pokémon|baby]] {{OBP|Pokémon|species}}. It has a lightning bolt-like protrusion on its forehead, along with four conical spikes surrounding its head. It has violet eyes with black pupils and white sclerae. Toxel typically has its light purple tongue sticking out of its mouth. Its cheeks are marked with a very pale whitish lavender spot on each side. Its chest also has a pale lavender-white spot, heavily resembling a baby's bib. Its lower half is light purple with lines running down the sides, resembling a diaper and entirely covering its short, tapering tail. Its arms and legs have two stubby fingers and toes each, with pale white spots under the toes and palms. Toxel also has two white spots on its back, just below its head.
+
+Toxel is able to drink dirty water and filter it into a poison that is harmless to it. By manipulating the chemical makeup of this poison, it can produce electricity, which, while having weak voltage, causes a tingling paralysis on whoever touches it. Toxel's poison and electricity are stored on two different sacs inside its body, but are both relayed through its skin. It has a selfish, attention-seeking nature. Toxel is known to throw tantrums as a result of this. As noted in the [[Sleep style|Sleep Style Dex]], Toxel tends to throw tantrums even during its sleep. Some people might feel the urge to cradle and soothe Toxel, but it instinctively releases poison from its skin, which can cause a tingling sensation for anyone who hugs it. It is advisable to observe Toxel from a safe distance for this reason. 
+
+===Evolution===
+Toxel evolves into {{p|Toxtricity}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox/1branch2
+|type1=Electric
+|type2=Poison
+|no1=0848
+|name1=Toxel
+|type1-1=Electric
+|type2-1=Poison
+|evo1a=
+|art2a=0849Toxtricity-Amped
+|name2a=Toxtricity
+|form2a=Amped Form
+|type1-2a=Electric
+|type2-2a=Poison
+|evo1b=
+|art2b=0849Toxtricity-Low Key
+|name2b=Toxtricity
+|form2b=Low Key Form
+|type1-2b=Electric
+|type2-2b=Poison}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Electric|type2=Poison}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=310|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and {{pkmn|Legends: Arceus}}}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It stores poison in an internal poison sac and secretes that poison through its skin. If you touch this Pokémon, a tingling sensation follows.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It manipulates the chemical makeup of its poison to produce electricity. The voltage is weak, but it can cause a tingling paralysis.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=198|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=102}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It has no problem drinking dirty water. An organ inside Toxel's body filters such water into a poisonous liquid that is harmless to Toxel.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This selfish, attention-seeking Pokémon stores poison and electricity in two different sacs inside its body.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It manipulates the chemical makeup of its poison to produce electricity. The wattage is weak, but it can cause a tingling numbness.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=196}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=It has no problem drinking dirty water. An organ inside Toxel's body filters such water into a poisonous liquid that is harmless to Toxel.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{poison color dark}}; background:#{{electric color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{electric color light}}; background:#{{electric color light}} | [[File:Pokédex Image Toxel SV.png|x200px]]
+|-
+| Toxel in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Electric|type2=Poison}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[List of in-game event Pokémon in Pokémon Sword and Shield#Toxel|Received]] from a {{tc|Pokémon Breeder}} inside the [[Pokémon Nursery]] on {{rt|5|Galar}}<br>{{rt|7|Galar}}, [[Hammerlocke Hills]], [[Giant's Cap]], [[Stony Wilderness]], [[Bridge Field]], [[Motostoke Riverbank]]<br>[[East Lake Axewell/Dens|East Lake Axewell]], [[North Lake Miloch/Dens|North Lake Miloch]], [[Motostoke Riverbank/Dens|Motostoke Riverbank]], [[Giant's Cap/Dens|Giant's Cap]], [[Lake of Outrage/Dens|Lake of Outrage]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Hammerlocke Hills/Dens|Hammerlocke Hills]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area One)|Area One]], [[South Province (Area Two)|Area Two]], [[South Province (Area Four)|Area Four]], [[South Province (Area Six)|Area Six]]<br>[[Tera Raid Battle]]s ({{DL|List of 1★ Tera Raid Battles (Paldea)|Toxel|1★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (2★ & 4★ [[List of Electric-type hyperspace wild zones|Electric-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Electric|type2=Poison}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Great 1)<br>[[Old Gold Power Plant]], [[Amber Canyon]], [[Greengrass Isle]]<sup>Expert</sup> (from Basic 1)}}
+|}
+|}
+{{Availability/Footer}}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Electric
+|type2=Poison
+|HP=40
+|Attack=38
+|Defense=35
+|SpAtk=54
+|SpDef=35
+|Speed=40
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Electric
+|type2=Poison
+|Normal=100
+|Fighting=50
+|Flying=50
+|Poison=50
+|Ground=400
+|Rock=100
+|Bug=50
+|Ghost=100
+|Steel=50
+|Fire=100
+|Water=100
+|Grass=50
+|Electric=50
+|Psychic=200
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=50
+}}
+
+===Learnset===
+Toxel is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Toxel|Electric|Poison|8}}
+{{learnlist/level9|1|Belch|Poison|Special|120|90|10||'''}}
+{{learnlist/level9|1|Tearful Look|Normal|Status|—|—|20}}
+{{learnlist/level9|1|Nuzzle|Electric|Physical|20|100|20||'''}}
+{{learnlist/level9|1|Growl|Normal|Status|—|100|40}}
+{{learnlist/level9|1|Flail|Normal|Physical|—|100|15}}
+{{learnlist/level9|1|Acid|Poison|Special|40|100|30||'''}}
+{{learnlist/levelf/9|Toxel|Electric|Poison|8}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Toxel|Electric|Poison|8}}
+{{learnlist/levelZA|1|10|Growl|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Nuzzle|Electric|Physical|20|6||'''}}
+{{learnlist/levelf/9|Toxel|Electric|Poison|8}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Toxel|Electric|Poison|8}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM122|Encore|Normal|Status|—|100|5}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM223|Metal Sound|Steel|Status|—|85|40}}
+{{learnlist/tmf/9|Toxel|Electric|Poison|8}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Toxel|Electric|Poison|8}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmf/9|Toxel|Electric|Poison|8}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Toxel|Electric|Poison|8}}
+{{learnlist/breed9|{{MSP/H|0237|Hitmontop}}{{MSP/H|0701|Hawlucha}}|Endeavor|Normal|Physical|—|100|5|grid=4}}
+{{learnlist/breed9|{{MSP/H|0448|Lucario}}{{MSP/H|0624|Pawniard}}{{MSP/H|0625|Bisharp}}{{MSP/H|0983|Kingambit}}|Metal Sound|Steel|Status|—|85|40|grid=4}}
+{{learnlist/breedf/9|Toxel|Electric|Poison|8}}
+
+===Side game data===
+{{Spindata/Head|type=Electric|type2=Poison}}
+{{Spindata/GO|col=6|type=Electric|ndex=0848
+|egg=10
+|buddy=5
+|candy=Toxel
+|evocandy=400
+|stamina=120
+|attack=97
+|defense=65
+|fast={{m|Acid}}
+|special={{m|Power-Up Punch}}
+}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0848
+|sleeptype=Slumbering
+|type=Poison
+|dexentry=Toxel is a selfish, attention-seeking Pokémon that sometimes even throws tantrums while it sleeps. You may feel tempted to cradle and soothe it, but it secretes poison through its skin, so you'll feel a tingling sensation if you do. It's best to watch over it from a distance.
+|sleepstyle1=Nursing Sleep
+|sleepstyle2=Stretching Sleep
+|sleepstyle3=Temper-Tantrum Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=5
+|specialty=Skills
+|candyNum=80
+|pokemon=Toxel
+|evolution=Lv. 23
+|berry=Chesto
+|ingredient1=Moomoo Milk
+|ingredient2=Fancy Apple
+|ingredient3=Large Leek
+|carrylimit=8
+|skillname=Ingredient Magnet S
+|skilldesc=Gets you 6 ingredients chosen at random.
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Electric
+|type2=Poison
+|ndex=0848
+|dex=Default
+|pokodex=196
+|specialty1=Generate
+|habitatdex=Default
+|habitat1=124
+|habitat1name=Lazy photo-album scrolling
+|idealhabitat=Humid
+|flavor=Sweet
+|favorite1=Electronics
+|favorite2=Shiny stuff
+|favorite3=Noisy stuff
+|favorite4=Glass stuff
+|favorite5=Garbage
+}}
+|}
+
+===Evolution data===
+[[Mint]]s do not affect which form Toxel will evolve into, as Mints only change the effect of Toxel's Nature rather than changing its Nature.
+{{Evobox/1branch2
+|type1=Electric
+|type2=Poison
+|no1=0848
+|name1=Toxel
+|type1-1=Electric
+|type2-1=Poison
+|evo1a={{bag/s|Rare Candy|SV}} + {{Bag/s|Serious Mint|SV|Nature}}<br>{{color2|000|Level|Level 30}}<br><small>{{color2|000|Nature}}:<br>Hardy, Brave, Adamant, Naughty, Docile, Impish, Lax,<br>Hasty, Jolly, Naive, Rash, Sassy, or Quirky</small>
+|art2a=0849Toxtricity-Amped
+|name2a=Toxtricity
+|form2a=Amped Form
+|type1-2a=Electric
+|type2-2a=Poison
+|evo1b={{bag/s|Rare Candy|SV}} + {{Bag/s|Serious Mint|SV|Nature}}<br>{{color2|000|Level|Level 30}}<br><small>{{color2|000|Nature}}:<br>Lonely, Bold, Relaxed, Timid, Serious, Modest<br>Mild, Quiet, Bashful, Calm, Gentle, or Careful</small>
+|art2b=0849Toxtricity-Low Key
+|name2b=Toxtricity
+|form2b=Low Key Form
+|type1-2b=Electric
+|type2-2b=Poison}}
+
+===Sprites===
+{{Spritebox/Header|type=Electric|type2=Poison}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8|ndex=848}}
+<!--{{Spritebox/9|ndex=0848}}-->
+{{Spritebox/HOME|ndex=0848}}
+{{Spritebox/Footer|848|Toxel}}
+
+==In animation==
+===Main series===
+====Major appearances====
+
+====Minor appearances====
+Toxel debuted in ''[[JN115|Curtain Up! Fight the Fights!]]'', under the ownership of a {{pkmn|Trainer}}.
+
+A Toxel appeared in ''[[JN129|A Flood of Torrential Gains!]]'' and ''[[JN131|Paring Pokémon While Parrying!]]'', under the ownership of a Trainer.
+
+A Trainer's Toxel appeared in ''[[HZ049|Dot and Nidothing]]''.
+
+A Trainer's Toxel appeared in ''[[HZ103|Nidothing Love!]]''.
+
+A Toxel appeared in [[HZ146]], where it were among the Pokémon living on [[Greengrass Isle]].
+
+===Pokémon: Twilight Wings===
+Two {{pkmn|Trainer}}s' Toxel appeared in ''[[TW08|The Gathering of Stars]]''.
+
+===Pokémon Evolutions===
+A Toxel made a brief cameo appearance in the beginning of ''[[PE01|The Champion]]'', under the ownership of {{ga|Gloria}}.
+
+==In the manga==
+==In the TCG==
+{{main|Toxel (TCG)}}
+==Trivia==
+* No other {{OBP|Pokémon|species}} have the same [[List of Pokémon with unique type combinations|type combination]] as Toxel and its evolved form.
+* Toxel is the first [[baby Pokémon]] introduced since [[Generation IV]], and is the only baby Pokémon to be introduced alone in a [[generation]].
+* Among the [[Natures]] Toxel can have, if it has one that lowers the Attack stat, it will always evolve into Low-Key Form Toxtricity; likewise, if Toxel has a nature that lowers the Special Defense stat, it will always evolve into Amped Form Toxtricity.
+* Toxel is the only Pokémon with a [[base stat]] total of 242.
+
+===Concept and Development===
+Toxel and its Evolution were designed by [[Yusuke Kozaki]].<ref>[https://twitter.com/kymg/status/1341384533459910656 Tweet by コザキユースケ/Yusuke Kozaki (@kymg).] Posted on December 22, 2020.</ref>
+
+===Origin===
+Toxel may be based on different {{wp|lizard}} and {{wp|frog}} species, mainly a {{wp|poison dart frog}} due to its {{t|Poison}} typing and toxic skin. It may also be based on a human baby as its bottom-half closely resembles a diaper, the white spot on its chest is similar to a bib, and it also crawls on its hands and has temper tantrums. The spikes on Toxel's head make it resemble an {{wp|Ankylosaurus}}. The two white circles on its back are based on {{wp|Mongolian spot}}s.<ref>[https://twitter.com/kymg/status/1423593378059411458 Tweet by コザキユースケ/Yusuke Kozaki (@kymg).] Posted on August 6, 2021.</ref>
+
+====Name origin====
+Toxel may be a combination of ''toxic'', ''toddle'', ''cell'', ''electric'', and ''little''.
+
+Eleson may be a combination of ''electric'' and ''poison''.
+
+==In other languages==
+{{Other languages|type=Electric|type2=Poison
+|ja=エレズン ''Eleson''|jameaning=From ''electric'' and ''poison''
+|fr=Toxizap|frmeaning=From ''toxique'' (toxic) and ''zap''
+|es=Toxel|esmeaning=Same as English name
+|de=Toxel|demeaning=Same as English name
+|it=Toxel|itmeaning=Same as English name
+|ko=일레즌 ''Eleson''|komeaning=Transcription of its Japanese name
+|zh_cmn=毒電嬰 / 毒电婴 ''Dúdiànyīng''{{tt|*|Traditional Chinese, Simplified Chinese (Prior to October 20, 2020)}}<br>电音婴 ''Diànyīnyīng''{{tt|*|Simplified Chinese (October 20, 2020 - present)}}|zh_cmnmeaning=From 毒 ''dú'' (poison), 電音 / 电音 ''diànyīn'' (electronic music), and 嬰 / 婴 ''yīng'' (baby)
+|zh_yue=毒電嬰 ''Duhkdihnyīng''|zh_yuemeaning=From 毒 ''duhk'' (poison), 電 ''dihn'' (electric), and 嬰 ''yīng'' (baby)
+|pt_br=Toxel|pt_brmeaning=Same as English name
+|hi=इलेज़न ''Elezan''|himeaning=Similar to Japanese name
+|th=เอเลซัน ''Elesan''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Baby Pokémon]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/8|ndex=0848|name=Toxel|url=toxel}}
+{{Baby Pokémon}}
+{{PokémonPrevNext/Head|type=Electric|type2=Poison}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0847|prev=Barraskewda|nextnum=0849|next=Toxtricity}}
+|}
+{{Project Pokédex notice}}
+
+
+[[Category:Baby Pokémon]]
+
+[[de:Toxel]]
+[[es:Toxel]]
+[[fr:Toxizap]]
+[[it:Toxel]]
+[[ja:エレズン]]
+[[zh:电音婴]]

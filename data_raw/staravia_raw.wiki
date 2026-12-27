@@ -1,0 +1,627 @@
+{{PokémonPrevNext/Head|type=Normal|type2=Flying}}
+{{PokémonPrevNext/GO|species=Staravia}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0396|prev=Starly|nextnum=0398|next=Staraptor|round=none}}
+{{PokémonPrevNext/Disambig|species=Staravia}}
+|}
+{{Pokémon Infobox
+|name=Staravia
+|jname=ムクバード
+|jtranslit=Mukubādo
+|tmname=Mukubird
+|ndex=0397
+|typebox=1
+|type1=Normal
+|type2=Flying
+|category=Starling
+|height-ftin=2'00"
+|height-m=0.6
+|weight-lbs=34.2
+|weight-kg=15.5
+|abilityn=d
+|ability1=Intimidate
+|abilityd=Reckless
+|egggroupn=1
+|egggroup1=Flying
+|eggcycles=15
+|evtotal=2
+|evsp=2
+|expyield=119
+|oldexp=113
+|lv100exp=1,059,860
+|gendercode=127
+|color=Brown
+|catchrate=120
+|body=09
+|generation=4
+|friendship=70
+}}
+'''Staravia''' ([[List of Japanese Pokémon names|Japanese]]: '''ムクバード''' ''Mukubird'') is a dual-type {{2t|Normal|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation IV]].
+
+It [[Evolution|evolves]] from {{p|Starly}} starting at [[level]] 14 and evolves into {{p|Staraptor}} starting at level 34.
+
+==Biology==
+Staravia is a grayish-brown, avian {{OBP|Pokémon|species}} with black and white markings. Its head and upper body are primarily black with an "M"-shaped pattern over its white chest. On its forehead is a grayish-brown spot, which is smaller on the female. On its face is a white, mask-like marking with a pattern of spikes along the lower edge. It has small, black eyes with white pupils and a long, orange beak with a black tip. On the back of its head is a long tuft of feathers, which curves forward. The lower halves of its wings are black, and it has black tail feathers with a single white feather in the center. Its orange, {{wp|Bird anatomy#Feet|anisodactyl}} feet have black talons.
+
+Staravia lives near forests and fields, where it hunts for {{t|Bug}} Pokémon. Aware of its own weakness, it forms flocks of its own kind and cries noisily if left on its own. However, these flocks can be extremely territorial. When two different groups meet, they will have fierce territorial disputes. A strong Staravia can be identified by the plume it has on its head.
+
+===Evolution===
+Staravia evolves from {{p|Starly}} and evolves into {{p|Staraptor}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Normal
+|type2=Flying
+|pictype=art
+|no1=0396
+|name1=Starly
+|type1-1=Normal
+|type2-1=Flying
+|evo1=
+|no2=0397
+|name2=Staravia
+|type1-2=Normal
+|type2-2=Flying
+|evo2=
+|no3=0398
+|name3=Staraptor
+|type1-3=Normal
+|type2-3=Flying}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Normal|type2=Flying}}
+{{Dex/NA|gen=IV}}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=011|reg2=Johto}}
+{{Dex/Entry1|v=Diamond|entry=It flies around forests and fields in search of bug Pokémon. It stays within a huge flock.}}
+{{Dex/Entry1|v=Pearl|entry=It lives in forests and fields. Squabbles over territory occur when flocks collide.}}
+{{Dex/Entry1|v=Platinum|entry=Recognizing their own weakness, they always live in a group. When alone, a <sc>Staravia</sc> cries noisily.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=They maintain huge flocks, although fierce scuffles break out between various flocks.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=Recognizing their own weakness, they always live in a group. When alone, a Staravia cries noisily.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Recognizing their own weakness, they always live in a group. When alone, a Staravia cries noisily.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=100|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=They maintain huge flocks, although fierce scuffles break out between various flocks.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It lives in forests and fields. Squabbles over territory occur when flocks collide.}}
+{{Dex/Entry1|v=Omega Ruby|t=fff|entry=They maintain huge flocks, although fierce scuffles break out between various flocks.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It lives in forests and fields. Squabbles over territory occur when flocks collide.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|num4=011|reg5=Hisui|num5=013}}
+{{Dex/NE|{{pkmn|Sword and Shield}}}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=They fly around forests and fields in search of bug Pokémon, moving together in huge flocks.}}
+{{Dex/Entry1|v=Shining Pearl|entry=They live in forests and fields. Squabbles over territory occur when flocks collide.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=They form remarkably large flocks and are constantly fighting amongst themselves. I suspect that those with magnificent plumes on their heads are the strong ones.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=98|reg2=Kitakami|num2=29|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=082}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Recognizing their own weakness, they always live in a group. When alone, a Staravia cries noisily.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=They maintain huge flocks, although fierce scuffles break out between various flocks.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Their habitats include forests and fields. Territorial squabbles occur whenever flocks happen to meet.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{flying color dark}}; background:#{{normal color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{flying color dark}}; background:#{{normal color light}}; {{roundy|5px}};" | [[File:Pokédex Image Staravia SV.png|x200px]]
+| style="border:2px solid #{{flying color dark}}; background:#{{normal color light}}; {{roundy|5px}};" | [[File:Pokédex Image Staravia SV Kitakami.png|x200px]]
+|-
+| Staravia in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Staravia in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Normal|type2=Flying}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Lake Verity]] {{color2|{{colo color dark}}|Dual-slot mode|(FireRed, LeafGreen, or Emerald)}}<br>[[Route]]s {{rtn|209|Sinnoh}}, {{rtn|212|Sinnoh}}, [[Lake Valor]], [[Trophy Garden]], [[Sendoff Spring]], [[Great Marsh]], [[Valor Lakefront]]}}
+{{Availability/Entry1|v=Platinum|area=[[Route]]s {{rtn|209|Sinnoh}}, {{rtn|210|Sinnoh}}, {{rtn|212|Sinnoh}}, {{rtn|215|Sinnoh}}, [[Trophy Garden]], [[Lake Valor]], [[Sendoff Spring]], [[Valor Lakefront]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Starly}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1/None|v=Black}}
+{{Availability/Entry1|v=White|area=[[Evolution|Evolve]] {{p|Starly}}}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Windswept Sky}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|11|Kalos}}}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area={{rt|10|Alola}} ({{DL|QR Scanner|Island Scan}}){{dotw|Th}}}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Route]]s {{rtn|209|Sinnoh}}, {{rtn|212|Sinnoh}}, [[Lake Valor]], [[Trophy Garden]], [[Sendoff Spring]], [[Great Marsh]], [[Valor Lakefront]]}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' [[Deertrack Heights]]{{Sup/t|D}}, [[Windswept Run]]{{Sup/t|D}} (additional&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]{{Sup/t|D}}{{Sup/t|N}}), [[Nature's Pantry]]{{Sup/t|D}}, [[Tidewater Dam]]{{Sup/t|D}}, near [[Obsidian Falls]]{{Sup/t|D}}, [[Ramanas Island]]{{Sup/t|D}}, [[Sandgem Flats]]{{Sup/t|D}} ([[mass outbreak]]s nearby{{Sup/t|D}}{{Sup/t|N}}), massive mass outbreaks<br>'''[[Cobalt Coastlands]]:''' [[Crossing Slope]]{{Sup/t|D}}, [[Bathers' Lagoon]]{{Sup/t|D}}, [[Deadwood Haunt]]{{Sup/t|D}} (additional mass outbreaks{{Sup/t|D}}{{Sup/t|N}}), [[Sand's Reach]]{{Sup/t|D}}, [[Tranquility Cove]]{{Sup/t|D}}, near [[Castaway Shore]]{{Sup/t|D}}, massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area Two)|Area Two]], [[South Province (Area Four)|Area Four]]<br>West Province: [[West Province (Area Two)|Area Two]], [[West Province (Area Three)|Area Three]]<br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Paldea)|Staravia|3★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area= [[Mossfell Confluence]], [[Fellhorn Gorge]], [[Oni Mountain]], [[Kitakami Wilds]]}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (2★ & 4★ [[List of Normal-type hyperspace wild zones|Normal-type wild zones]], 3★ [[List of Flying-type hyperspace wild zones|Flying-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Normal|type2=Flying}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Tiny Meadow]] (1F-4F), [[Final Maze]] (B1F-B48F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Tiny Meadow]] (1F-4F), [[Final Maze]] (B1F-B48F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Peril Cliffs]]}}
+{{Availability/Entry1|v=Ranch|link=My Pokémon Ranch|color={{diamond color}}|area=[[Hayley's trades]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Windy Prairie]]}}
+<!--{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=}}-->
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Beach Zone]], [[Iceberg Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area={{ra|Sky}}, [[Thunder Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Meadow: [[Everspring Valley]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Aurora]], [[Avia]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Jungle Area#In Trouble? Tap Away!|Jungle Area: In Trouble? Tap Away!]], [[Conductor Room#King of the Sky|Conductor Room: King of the Sky]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Mountain of Order#Stage 5|Mountain of Order: Stage 5]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Pearl Marsh#Colossal Tree|Pearl Marsh: Colossal Tree]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Snorlax Sea]], [[Gengar Sea]], [[Arceus Sea]], [[Jirachi Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Albens Town|Albens Town: Stage 215]]}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Normal|type2=Flying}}
+{{HeldItems/Games2|Diamond|Pearl|Pokémon Diamond and Pearl Versions}}
+{{HeldItems/Items1|Yache Berry|5|rows=2}}
+{{HeldItems/Games1|Platinum|Pokémon Platinum Version}}
+{{HeldItems/Games1|Ranch|gcolor=a46931|My Pokémon Ranch}}
+{{HeldItems/Items1|Yache Berry|100}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Apricorn|40|Spoiled Apricorn|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Normal
+|type2=Flying
+|HP=     55
+|Attack= 75
+|Defense=50
+|SpAtk=  40
+|SpDef=  40
+|Speed=  80}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Normal
+|type2=Flying
+|Speed=3
+|SpeedMax=4
+|Power=3
+|PowerMax=3
+|Technique=2
+|TechniqueMax=3
+|Stamina=3
+|StaminaMax=4
+|Jump=5
+|JumpMax=5
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Normal
+|type2=Flying
+|Normal=  100
+|Fighting=100
+|Flying=  100
+|Poison=  100
+|Ground=    0
+|Rock=    200
+|Bug=      50
+|Ghost=     0
+|Steel=   100
+|Fire=    100
+|Water=   100
+|Grass=    50
+|Electric=200
+|Psychic= 100
+|Ice=     200
+|Dragon=  100
+|Dark=    100
+|Fairy=   100
+|notes=yes
+|flying=yes
+|newground=1
+|normal=yes
+|newghost=1}}
+
+===Learnset===
+Staravia is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Staravia|Normal|Flying|4}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35||'''}}
+{{learnlist/level9|1|Growl|Normal|Status|—|100|40}}
+{{learnlist/level9|1|Quick Attack|Normal|Physical|40|100|30||'''}}
+{{learnlist/level9|9|Wing Attack|Flying|Physical|60|100|35||'''}}
+{{learnlist/level9|13|Double Team|Normal|Status|—|—|15}}
+{{learnlist/level9|18|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/level9|23|Whirlwind|Normal|Status|—|—|20}}
+{{learnlist/level9|28|Aerial Ace|Flying|Physical|60|—|20||'''}}
+{{learnlist/level9|33|Take Down|Normal|Physical|90|85|20||'''}}
+{{learnlist/level9|38|Agility|Psychic|Status|—|—|30}}
+{{learnlist/level9|43|Brave Bird|Flying|Physical|120|100|15||'''}}
+{{learnlist/level9|48|Final Gambit|Fighting|Special|—|100|5}}
+{{learnlist/levelf/9|Staravia|Normal|Flying|4}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Staravia|Normal|Flying|4}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4||'''}}
+{{learnlist/levelZA|1|10|Growl|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Peck|Flying|Physical|35|6||'''}}
+{{learnlist/levelZA|8|11|Quick Attack|Normal|Physical|30|3||'''}}
+{{learnlist/levelZA|10|13|Gust|Flying|Special|40|6||'''}}
+{{learnlist/levelZA|12|15|Wing Attack|Flying|Physical|60|6||'''}}
+{{learnlist/levelZA|16|19|Double Team|Normal|Status|—|15}}
+{{learnlist/levelZA|19|22|Feather Dance|Flying|Status|—|10}}
+{{learnlist/levelZA|23|26|Whirlwind|Normal|Status|—|7}}
+{{learnlist/levelZA|28|31|Aerial Ace|Flying|Physical|60|9||'''}}
+{{learnlist/levelZA|33|36|Take Down|Normal|Physical|90|8||'''}}
+{{learnlist/levelZA|41|44|Agility|Psychic|Status|—|12}}
+{{learnlist/levelZA|49|52|Brave Bird|Flying|Physical|120|10||'''}}
+{{learnlist/levelf/9|Staravia|Normal|Flying|4}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Staravia|Normal|Flying|4}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||'''}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM014|Acrobatics|Flying|Physical|55|100|15||'''}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||'''}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20||'''}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||'''}}
+{{learnlist/tm9|TM040|Air Cutter|Flying|Special|60|95|25||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM060|U-turn|Bug|Physical|70|100|20}}
+{{learnlist/tm9|TM065|Air Slash|Flying|Special|75|95|15||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM097|Fly|Flying|Physical|90|95|15||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM113|Tailwind|Flying|Status|—|—|15}}
+{{learnlist/tm9|TM118|Heat Wave|Fire|Special|95|90|10}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM160|Hurricane|Flying|Special|110|70|10||'''}}
+{{learnlist/tm9|TM164|Brave Bird|Flying|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||'''}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10||'''}}
+{{learnlist/tm9|TM197|Dual Wingbeat|Flying|Physical|40|90|10||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM216|Feather Dance|Flying|Status|—|100|15}}
+{{learnlist/tmf/9|Staravia|Normal|Flying|4}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Staravia|Normal|Flying|4}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM022|Aerial Ace|Flying|Physical|60|9||'''}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5||'''}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM043|Fly|Flying|Physical|90|12||'''}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10||'''}}
+{{learnlist/tmZA|TM068|Heat Wave|Fire|Special|95|9}}
+{{learnlist/tmZA|TM079|Hurricane|Flying|Special|110|10||'''}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM094|Whirlwind|Normal|Status|—|7}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7||'''}}
+{{learnlist/tmZA|TM119|Ominous Wind|Ghost|Special|60|6}}
+{{learnlist/tmZA|TM134|Dual Wingbeat|Flying|Physical|45|6||'''}}
+{{learnlist/tmZA|TM146|Skull Bash|Normal|Physical|150|12||'''}}
+{{learnlist/tmZA|TM150|Vacuum Wave|Fighting|Special|40|3||''}}
+{{learnlist/tmZA|TM153|Sky Attack|Flying|Physical|140|10||'''}}
+{{learnlist/tmf/9|Staravia|Normal|Flying|4}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Staravia|Normal|Flying|4}}
+{{learnlist/breed9|{{MSP/H|0198|Murkrow}}{{MSP/H|0430|Honchkrow}}{{MSP/H|0722|Rowlet}}{{MSP/H|0723|Dartrix}}{{MSP/H|0724|Decidueye}}|Astonish|Ghost|Physical|30|100|15}}
+{{learnlist/breed9|{{bag/s|TM Normal|SV|TM204}}{{tt|*|No Pokémon in the Flying Egg Group can learn Double-Edge via level-up. However, the move is available via TM204 and can be passed down from the Doduo line, Noctowl, the Murkrow line, Altaria, the Starly line, the Ducklett line, the Rufflet line, the Fletchling line, Noivern, Corviknight, Squawkabilly, and Espathra, or copied via Mirror Herb.}}|Double-Edge|Normal|Physical|120|100|15||'''}}
+{{learnlist/breed9|{{MSP/H|0580|Ducklett}}{{MSP/H|0581|Swanna}}{{MSP/H|0701|Hawlucha}}{{MSP/H|0722|Rowlet}}{{MSP/H|0723|Dartrix}}{{MSP/H|0724|Decidueye}}{{MSP/H|0724-Hisui|Decidueye}}{{MSP/H|0731|Pikipek}}{{MSP/H|0732|Trumbeak}}{{MSP/H|0733|Toucannon}}{{MSP/H|0741|Oricorio}}{{MSP/H|0913|Quaxwell}}{{MSP/H|0914|Quaquaval}}{{MSP/H|0956|Espathra}}|Feather Dance|Flying|Status|—|100|15}}
+{{learnlist/breed9|{{MSP/H|0084|Doduo}}{{MSP/H|0085|Dodrio}}{{MSP/H|0227|Skarmory}}{{MSP/H|0333|Swablu}}{{MSP/H|0334|Altaria}}{{MSP/H|0731|Pikipek}}{{MSP/H|0732|Trumbeak}}{{MSP/H|0733|Toucannon}}{{MSP/H|0821|Rookidee}}{{MSP/H|0822|Corvisquire}}{{MSP/H|0823|Corviknight}}{{MSP/H|0845|Cramorant}}{{MSP/H|0931|Squawkabilly}}|Fury Attack|Normal|Physical|15|85|20||'''}}
+{{learnlist/breed9|{{MSP/H|0227|Skarmory}}|Sand Attack|Ground|Status|—|100|15}}
+{{learnlist/breed9|{{MSP/H|0084|Doduo}}{{MSP/H|0085|Dodrio}}{{MSP/H|0163|Hoothoot}}{{MSP/H|0164|Noctowl}}{{MSP/H|0931|Squawkabilly}}{{MSP/H|0940|Wattrel}}{{MSP/H|0941|Kilowattrel}}{{MSP/H|0955|Flittle}}{{MSP/H|0956|Espathra}}|Uproar|Normal|Special|90|100|10||'''}}
+{{learnlist/breedf/9|Staravia|Normal|Flying|4}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Staravia|Normal|Flying|4}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Staravia|Normal|Flying|4}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg colorless color}}; border: 3px solid #{{tcg colorless color dark}}"
+|-
+! style="background: #{{tcg colorless color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg colorless color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Drill Peck}}
+| style="background:#fff; {{roundybr|5px}}" | [[Staravia (Majestic Dawn 47)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Normal|type2=Flying}}
+{{Spindata/MDTDS|col=6|type=Normal|ndex=397
+|body=1
+|rate=8.2
+|IQ=D
+}}
+|-
+{{Spindata/PSMD|col=6|type=Normal|ndex=397
+|coset=3
+|conto={{p|Spewpa}}, {{p|Gogoat}}
+|recruitment=Talk to in [[Sahra Town]]
+|P1=Travel, adventure, expeditions... They are all similar in a sense. Exciting, aren't they?
+|P2=Grah... Too hard, too hard...
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Flying
+|group=Flying
+|assist=Flying
+|field=Cut
+|fieldpower=2
+|num=024
+|browser=It sends out {{m|Whirlwind|twisters}}. It also rams to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Flying
+|group=Flying
+|assist=Flying
+|field=Cut
+|fieldpower=3
+|num=229
+|pastnum=171
+|browser=It launches twisters.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Normal
+|att=2
+|def=1
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Normal
+|att=2
+|def=1
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Normal|ndex=397 f
+|walk=1.45
+|hp=49
+|attack=71
+|defense=46
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Normal|ndex=397
+|Pad=Staravia came to the [[Beach Zone]] to play. His favorite Attraction is {{DL|Attraction (PokéPark)|Pelipper's Circle Circuit}}.
+}}
+|-
+{{Spindata/Conquest|col=6|type=Flying|ndex=397
+|HP=2
+|atk=2
+|def=1
+|spd=3
+|range=4
+|move=Wing Attack
+|ability1=Intimidate
+|ability2=Hero
+|ability3=Celebrate
+|evo=Evolves from {{p|Starly}} when its Speed is 48 or higher<br>Evolves into {{p|Staraptor}} when its Attack is 92 or higher |
+|link='''[[Muneshige]]''' and [[Munezane]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Flying|ndex=397
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Flying|ndex=397|num=286
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Mind Zap
+|skilldesc=Delays your opponent's disruptions.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Normal|ndex=397
+|hatch=N/A
+|buddy=1
+|candy=Starly
+|evocandy=100
+|stamina=146
+|attack=142
+|defense=94
+|fast={{m|Wing Attack}}, {{m|Quick Attack}}, {{m|Sand Attack}}{{tt|*|From March 1, 2024 onward}}
+|special={{m|Aerial Ace}}, {{m|Brave Bird}}, {{m|Heat Wave}}, {{m|Fly}}{{tt|*|From December 1, 2023 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Normal
+|type2=Flying
+|pictype=art
+|no1=0396
+|name1=Starly
+|type1-1=Normal
+|type2-1=Flying
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 14}}
+|no2=0397
+|name2=Staravia
+|type1-2=Normal
+|type2-2=Flying
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 34}}
+|no3=0398
+|name3=Staraptor
+|type1-3=Normal
+|type2-3=Flying}}
+
+===Sprites===
+{{Spritebox/Header|type=Normal|type2=Flying}}
+{{Spritebox/NA|gen=IV}}
+{{Spritebox/4/Gender|ndex=397}}
+{{Spritebox/5/Gender|ndex=397}}
+{{Spritebox/6/Gender|ndex=397|crop=120}}
+{{Spritebox/7/Gender|ndex=397|crop=134}}
+{{Spritebox/8/LAGender|ndex=397|LAcrop=130}}
+<!--{{Spritebox/9/Gender|ndex=0397}}-->
+{{Spritebox/HOME/Gender|ndex=0397}}
+{{Spritebox/Footer|397|Staravia}}
+
+==In animation==
+[[File:Ash Staravia.png|thumb|220px|Staravia in {{aniseries|DP}}]]
+===Major appearances===
+====[[Ash's Staravia]]====
+{{Ash}}'s Starly [[Evolution|evolved]] into a Staravia in ''[[DP013|A Staravia is Born!]]''. In ''[[DP118|Pursuing a Lofty Goal!]]'', it evolved into a Staraptor during the [[Squallville PokéRinger]] competition.
+
+====Other====
+Staravia debuted in ''[[DP001|Following A Maiden's Voyage!]]'', where it was being examined at [[Professor Rowan]]'s lab alongside a {{p|Starly}}. It escaped during a fight between a {{TP|Dawn|Piplup}} and a {{p|Chimchar}}, two of Rowan's [[first partner Pokémon]], but it later returned with Chimchar in tow.
+
+In ''[[XY077|A Relay in the Sky!]]'', [[Orson]]'s Staravia competed in the [[Pokémon Sky Relay]] alongside its evolutionary relatives.
+
+In the Hoopa's Surprise Ring Adventures short ''{{DL|Hoopa's Surprise Ring Adventures|Flying in the Air}}'', {{an|Hoopa}} summoned multiple Staravia to create wind for Ash and {{AP|Pikachu}}, but their combined {{m|Gust}} was too much for them and sent them blasting off.
+
+===Minor appearances===
+A Staravia appeared in the opening sequence of ''[[M13|Zoroark: Master of Illusions]]''.
+
+A Staravia appeared in a flashback or a fantasy in ''[[XY035|The Forest Champion!]]''.
+
+A Staravia appeared in ''[[XY036|Battles in the Sky!]]'', under the ownership of a {{tc|Sky Trainer}}.
+
+In ''[[XY119|A Full-Strength Battle Surprise!]]'', three Staravia fled from [[Team Flare]] as they conducted an experiment.
+
+A {{pkmn|Trainer}}'s Staravia appeared in ''[[XY140|Till We Compete Again!]]''.
+
+A Staravia appeared in ''[[HZ001|The Pendant That Starts It All (Part One)]]''.
+
+Four Staravia appeared in a flashback in ''[[HZ018|Flying Pikachu, Rising Higher and Higher!]]''.
+
+===Pokédex entries===
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP013|Staravia|Dawn's Pokédex|Staravia, the Starling Pokémon. Staravia flies over forests and fields, and travels in large flocks.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+
+==In the manga==
+[[File:Jun Staravia DPA.png|thumb|220px|Staravia in {{pkmn|Diamond and Pearl Adventure!}}]]
+===Pocket Monsters Diamond & Pearl===
+{{main|Ash's Staravia}}
+{{Ash}}'s Staravia appeared in [[PDP11]], where it was used in a battle against a powerful {{p|Garchomp}}.
+
+===Pokémon Adventures===
+In ''[[PS358|Stunning Staravia & Stinky Skuntank I]]'', {{tc|Team Galactic Grunt}}s used several Staravia to battle [[Paka and Uji]] in [[Veilstone City]] so that they could find their client, {{adv|Platinum}}, and use her for a ransom. They were defeated by the combined efforts of Paka, Uji, {{adv|Diamond}}, and {{adv|Pearl}}. They were next seen being used to capture {{p|Mesprit}} at [[Lake Verity]]. They reappeared in ''[[PS399|Mixing It Up with Machamp]]''.
+
+A {{pkmn|Trainer}}'s Staravia appeared in ''[[PS361|Bombastic Bibarel & Heroic Hippopotas]]''.
+
+A Staravia appeared in a flashback as one of the Pokémon trained by the [[International Police]] in ''[[PS528|Innocent Scientist]]''.
+
+===Pokémon Diamond and Pearl Adventure!===
+{{OBP|Jun|DPA}} owns a Staravia that first appeared in ''[[DPA03|The Mystery Boy, Jun!!]]''. It later evolved into a {{p|Staraptor}}.
+
+===Pokémon + Nobunaga's Ambition ~ Ranse's Color Picture Scroll ~===
+A Staravia appeared in [[PNA2]], under the ownership of [[Muneshige]].
+
+==In the TCG==
+{{main|Staravia (TCG)}}
+
+==Trivia==
+===Concept and development===
+Staravia and {{p|Staraptor}} were given their English names by [[Nob Ogasawara]].<ref>[https://twitter.com/DougDinsdale/status/1385988744528896000 Tweet by Nob Ogasawara (@DougDinsdale).] Posted on April 24, 2021.</ref><ref>[https://www.youtube.com/watch?v=GGE3D7kcswY Interview] with Nob Ogasawara by [[TheSpeedGamers]].</ref>
+
+===Origin===
+Staravia seems to be based on an adult {{wp|starling}}. However, its features seem to be based more on an adult {{wp|northern lapwing}}.
+
+====Name origin====
+Staravia is a combination of ''{{wp|starling}}'' and ''avian'' (pertaining to birds).
+
+Mukubird is a combination of 椋鳥 ''mukudori'' (gray starling) and ''bird''.
+
+==In other languages==
+{{Other languages|type=Normal|type2=Flying
+|ja=ムクバード ''Mukubird''|jameaning=From 椋鳥 ''mukudori'' (gray starling) and ''bird''
+|fr=Étourvol|frmeaning=From ''étourneau'' (starling) and ''vol'' (flight)
+|es=Staravia|esmeaning=Same as English name
+|de=Staravia|demeaning=Same as English name
+|it=Staravia|itmeaning=Same as English name
+|ko=찌르버드 '' Jjirubird ''|komeaning=From 찌르레기 ''jjireuraeggi'' (starling) and ''bird''
+|zh_cmn=姆克鳥 / 姆克鸟 ''Mǔkèniǎo''|zh_cmnmeaning=From the transcription of Japanese name and 鳥 / 鸟 ''niǎo'' (bird)
+|zh_yue=姆克兒 ''Móuhhākníuh''|zh_yuemeaning=From the Mandarin-based transcription of Japanese name and 鳥 ''níuh'' (bird)
+|pt_br=Staravia|pt_brmeaning=Same as English name
+|hi=मैनास्टार ''Mynastar''|himeaning=From मैना ''{{wp|myna}}'' (myna) and ''star''
+|ru=Старевия ''Starevia''|rumeaning=Transcription of English name
+|th=มุคูเบิร์ด ''Mukhuboet''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+
+==See also==
+* {{AP|Ash's Staravia|Staraptor}}
+
+==References==
+<references />
+
+==External links==
+{{Links/4|ndex=0397|name=Staravia|url=staravia}}
+
+{{PokémonPrevNext/Head|type=Normal|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0396|prev=Starly|nextnum=0398|next=Staraptor}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Staravia]]
+[[es:Staravia]]
+[[fr:Étourvol]]
+[[it:Staravia]]
+[[ja:ムクバード]]
+[[zh:姆克鸟]]

@@ -1,0 +1,770 @@
+{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/GO|species=Octillery}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0223|prev=Remoraid|nextnum=0225|next=Delibird|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Octillery
+|jname=オクタン
+|jtranslit=Okutan
+|tmname=Okutank
+|ndex=0224
+|typebox=1
+|type1=Water
+|category=Jet
+|height-ftin=2'11"
+|height-m=0.9
+|weight-lbs=62.8
+|weight-kg=28.5
+|abilityn=d
+|ability1=Suction Cups
+|ability2=Sniper
+|ability2note=<sup>{{color2|000|Generation IV|Gen IV+}}</sup>
+|abilityd=Moody
+|egggroupn=2
+|egggroup1=Water 1
+|egggroup2=Water 2
+|eggcycles=20
+|evtotal=2
+|evat=1
+|evsa=1
+|expyield=168
+|oldexp=164
+|lv100exp=1,000,000
+|gendercode=127
+|color=Red
+|catchrate=75
+|body=10
+|generation=2
+|friendship=70
+}}
+'''Octillery''' ([[List of Japanese Pokémon names|Japanese]]: '''オクタン''' ''Okutank'') is a {{type|Water}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s from {{p|Remoraid}} starting at [[level]] 25.
+
+==Biology==
+Octillery is a red, {{wp|cephalopod}}-like {{OBP|Pokémon|species}} with large, round eyes and a turret-like mouth. There are yellow bumps on its rock-hard head and yellow suction cups on each of its eight tentacles. These suction cups and yellow bumps are smaller on a female Octillery. It uses its tentacles for manipulating objects and the suction cups give it strong gripping power. Because of this, it is very hard for it to be blown away.
+
+Octillery is a relaxed Pokémon who loves fuss from its Trainer. Even though it is more docile when domesticated, it can be very stubborn at times in the wild. It instinctively sneaks into rocky holes or pots, and if it gets sleepy, it steals the nest of a fellow Octillery. When threatened, it will spurt ink from its mouth to cover itself before escaping, allowing it to protect itself and its young from danger. Octillery's ink obscures vision and contains substances that dull predators' sense of smell. Octillery also uses this ink on its prey, before its suction cups hold the prey tightly. Its ink can also be used as a cooking ingredient. Besides ink, Octillery sometimes uses its rock-hard head on its foes. Prior to [[Generation VIII]], {{m|Octazooka}} was its [[signature move]], but other Pokémon could still inherit it via {{pkmn|breeding}}.
+
+Octillery is normally found in {{DL|List of Pokémon by habitat|Sea Pokémon|oceans}} and caves. For a long time, people refused to believe Octillery was an [[Evolution]] of {{p|Remoraid}}, because of the extreme physical differences between the two. It is thought to be a distant relative to {{p|Omastar}}. In [[New Pokémon Snap]], an Octillery can be seen about to be preyed on by a {{p|Seviper}}.
+
+===Evolution===
+Octillery evolves from {{p|Remoraid}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Water
+|pictype=art
+|no1=0223
+|name1=Remoraid
+|type1-1=Water
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 25}}
+|no2=0224
+|name2=Octillery
+|type1-2=Water}}</div>
+
+==Game data==
+===NPC appearances===
+* [[Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team]]: Octillery is the leader of Team Constrictor, a [[Rank (Mystery Dungeon)|Silver Rank]] rescue team. It joins a new team with {{p|Blastoise}} and {{p|Golem}} designed to travel through [[Magma Cavern]], but is defeated.
+* {{g|Mystery Dungeon: Explorers of Sky}}: Octillery is a regular visitor of [[Spinda's Cafe]].
+
+===Pokédex entries===
+{{Dex/Header|type=Water}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=173}}
+{{Dex/Entry1|v=Gold|entry=It traps enemies with its suction-cupped tentacles then smashes them with its rock-hard head.}}
+{{Dex/Entry1|v=Silver|entry=It instinctively sneaks into rocky holes. If it gets sleepy, it steals the nest of a fellow <sc>Octillery</sc>.}}
+{{Dex/Entry1|v=Crystal|entry=Its instinct is to bury itself in holes. It often steals the nesting holes of others to sleep in them.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=It traps enemies with its suction cupped tentacles then smashes them with its rock-hard head. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>It instinctively sneaks into rocky holes. If it gets sleepy, it steals the nest of a fellow <sc>Octillery</sc>. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Octillery</sc> grabs onto its foe using its tentacles. This {{ScPkmn}} tries to immobilize it before delivering the finishing blow. If the foe turns out to be too strong, <sc>Octillery</sc> spews ink to escape.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=It ensnares its foe with its suction-cupped tentacles before delivering the finishing blow. If the foe turns out to be too strong, it spews ink to escape.}}
+{{Dex/Entry1|v=FireRed|entry=It instinctively sneaks into rocky holes. If it gets sleepy, it steals the nest of a fellow <sc>Octillery</sc>.}}
+{{Dex/Entry1|v=LeafGreen|entry=It traps enemies with its suction-cupped tentacles, then smashes them with its rock-hard head.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=133|reg2=Johto|num2=175}}
+{{Dex/Entry1|v=Diamond|entry=It lives in the gaps of boulders and in holes on the seafloor. Its suction cups grip prey tightly.}}
+{{Dex/Entry1|v=Pearl|entry=It obscures its foe's vision by spitting a cloud of murky ink. It makes its nest among boulders.}}
+{{Dex/Entry1|v=Platinum|entry=It loves to lurk inside holes in rocks. It sometimes sprays ink on prey by sticking out only its mouth.}}
+{{Dex/Entry1|v=HeartGold|entry=It traps foes with the suction cups on its tentacles, then smashes them with its rock-hard head.}}
+{{Dex/Entry1|v=SoulSilver|entry=It instinctively sneaks into rocky holes. If it gets sleepy, it steals the nest of a fellow <sc>Octillery</sc>.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=236|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It loves to lurk inside holes in rocks. It sometimes sprays ink on prey by sticking out only its mouth.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It has a tendency to want to be in holes. It prefers rock crags or pots and sprays ink from them before attacking.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=145|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It has a tendency to want to be in holes. It prefers rock crags or pots and sprays ink from them before attacking.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It traps foes with the suction cups on its tentacles, then smashes them with its rock-hard head.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Octillery grabs onto its foe using its tentacles. This Pokémon tries to immobilize it before delivering the finishing blow. If the foe turns out to be too strong, Octillery spews ink to escape.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|num1=144|label1={{gameIcon|US}}{{gameIcon|UM}}:|reg2=Kanto}}
+{{Dex/NE|[[Pokémon Sun and Moon|Sun, Moon]], [[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=The ink it spits when escaping is special. It contains a substance that dulls the sense of smell, so Pokémon with keen noses get lost.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=It usually sleeps in caves. The pitch-black ink that Octillery spits is also used for cooking.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=149|reg2=Isle of Armor|num2=045|reg3=Crown Tundra|reg4=Sinnoh|num4=133|reg5=Hisui|num5=147}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It has a tendency to want to be in holes. It prefers rock crags or pots and sprays ink from them before attacking. <small>''(English)''</small><br>Its instinct is to bury itself in holes. It often steals the nesting holes of others to sleep in them. <small>''(Japanese)''</small>}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It traps enemies with its suction-cupped tentacles, then smashes them with its rock-hard head.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=It lives in the gaps of boulders and in holes on the seafloor. Its suction cups grip prey tightly.}}
+{{Dex/Entry1|v=Shining Pearl|entry=It obscures its foe's vision by spitting a cloud of black ink. It makes its nest among boulders.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=While Octillery still shoots water from its mouth, the drastic anatomical difference between it and Remoraid meant that for a long time, no one believed the former evolved from the latter.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{water color dark}}; background:#{{water color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{water color dark}}; background:#{{water color light}}| [[File:Pokédex Image Octillery USUM.png|x200px]]
+|-
+| Octillery in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Water}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Evolution|Evolve]] {{p|Remoraid}}}}
+{{Availability/Entry1/None|v=Crystal}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1|v=Emerald|t=FFF|area={{safari|Hoenn}} extension ([[Super Rod]])}}
+{{Availability/Entry1/None|v=FireRed}}
+{{Availability/Entry1|v=LeafGreen|area=[[Evolution|Evolve]] {{p|Remoraid}}}}
+{{Availability/Entry1|v=Colosseum|area=[[Evolution|Evolve]] {{p|Remoraid}}}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Route]]s {{rtn|213|Sinnoh}}, {{rtn|222|Sinnoh}}, {{rtn|223|Sinnoh}}, {{rtn|224|Sinnoh}}, and {{rtn|230|Sinnoh}}, [[Pastoria City]], [[Sunyshore City]], {{si|Pokémon League}} ([[Super Rod]])}}
+{{Availability/Entry1|v=Platinum|area=[[Route]]s {{rtn|212|Sinnoh}}, {{rtn|213|Sinnoh}}, {{rtn|222|Sinnoh}}, {{rtn|223|Sinnoh}}, {{rtn|224|Sinnoh}}, and {{rtn|230|Sinnoh}}, [[Pastoria City]], [[Sunyshore City]], {{si|Pokémon League}} ([[Super Rod]])<br>{{rt|223|Sinnoh}} ([[Good Rod]])}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Remoraid}}}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|ocean}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Sea}}}}
+{{Availability/Entry1|v=Pokéwalker|color=FF3333|link=Pokéwalker|area={{pw|Beyond the Sea}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area=[[Undella Town]] and [[Undella Bay]] ([[Fishing]] in {{DL|Phenomenon|rippling water}})}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area={{rt|21|Unova}} and [[Undella Bay]] ([[Fishing]] in {{DL|Phenomenon|rippling water}})}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|12|Kalos}}, [[Shalour City]], [[Azure Bay]] ([[Super Rod]])<br>[[Friend Safari]] ([[Friend Safari#Water-type Safari|Water]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Battle Resort]] ([[Super Rod]])}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area={{rt|8|Alola}}, [[Kala'e Bay]], [[Melemele Sea]] ([[SOS Battle]], [[Fishing|fishing]])}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area={{rt|9|Galar}}<br>{{rt|9|Galar}}, [[Axew's Eye]] ([[Fishing]])<br>[[South Lake Miloch]] ([[Wanderer]])<br>[[East Lake Axewell/Dens|East Lake Axewell]], [[North Lake Miloch/Dens|North Lake Miloch]], [[South Lake Miloch/Dens|South Lake Miloch]], [[West Lake Axewell/Dens|West Lake Axewell]], [[North Lake Miloch/Dens|North Lake Miloch]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Fields of Honor]], [[Workout Sea]] ([[Fishing]])<br>[[Challenge Beach]], [[Loop Lagoon]] ([[Wanderer]])<br>[[Fields of Honor/Dens|Fields of Honor]], [[Loop Lagoon/Dens|Loop Lagoon]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Route]]s {{rtn|213|Sinnoh}}, {{rtn|222|Sinnoh}}, {{rtn|223|Sinnoh}}, {{rtn|224|Sinnoh}}, and {{rtn|230|Sinnoh}}, [[Pastoria City]], [[Sunyshore City]], {{si|Pokémon League}} ([[Super Rod]])<br>[[Grand Underground]] - [[Fountainspring Cave]], [[Riverbank Cave]], [[Still-Water Cavern]] (After obtaining {{TM|99|Waterfall}})}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Cobalt Coastlands]]:''' [[Castaway Shore]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]] (also [[mass outbreak]]s), near [[Islespy Shore]], [[Seaside Hollow]] (after catching {{p|Manaphy}} during [[Task (Legends: Arceus)|Request]] 66)<br>'''[[Coronet Highlands]]:''' [[Space-time distortion]]s}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Water}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Channel|color={{water color}}|area=[[Cobalt Coast|Secret Cove]]}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 6, Endless Level 23, Forever Level 54, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Silver Trench]] (60F-69F), [[Far-off Sea]] (55F-64F)}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Safra Sea]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Surrounded Sea]] (B1F-B19F), [[Miracle Sea]] (B1F-B18F, Deep Miracle Sea B1F-B3F), [[Bottomless Sea]] (B1F-B49F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Surrounded Sea]] (B1F-B19F), [[Miracle Sea]] (B1F-B18F, Deep Miracle Sea B1F-B3F), [[Bottomless Sea]] (B1F-B49F)}}
+<!--{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=}}-->
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Iceberg Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Eastern Sea]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Beach: [[Seabreeze Trail]] (Post-ending)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Vehicle Gallery#The Electrifying Tynamo|Vehicle Gallery: The Electrifying Tynamo]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Wednesday Stage 3|Safari Jungle: Stage 3]]{{dotw|We}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Silver Isles#Windy Sea|Silver Isles: Windy Sea]] <small>(Center Boss, Back, Special)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Snorlax Sea]], [[Lugia Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Entei Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Silver Trench]] (55F-64F), [[Far-Off Sea]] (55F-64F)<br/>Mystery House: [[Waterfall Pond]]}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Blushing Beach]], [[Lental Seafloor]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Zaffiro Coast|Zaffiro Coast: Stage 625]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Seasonal [[sync pair scout]]: {{sync|Siebold|Octillery|Holiday 2019}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Water}}
+{{eventAvail|{{gameabbrev4|DP}}|Golgo Octillery|Japanese|Japan|50|October 14 to 31, 2007|link=List of local Japanese event Pokémon distributions in Generation IV#Golgo Octillery}}
+|}
+
+===Held items===
+Octillery was available to be traded for in [[My Pokémon Ranch]] only as part of an online event.
+{{HeldItems/header|type=Water}}
+{{HeldItems/Games1|Ranch|gcolor=a46931|My Pokémon Ranch}}
+{{HeldItems/Items1|Focus Band|100|rows=2}}
+{{HeldItems/Games1|Pokéwalker|gcolor=FF3333|Pokéwalker}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Pop Pod|35|Ball of Mud|15|Exp. Candy M|100|Seed of Mastery|20}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Water
+|HP=75
+|Attack=105
+|Defense=75
+|SpAtk=105
+|SpDef=75
+|Speed=45}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Water
+|Speed=2
+|SpeedMax=2
+|Power=4
+|PowerMax=4
+|Technique=3
+|TechniqueMax=4
+|Stamina=4
+|StaminaMax=5
+|Jump=2
+|JumpMax=2
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Water
+|Normal=  100
+|Fighting=100
+|Flying=  100
+|Poison=  100
+|Ground=  100
+|Rock=    100
+|Bug=     100
+|Ghost=   100
+|Steel=    50
+|Fire=     50
+|Water=    50
+|Grass=   200
+|Electric=200
+|Psychic= 100
+|Ice=      50
+|Dragon=  100
+|Dark=    100
+|Fairy=   100}}
+
+===Learnset===
+Octillery is available in {{pkmn|Sword and Shield}}, {{pkmn|Brilliant Diamond and Shining Pearl}}, and [[Pokémon Legends: Arceus]].
+
+====By [[Level|leveling up]]====
+{{gameabbrev8|SwSh}}{{gameabbrev8|BDSP}}
+{{learnlist/levelh/8|Octillery|Water|Water|2}}
+{{learnlist/level8|1|Octazooka|Water|Special|65|85|10||'''}}
+{{learnlist/level8|1|Gunk Shot|Poison|Physical|120|80|5}}
+{{learnlist/level8|1|Rock Blast|Rock|Physical|25|90|10}}
+{{learnlist/level8|1|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/level8|1|Water Gun|Water|Special|40|100|25||'''}}
+{{learnlist/level8|1|Wrap|Normal|Physical|15|90|20}}
+{{learnlist/level8|1|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/level8|1|Focus Energy|Normal|Status|—|—|30}}
+{{learnlist/level8|{{tt|Evo.|Learned upon evolving}}|Octazooka|Water|Special|65|85|10||'''}}
+{{learnlist/level8|12|Psybeam|Psychic|Special|65|100|20}}
+{{learnlist/level8|16|Aurora Beam|Ice|Special|65|100|20}}
+{{learnlist/level8|20|Bubble Beam|Water|Special|65|100|20||'''}}
+{{learnlist/level8|24|Lock-On|Normal|Status|—|—|5}}
+{{learnlist/level8|30|Bullet Seed|Grass|Physical|25|100|30}}
+{{learnlist/level8|36|Ice Beam|Ice|Special|90|100|10}}
+{{learnlist/level8|42|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/level8|48|Soak|Water|Status|—|100|20}}
+{{learnlist/level8|54|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/levelf/8|Octillery|Water|Water|2}}
+
+{{gameabbrev8|LA}}
+{{learnlist/levelh/LA|Octillery|Water|Water|2}}
+{{learnlist/levelLA|1|10|Bubble|Water|Special|40|50|30|100|100|25||'''}}
+{{learnlist/levelLA|{{tt|Evo.|Learned upon evolving}}|28|Octazooka|Water|Special|65|100|40|85|95|15||'''}}
+{{learnlist/levelLA|6|15|Acid Spray|Poison|Special|40|50|30|100|100|20||}}
+{{learnlist/levelLA|11|20|Charge Beam|Electric|Special|50|60|40|90|100|15||}}
+{{learnlist/levelLA|18|28|Water Pulse|Water|Special|60|75|45|—|—|20||'''}}
+{{learnlist/levelLA|25|35|Ice Beam|Ice|Special|80|100|60|100|100|10||}}
+{{learnlist/levelLA|34|45|Hydro Pump|Water|Special|100|120|80|85|95|5||'''}}
+{{learnlist/levelLA|43|54|Hyper Beam|Normal|Special|120|150|100|90|95|5||}}
+{{learnlist/levelf/8|Octillery|Water|Water|2}}
+
+====By [[TM]]/[[TR]]====
+{{gameabbrev8|SwSh}}
+{{learnlist/tmh/8|Octillery|Water|Water|2}}
+{{learnlist/tm8|TM08|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm8|TM09|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm8|TM14|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm8|TM16|Screech|Normal|Status|—|85|40}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM23|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM27|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM33|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm8|TM34|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm8|TM36|Whirlpool|Water|Special|35|85|15||'''}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM40|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm8|TM41|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm8|TM45|Dive|Water|Physical|80|100|10||'''}}
+{{learnlist/tm8|TM50|Bullet Seed|Grass|Physical|25|100|30}}
+{{learnlist/tm8|TM52|Bounce|Flying|Physical|85|85|5}}
+{{learnlist/tm8|TM53|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm8|TM54|Rock Blast|Rock|Physical|25|90|10}}
+{{learnlist/tm8|TM55|Brine|Water|Special|65|100|10||'''}}
+{{learnlist/tm8|TM57|Payback|Dark|Physical|50|100|10}}
+{{learnlist/tm8|TM58|Assurance|Dark|Physical|60|100|10}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tr|TR02|Flamethrower|Fire|Special|90|100|15}}
+{{learnlist/tr|TR03|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/tr|TR04|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tr|TR05|Ice Beam|Ice|Special|90|100|10}}
+{{learnlist/tr|TR06|Blizzard|Ice|Special|110|70|5}}
+{{learnlist/tr|TR11|Psychic|Psychic|Special|90|100|10}}
+{{learnlist/tr|TR13|Focus Energy|Normal|Status|—|—|30}}
+{{learnlist/tr|TR15|Fire Blast|Fire|Special|110|85|5}}
+{{learnlist/tr|TR16|Waterfall|Water|Physical|80|100|15||'''}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR22|Sludge Bomb|Poison|Special|90|100|10}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR59|Seed Bomb|Grass|Physical|80|100|15}}
+{{learnlist/tr|TR65|Energy Ball|Grass|Special|90|100|10}}
+{{learnlist/tr|TR70|Flash Cannon|Steel|Special|80|100|10}}
+{{learnlist/tr|TR73|Gunk Shot|Poison|Physical|120|80|5}}
+{{learnlist/tr|TR78|Sludge Wave|Poison|Special|95|100|10}}
+{{learnlist/tr|TR84|Scald|Water|Special|80|100|15||'''}}
+{{learnlist/tr|TR98|Liquidation|Water|Physical|85|100|10||'''}}
+{{learnlist/tmf/8|Octillery|Water|Water|2}}
+
+{{gameabbrev8|BDSP}}
+{{learnlist/tmh/8|Octillery|Water|Water|2}}
+{{learnlist/tm8|TM03|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/tm8|TM09|Bullet Seed|Grass|Physical|25|100|30||}}
+{{learnlist/tm8|TM11|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm8|TM13|Ice Beam|Ice|Special|90|100|10||}}
+{{learnlist/tm8|TM14|Blizzard|Ice|Special|110|70|5||}}
+{{learnlist/tm8|TM15|Hyper Beam|Normal|Special|150|90|5||}}
+{{learnlist/tm8|TM17|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM18|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm8|TM29|Psychic|Psychic|Special|90|100|10||}}
+{{learnlist/tm8|TM32|Double Team|Normal|Status|—|—|15||}}
+{{learnlist/tm8|TM35|Flamethrower|Fire|Special|90|100|15||}}
+{{learnlist/tm8|TM36|Sludge Bomb|Poison|Special|90|100|10||}}
+{{learnlist/tm8|TM38|Fire Blast|Fire|Special|110|85|5||}}
+{{learnlist/tm8|TM42|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm8|TM44|Rest|Psychic|Status|—|—|10||}}
+{{learnlist/tm8|TM45|Attract|Normal|Status|—|100|15||}}
+{{learnlist/tm8|TM46|Thief|Dark|Physical|60|100|25||}}
+{{learnlist/tm8|TM49|Scald|Water|Special|80|100|15||'''}}
+{{learnlist/tm8|TM53|Energy Ball|Grass|Special|90|100|10||}}
+{{learnlist/tm8|TM55|Brine|Water|Special|65|100|10||'''}}
+{{learnlist/tm8|TM57|Charge Beam|Electric|Special|50|90|10||}}
+{{learnlist/tm8|TM58|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM66|Payback|Dark|Physical|50|100|10||}}
+{{learnlist/tm8|TM68|Giga Impact|Normal|Physical|150|90|5||}}
+{{learnlist/tm8|TM73|Thunder Wave|Electric|Status|—|90|20||}}
+{{learnlist/tm8|TM82|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM87|Swagger|Normal|Status|—|85|15||}}
+{{learnlist/tm8|TM90|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM91|Flash Cannon|Steel|Special|80|100|10||}}
+{{learnlist/tm8|TM95|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tm8|TM99|Waterfall|Water|Physical|80|100|15||'''}}
+{{learnlist/tmf/8|Octillery|Water|Water|2}}
+
+====By {{pkmn|breeding}}====
+{{gameabbrev8|SwSh}}
+{{learnlist/breedh/8|Octillery|Water|Water|2}}
+{{learnlist/breed8|{{MSP/8c|194|Wooper}}{{MSP/8c|195|Quagsire}}|Acid Spray|Poison|Special|40|100|20|*|grid=7}}
+{{learnlist/breed8|{{MSP/8c|118|Goldeen}}{{MSP/8c|119|Seaking}}{{MSP/8c|129|Magikarp}}{{MSP/8c|130|Gyarados}}{{MSP/8c|170|Chinchou}}{{MSP/8c|171|Lanturn}}{{MSP/8c|222|Corsola}}{{MSP/8c|270|Lotad}}{{MSP/8c|271|Lombre}}{{MSP/8c|272|Ludicolo}}{{MSP/8c|349|Feebas}}{{MSP/8c|350|Milotic}}{{MSP/8c|369|Relicanth}}{{MSP/8c|535|Tympole}}{{MSP/8c|536|Palpitoad}}{{MSP/8c|537|Seismitoad}}{{MSP/8c|550|Basculin}}{{MSP/8c|618|Stunfisk}}{{MSP/8c|618G|Stunfisk}}{{MSP/8c|692|Clauncher}}{{MSP/8c|693|Clawitzer}}|Flail|Normal|Physical|—|100|15|grid=7}}
+{{learnlist/breed8|{{MSP/8c|194|Wooper}}{{MSP/8c|195|Quagsire}}|Haze|Ice|Status|—|—|30|grid=7}}
+{{learnlist/breed8|{{MSP/8c|224|Octillery}}{{MSP/8c|853|Grapploct}}|Octazooka|Water|Special|65|85|10||'''|grid=7}}
+{{learnlist/breed8|{{MSP/8c|118|Goldeen}}{{MSP/8c|119|Seaking}}{{MSP/8c|170|Chinchou}}{{MSP/8c|171|Lanturn}}{{MSP/8c|226|Mantine}}{{MSP/8c|258|Mudkip}}{{MSP/8c|259|Marshtomp}}{{MSP/8c|260|Swampert}}{{MSP/8c|278|Wingull}}{{MSP/8c|279|Pelipper}}{{MSP/8c|535|Tympole}}{{MSP/8c|536|Palpitoad}}{{MSP/8c|537|Seismitoad}}|Supersonic|Normal|Status|—|55|20|grid=7}}
+{{learnlist/breed8|{{MSP/8c|320|Wailmer}}{{MSP/8c|321|Wailord}}|Water Spout|Water|Special|150|100|5||'''|grid=7}}
+{{learnlist/breedf/8|Octillery|Water|Water|2}}
+
+{{gameabbrev8|BDSP}}
+{{learnlist/breedh/8|Octillery|Water|Water|2}}
+{{learnlist/breed8|{{MSP/H|0194|Wooper}}{{MSP/H|0195|Quagsire}}|Acid Spray|Poison|Special|40|100|20|*||grid=7}}
+{{learnlist/breed8|{{MSP/H|0086|Seel}}{{MSP/H|0087|Dewgong}}{{MSP/H|0223|Remoraid}}{{MSP/H|0224|Octillery}}{{MSP/H|0363|Spheal}}{{MSP/H|0364|Sealeo}}{{MSP/H|0365|Walrein}}|Aurora Beam|Ice|Special|65|100|20|||grid=7}}
+{{learnlist/breed8|{{MSP/H|0086|Seel}}{{MSP/H|0087|Dewgong}}|Entrainment|Normal|Status|—|100|15|*||grid=7}}
+{{learnlist/breed8|{{MSP/H|0118|Goldeen}}{{MSP/H|0119|Seaking}}{{MSP/H|0129|Magikarp}}{{MSP/H|0130|Gyarados}}{{MSP/H|0158|Totodile}}{{MSP/H|0159|Croconaw}}{{MSP/H|0160|Feraligatr}}{{MSP/H|0170|Chinchou}}{{MSP/H|0171|Lanturn}}{{MSP/H|0222|Corsola}}{{MSP/H|0349|Feebas}}{{MSP/H|0350|Milotic}}{{MSP/H|0369|Relicanth}}{{MSP/H|0370|Luvdisc}}|Flail|Normal|Physical|—|100|15|||grid=7}}
+{{learnlist/breed8|{{MSP/H|0194|Wooper}}{{MSP/H|0195|Quagsire}}{{MSP/H|0283|Surskit}}{{MSP/H|0284|Masquerain}}|Haze|Ice|Status|—|—|30|||grid=7}}
+{{learnlist/breed8|{{MSP/H|0060|Poliwag}}{{MSP/H|0061|Poliwhirl}}{{MSP/H|0062|Poliwrath}}{{MSP/H|0186|Politoed}}{{MSP/H|0138|Omanyte}}{{MSP/H|0139|Omastar}}{{MSP/H|0140|Kabuto}}{{MSP/H|0141|Kabutops}}{{MSP/H|0194|Wooper}}{{MSP/H|0195|Quagsire}}{{MSP/H|0259|Marshtomp}}{{MSP/H|0260|Swampert}}|Mud Shot|Ground|Special|55|95|15|||grid=7}}
+{{learnlist/breed8|{{MSP/H|0224|Octillery}}|Octazooka|Water|Special|65|85|10||'''|grid=7}}
+{{learnlist/breed8|{{MSP/H|0138|Omanyte}}{{MSP/H|0139|Omastar}}{{MSP/H|0222|Corsola}}{{MSP/H|0224|Octillery}}|Rock Blast|Rock|Physical|25|90|10|||grid=7}}
+{{learnlist/breed8|{{MSP/H|0054|Psyduck}}{{MSP/H|0055|Golduck}}{{MSP/H|0158|Totodile}}{{MSP/H|0159|Croconaw}}{{MSP/H|0160|Feraligatr}}{{MSP/H|0258|Mudkip}}{{MSP/H|0259|Marshtomp}}{{MSP/H|0260|Swampert}}{{MSP/H|0318|Carvanha}}{{MSP/H|0319|Sharpedo}}{{MSP/H|0367|Huntail}}|Screech|Normal|Status|—|85|40|||grid=7}}
+{{learnlist/breed8|{{MSP/H|0339|Barboach}}{{MSP/H|0340|Whiscash}}{{MSP/H|0363|Spheal}}{{MSP/H|0364|Sealeo}}{{MSP/H|0365|Walrein}}|Snore|Normal|Special|50|100|15|||grid=7}}
+{{learnlist/breed8|{{MSP/H|0118|Goldeen}}{{MSP/H|0119|Seaking}}{{MSP/H|0170|Chinchou}}{{MSP/H|0171|Lanturn}}{{MSP/H|0226|Mantine}}{{MSP/H|0258|Mudkip}}{{MSP/H|0259|Marshtomp}}{{MSP/H|0260|Swampert}}{{MSP/H|0278|Wingull}}{{MSP/H|0279|Pelipper}}|Supersonic|Normal|Status|—|55|20|||grid=7}}
+{{learnlist/breed8|{{MSP/H|0342|Crawdaunt}}{{MSP/H|0418|Buizel}}{{MSP/H|0419|Floatzel}}|Swift|Normal|Special|60|—|20|||grid=7}}
+{{learnlist/breed8|{{MSP/H|0320|Wailmer}}{{MSP/H|0321|Wailord}}|Water Spout|Water|Special|150|100|5||'''|grid=7}}
+{{learnlist/breedf/8|Octillery|Water|Water|2}}
+
+====By [[Move Tutor|tutoring]]====
+{{gameabbrev8|SwSh}}{{gameabbrev8|BDSP}}
+{{learnlist/tutorh/8|Octillery|Water|Water|2}}
+{{learnlist/tutor8|Skitter Smack|Bug|Physical|70|90|10|||no|yes}}
+{{learnlist/tutorf/8|Octillery|Water|Water|2}}
+
+{{gameabbrev8|LA}}
+{{learnlist/tutorh/PLA|Octillery|Water|Water|2}}
+{{learnlist/tutorPLA|Charge Beam|Electric|Special|50|60|40|90|100|15||}}
+{{learnlist/tutorPLA|Energy Ball|Grass|Special|80|100|60|100|100|10||}}
+{{learnlist/tutorPLA|Flamethrower|Fire|Special|80|100|60|100|100|10||}}
+{{learnlist/tutorPLA|Flash Cannon|Steel|Special|80|100|60|100|100|10||}}
+{{learnlist/tutorPLA|Focus Energy|Normal|Status|—|—|—|—|—|20||}}
+{{learnlist/tutorPLA|Giga Impact|Normal|Physical|120|150|100|90|95|5||}}
+{{learnlist/tutorPLA|Hyper Beam|Normal|Special|120|150|100|90|95|5||}}
+{{learnlist/tutorPLA|Ice Beam|Ice|Special|80|100|60|100|100|10||}}
+{{learnlist/tutorPLA|Icy Wind|Ice|Special|60|75|45|95|100|20||}}
+{{learnlist/tutorPLA|Psychic|Psychic|Special|80|100|60|100|100|10||}}
+{{learnlist/tutorPLA|Rest|Psychic|Status|—|—|—|—|—|10||}}
+{{learnlist/tutorPLA|Sludge Bomb|Poison|Special|80|100|60|100|100|10||}}
+{{learnlist/tutorPLA|Swift|Normal|Special|60|75|45|—|—|20||}}
+{{learnlist/tutorPLA|Water Pulse|Water|Special|60|75|45|—|—|20||'''}}
+{{learnlist/tutorf/8|Octillery|Water|Water|2}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/8|Octillery|Water|Water|2}}
+{{learnlist/prevo8null}}
+{{learnlist/prevof/8|Octillery|Water|Water|2}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Octillery|Water|Water|2}}
+{{learnlist/prevgen8|Octillery|2|Bind|Normal|Physical|15|85|20|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Octillery|2|Captivate|Normal|Status|—|100|20|IV=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Octillery|2|Charge Beam|Electric|Special|50|90|10|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Octillery|2|Confide|Normal|Status|—|—|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Octillery|2|Constrict|Normal|Physical|10|100|35|II=yes<!--level-->|III=yes<!--level-->|IV=yes<!--level,level-->|V=yes<!--level,level-->|VI=yes<!--level,level-->|VII=yes<!--level,level-->|x=yes}}
+{{learnlist/prevgen8|Octillery|2|Curse|Ghost|Status|—|—|10|II=yes<!--TM-->}}
+{{learnlist/prevgen8|Octillery|2|Defense Curl|Normal|Status|—|—|40|II=yes<!--TM-->|III=yes<!--tutor-->}}
+{{learnlist/prevgen8|Octillery|2|Double Team|Normal|Status|—|—|15|II=yes<!--TM-->|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Octillery|2|Double-Edge|Normal|Physical|120|100|15|III=yes<!--tutor-->}}
+{{learnlist/prevgen8|Octillery|2|Entrainment|Normal|Status|—|100|15|VI=yes<!--breed-->|VII=yes<!--breed-->}}
+{{learnlist/prevgen8|Octillery|2|Frustration|Normal|Physical|—|100|20|II=yes<!--TM-->|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Octillery|2|Hidden Power|Normal|Special|60|100|15|II=yes<!--TM-->|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Octillery|2|Incinerate|Fire|Special|60|100|15|V=yes<!--TM-->|VI=yes<!--TM-->}}
+{{learnlist/prevgen8|Octillery|2|Mimic|Normal|Status|—|—|10|III=yes<!--tutor-->}}
+{{learnlist/prevgen8|Octillery|2|Mud-Slap|Ground|Special|20|100|10|II=yes<!--TM-->|III=yes<!--tutor-->|IV=yes<!--tutor-->}}
+{{learnlist/prevgen8|Octillery|2|Natural Gift|Normal|Physical|—|100|15|IV=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Octillery|2|Return|Normal|Physical|—|100|20|II=yes<!--TM-->|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Octillery|2|Secret Power|Normal|Physical|70|100|20|III=yes<!--TM-->|IV=yes<!--TM-->|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Octillery|2|Seismic Toss|Fighting|Physical|—|100|20|III=yes<!--tutor-->}}
+{{learnlist/prevgen8|Octillery|2|Signal Beam|Bug|Special|75|100|15|IV=yes<!--level,tutor-->|V=yes<!--level,tutor-->|VI=yes<!--level,tutor-->|VII=yes<!--level,tutor-->|x=yes}}
+{{learnlist/prevgen8|Octillery|2|Smack Down|Rock|Physical|50|100|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Octillery|2|String Shot|Bug|Status|—|95|40|IV=yes<!--tutor-->}}
+{{learnlist/prevgen8|Octillery|2|Swagger|Normal|Status|—|85|15|II=yes<!--TM-->|III=yes<!--tutor-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Octillery|2|Toxic|Poison|Status|—|90|10|II=yes<!--TM-->|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Octillery|2|Wring Out|Normal|Special|—|100|5|IV=yes<!--level-->|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgenf/8|Octillery|Water|Water|2}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg water color}}; border: 3px solid #{{tcg water color dark}}"
+|-
+! style="background: #{{tcg water color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg water color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Smokescreen}}
+| style="background:#fff; {{roundybr|5px}}" | [[Octillery (Aquapolis H20)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Water}}
+{{Spindata/Trozei|col=6|type=Water|ndex=224|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Water|ndex=224
+|body=1
+|rate=-30
+|area=Treasure Sea
+|P1=My suction cups are impossible to pry off!
+|P2=Umm... I think my remaining HP is like half or so.
+|P3=I'm exhausted... My suction cups can't grip anymore...
+|PL=Leveled up! My suction cups grip even tighter now!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Water|ndex=224
+|body=1
+|rate=-12
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Water|ndex=224
+|coset=4
+|conto={{p|Blastoise}}, {{p|Tentacruel}}, {{p|Golem}}, {{p|Horsea}}, {{p|Lumineon}}, {{p|Mantyke}}
+|recruitment=Battle {{p|Blastoise}}
+|P1=I can't help it! I'd stretch out my tentacles for powerful Pokémon like you!
+|P2=Ohh... This is awful...
+}}
+|-
+{{Spindata/Ranger|col=6|type=Water
+|group=Water
+|assist=Water
+|fieldpower=0
+|field=None
+|loop=2
+|MinEXP=N/A
+|MaxEXP=N/A
+|num=115
+|browser=Octillery jumps to the water's surface but its heavy weight quickly sinks it.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Water
+|group=Water
+|assist=Water
+|field=Crush
+|fieldpower=2
+|past=NA
+|num=275
+|browser=It shoots orbs of water to attack.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Water
+|att=3
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Water|ndex=224 f
+|walk=2.33
+|hp=54
+|attack=78
+|defense=54
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Water|ndex=224
+|Pad=Octillery love to battle. They came to the [[Iceberg Zone]] as a group so that they can play!
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Water|ndex=224
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Water|ndex=224|num=753
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Big Wave
+|skilldesc=Increases damage done by any Water types in the combo.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Water|ndex=224
+|hatch=N/A
+|buddy=1
+|candy=Remoraid
+|evolution=N/A
+|stamina=181
+|attack=197
+|defense=141
+|fast={{m|Water Gun}}, {{m|Mud Shot}}, {{m|Lock-On}}{{tt|*|From November 29, 2021 onward}}
+|special={{m|Gunk Shot}}, {{m|Water Pulse}}, {{m|Aurora Beam}}, {{m|Acid Spray}}{{tt|*|From March 19, 2019 onward}}, {{m|Octazooka}}{{tt|*|From December 11, 2019 onward}}
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Water|ndex=224|pdex=091
+|dex=Octillery wanders around until it finds the perfect rocky crag to hide under. If it angers another Pokémon by wandering into its territory, Octillery will {{m|Octazooka|spit ink}} to cover its escape.}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Water
+|pictype=art
+|no1=0223
+|name1=Remoraid
+|type1-1=Water
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 25}}
+|no2=0224
+|name2=Octillery
+|type1-2=Water}}
+
+===Sprites===
+{{Spritebox/Header|type=Water}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=224}}
+{{Spritebox/3|ndex=224}}
+{{Spritebox/4/Gender|ndex=224}}
+{{Spritebox/5/Gender|ndex=224|no_v2=y}}
+{{Spritebox/6/Gender|ndex=224|crop=91}}
+{{Spritebox/7/Gender|ndex=224|crop=88}}
+{{Spritebox/8/GenderLA|ndex=224|LAcrop=164}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME/Gender|ndex=0224}}
+{{Spritebox/Footer|224|Octillery}}
+
+==In animation==
+[[File:Octillery anime.png|thumb|250px|Octillery in {{aniseries|JN}}]]
+===Major appearances===
+Octillery debuted in ''[[EP215|Octillery The Outcast]]'', under the ownership of [[Marcellus]]. It evolved from one of his Remoraid, a task that Marcellus had been spending the majority of the episode trying to do.
+
+In ''[[AG160|Harley Rides Again]]'', [[Harley]]'s Octillery managed to defeat [[May's Munchlax]] in a [[Contest Battle]] during the {{to|Wisteria}} {{pkmn|Contest}}. In ''[[AG181|Thinning the Hoard!]]'', it was used during the main [[Appeal|Appeals Round]] of the [[Kanto Grand Festival]].
+
+In ''[[BW129|The Pirates of Decolore!]]'', an Octillery abandoned by its Trainer was a powerful member of {{p|Croconaw}}'s pirate gang, and it would often battle any Pokémon it came across. It eventually joined [[Officer Jenny]]'s new squad.
+
+===Minor appearances===
+In ''[[EP272|Johto Photo Finish]]'', {{Gary}}'s demonstration featured an Octillery evolving from a Remoraid.
+
+In ''[[AG021|Which Wurmple's Which?]]'', {{Ash}} and {{ashfr}} [[Fishing|fished]] out an Octillery, and it landed on [[Max]]'s head.
+
+In ''[[AG191|Once More With Reeling!]]'', a {{pkmn|Coordinator}}'s Octillery competed in the {{to|Terracotta}} {{pkmn|Contest}}.
+
+An Octillery appeared in ''[[DP149|Sticking With Who You Know!]]''.
+
+An Octillery appeared in ''[[XY024|An Undersea Place to Call Home!]]''.
+
+In ''[[SM117|Drawn with the Wind!]]'', an Octillery was running a {{wp|takoyaki}} vendor in [[Malie City]].
+
+In ''[[SM120|The One That Didn't Get Away!]]'', {{TP|Kiawe|Turtonator}} fished out an Octillery.
+
+In ''[[SM129|Battle Royal 151!]]'', a {{pkmn|Trainer}}'s Octillery competed in the [[Battle Royal]] preliminary round of the [[Manalo Conference]] but ended up losing.
+
+Two Octillery appeared in ''[[JN008|The Sinnoh Iceberg Race!]]'', with one under the ownership of a Trainer and the other being wild.
+
+In ''[[JN036|Making Battles in the Sand!]]'', Ash battled a Trainer's Octillery with his {{AP|Riolu}} in a [[World Coronation Series]] match, only to be defeated.
+
+In ''[[JN063|On Land, In the Sea, and to the Future!]]'', a Trainer's Octillery competed in the [[Marine Athletic Race]].
+
+An Octillery appeared in ''[[HZ031|Song Within the Mist]]'' and ''[[HZ032|Lapras's Feelings for its Friends]]'', as part of {{TP|Lucius|Lapras}}'s crew.
+
+A Trainer's Octillery appeared in [[HZ152]].
+
+===Pokédex entries===
+{{Animedexheader|Johto}}
+{{Animedexbody|EP215|Octillery|Ash's Pokédex|Octillery, the Jet Pokémon, will instinctively sneak into rocky holes. It locks onto opponents with its leg suckers, then rams them with its rock-hard head.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Hoenn}}
+{{Animedexbody|AG021|Octillery|May's Pokédex|Octillery, the Jet Pokémon. Octillery attaches its tentacled feet to its opponent, before attacking with its hard head.}}
+{{Animedexfooter/Pokémon|Hoenn}}
+
+==In the manga==
+[[File:Saturn Octillery Adventures.png|thumb|250px|Octillery in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Octillery debuted in ''[[PS101|Teddiursa's Picnic]]'', under the ownership of [[Wilton]], where it was in a {{i|Poké Ball}} that was stuck inside the mouth of a {{pkmn2|wild}} {{p|Granbull}}.
+
+An Octillery appeared in ''[[PS128|Indubitably Ditto]]'', under the control of [[Team Rocket Elite Trio|Ken]]. In ''[[PS127|Miltank Melee]]'', it was used in an attempt to capture {{DL|Legendary beasts (Adventures)|Suicune}}. It was put to sleep temporarily by {{adv|Crystal}}'s {{p|Parasect|Parasee}}'s {{m|Spore}} in ''[[PS128|Indubitably Ditto]]'', but later woke up.
+
+An Octillery appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+In ''[[PS387|Outwitting Octillery]]'', [[Saturn]] used an Octillery to fend off {{adv|Pearl}} during a mission at [[Lake Verity]].
+
+A {{pkmn|Trainer}}'s Octillery appeared in ''[[PS446|Weavile Wobbles But It Won't Fall Down]]'' as one of the Pokémon seen at the {{safari|Johto}}.
+
+===Pokémon Gold & Silver: The Golden Boys===
+A Trainer's Octillery appeared in ''[[GB23|Let's Fight For The Future!!]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+An Octillery appeared in [[GDZ68]].
+
+==In the TCG==
+{{main|Octillery (TCG)}}
+
+==Other appearances==
+==={{DetPikMov}}===
+An Octillery appeared in {{DetPikMov}}.
+
+==Trivia==
+[[File:Company Icon Galar Fire Station.png|thumb|150px|Icon for Galar Fire Station]]
+* The company logo for [[Poké Job|Galar Fire Station]] depicts an Octillery.
+
+===Concept and development===
+Octillery appeared with a different design in the {{game|Gold and Silver|s}} {{pkmn|Gold and Silver Spaceworld '97 demo|Spaceworld '97 demo}}. In the demo, it had a more tank-like design, with a helmet-like head and tentacles resembling treads.
+<gallery widths=56 heights=54>
+Spr 2d 210.png|Early design of Octillery
+</gallery>
+
+===Origin===
+Octillery seems to be based on an {{wp|octopus}}. It also has some basis on a {{wp|tank}} or a wheeled {{wp|cannon}}. Beside the firearm theme, {{p|Remoraid}} and Octillery share the trait of being based on aquatic animals with suction cups.
+
+====Name origin====
+Octillery may be a combination of ''{{wp|octopus}}'' and ''{{wp|artillery}}''.
+
+Okutank may be a combination of ''octopus'' and ''tank'' ({{wp|Tank|armoured fighting vehicle}} or [[Wiktionary:tank#Noun|container for liquids]]).
+
+==In other languages==
+{{Other languages|type=Water|type2=Water
+|ja=オクタン ''Okutank''|jameaning=From ''octopus'' and ''tank''
+|fr=Octillery|frmeaning=Same as English name
+|es=Octillery|esmeaning=Same as English name
+|de=Octillery|demeaning=Same as English name
+|it=Octillery|itmeaning=Same as English name
+|ko=대포무노 ''Daepomuno''|komeaning=From 대포 (大砲) ''daepo'' (cannon) and 문어 (文魚) ''mun-eo'' (octopus)
+|zh_cmn=章魚桶 / 章鱼桶 ''Zhānyútǒng'' |zh_cmnmeaning=From 章魚 / 章鱼 ''zhānyú'' (octopus) and 桶 ''tǒng'' (barrel)
+|zh_yue=章魚桶 ''Jēungyùhtúng''|zh_yuemeaning=From 章魚 ''jēungyùh'' (octopus) and 桶 ''túng'' (barrel)
+|pt_br=Octillery|pt_brmeaning=Same as English name
+|hi=ऑक्टोप ''Octop''|himeaning=From ''octopus'' and तोप ''toph'' (cannon)
+|ru=Октиллери ''Oktilleri''|rumeaning=Transcription of English name
+|th=ออคตัน ''Oktan''|thmeaning=Transcription of Japanese name
+}}
+
+==See also==
+* [[Weaponry in the Pokémon world]]
+
+==External links==
+{{Links/2|ndex=0224|name=Octillery|url=octillery}}
+
+{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0223|prev=Remoraid|nextnum=0225|next=Delibird}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category:Pokémon in the Lental Photodex]]
+
+[[de:Octillery]]
+[[es:Octillery]]
+[[fr:Octillery]]
+[[it:Octillery]]
+[[ja:オクタン]]
+[[zh:章鱼桶]]

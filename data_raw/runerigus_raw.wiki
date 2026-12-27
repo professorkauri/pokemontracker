@@ -1,0 +1,336 @@
+{{PokémonPrevNext/Head|type=Ground|type2=Ghost}}
+{{PokémonPrevNext/GO|species=Runerigus}}
+{{PokémonPrevNext/Pokémon|type=Ground|prevnum=0866|prev=Mr. Rime|nextnum=0868|next=Milcery|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Runerigus
+|jname=デスバーン
+|jtranslit=Desubān
+|tmname=Deathbarn
+|ndex=0867
+|type1=Ground
+|type2=Ghost
+|category=Grudge
+|height-ftin=5'03"
+|height-m=1.6
+|weight-lbs=146.8
+|weight-kg=66.6
+|abilitylayout=1
+|ability1=Wandering Spirit
+|egggroupn=2
+|egggroup1=Mineral
+|egggroup2=Amorphous
+|eggcycles=25
+|evtotal=2
+|evde=2
+|expyield=169
+|lv100exp=1,000,000
+|gendercode=127
+|color=Gray
+|catchrate=90
+|body=05
+|generation=8
+|friendship=50
+}}
+'''Runerigus''' ([[List of Japanese Pokémon names|Japanese]]: '''デスバーン''' ''Deathbarn'') is a dual-type {{2t|Ground|Ghost}} {{OBP|Pokémon|species}} introduced in [[Generation VIII]].
+
+It [[Evolution|evolves]] from {{rf|Galarian}} {{p|Yamask}} when the player is standing under a specific arch in the overworld after Yamask takes at least 49 [[HP]] in [[damage]] from attacks without [[fainting]]. Its [[Unova]]n counterpart is {{p|Cofagrigus}}.
+
+(Refer to [[#Evolution data|Game data&rarr;Evolution data]] for more details.)
+
+==Biology==
+[[File:Runerigus serpent pattern.png|thumb|left|160px|Serpent pattern on Runerigus]]
+Runerigus is a {{OBP|Pokémon|species}} composed of an oblong, irregularly-shaped clay slab, with an outline of a stylized serpent with sharp teeth painted onto it in red. Two sections of the slab at the upper left and upper right side, along with a piece bearing the serpent's head and a small piece bearing the tip of the image's tail, have broken off and are held in place by shadowy black tendrils that form its arms, neck, and tail respectively; the "tail" fragment also resembles the piece carried by {{rf|Galarian}} {{p|Yamask}}. It has five black fingers on each hand, which extend from the ends of the fragments forming its arms. It has a single purple eye located in the same spot as the painting's eye. Runerigus seems to be distantly related to {{p|Cofagrigus}}.
+
+Runerigus was formed from a painting imbued with an ancient curse, which was activated by absorbing the spirit of a Yamask and brought the painting to life. Anyone that touches its shadowy body will have the memories behind its painting's creation forced onto them. Thanks to the reassembly of Runerigus's clay slab, its malicious power can be fully unleashed.
+
+Runerigus and its pre-Evolution, Galarian {{p|Yamask}}, are the [[Signature Ability|only known Pokémon]] that can have {{a|Wandering Spirit}} as an [[Ability]].
+
+===Evolution===
+Runerigus evolves from {{rf|Galarian}} {{p|Yamask}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{evobox-2
+|type1=Ground
+|type2=Ghost
+|pictype=sprite
+|no1=0562Yamask-Galar
+|name1=Yamask
+|form1=Galarian Form
+|type1-1=Ground
+|type2-1=Ghost
+|evo1=
+|no2=0867Runerigus
+|name2=Runerigus
+|type1-2=Ground
+|type2-2=Ghost}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Ground|type2=Ghost}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=328|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and {{pkmn|Legends: Arceus}}}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=A powerful curse was woven into an ancient painting. After absorbing the spirit of a Yamask, the painting began to move.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Never touch its shadowlike body, or you'll be shown the horrific memories behind the picture carved into it.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=061}}
+{{Dex/NE|{{pkmn|Scarlet and Violet}}}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The scattered pieces of its clay slab have been reassembled, allowing the malicious power contained within to be fully unleashed.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Ground|type2=Ghost}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Bridge Field/Dens|Bridge Field]], [[Dusty Bowl/Dens|Dusty Bowl]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Rolling Fields/Dens|Rolling Fields]], [[South Lake Miloch/Dens|South Lake Miloch]], [[Stony Wilderness/Dens|Stony Wilderness]], [[Watchtower Ruins/Dens|Watchtower Ruins]], [[Dusty Bowl/Dens|Dusty Bowl]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Evolution|Evolve]] {{rf|Galarian}} {{p|Yamask}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Ground|type2=Ghost}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Seasonal [[sync pair scout]]: {{sync|Roxanne|Runerigus|Fall 2023}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Ground
+|type2=Ghost
+|HP=58
+|Attack=95
+|Defense=145
+|SpAtk=50
+|SpDef=105
+|Speed=30
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Ground
+|type2=Ghost
+|Normal=0
+|Fighting=0
+|Flying=100
+|Poison=25
+|Ground=100
+|Rock=50
+|Bug=50
+|Ghost=200
+|Steel=100
+|Fire=100
+|Water=200
+|Grass=200
+|Electric=0
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=200
+|Fairy=100
+|notes=yes
+|ghost=yes
+|newnormal=1
+|newfighting=1
+|ground=yes
+|newelectric=1
+}}
+
+===Learnset===
+Runerigus is available in {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Runerigus|Ground|Ghost|8}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|10|Shadow Claw|Ghost|Physical|70|7||'''}}
+{{learnlist/levelZA|1|10|Confusion|Psychic|Special|50|6}}
+{{learnlist/levelZA|1|10|Protect|Normal|Status|—|15}}
+{{learnlist/levelZA|1|10|Sand Tomb|Ground|Physical|20|7||'''}}
+{{learnlist/levelZA|4|7|Haze|Ice|Status|—|15}}
+{{learnlist/levelZA|8|11|Confuse Ray|Ghost|Status|—|6}}
+{{learnlist/levelZA|10|13|Rock Tomb|Rock|Physical|60|10}}
+{{learnlist/levelZA|12|15|Fake Tears|Dark|Status|—|10}}
+{{learnlist/levelZA|16|19|Brutal Swing|Dark|Physical|60|6}}
+{{learnlist/levelZA|20|23|Rock Blast|Rock|Physical|15|6}}
+{{learnlist/levelZA|22|25|Infestation|Bug|Special|20|6}}
+{{learnlist/levelZA|30|33|Psyshock|Psychic|Special|80|8}}
+{{learnlist/levelZA|36|39|Curse|Ghost|Status|—|15}}
+{{learnlist/levelZA|40|43|Shadow Ball|Ghost|Special|80|8||'''}}
+{{learnlist/levelZA|44|47|Earthquake|Ground|Physical|100|10||'''}}
+{{learnlist/levelZA|46|49|Phantom Force|Ghost|Physical|90|12||'''}}
+{{learnlist/levelZA|48|51|Parting Shot|Dark|Status|—|12}}
+{{learnlist/levelf/9|Runerigus|Ground|Ghost|8}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Runerigus|Ground|Ghost|8}}
+{{learnlist/tmZA|TM003|Psyshock|Psychic|Special|80|8}}
+{{learnlist/tmZA|TM006|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/tmZA|TM008|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM036|Rock Tomb|Rock|Physical|60|10}}
+{{learnlist/tmZA|TM037|Stealth Rock|Rock|Status|—|10}}
+{{learnlist/tmZA|TM042|Giga Drain|Grass|Special|75|9}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6||'''}}
+{{learnlist/tmZA|TM048|Self-Destruct|Normal|Physical|200|15}}
+{{learnlist/tmZA|TM049|Icy Wind|Ice|Special|55|7}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM052|Earth Power|Ground|Special|90|8||'''}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/tmZA|TM061|Shadow Claw|Ghost|Physical|70|7||'''}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM065|Stone Edge|Rock|Physical|100|10}}
+{{learnlist/tmZA|TM069|Earthquake|Ground|Physical|100|10||'''}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8||'''}}
+{{learnlist/tmZA|TM075|Dragon Pulse|Dragon|Special|85|8}}
+{{learnlist/tmZA|TM078|Bulldoze|Ground|Physical|60|6||'''}}
+{{learnlist/tmZA|TM080|Iron Defense|Steel|Status|—|9}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM089|Toxic Spikes|Poison|Status|—|7}}
+{{learnlist/tmZA|TM090|Dark Pulse|Dark|Special|80|8}}
+{{learnlist/tmZA|TM091|Curse|Ghost|Status|—|15}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM097|Heal Block|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM118|Shadow Punch|Ghost|Physical|60|6||'''}}
+{{learnlist/tmZA|TM119|Ominous Wind|Ghost|Special|60|6||'''}}
+{{learnlist/tmZA|TM127|Dream Eater|Psychic|Special|100|7}}
+{{learnlist/tmZA|TM154|Fissure|Ground|Physical|250|20||'''}}
+{{learnlist/tmf/9|Runerigus|Ground|Ghost|8}}
+
+===Side game data===
+{{Spindata/Head|type=Ground|type2=Ghost}}
+{{Spindata/GO|col=6|type=Ground|ndex=867
+|hatch=N/A
+|buddy=3
+|candy=Yamask
+|evolution=N/A
+|stamina=151
+|attack=163
+|defense=237
+|fast={{m|Astonish}}, {{m|Shadow Claw}}{{tt|*|From September 1, 2022 onward}}
+|special={{m|Rock Tomb}}, {{m|Sand Tomb}}, {{m|Shadow Ball}}, {{m|Brutal Swing}}{{tt|*|From September 3, 2024 onward}}
+}}
+|}
+
+===Evolution data===
+{{rf|Galarian}} {{p|Yamask}} evolves into Runerigus when the player is standing under certain arches in the overworld after Yamask takes at least 49 [[HP]] in [[damage]] without [[fainting]]. Healing does not reset the counter, and damage can be taken across multiple battles. Taking damage from certain sources, such as self-inflicted {{m|Curse}} damage or [[weather]] effects, does not contribute to the 49 HP damage requirement.
+
+In {{g|Sword and Shield}}, the arch to evolve Galarian Yamask is a rock formation in the [[Dusty Bowl]]; in {{g|Legends: Z-A}}, it is the bridges above the [[Coulant Waterway]].
+
+{{evobox-2
+|type1=Ground
+|type2=Ghost
+|pictype=sprite
+|no1=0562Yamask-Galar
+|name1=Yamask
+|form1=Galarian Form
+|type1-1=Ground
+|type2-1=Ghost
+|evo1={{bag/s|Focus Sash|SV}} + [[File:Town Map Icon BDSP.png|40px]]<br>Stand under a specific arch<br>in the overworld after taking at least 49 {{color2|000|HP}}<br>in damage from attacks without {{color2|000|fainting}}
+|no2=0867Runerigus
+|name2=Runerigus
+|type1-2=Ground
+|type2-2=Ghost}}
+
+===Sprites===
+{{Spritebox/Header|type=Ground|type2=Ghost}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8|ndex=867}}
+{{Spritebox/HOME|ndex=0867}}
+{{Spritebox/Footer|867|Runerigus}}
+
+==In animation==
+===Main series===
+[[File:Rubina Runerigus.png|thumb|250px|Runerigus in {{aniseries|HZ}}]]
+====Major appearances====
+Runerigus debuted in ''[[JN113|Chasing to the Finish!]]'', under the ownership of [[Sterling]]. It was used to battle [[Goh]] and {{Gary}}, alongside [[Lyla]]'s {{p|Sandaconda}}, before being defeated by {{TP|Gary|Blastoise}} and {{TP|Goh|Cinderace}}.
+
+Six Runerigus appeared in ''[[HZ133|The Final Battle Is Near]]'', under the ownership of [[Rubina]]. They were used to battle [[Dot]], {{an|Nemona}}, and [[Penny]], only to be defeated when [[Hamber]] turned up to assist with his {{p|Dusknoir}} and {{p|Ursaluna}}.
+
+====Minor appearances====
+A Runerigus appeared as one of the residents of the [[ancient castle]] in ''[[HZ024|Reunion at the Ancient Castle!]]''. In [[HZ025|the following episode]], it helped [[Diana]] evacuate the other Pokémon from the castle in the wake of the [[Explorers]]' attack.
+{{-}}
+
+==In the manga==
+==In the TCG==
+{{main|Runerigus (TCG)}}
+==Trivia==
+* Runerigus was included in a segment featuring commonly mispronounced Pokémon names in the [[2023 Pokémon World Championships]] livestreams, where the pronunciation of its name was given as "ROON-uh-REE-guhs".<ref>[https://www.youtube.com/live/TPCZwMOAq-s?t=37773 2023 Pokémon World Championships livestream]</ref><ref>[https://www.youtube.com/live/7jEeWbTwA9g?t=18542 2023 Pokémon World Championships livestream]</ref>
+* {{rf|Galarian}} {{p|Yamask}}'s [[Evolution]] into Runerigus is the only Evolution involving a specific location in {{g|Sword and Shield|s}} and {{g|Legends: Z-A}}, as all other Pokémon with [[location-based Evolution]]s are either unobtainable or use an [[Evolution stone]] to evolve instead.
+* Runerigus's {{stat|Attack}} and {{stat|Special Attack}} stats are the reverse of {{p|Cofagrigus}}'s, while their other stats are identical.
+
+===Origin===
+Runerigus may be based on {{wp|runestone}}s, large stones engraved by Vikings used to commemorate the lives of notable people and events, such as the {{wp|England runestones}} erected in remembrance of Vikings who travelled to England and died there, like the [https://en.wikipedia.org/wiki/Sigurd_stones#S%C3%B6_101,_the_Ramsund_carving Ramsund carving]. Many of the discovered runestones had motifs in the shape of serpents or dragons; Runerigus's motif may specifically be based on {{wp|Jörmungandr}}, the World Serpent of Norse mythology who was sometimes depicted on runestones, or {{wp|Apep}}, the serpentine primordial embodiment of chaos in Egyptian mythology. Runestones were also believed to have mystical properties that conveyed powers of protection, wealth, and victory, and some runestones had curses inscribed on them, warning that anyone who damages or moves them would be doomed to death or being an outcast.
+
+The method to [[Evolution|evolve]] a Galarian Yamask may be inspired by funeral rites in different culture. The fact that Galarian Yamask evolves into Runerigus after taking at least 49 HP in damage could be a very subtle reference to the {{wp|Bardo|antarābhava}}, a Buddhist concept of Purgatory after death and before reincarnation; this process of Buddhist Purgatory is said to last 49 days. The Galar location of Evolution, namely the stone arch in [[Dusty Bowl]], resembles a {{wp|dolmen}}, while the arrangement of surrounding monoliths resemble that of a {{wp|stone ship}}.
+
+====Name origin====
+Runerigus may be a combination of ''rune'' and ''egregious'' or ''{{p|Cofagrigus}}''.
+
+Deathbarn may be a combination of ''death'', 板 ''ban'' (slab), and ''{{p|Cofagrigus|Desukarn}}''.
+
+==In other languages==
+{{Other languages|type=Ground|type2=Ghost
+|ja=デスバーン ''Deathbarn''|jameaning=From ''death'' and 板 ''ban'' (slab)
+|fr=Tutétékri|frmeaning=From ''{{wp|Tutankhamun}}'' and a pun of ''tout est écrit'' ("everything is written")
+|es=Runerigus|esmeaning=Same as English name
+|de=Oghnatoll|demeaning=From ''{{wp|Ogham}}'', ''Echnatoll'' ({{p|Cofagrigus}}), and a pun of ''Och, na toll!'' ("Oh, great!" (ironic))
+|it=Runerigus|itmeaning=Same as English name
+|ko=데스판 ''Despan''|komeaning=From ''death'' and 판 (板) ''pan'' (slab)
+|zh_cmn=死神板 ''Sǐshénbǎn''{{tt|*|Traditional Chinese, Simplified Chinese (Prior to October 20, 2020)}}<br>迭失板 ''Diéshībǎn''{{tt|*|Simplified Chinese (October 20, 2020 - present)}}|zh_cmnmeaning=From 死神 ''sǐshén'' (death god, Grim Reaper) and 板 ''bǎn'' (slab)<br>From the transcription of Japanese name, 失 ''shī'' (lost) and 板 ''bǎn'' (slab)
+|zh_yue=死神板 ''Séisàhnbáan''|zh_yuemeaning=From 死神 ''séisàhn'' (death god, Grim Reaper) and 板 ''báan'' (slab)
+|pt_br=Runerigus|pt_brmeaning=Same as English name
+|hi=डैमौशिल ''Demaushil''|himeaning=From ''death'', मौत ''maut'' (death), and शिल ''śil'' (stone)
+|th=เดธบาน ''Detban''|thmeaning=Transcription of trademarked Japanese name
+}}
+
+==References==
+<references/>
+
+==External links==
+{{Links/8|ndex=0867|name=Runerigus|url=runerigus}}
+
+{{Galarian forms}}
+
+{{PokémonPrevNext/Head|type=Ground|type2=Ghost}}
+{{PokémonPrevNext/Pokémon|type=Ground|prevnum=0866|prev=Mr. Rime|nextnum=0868|next=Milcery}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Oghnatoll]]
+[[es:Runerigus]]
+[[fr:Tutétékri]]
+[[it:Runerigus]]
+[[ja:デスバーン]]
+[[zh:迭失板]]

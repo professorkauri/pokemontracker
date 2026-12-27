@@ -1,0 +1,975 @@
+{{PokémonPrevNext/Head|type=Fairy}}
+{{PokémonPrevNext/GO|species=Clefable}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=0035|prev=Clefairy|nextnum=0037|next=Vulpix|round=none}}
+{{PokémonPrevNext/Disambig|species=Clefable}}
+|}
+{{Pokémon Infobox
+|name=Clefable
+|jname=ピクシー
+|jtranslit=Pikushī
+|tmname=Pixy
+|forme=2
+|form2=Mega Clefable
+|image2=0036Clefable-Mega.png
+|mega=Clefablite
+|ndex=0036
+|type1=Fairy
+|form2type1=Fairy
+|form2type2=Flying
+|category=Fairy
+|height-ftin=4'03"
+|height-m=1.3
+|weight-lbs=88.2
+|weight-kg=40.0
+|height-ftin2=5'07"
+|height-m2=1.7
+|weight-lbs2=93.3
+|weight-kg2=42.3
+|abilitylayout=2+1
+|abilitycolm=2
+|abilityn=dm
+|ability1=Cute Charm
+|ability2=Magic Guard
+|ability2note=<sup>{{color2|000|Generation IV|Gen IV+}}</sup>
+|abilityd=Unaware
+|abilitym=Magic Bounce
+|egggroupn=1
+|egggroup1=Fairy
+|eggcycles=10
+|evtotal=3
+|evhp=3
+|expyield=217<!--213 in Gen V-VI-->
+|oldexp=129
+|lv100exp=800,000
+|gendercode=191
+|color=Pink
+|catchrate=25
+|body=06
+|generation=1
+|friendship=140
+}}
+'''Clefable''' ([[List of Japanese Pokémon names|Japanese]]: '''ピクシー''' ''Pixy'') is a {{type|Fairy}} {{OBP|Pokémon|species}} introduced in [[Generation I]]. Prior to [[Generation VI]], it was a {{type|Normal}} Pokémon.
+
+It [[Evolution|evolves]] from {{p|Clefairy}} when exposed to a [[Moon Stone]]. It is the final form of {{p|Cleffa}}.
+
+Clefable can [[Mega Evolution|Mega Evolve]] into '''Mega Clefable''' using the [[Clefablite]]. Mega Clefable was introduced in [[Pokémon Legends: Z-A]].
+
+==Biology==
+Clefable is a tall, pink {{OBP|Pokémon|species}} with a vaguely star-shaped body. It has long, pointed ears with dark brown tips and black, oval eyes with wrinkles on either side. A curled lock of fur hangs over its forehead, much like its long, tightly curled tail. On its back is a pair of dark pink wings; each wing has three points. Its hands have three fingers each, and its feet have two clawed toes and dark pink soles.
+
+Clefable is a timid, [[nocturnal]] creature that flees when it senses people approaching and is one of the world's rarest Pokémon. Its sensitive ears can distinctly hear a pin drop from {{tt|half a mile|one kilometer}} to 1,100 yards away. Because of its acute hearing, it prefers to live in quiet, {{DL|List of Pokémon by habitat|Mountain Pokémon|mountainous areas}} of which it is protective. It has also been seen at deserted lakes during a full moon. Using a bouncy gait, it can walk on water and sometimes appears to be flying using its small wings. In the ''[[Pokémon the Series]]'' episode ''[[EP062|Clefairy Tales]]'', Clefable is depicted as an [[extraterrestrial Pokémon]]. According to one tradition, seeing a pair of Clefable ensures a happy marriage. Some scientists believe Clefable stares intently at the moon because it is homesick. There is also a legend to this, which tells of how it listens for the voices of its kind on the moon during clear and quiet nights. As mentioned in [[Pokémon Sleep]], Clefable is known to sleep in remote places during quiet, moonlit nights. It is theorized that Clefable is dreaming about its friends and distant homeland during its peaceful slumber.<ref>[[Sleep style|Sleep Style Dex]]</ref>
+
+Before [[Generation V]], Clefable and its pre-evolved forms were the [[Signature Ability|only known Pokémon]] that could have {{a|Magic Guard}} as an [[Ability]].
+
+=== Forms ===
+Clefable can [[Mega Evolution|Mega Evolve]] into Mega Clefable.
+
+Mega Clefable's most distinct feature is its transformation into a large, pink creature with butterfly-like wings. The main color of the wings is dark pink, with yellow at the bottom; the wings' colors may change if Mega Clefable performs certain moves. Each wing extends from a three-pronged main structure coming out of Mega Clefable's back. Mega Clefable's ears are longer and droop beside its body; each ear is tube-shaped with a light blue circular opening at each tip. Mega Clefable also has two dark pink cheek marks on its face. Its eyes are half white and half light blue. Additionally, the curled lock of its hair transforms into a round, hat-like shape, with the lower half being pink and the upper half being white, topped with a curled tip.
+
+Despite having wings, Mega Clefable does not actually use them to fly; rather, it harnesses the power of moonlight to control gravity within a radius of over 32 feet (10 meters) around it, allowing it to levitate. Mega Clefable constantly emits sparkles around itself.
+<!--"diameter of 20 meters" in Japanese/Korean/Chinese dex entries-->
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background:#{{fairy color}}; {{roundy|10px}} border:3px solid #{{flying color dark}}"
+|-
+| {{color2|000|Mega Evolution|Mega}} Clefable
+|-
+| style="{{roundy|96px}} border:2px solid #{{flying color dark}}; background:#{{fairy color light}}; width:96px; height:96px"| [[File:0036Clefable-Mega.png|100px]]
+|}
+|}
+
+===Evolution===
+Clefable evolves from {{p|Clefairy}} and is the final form of {{p|Cleffa}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Fairy
+|pictype=art
+|no1=0173
+|name1=Cleffa
+|type1-1=Fairy
+|evo1=
+|no2=0035
+|name2=Clefairy
+|type1-2=Fairy
+|evo2=
+|no3=0036
+|name3=Clefable
+|type1-3=Fairy}}
+</div>
+
+==Game data==
+===NPC appearances===
+[[File:SM Ending Screen 11.png|thumb|250px|right|[[Lusamine's Clefable]] in the [[Game credits|credits]] of {{g|Sun and Moon}}]]
+====In the core series====
+* These notable Trainers all use Clefable:
+** [[Whitney]] uses a Clefable in her [[Fighting Dojo]] rematch in {{game|HeartGold and SoulSilver|s}}.
+** [[Lenora]] uses a Clefable in the [[Unova Leaders Tournament]] in {{B2W2}}.
+** [[Lusamine]] owns a {{TP|Lusamine|Clefable}} that is used in her battles in {{game4|SMUSUM}}.
+** [[Jacinthe]]'s partner Pokémon is a Clefable, used in all of her battles in {{g|Legends: Z-A}}. Her Clefable holds a [[Clefablite]], allowing it to [[Mega Evolution|Mega Evolve]] at the first opportunity.
+
+===Pokédex entries===
+{{Dex/Header|type=Fairy}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=036}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=A timid fairy {{ScPkmn}} that is rarely seen. It will run and hide the moment it senses people.}}
+{{Dex/Entry1|v=Yellow|entry=They appear to be very protective of their own world. It is a kind of fairy, rarely seen by people.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=Its ears are very sensitive, so it does not like loud noises or busy places. Will not come out in front of people.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=042}}
+{{Dex/Entry1|v=Gold|entry=With its acute hearing, it can pick up sounds from far away. It usually hides in quiet places.}}
+{{Dex/Entry1|v=Silver|entry=Its very sensitive ears lets it distinguish distant sounds. As a result, it prefers quiet places.}}
+{{Dex/Entry1|v=Crystal|entry=Said to live in quiet, remote mountains, this type of fairy has a strong aversion to being seen.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=With its acute hearing, it can pick up sounds from far away. It usually hides in quiet places. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Its very sensitive ears lets it distinguish distant sounds. As a result, it prefers quiet places. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto|num2=036}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Clefable</sc> moves by skipping lightly as if it were flying using its wings. Its bouncy step lets it even walk on water. It is known to take strolls on lakes on quiet, moonlit nights.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=A <sc>Clefable</sc> uses its wings to skip lightly as if it were flying. Its bouncy step lets it even walk on water. On quiet, moonlit nights, it strolls on lakes.}}
+{{Dex/Entry1|v=FireRed|entry=It has an acute sense of hearing. It can easily hear a pin being dropped nearly {{tt|1,100 yards|1,000 meters}} away.}}
+{{Dex/Entry1|v=LeafGreen|entry=A timid fairy {{ScPkmn}} that is rarely seen, it will run and hide the moment it senses people.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=101|reg2=Johto|num2=042}}
+{{Dex/Entry1|v=Diamond|entry=Rarely seen by people, it is said to be drawn by the full moon to play at deserted lakes.}}
+{{Dex/Entry1|v=Pearl|entry=Its hearing is so acute it can hear a pin drop over {{tt|half a mile|one kilometer}} away. It lives on quiet mountains.}}
+{{Dex/Entry1|v=Platinum|entry=It is very wary and rarely shows itself to people. Its ears can hear a pin drop over {{tt|half a mile|one kilometer}} away.}}
+{{Dex/Entry1|v=HeartGold|entry=With its acute hearing, it can pick up sounds from far away. It usually hides in quiet places.}}
+{{Dex/Entry1|v=SoulSilver|entry=Its very sensitive ears let it distinguish distant sounds. As a result, it prefers quiet places.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=090|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It is very wary and rarely shows itself to people. Its ears can hear a pin drop over {{tt|half a mile|one kilometer}} away.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Their ears are sensitive enough to hear a pin drop from over a {{tt|mile|kilometer}} away, so they're usually found in quiet places.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Its hearing is so acute it can hear a pin drop over {{tt|half a mile|kilometer}} away. It lives on quiet mountains.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=A timid fairy Pokémon that is rarely seen, it will run and hide the moment it senses people.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Clefable moves by skipping lightly as if it were flying using its wings. Its bouncy step lets it even walk on water. It is known to take strolls on lakes on quiet, moonlit nights.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=212|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=274|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto|num3=036}}
+{{Dex/Entry1|v=Sun|entry=They don't like to reveal themselves in front of people. They live quietly in packs deep in the mountains.}}
+{{Dex/Entry1|v=Moon|entry=According to tradition, people who see a pair of Clefable skipping by can look forward to a happy marriage.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It can't help but hear a pin drop from over half a mile away, so it lives deep in the mountains where there aren't many people or Pokémon.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Some scientists believe that it gazes intently at the sky on nights with a full moon because it's homesick.}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=They appear to be very protective of their own world. It is a kind of fairy, rarely seen by people.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=256|reg2=Isle of Armor|reg3=Crown Tundra|num3=045|reg4=Sinnoh|num4=101|reg5=Hisui|num5=201}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=A timid fairy Pokémon that is rarely seen, it will run and hide the moment it senses people.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Their ears are sensitive enough to hear a pin drop from over a mile away, so they're usually found in quiet places.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=Rarely seen by people, it is said to be drawn by the full moon to play at deserted lakes.}}
+{{Dex/Entry1|v=Shining Pearl|entry=Its hearing is so acute it can hear a pin drop over {{tt|half a mile|one kilometer}} away. It lives on quiet mountains.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Legend says that on clear, quiet nights, it listens for the voices of its kin living on the moon. I, too, often think of my homeland, so far away.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=153|reg3=Blueberry|reg4=Lumiose|num4=057|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Said to live in quiet, remote mountains, this type of fairy has a strong aversion to being seen.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It has an acute sense of hearing. It can easily hear a pin being dropped nearly 1,100 yards away.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=A timid fairy Pokémon that is rarely seen, it will run and hide the moment it senses people.}}
+{{Dex/Form|Mega Clefable}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It flies by using the power of moonlight to control gravity within a radius of {{tt|over 32 feet|10 meters}} around it.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=150}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=Said to live in quiet, remote mountains, this type of fairy has a strong aversion to being seen.}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{fairy color dark}}; background:#{{fairy color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="{{roundy|20px}} border:2px solid #{{fairy color dark}}; background:#{{fairy color light}};" | [[File:Pokédex Image Clefable SM.png|x200px]]
+| style="border:2px solid #{{fairy color dark}}; background:#{{fairy color light}}; {{roundy|5px}};" | [[File:Pokédex Image Clefable SV Kitakami.png|x200px]]
+|-
+| Clefable in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Clefable in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Fairy}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry2|v=Red|v2=Blue|t2=fff|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+{{Availability/Entry1|v=Blue|ex=(Japan)|t=fff|link=Pokémon Blue Version (Japanese)|area=[[Celadon Game Corner|Rocket Game Corner]]}}
+{{Availability/Entry1|v=Yellow|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+{{Availability/Entry1|v=Crystal|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1/None|v=Emerald}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+{{Availability/Entry1|v=Pal Park|color={{Locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area=[[Giant Chasm]] ({{DL|Phenomenon|rustling grass}})}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[Giant Chasm]] ({{DL|Phenomenon|rustling grass}})}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area=[[Mt. Moon]]}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Motostoke Riverbank]] ([[Wanderer]])<br>[[Bridge Field/Dens|Bridge Field]], [[Hammerlocke Hills/Dens|Hammerlocke Hills]], [[Lake of Outrage/Dens|Lake of Outrage]], [[Rolling Fields/Dens|Rolling Fields]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Giant's Bed]], [[Snowslide Slope]], [[Tunnel to the Top]] ([[Wanderer]])<br>[[Fields of Honor/Dens|Fields of Honor]], [[Soothing Wetlands/Dens|Soothing Wetlands]], [[Forest of Focus/Dens|Forest of Focus]], [[Insular Sea/Dens|Insular Sea]], [[Frostpoint Field/Dens|Frostpoint Field]], [[Snowslide Slope/Dens|Snowslide Slope]], [[Giant's Bed/Dens|Giant's Bed]], [[Frigid Sea/Dens|Frigid Sea]], [[Ballimere Lake/Dens|Ballimere Lake]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Coronet Highlands]]:''' [[Fabled Spring]]{{Sup/t|N}}&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]], massive [[mass outbreak]]s}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Tera Raid Battle]]s ({{DL|List of 4★ Tera Raid Battles (Kitakami)|Clefable|4★}}, {{DL|List of 6★ Tera Raid Battles (Kitakami)|Clefable|6★}})}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Centrico Plaza]]:''' [[Wild Zone 20]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ [[List of Fairy-type hyperspace wild zones|Fairy-type wild zones]], 5★ unknown hyperspace wild zones via [[Mega Dimension#Special scans|special scan]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fairy}}
+{{Availability/Gen|Gen=I}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 51, Forever Level 1, Pair Trozei, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Evolution|Evolve]] {{p|Clefairy}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Marine Resort]] (10F-19F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Marine Resort]] (10F-19F)}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area={{OBP|Rocky Cave|Rumble}} <small>(Normal Mode C & A)</small>}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Autumnwood: [[Firebreathing Mountain]] (post-ending)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Flower Garden#Festival on Mount Moon|Flower Garden: Festival on Mount Moon]] <small>(Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Mountain of Order#Stage 1|Mountain of Order: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Sapphire Sea#Blue Tower|Sapphire Sea: Blue Tower]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|color={{gold color}}|link=Pokémon Super Mystery Dungeon|area=[[Capim Town]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Dragonite Sea]], [[Mimikyu Sea]], [[Bulbasaur Sea]], [[Mimikyu Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Joyous Tower]] (22F-29F)<br/>Mystery House: [[Stormy Sea]], [[Western Cave]], [[Buried Relic]], [[Solar Cave]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Master 3)<br>[[Cyan Beach]] (from Ultra 5)<br>[[Taupe Hollow]] (from Ultra 4)<br>[[Snowdrop Tundra]] (from Ultra 3)<br>[[Lapis Lakeside]] (from Ultra 2)<br>[[Old Gold Power Plant]] (from Ultra 1)<br>[[Amber Canyon]] (from Great 5)<br>[[Greengrass Isle]]<sup>Expert</sup> (from Great 4)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Marron Trail|Marron Trail: Stage 697]]<br>Event: [[Pokémon Safari/2015-Feb. 2018#Eighth release|''Pokémon Safari'']] <small>(Eighth release)</small>}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Evolution]]: {{sync/player|egg|Clefairy}}<br>[[Trainer Lodge]] Friendship Level 100: {{sync|Leaf|Clefable}}}}
+{{Availability/Entry1|1|v=UNITE|t=FFF|color={{violet color}}|area=Obtain from License Journey for 980 License Points<br>Purchase for 575 Aeos Gems}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Fairy|lochide=yes}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|17, 30, 40, 50, 60|September 18 to 20, 2020|link=Wild Area News/2020#September 18 to 20, 2020}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|60[[File:ShinyVIIStar.png]]|September 18 to 20, 2020|link=Wild Area News/2020#September 18 to 20, 2020}}
+|}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=Fairy}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Leftovers|100|rows=2}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+{{HeldItems/Games2|Black|White|Pokémon Black and White Versions|tcolor1=FFF}}
+{{HeldItems/Items2|Leppa Berry|50|Moon Stone|5|rows=2}}
+{{HeldItems/Games2|Black 2|White 2|Pokémon Black and White Versions 2|tcolor1=FFF}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Items1|Moon Stone|5}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Leppa Berry|30|Vivichoke|15|Exp. Candy L|100|Seed of Mastery|40}}
+|}
+
+===Stats===
+====Base stats====
+=====Clefable=====
+======Generations I-V======
+{{Stats
+|type=Normal
+|HP=95
+|Attack=70
+|Defense=73
+|SpAtk=85
+|SpDef=90
+|Speed=60
+|Special=85
+}}
+
+======Generation VI onward======
+{{Stats
+|type=Fairy
+|HP=95
+|Attack=70
+|Defense=73
+|SpAtk=95
+|SpDef=90
+|Speed=60
+}}
+
+=====Mega Clefable=====
+{{Stats
+|type=Fairy
+|type2=Flying
+|HP=95
+|Attack=80
+|Defense=93
+|SpAtk=135
+|SpDef=110
+|Speed=70
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Normal
+|Speed=3
+|SpeedMax=3
+|Power=3
+|PowerMax=3
+|Technique=4
+|TechniqueMax=5
+|Stamina=3
+|StaminaMax=5
+|Jump=2
+|JumpMax=3
+}}
+
+===Type effectiveness===
+====Clefable====
+{{TypeEffectiveness
+|type1=Fairy
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=200
+|Ground=100
+|Rock=100
+|Bug=50
+|Ghost=100
+|Steel=200
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=0
+|Dark=50
+|Fairy=100
+|fairy=yes
+|newdragon=1
+|notes=yes
+|newfairy=yes
+|newfairyeffect= {{typecolor2|Ghost}} moves was 0×, {{typecolor2|Dragon}}, {{typecolor2|Dark}}, {{typecolor2|Steel}}, {{typecolor2|Bug}} and {{typecolor2|Poison}} moves was 1× and {{typecolor2|Fighting}} moves was 2×.
+}}
+
+====Mega Clefable====
+{{TypeEffectiveness
+|type1=Fairy
+|type2=Flying
+|Normal=100
+|Fighting=25
+|Flying=100
+|Poison=200
+|Ground=0
+|Rock=200
+|Bug=25
+|Ghost=100
+|Steel=200
+|Fire=100
+|Water=100
+|Grass=50
+|Electric=200
+|Psychic=100
+|Ice=200
+|Dragon=0
+|Dark=50
+|Fairy=100
+}}
+
+===Learnset===
+Clefable is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+ and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Clefable|Fairy|Fairy|1}}
+{{learnlist/level9|1|Metronome|Normal|Status|—|—|10||}}
+{{learnlist/level9|1|Meteor Mash|Steel|Physical|90|90|10||}}
+{{learnlist/level9|1|Moonblast|Fairy|Special|95|100|15||'''}}
+{{learnlist/level9|1|Life Dew|Water|Status|—|—|10||}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Pound|Normal|Physical|40|100|35}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Growl|Normal|Status|—|100|40}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Sing|Normal|Status|—|55|15}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Defense Curl|Normal|Status|—|—|40}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Splash|Normal|Status|—|—|40}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Sweet Kiss|Fairy|Status|—|75|10}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Charm|Fairy|Status|—|100|20}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Encore|Normal|Status|—|100|5}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Moonlight|Fairy|Status|—|—|5}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Follow Me|Normal|Status|—|—|20}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Cosmic Power|Psychic|Status|—|—|20}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Gravity|Psychic|Status|—|—|5}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Healing Wish|Psychic|Status|—|—|10}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Copycat|Normal|Status|—|—|20}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|After You|Normal|Status|—|—|15}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Stored Power|Psychic|Special|20|100|10}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Disarming Voice|Fairy|Special|40|—|15||'''}}
+{{learnlist/levelf/9|Clefable|Fairy|Fairy|1}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Clefable|Fairy|Fairy|1}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Splash|Normal|Status|—|4}}
+{{learnlist/levelZA|5|8|Fairy Wind|Fairy|Special|40|6||'''}}
+{{learnlist/levelZA|8|11|Disarming Voice|Fairy|Special|40|6||'''}}
+{{learnlist/levelZA|13|16|Charm|Fairy|Status|—|10}}
+{{learnlist/levelZA|16|19|Draining Kiss|Fairy|Special|50|7||'''}}
+{{learnlist/levelZA|18|21|Magical Leaf|Grass|Special|60|6}}
+{{learnlist/levelZA|20|23|Metronome|Normal|Status|—|4}}
+{{learnlist/levelZA|22|25|Bubble Beam|Water|Special|65|6}}
+{{learnlist/levelZA|24|27|Moonlight|Fairy|Status|—|15}}
+{{learnlist/levelZA|28|31|Amnesia|Psychic|Status|—|9}}
+{{learnlist/levelZA|32|35|Dazzling Gleam|Fairy|Special|80|8||'''}}
+{{learnlist/levelZA|42|45|Mystical Fire|Fire|Special|75|8}}
+{{learnlist/levelZA|48|51|Moonblast|Fairy|Special|95|8||'''}}
+{{learnlist/levelZA|52|55|Air Slash|Flying|Special|75|7||''}}
+{{learnlist/levelZA|55|58|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/levelf/9|Clefable|Fairy|Fairy|1}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Clefable|Fairy|Fairy|1}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20||}}
+{{learnlist/tm9|TM003|Fake Tears|Dark|Status|—|100|20||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM011|Water Pulse|Water|Special|60|100|20||}}
+{{learnlist/tm9|TM016|Psybeam|Psychic|Special|65|100|20||}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||}}
+{{learnlist/tm9|TM019|Disarming Voice|Fairy|Special|40|—|15||'''}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20||}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10||}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20||}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15||}}
+{{learnlist/tm9|TM037|Draining Kiss|Fairy|Special|50|100|10||'''}}
+{{learnlist/tm9|TM041|Stored Power|Psychic|Special|20|100|10||}}
+{{learnlist/tm9|TM042|Night Shade|Ghost|Special|—|100|15||}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10||}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm9|TM054|Psyshock|Psychic|Special|80|100|10||}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10||}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15||}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15||}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15||}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15||}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15||}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM073|Drain Punch|Fighting|Physical|75|100|10||}}
+{{learnlist/tm9|TM074|Reflect|Psychic|Status|—|—|20||}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30||}}
+{{learnlist/tm9|TM079|Dazzling Gleam|Fairy|Special|80|100|10||'''}}
+{{learnlist/tm9|TM080|Metronome|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20||}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM092|Imprison|Psychic|Status|—|—|10||}}
+{{learnlist/tm9|TM098|Skill Swap|Psychic|Status|—|—|10||}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM109|Trick|Psychic|Status|—|100|10||}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15||}}
+{{learnlist/tm9|TM116|Stealth Rock|Rock|Status|—|—|20||}}
+{{learnlist/tm9|TM117|Hyper Voice|Normal|Special|90|100|10||}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10||}}
+{{learnlist/tm9|TM122|Encore|Normal|Status|—|100|5||}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15||}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||}}
+{{learnlist/tm9|TM127|Play Rough|Fairy|Physical|90|90|10||'''}}
+{{learnlist/tm9|TM128|Amnesia|Psychic|Status|—|—|20||}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20||}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM132|Baton Pass|Normal|Status|—|—|40||}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10||}}
+{{learnlist/tm9|TM139|Misty Terrain|Fairy|Status|—|—|10||}}
+{{learnlist/tm9|TM141|Fire Blast|Fire|Special|110|85|5||}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5||}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5||}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5||}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5||}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM178|Gravity|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20||}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10||}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20||}}
+{{learnlist/tm9|TM197|Dual Wingbeat|Flying|Physical|40|90|10||}}
+{{learnlist/tm9|TM201|Misty Explosion|Fairy|Special|100|100|5||'''}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM217|Future Sight|Psychic|Special|120|100|10}}
+{{learnlist/tm9|TM220|Meteor Beam|Rock|Special|120|90|10}}
+{{learnlist/tm9|TM227|Alluring Voice|Fairy|Special|80|100|10||'''}}
+{{learnlist/tmf/9|Clefable|Fairy|Fairy|1}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Clefable|Fairy|Fairy|1}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM003|Psyshock|Psychic|Special|80|8}}
+{{learnlist/tmZA|TM006|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/tmZA|TM008|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/tmZA|TM013|Ice Beam|Ice|Special|90|8}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM020|Play Rough|Fairy|Physical|90|8||'''}}
+{{learnlist/tmZA|TM023|Thunder Punch|Electric|Physical|75|7}}
+{{learnlist/tmZA|TM024|Ice Punch|Ice|Physical|75|7}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12}}
+{{learnlist/tmZA|TM029|Fire Punch|Fire|Physical|75|7}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM037|Stealth Rock|Rock|Status|—|10}}
+{{learnlist/tmZA|TM038|Fire Blast|Fire|Special|110|10}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/tmZA|TM062|Flamethrower|Fire|Special|90|8}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8}}
+{{learnlist/tmZA|TM071|Hyper Voice|Normal|Special|90|8}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM087|Iron Tail|Steel|Physical|100|10}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8||'''}}
+{{learnlist/tmZA|TM097|Heal Block|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM099|Metronome|Normal|Status|—|4}}
+{{learnlist/tmZA|TM102|Focus Blast|Fighting|Special|120|12}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM105|Blizzard|Ice|Special|110|12}}
+{{learnlist/tmZA|TM106|Thunder|Electric|Special|110|10}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM110|Chilling Water|Water|Special|50|7}}
+{{learnlist/tmZA|TM111|Sing|Normal|Status|—|6}}
+{{learnlist/tmZA|TM127|Dream Eater|Psychic|Special|100|7}}
+{{learnlist/tmZA|TM130|Charge Beam|Electric|Special|50|6}}
+{{learnlist/tmZA|TM131|Drain Punch|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM134|Dual Wingbeat|Flying|Physical|45|6||''}}
+{{learnlist/tmZA|TM147|Tri Attack|Normal|Special|40|7}}
+{{learnlist/tmZA|TM156|Meteor Beam|Rock|Special|120|12}}
+{{learnlist/tmf/9|Clefable|Fairy|Fairy|1}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Clefable|Fairy|Fairy|2}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Heal Pulse|Psychic|Status|—|—|10|||grid=3}}
+{{learnlist/breed9|{{MSP/H|0025|Pikachu}}{{MSP/H|0183|Marill}}{{MSP/H|0209|Snubbull}}|Present|Normal|Physical|—|90|15|*||grid=3}}
+{{learnlist/breed9|{{MSP/H|0025|Pikachu}}{{MSP/H|0877|Morpeko}}|Tickle|Normal|Status|—|100|20|*||grid=3}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Wish|Normal|Status|—|—|10|||grid=3}}
+{{learnlist/breedf/9|Clefable|Fairy|Fairy|2}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Clefable|Fairy|Fairy|1}}
+{{learnlist/prevo8null}}
+{{learnlist/prevof/9|Clefable|Fairy|Fairy|1}}
+
+===Side game data===
+====Clefable====
+{{Spindata/Head|type=Fairy}}
+{{Spindata/Pinball|col=3|type=Normal|ndex=036|acquisition=Evolve|evolved=yes}}
+{{Spindata/Trozei|col=3|type=Normal|ndex=036|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Normal|ndex=036
+|body=1
+|rate=Evolve
+|area=Mt. Moonview
+|P1=Fighting is so loud. But I'll do my best!
+|P2=I have only half my HP left.
+|P3=Please, no more... I can't exert myself anymore...
+|PL=I leveled up! I'll try hard!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Normal|ndex=036
+|body=1
+|rate=-12
+|IQ=B
+}}
+|-
+{{Spindata/PSMD|col=6|type=Fairy|ndex=036
+|coset=3
+|conto={{p|Spearow}}, {{p|Ninetales}}, {{p|Jumpluff}}
+|recruitment=Talk to in [[Capim Town]]
+|P1=They call me a fairy! I wonder why? Could it be my fair personality?
+|P2=No biggie! I can take this, no problem!
+}}
+|-
+{{Spindata/Rumble|col=3|type=Normal
+|att=3
+|def=3
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Normal
+|att=3
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Fairy|ndex=036
+|walk=1.58
+|hp=58
+|attack=78
+|defense=56
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Fairy|ndex=036
+|power=2
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Fairy|ndex=036|num=500
+|min=60
+|max=125
+|raisemaxlevel=15
+|skill=Pixie Power
+|skilldesc=Increases damage done by any Fairy types in the combo.
+|amelia=1
+|psb=[[Marron Trail|Main stage 697]]
+}}
+|-
+{{Spindata/GO|col=6|type=Fairy|ndex=0036
+|hatch=N/A
+|buddy=1
+|candy=Clefairy
+|evolution={{Mega Energy|Clefable}}{{tt|300|First time}}/{{tt|60|1st Mega Level}}/{{tt|30|2nd Mega Level}}/{{tt|15|3rd & 4th Mega Level}}
+|stamina=216
+|attack=178
+|defense=162
+|fast={{m|Charge Beam}}{{tt|*|From February 16, 2017 onward}}, {{m|Zen Headbutt}}, {{m|Charm}}{{tt|*|From July 9, 2019 onward}}, {{m|Fairy Wind}}{{tt|*|From June 1, 2023 onward}}, {{m|Pound}}{{tt|†|Prior to February 16, 2017}}
+|special={{m|Dazzling Gleam}}, {{m|Psychic}}, {{m|Moonblast}}, {{m|Meteor Mash}}{{tt|*|From February 1, 2019 onward}}, {{m|Swift}}{{tt|*|From June 3, 2024 onward}}, {{m|Draining Kiss}}
+}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0036
+|pokemon=Clefairy
+|sleeptype=Snoozing
+|type=Fairy
+|dexentry=It is said to sleep in remote places on quiet, moonlit nights. Perhaps it's dreaming about its friends in its distant homeland as it peacefully sleeps.
+|sleepstyle1=Peaceful Sleep
+|sleepstyle2=Nodding-Off Sleep
+|sleepstyle3=Metronome Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=20
+|specialty=Berries
+|evolution=
+|candyNum=
+|berry=Pecha
+|ingredient1=Fancy Apple
+|ingredient2=Honey
+|ingredient3=Greengrass Soybeans
+|carrylimit=24
+|skillname=Metronome
+|skilldesc=Uses one randomly chosen main skill.
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Fairy
+|ndex=0036
+|dex=Default
+|pokodex=150
+|specialty1=Hype
+|specialty2=Trade
+|habitatdex=Default
+|habitat1=104
+|habitat1name=Graceful flower bed
+|habitat2=131
+|habitat2name=Bronze landmark
+|idealhabitat=Dark
+|flavor=Sour
+|favorite1=Cute stuff
+|favorite2=Play spaces
+|favorite3=Pretty flowers
+|favorite4=Healing
+|favorite5=Group activities
+}}
+|}
+
+====Mega Clefable====
+{{Spindata/Head|type=Fairy|type2=Flying}}
+{{Spindata/GO|col=6|type=Fairy|ndex=0036M
+|hatch=N/A
+|buddy=1
+|candy=Clefairy
+|evolution=N/A
+|stamina=216
+|attack=253
+|defense=205
+|fast={{m|Charge Beam}}, {{m|Zen Headbutt}}, {{m|Charm}}, {{m|Fairy Wind}}
+|special={{m|Dazzling Gleam}}, {{m|Psychic}}, {{m|Moonblast}}, {{m|Meteor Mash}}, {{m|Swift}}, {{m|Draining Kiss}}, {{m|Moonblast|Moonblast+}}[[File:GO Mega icon.png|24px|link=Mega Evolution (GO)|Mega Evolution Attack]]
+}}
+|}
+
+===Form data===
+====Mega Evolution====
+{{Evobox/Formes
+|sprite1=0036Clefable
+|name1=Clefable
+|type1-1=Fairy
+|forme1=Clefable
+|loc1=Default
+|item1=Clefablite
+|itemfile1=Bag Clefablite Champs Sprite.png
+|itemsize1=40px
+|sprite2=0036Clefable-Mega
+|type1-2=Fairy
+|type2-2=Flying
+|forme2=Mega Clefable
+|loc2={{color2|000|Held item|Held}} Clefablite
+}}
+
+===Evolution data===
+{{Evobox-3
+|type1=Fairy
+|pictype=art
+|no1=0173
+|name1=Cleffa
+|type1-1=Fairy
+|evo1={{Bag/s|Rare Candy|SV}} + {{Bag/s|Soothe Bell|SV}}<br>{{color2|000|Level|Level up}} with<br>high {{color2|000|friendship}}
+|breed=[[File:Menu HOME Egg.png|link=Pokémon Egg|40px]]<br>{{color2|000|Pokémon breeding|Breed}}
+|no2=0035
+|name2=Clefairy
+|type1-2=Fairy
+|evo2={{Bag/s|Moon Stone|SV}}<br>{{color2|000|Moon Stone}}
+|no3=0036
+|name3=Clefable
+|type1-3=Fairy}}
+
+===Sprites===
+{{Spritebox/Header|type=Fairy}}
+{{Spritebox/1|ndex=036}}
+{{Spritebox/2|ndex=036}}
+{{Spritebox/3|ndex=036}}
+{{Spritebox/4|ndex=036}}
+{{Spritebox/5|ndex=036|no_v2=y}}
+{{Spritebox/6|ndex=036|crop=78}}
+{{Spritebox/7/PE|ndex=036|crop=78|PEcrop=162}}
+{{Spritebox/8/SwShLA|ndex=036|LAcrop=179}}
+<!--{{Spritebox/9|ndex=0036}}-->
+{{Spritebox/HOME/2Forms|ndex=0036|form1=M}}
+{{Spritebox/Footer|036|Clefable}}
+
+==In animation==
+===Main series===
+[[File:Lusamine Clefable.png|thumb|250px|Clefable in {{aniseries|SM}}]]
+====Major appearances====
+=====[[Lusamine's Clefable]]=====
+A Clefable appeared in a fantasy in ''[[SM044|A Dream Encounter!]]'', under the ownership of {{an|Lusamine}}. In the fantasy, she evolved from a Clefairy. She later physically debuted in ''[[SM050|Faba's Revenge!]]'' and would go on to appear frequently throughout {{aniseries|SM}}, becoming the caretaker of the [[Ultra Guardians]] base.
+
+=====Other=====
+In ''[[EP006|Clefairy and the Moon Stone]]'', after the large group of Clefairy blasted {{TRT}} away with {{m|Metronome}}, particles of the giant Moon Stone landed on some of them, causing them to evolve into Clefable. This also marked the debut of the species.
+
+Multiple Clefable appeared for another Mt. Moon Festival in ''[[AG134|A Real Cleffa-Hanger]]'' along with a group of Clefairy, where they were trying to find a missing {{p|Cleffa}}. They later helped send Team Rocket blasting off.
+
+In ''[[JN120|Infinite Possibilities!]]'', a Clefable oversaw an Evolution ritual for a group of six Clefairy, who all eventually evolved into Clefable as well. The first Clefable turned out to be the evolved form of a Clefairy that [[Professor Cerise]] had befriended in his youth.
+
+A Clefable appeared in [[HZ141]], under the ownership of the [[Shining Oceans]]. It was used in a [[Unite Battle]] against the [[Rising Volt Tacklers]].
+
+====Minor appearances====
+In ''[[PK01|Pikachu's Vacation]]'', a Clefable was at the [[Pokémon Theme Park]].
+
+In ''[[EP090|Stage Fight!]]'', a Clefable was in a [[Pokémon Showboat|stage show]] about "{{pkmn2|talking}}" Pokémon.
+
+In ''[[EP169|Beauty and the Breeder]]'', a {{tc|Pokémon Breeder}}'s Clefable participated in the [[Pokémon Beauty Contest]].
+
+A {{pkmn|Coordinator}}'s Clefable appeared in ''[[AG122|Deceit and Assist]]''.
+
+In ''[[AG174|New Plot, Odd Lot!]]'', a Coordinator's Clefable competed in the {{ci|Mulberry}} {{pkmn|Contest}}.
+
+In ''[[M20|I Choose You!]]'', a {{pkmn|Trainer}}'s Clefable was seen in a [[Pokémon Center]] and left with its Trainer after a sighting of {{p|Entei}}.
+
+A Trainer's Clefable appeared in ''[[SM081|A Young Royal Flame Ignites!]]''.
+
+In ''[[SM090|Securing the Future!]]'', a Trainer's Clefable joined the rest of [[Alola]] in showering {{an|Necrozma}} with light so it could return to its {{DL|List of Pokémon with form differences|Necrozma|normal form}}.
+
+A Trainer's Clefable appeared in ''[[SM092|Turning the Other Mask!]]''.
+
+A Trainer's Clefable appeared in ''[[M21|The Power of Us]]''.
+
+A Clefable appeared in ''[[HZ085|The Pokémon Paradise of Laqua!]]'', among the Pokémon living in [[Laqua]].
+
+A Clefable appeared in ''[[HZ087|Guided by the Black Rayquaza!]]''.
+
+A Clefable appeared in ''[[HZ136|Stellar Finale]]''. Another appeared during a flashback.
+
+====Pokédex entries====
+{{Animedexheader|Kanto}}
+{{Animedexbody|EP006|Clefable|Ash's Pokédex|Clefable, an advanced form of {{p|Clefairy}}. These unique creatures are among the rarest Pokémon in the {{pkmn|world}}.}}
+{{Animedexfooter/Pokémon|Kanto}}
+
+===Pokémon Origins===
+[[File:Green Clefable Evolutions.png|thumb|250px|Clefable in [[Pokémon Evolutions]]]]
+In ''[[PO01|File 1: Red]]'', a Clefable was one of the Pokémon seen in [[Professor Oak]]'s introduction.
+
+A Clefable appeared in a fantasy in ''[[PO04|File 4: Charizard]]''.
+
+===Pokémon Evolutions===
+A Clefable appeared in ''[[PE08|The Discovery]]'', under the ownership of {{ga|Green}}. She used it to battle {{ga|Elaine}}'s {{p|Pikachu}} but was defeated in one hit.
+{{-}}
+
+==In the manga==
+[[File:Lusamine Clefable Adventures.png|thumb|200px|Clefable in [[Pokémon Adventures]]]]
+===The Electric Tale of Pikachu===
+{{OBP|Ash Ketchum|EToP|Ash}}, {{an|Professor Oak}}, and [[Bill]] befriended a group of {{p|Clefairy}} living on [[Mt. Moon]] in ''[[ET03|Clefairy Tale]]''. They witnessed an Evolution ceremony where many of the Clefairy in the group evolved into Clefable using a [[Moon Stone]] and then left to explore the world.
+
+===Pocket Monsters DP===
+A Clefable appeared in [[PMDP16]].
+
+===Pokémon Adventures===
+{{main|Lusamine's Clefable}}
+{{adv|Green}} had a Clefairy [[nickname]]d Clefy, which first appeared in ''[[PS032|A Little Kadabra'll Do It]]''. He later evolved into Clefable in ''[[PS033|The Winged Legends]]'' when {{adv|Red}} used his [[Moon Stone]] on him. Although he was used only once for distraction against [[Sabrina]] prior to evolving, his increased power allowed him to stall {{DL|Legendary birds (Adventures)|Thu-Fi-Zer}} for a short time with his {{m|Metronome}}. He has since been used as a main member of her team in Green's {{pkmn|battle}} against [[Lorelei]]. During the battle, he {{m|minimize}}d himself to retrieve her miniature ice sculptures, deliberately blowing off the arm part to let the Elite Four's guard down. He has seen no major appearances since, despite always being listed as a team member.
+
+A Clefable appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+A Clefable appeared in ''[[PS418|Deprogramming Porygon-Z]]'', under the ownership of an {{tc|Idol}}.
+
+[[Lusamine's Clefable]] first appeared in ''[[PASM13|Unleashing the Incredible Z-Move]]''.
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS069]]|Acute hearing, able to detect the sound of a pin drop a kilometer away.}}
+{{Mangadexfooter}}
+
+===Pokémon Pocket Monsters===
+{{main|Red's Clefairy}}
+{{PPM|Red}}'s Clefairy can evolve into Clefable, although it has since devolved back to the Clefairy stage, as Pokémon can reverse the Evolution process. Clefairy first evolves into Clefable in ''[[PM023|Clefairy Evolves... At Last?!]]''.
+
+[[Whitney]] has a Clefable, which is {{TP|Red|Clefairy}}'s childhood friend, as seen in ''[[PM084|Fierce Battle Between Clefairy and Clefable]]''.
+
+==In the TCG==
+{{main|Clefable (TCG)}}
+
+==Other appearances==
+[[File:UNITE Clefable.png|220px|thumb|Clefable in Pokémon UNITE]]
+===[[Pokémon UNITE]]===
+{{main|Clefable (UNITE)}}
+Clefable is playable through obtaining a [[Unite license|Unite License]]. It is a melee supporter that starts as Clefairy, which evolves into Clefable at level 4.
+{{-}}
+
+==Trivia==
+* Clefable and its pre-evolved form [[List of categories by abundance|share]] their {{pkmn|category}} with {{p|Snubbull}} and {{p|Granbull}}. They are all known as the Fairy Pokémon.
+** The "Fairy Pokémon" category predates the introduction of the {{type|Fairy}} in [[Generation VI]]. From this generation onwards, the type and category of these four Pokémon share the same English name. However, this is not true in Japanese, where the type is フェアリータイプ ''Fairy-type'' and the category is ようせいポケモン ''Yōsei Pokémon''.
+* In the {{pmin|Poland|Polish}} dub of the episode ''[[EP006|Clefairy and the Moon Stone]]'', Clefable is called "Kliferyla".
+* The {{pmin|Russia}}n [[dub]] of ''[[Pokémon the Series]]'' used Clefable's prototype name "Ariala" during {{aniseries|OS}}.
+* Clefable, from the {{TCG|Jungle|Jungle set}}, was the first Pokémon to be {{TCG ID|Jungle|Clefable|1|featured on}} a [[Prerelease cards (TCG)|Prerelease card]] in the [[Pokémon Trading Card Game]].
+
+===Concept and development===
+In the [[Pokémon Red and Green beta]], Clefable was originally known in English as ''Ariala''.
+
+===Origin===
+Clefable seems to be based on {{wp|fairy|fairies}} and {{wp|pixie}}s, being a playful, magical, humanoid creature with wings. It may also be inspired by the concept of {{wp|extraterrestrial life}} due to its rumored celestial origins and vaguely {{wp|star}}-shaped body. It may also reference the mythical {{wp|Moon rabbit}} due to its large ears, various moon-related powers, and the fact that it evolves from Clefairy using a [[Moon Stone]].
+
+Mega Clefable's transformed curl resembles a {{wp|beret}} or a {{wp|crown}}. Along with the change on the color of its eyes, and its larger, colorful wings, it might allude to {{wp|magical girl}} power-ups or transformations. The sparkles emanating from its wings may draw inspiration from fairy dust, a magical dust thought to be used by fairies. Its resemblance to a {{wp|butterfly}} also resembles the typical modern depiction of fairies. Its features and color scheme may have additionally been inspired by [[Valerie]], [[Kalos]]' Fairy-type [[Gym Leader]], between the pink-and-yellow gradient on its wings and the black-and-purple tips on its ears. 
+
+====Name origin====
+Clefable may be a combination of ''{{wp|clef}}'' (musical symbol) and ''{{wp|fable}}''.
+
+Pixy may be derived from ''{{wp|pixie}}''.
+
+==In other languages==
+{{Other languages|type=Fairy|type2=Fairy
+|ja=ピクシー ''Pixy''|jameaning=From ''{{wp|pixie}}''
+|fr=Mélodelfe|frmeaning=From ''mélodie'' (melody) and ''elfe'' (elf)
+|es=Clefable|esmeaning=Same as English name
+|de=Pixi|demeaning=From ''pixie''
+|it=Clefable|itmeaning=Same as English name
+|ko=픽시 ''Pixy''|komeaning=Transcription of Japanese name
+|zh_cmn=皮可西 ''Píkěxī''|zh_cmnmeaning=Transcription of Japanese name
+|zh_yue=皮可西 ''Pèihhósāi''{{tt|*|Games}}<br>皮可斯 ''Pèihhósī''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=Transcription of Japanese name
+|pt_br=Clefable|pt_brmeaning=Same as English name
+|ar=أريالا ''Ariala''|armeaning=From Clefable's prototype English name ''Ariala''
+|hi=क्लफ़ेबल ''Clefable''|himeaning=Transcription of English name
+|lt=Klefablė|ltmeaning=From the English name
+|ru=Клефейбл ''Klefeybl''<br> Ариала ''Ariala''{{tt|*|EP006}}|rumeaning=Transcription of English name<br>From Clefable's prototype English name ''Ariala''
+|th=ปิคซี ''Piksi''|thmeaning=Transcription of Japanese name
+}}
+
+==See also==
+* [[Lusamine's Clefable]]
+* [[Clefable (UNITE)]]
+* [[Red's Clefable]]
+* [[Mega Evolution]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/1|ndex=0036|name=Clefable|url=clefable|overstrat=clefable}}
+{{Mega Evolution}}
+{{PokémonPrevNext/Head|type=Fairy}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=0035|prev=Clefairy|nextnum=0037|next=Vulpix}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Pokémon in the Mega Evolution Pokédex]]
+[[Category:Normal-type Pokémon|036]]<!--Prior to Gen VI-->
+[[Category:Pokémon that have had their type changed]]
+[[Category:Pokémon whose base stats changed in Generation VI]]
+
+[[de:Pixi]]
+[[es:Clefable]]
+[[fr:Mélodelfe]]
+[[it:Clefable]]
+[[ja:ピクシー]]
+[[zh:皮可西]]

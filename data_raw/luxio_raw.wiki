@@ -1,0 +1,598 @@
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/GO|species=Luxio}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0403|prev=Shinx|nextnum=0405|next=Luxray|round=none}}
+{{PokémonPrevNext/Disambig|species=Luxio}}
+|}
+{{Pokémon Infobox
+|name=Luxio
+|jname=ルクシオ
+|jtranslit=Rukushio
+|tmname=Luxio
+|ndex=0404
+|typebox=1
+|type1=Electric
+|category=Spark
+|height-ftin=2'11"
+|height-m=0.9
+|weight-lbs=67.2
+|weight-kg=30.5
+|abilityn=d
+|ability1=Rivalry
+|ability2=Intimidate
+|abilityd=Guts
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|evtotal=2
+|evat=2
+|expyield=127
+|oldexp=117
+|lv100exp=1,059,860
+|gendercode=127
+|color=Blue
+|catchrate=120
+|body=08
+|generation=4
+|friendship=100
+}}
+'''Luxio''' ([[List of Japanese Pokémon names|Japanese]]: '''ルクシオ''' ''Luxio'') is an {{type|Electric}} {{OBP|Pokémon|species}} introduced in [[Generation IV]].
+
+It [[Evolution|evolves]] from {{p|Shinx}} starting at [[level]] 15 and evolves into {{p|Luxray}} starting at level 30.
+
+==Biology==
+Luxio is a feline, quadrupedal {{OBP|Pokémon|species}} resembling a young lynx or lion. Blue and black fur cover most of its body. Its ears, face, hind paws, and front half of its body are blue, while its hindquarters are black. Additionally, Luxio has a tufty black mane surrounding its face. The mane is longer on the male Luxio, while the blue coloration on the hind paws extends to the ankles on the female. The insides of its rounded ears are yellow, as are its eyes. There are two yellow rings around each front leg and a yellow, four-point star on the tip of its tail.
+
+When facing an opponent, Luxio extends its claws in preparation, which can unleash 1,000,000 volts of electricity. Even a slight scratch from these claws is enough to cause fainting. Besides for attacking, Luxio also uses its claws to communicate with others of its kind, by resting them on the others' forelegs and sending electrical pulses through them. Luxio live in small groups and are able to generate powerful electricity by gathering the group's tails together. Luxio are known to be kind enough to share the spoils from a hunt to its own kind. 
+
+As mentioned in [[Pokémon Sleep]], Luxio is often observed sleeping peacefully. It is believed that Luxio feel a sense of safety due to living in small groups. On occasion, Luxio releases electricty from its claws while it slumbers. Researchers uses the rhythm released by the electric pulses to study Luxio's dreams. 
+
+===Evolution===
+Luxio evolves from {{p|Shinx}} and evolves into {{p|Luxray}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Electric
+|pictype=art
+|no1=0403
+|name1=Shinx
+|type1-1=Electric
+|evo1=
+|no2=0404
+|name2=Luxio
+|type1-2=Electric
+|evo2=
+|no3=0405
+|name3=Luxray
+|type1-3=Electric}}
+</div>
+
+==Game data==
+===NPC appearances===
+* [[Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness]]: [[Amp Plains tribes|Luxray and the Luxio Tribe]] are the bosses of [[Amp Plains]]. In [[Pokémon Mystery Dungeon: Explorers of Sky]], they are replaced by {{p|Manectric}} and the {{p|Electrike}} tribe.
+
+===Pokédex entries===
+{{Dex/Header|type=Electric}}
+{{Dex/NA|gen=IV}}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=018|reg2=Johto}}
+{{Dex/Entry1|v=Diamond|entry=Its claws loose electricity with enough amperage to cause fainting. They live in small groups.}}
+{{Dex/Entry1|v=Pearl|entry=It rests its forelegs on others to communicate with rhythmic electric pulses from its claws.}}
+{{Dex/Entry1|v=Platinum|entry=Strong electricity courses through the tips of its sharp claws. A light scratch causes fainting in foes.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=By gathering their tails together, they collectively generate powerful electricity from their claws.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=Strong electricity courses through the tips of its sharp claws. A light scratch causes fainting in foes.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Strong electricity courses through the tips of its sharp claws. A light scratch causes fainting in foes.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Its claws loose electricity with enough amperage to cause fainting. They live in small groups.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Strong electricity courses through the tips of its sharp claws. A light scratch causes fainting in foes.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Its claws loose electricity with enough amperage to cause fainting. They live in small groups.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=fff|entry=Strong electricity courses through the tips of its sharp claws. A light scratch causes fainting in foes.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=026|reg3=Crown Tundra|reg4=Sinnoh|num4=018|reg5=Hisui|num5=016}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=By joining its tail with that of another Luxio, this Pokémon can receive some of the other Luxio's electricity and power up its own electric blasts.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Upon encountering an opponent, this Pokémon prepares for battle by extending its claws, which can put out 1,000,000 volts of electricity.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=Its claws loose electricity with enough amperage to cause opponents to faint. It lives in small groups.}}
+{{Dex/Entry1|v=Shining Pearl|entry=It rests its forelegs on others to communicate with rhythmic electric pulses from its claws.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Proudly uses its electrified claws as weapons. It seems to be a gracious Pokémon, evenly sharing the spoils of the hunt with others of its kind.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=95|reg2=Kitakami|num2=110|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=Strong electricity courses through the tips of its sharp claws. A light scratch causes fainting in foes.}}
+{{Dex/Entry1|v=Violet|t=fff|entry=By gathering their tails together, they collectively generate powerful electricity from their claws.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{electric color dark}}; background:#{{electric color}}; font-size:80%; {{roundy|10px}};"
+|-
+|style="border:2px solid #{{electric color dark}}; background:#{{electric color light}}; {{roundy|5px}};" | [[File:Pokédex Image Luxio SV.png|x200px]]
+|style="border:2px solid #{{electric color dark}}; background:#{{electric color light}}; {{roundy|5px}};" | [[File:Pokédex Image Luxio SV Kitakami.png|x200px]]
+|-
+| Luxio in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Luxio in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Electric}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Fuego Ironworks]]}}
+{{Availability/Entry1|v=Platinum|area={{rt|222|Sinnoh}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{safari|Johto}} (Savannah with 24 Plains points)}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1/None|v=Black}}
+{{Availability/Entry1|v=White|area=[[Evolution|Evolve]] {{p|Shinx}}}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Electric-type Safari|Electric]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area={{rt|118|Hoenn}} ({{DL|DexNav|hidden Pokémon}}{{tt|*|After capturing or defeating Groudon/Kyogre}})}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area={{rt|8|Alola}} ({{DL|QR Scanner|Island Scan}}){{dotw|Tu}}}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Fields of Honor]], [[Soothing Wetlands]], [[Loop Lagoon]], [[Training Lowlands]]}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Fuego Ironworks]]<br>[[Grand Underground]] - [[Spacious Cave]], [[Grassland Cave]], [[Sunlit Cavern]], [[Whiteout Cave]] (After defeating [[Candice]])}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' [[Floaro Gardens]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]], near [[Oreburrow Tunnel]], [[Sandgem Flats]], [[Lake Verity]], massive [[mass outbreak]]s<br>'''[[Crimson Mirelands]]:''' [[Space-time distortion]]s<br>'''[[Coronet Highlands]]:''' [[Heavenward Lookout]], [[Sonorous Path]], [[Sacred Plaza]], [[Cloudcap Pass]], massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area Three)|Area Three]], [[South Province (Area Five)|Area Five]]<br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Paldea)|Luxio|3★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Fellhorn Gorge]], [[Oni Mountain]],[[Wistful Fields]], [[Paradise Barrens]], [[Kitakami Wilds]], [[Timeless Woods]]}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Electric}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Amp Plains|Far Amp Plains]] (5F-9F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Amp Plains|Far Amp Plains]] ({{tt|5F-9F|after Graduation}})}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Vien Forest]], [[Cargo Ship]], [[Oil Field Hideout]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Fiery Furnace]]}}
+{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=[[Evolution|Evolve]] {{p|Shinx}}}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Wireless Tower]], [[Thunder Temple]], [[Forest Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Factory: [[Sunny Seashore]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Violight]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Adventure Area#Unexpected Land|Adventure Area: Unexpected Land]], [[Jungle Area#Dangerous Rockets|Jungle Area: Dangerous Rockets]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Friday Stage 2|Safari Jungle: Stage 2]]{{dotw|Fr}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Diamond Crater#Fix-Up Factory|Diamond Crater: Fix-Up Factory]] <small>(All Areas)</small>, [[Distortion Land#Electromagnetic Plant|Distortion Land: Electromagnetic Plant]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Garchomp Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Arceus Sea]], [[Garchomp Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Old Gold Power Plant]] (from Great 1)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 245]]}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Electric}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Cheri Berry|35|Spoiled Apricorn|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Electric
+|HP=     60
+|Attack= 85
+|Defense=49
+|SpAtk=  60
+|SpDef=  49
+|Speed=  60}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Electric
+|Speed=3
+|SpeedMax=4
+|Power=4
+|PowerMax=4
+|Technique=3
+|TechniqueMax=3
+|Stamina=3
+|StaminaMax=4
+|Jump=3
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Electric
+|Normal=  100
+|Fighting=100
+|Flying=   50
+|Poison=  100
+|Ground=  200
+|Rock=    100
+|Bug=     100
+|Ghost=   100
+|Steel=    50
+|Fire=    100
+|Water=   100
+|Grass=   100
+|Electric= 50
+|Psychic= 100
+|Ice=     100
+|Dragon=  100
+|Dark=    100
+|Fairy=   100}}
+
+===Learnset===
+Luxio is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Luxio|Electric|Electric|4}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Thunder Shock|Electric|Special|40|100|30||'''}}
+{{learnlist/level9|1|Charge|Electric|Status|—|—|20}}
+{{learnlist/level9|12|Bite|Dark|Physical|60|100|25}}
+{{learnlist/level9|18|Spark|Electric|Physical|65|100|20||'''}}
+{{learnlist/level9|24|Roar|Normal|Status|—|—|20}}
+{{learnlist/level9|31|Volt Switch|Electric|Special|70|100|20||'''}}
+{{learnlist/level9|36|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/level9|42|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/level9|48|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/level9|54|Discharge|Electric|Special|80|100|15||'''}}
+{{learnlist/level9|60|Swagger|Normal|Status|—|85|15}}
+{{learnlist/level9|68|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/levelf/9|Luxio|Electric|Electric|4}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Luxio|Electric|Electric|4}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM003|Fake Tears|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15}}
+{{learnlist/tm9|TM009|Thunder Fang|Electric|Physical|65|95|15||'''}}
+{{learnlist/tm9|TM010|Ice Fang|Ice|Physical|65|95|15}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM030|Snarl|Dark|Special|55|95|15}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM048|Volt Switch|Electric|Special|70|100|20||'''}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM063|Psychic Fangs|Psychic|Physical|85|100|10}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM072|Electro Ball|Electric|Special|—|100|10||'''}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM096|Eerie Impulse|Electric|Status|—|100|15}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||'''}}
+{{learnlist/tm9|TM127|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM136|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/tm9|TM147|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM172|Roar|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM173|Charge|Electric|Status|—|—|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM211|Electroweb|Electric|Special|55|95|15||'''}}
+{{learnlist/tmf/9|Luxio|Electric|Electric|4}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Luxio|Electric|Electric|4}}
+{{learnlist/breed9|{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0216|Teddiursa}}{{MSP/H|0572|Minccino}}{{MSP/H|0573|Cinccino}}{{MSP/H|0728|Popplio}}{{MSP/H|0729|Brionne}}{{MSP/H|0730|Primarina}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}|Baby-Doll Eyes|Fairy|Status|—|100|30}}
+{{learnlist/breed9|{{MSP/H|0128|Tauros|form=-Paldea Combat}}{{MSP/H|0128|Tauros|form=-Paldea Blaze}}{{MSP/H|0128|Tauros|form=-Paldea Aqua}}{{MSP/H|0135|Jolteon}}{{MSP/H|0335|Zangoose}}{{MSP/H|0585|Deerling}}{{MSP/H|0586|Sawsbuck}}{{MSP/H|0725|Litten}}{{MSP/H|0726|Torracat}}{{MSP/H|0727|Incineroar}}{{MSP/H|0749|Mudbray}}{{MSP/H|0750|Mudsdale}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}|Double Kick|Fighting|Physical|30|100|30}}
+{{learnlist/breed9|{{MSP/H|0058|Growlithe}}{{MSP/H|0058-Hisui|Growlithe}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059-Hisui|Arcanine}}{{MSP/H|0228|Houndour}}{{MSP/H|0229|Houndoom}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0653|Fennekin}}{{MSP/H|0654|Braixen}}{{MSP/H|0655|Delphox}}{{MSP/H|0744|Rockruff}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}|Howl|Normal|Status|—|—|40}}
+{{learnlist/breed9|{{MSP/H|0025|Pikachu}}{{MSP/H|0026|Raichu}}{{MSP/H|0026|Raichu|form=-Alola}}{{MSP/H|0037|Vulpix}}{{MSP/H|0038|Ninetales}}{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0155|Cyndaquil}}{{MSP/H|0156|Quilava}}{{MSP/H|0157|Typhlosion}}{{MSP/H|0157|Typhlosion|form=-Hisui}}{{MSP/H|0161|Sentret}}{{MSP/H|0162|Furret}}{{MSP/H|0215|Sneasel}}{{MSP/H|0215|Sneasel|form=-Hisui}}{{MSP/H|0461|Weavile}}{{MSP/H|0903|Sneasler}}{{MSP/H|0255|Torchic}}{{MSP/H|0256|Combusken}}{{MSP/H|0257|Blaziken}}{{MSP/H|0335|Zangoose}}{{MSP/H|0417|Pachirisu}}{{MSP/H|0418|Buizel}}{{MSP/H|0419|Floatzel}}{{MSP/H|0522|Blitzle}}{{MSP/H|0523|Zebstrika}}{{MSP/H|0448|Lucario}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745|Lycanroc|form=-Dusk}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}{{MSP/H|0877|Morpeko}}{{MSP/H|0906|Sprigatito}}{{MSP/H|0907|Floragato}}{{MSP/H|0908|Meowscarada}}{{MSP/H|0921|Pawmi}}{{MSP/H|0922|Pawmo}}{{MSP/H|0923|Pawmot}}{{MSP/H|0967|Cyclizar}}|Quick Attack|Normal|Physical|40|100|30}}
+{{learnlist/breed9|{{MSP/H|0522|Blitzle}}{{MSP/H|0523|Zebstrika}}|Shock Wave|Electric|Special|60|—|20||'''}}
+{{learnlist/breed9|{{MSP/H|0058|Growlithe}}{{MSP/H|0058|Growlithe|form=-Hisui}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059|Arcanine|form=-Hisui}}{{MSP/H|0086|Seel}}{{MSP/H|0087|Dewgong}}{{MSP/H|0111|Rhyhorn}}{{MSP/H|0112|Rhydon}}{{MSP/H|0464|Rhyperior}}{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0179|Mareep}}{{MSP/H|0180|Flaaffy}}{{MSP/H|0181|Ampharos}}{{MSP/H|0220|Swinub}}{{MSP/H|0221|Piloswine}}{{MSP/H|0473|Mamoswine}}{{MSP/H|0231|Phanpy}}{{MSP/H|0234|Stantler}}{{MSP/H|0899|Wyrdeer}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0322|Numel}}{{MSP/H|0323|Camerupt}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}{{MSP/H|0498|Tepig}}{{MSP/H|0499|Pignite}}{{MSP/H|0500|Emboar}}{{MSP/H|0585|Deerling}}{{MSP/H|0586|Sawsbuck}}{{MSP/H|0650|Chespin}}{{MSP/H|0651|Quilladin}}{{MSP/H|0652|Chesnaught}}{{MSP/H|0667|Litleo}}{{MSP/H|0668|Pyroar}}{{MSP/H|0672|Skiddo}}{{MSP/H|0673|Gogoat}}{{MSP/H|0734|Yungoos}}{{MSP/H|0735|Gumshoos}}{{MSP/H|0766|Passimian}}{{MSP/H|0915|Lechonk}}{{MSP/H|0916|Oinkologne}}{{MSP/H|0968|Orthworm}}{{MSP/H|0974|Cetoddle}}{{MSP/H|0975|Cetitan}}|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/breedf/9|Luxio|Electric|Electric|4}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Luxio|Electric|Electric|4}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Luxio|Electric|Electric|4}}
+
+===Side game data===
+{{Spindata/Head|type=Electric}}
+{{Spindata/MDTDS|col=6|type=Electric|ndex=404
+|body=1
+|rate=0.5
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Electric|ndex=404
+|coset=28
+|conto={{p|Luxray}}, {{p|Ferrothorn}}
+|recruitment=Rescue
+|P1=I can let electric current flow through the tips of my claws. Do you want a taste of it?
+|P2=I'm so frazzled…
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Electric
+|group=Electric
+|assist=Electric
+|field=Electrify
+|fieldpower=2
+|num=050
+|browser=It spits blobs of electricity and discharges electric bolts from its body.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Electric
+|group=Electric
+|assist=Electric
+|field=Electrify
+|fieldpower=2
+|num=124
+|pastnum=044
+|browser=It causes thunderbolts to strike that make Pokémon Paused.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Electric
+|att=3
+|def=2
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Electric
+|att=3
+|def=2
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Electric|ndex=404 f
+|walk=1.32
+|hp=51
+|attack=73
+|defense=48
+|speed=60
+}}
+|-
+{{Spindata/Conquest|col=6|type=Electric|ndex=404
+|HP=2
+|atk=3
+|def=2
+|spd=2
+|range=3
+|move=Discharge
+|ability1=Intimidate
+|ability2=Sequence
+|ability3=Run Up
+|evo=Evolves from {{p|Shinx}} when its Attack is 35 or higher<br>Evolves into {{p|Luxray}} when its Attack is 95 or higher |
+|link=[[Dōsetsu]], '''[[Ginchiyo]]''', and [[Takatane]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Electric|ndex=404
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Electric|ndex=404|num=347
+|min=50
+|max=115
+|raisemaxlevel=10
+|skill=Block Smash
+|skilldesc=Clears one unbreakable-block disruption without fail.
+|swapper={{sk|Mega Boost++}}
+}}
+|-
+{{Spindata/GO|col=6|type=Electric|ndex=404
+|hatch=N/A
+|buddy=5
+|candy=Shinx
+|evocandy=100
+|stamina=155
+|attack=159
+|defense=95
+|fast={{m|Spark}}, {{m|Bite}}
+|special={{m|Thunderbolt}}, {{m|Wild Charge}}, {{m|Crunch}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0404
+|pokemon=Shinx
+|sleeptype=Snoozing
+|type=Electric
+|dexentry=It's often seen sleeping quite peacefully—perhaps living in small groups gives it a sense of safety. It sometimes releases electricity from its claws while it sleeps, and some researchers analyze its dreams based on the rhythm of these electric pulses.
+|sleepstyle1=Curled-Up Sleep
+|sleepstyle2=Sturdy Sleep
+|sleepstyle3=Spark Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=12
+|specialty=Ingredients
+|candyNum=80
+|evolution=Lv. 23
+|berry=Grepa
+|ingredient1=Snoozy Tomato
+|ingredient2=Pure Oil
+|ingredient3=Rousing Coffee
+|carrylimit=16
+|skillname=Cooking Power-Up S
+|skilldesc=Gives your pot room for 7 more ingredients the next time you cook.
+}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Electric
+|pictype=art
+|no1=0403
+|name1=Shinx
+|type1-1=Electric
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 15}}
+|no2=0404
+|name2=Luxio
+|type1-2=Electric
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 30}}
+|no3=0405
+|name3=Luxray
+|type1-3=Electric}}
+
+===Sprites===
+{{Spritebox/Header|type=Electric}}
+{{Spritebox/NA|gen=IV}}
+{{Spritebox/4/Gender|ndex=404}}
+{{Spritebox/5/Gender|ndex=404|no_v2=y}}
+{{Spritebox/6/Gender|ndex=404|crop=99}}
+{{Spritebox/7/Gender|ndex=404|crop=89}}
+{{Spritebox/8/GenderLA|ndex=404|LAcrop=120}}
+<!--{{Spritebox/9/Gender|ndex=0404}}-->
+{{Spritebox/HOME/Gender|ndex=0404}}
+{{Spritebox/Footer|404|Luxio}}
+
+==In animation==
+[[File:Luxio anime.png|thumb|250px|Luxio in {{aniseries|HZ}}]]
+===Major appearances===
+====[[Clemont's Luxio]]====
+In ''[[XY048|A Campus Reunion!]]'', {{an|Clemont}} {{pkmn2|caught}} a Luxio, which, prior to the episode, evolved from a Shinx that he befriended. In ''[[XY062|The Future Is Now, Thanks to Determination!]]'', Luxio evolved into a Luxray.
+
+====Other====
+Luxio debuted in ''[[M10|The Rise of Darkrai]]'', where it was among the Pokémon residing in a garden in [[Alamos Town]]. Luxio seemed to be shy, as it hesitated before it ran to {{Ash}} and {{ashfr}}' Pokémon. It later participated in a near-skirmish between two groups of Pokémon, caused by a misunderstanding. Afterwards, it was a bystander during the battle between {{mov|Dialga}} and {{mov|Palkia}}.
+
+Luxio made its animated series debut in ''[[DP109|Leading a Stray!]]'', where it helped a {{p|Wailmer}} that was trapped in the sewers. As a result, the Wailmer made it back into the ocean safely and evolved into a {{p|Wailord}} before rejoining its pod.
+
+===Minor appearances===
+A Luxio appeared in the opening sequence of ''[[M11|Giratina and the Sky Warrior]]''.
+
+A Luxio appeared in ''[[DP149|Sticking With Who You Know!]]''.
+
+In ''[[DP160|A Marathon Rivalry!]]'', a Trainer's Luxio competed in the [[Pokéathlon]] held in [[Camellia Town]].
+
+A Trainer's Luxio appeared in ''[[M23|Secrets of the Jungle]]''.
+
+A Luxio appeared in ''[[HZ001|The Pendant That Starts It All (Part One)]]'', under the ownership of a student of [[Indigo Academy]].
+
+A Trainer's Luxio appeared in ''[[HZ008|The Door That Never Opens]]''.
+
+A Luxio appeared in ''[[HZ075|The Wonders of the World!]]'', during a flashback.
+
+A Trainer's Luxio appeared in ''[[HZ097|The Prankster]]''.
+
+A Luxio appeared in ''[[HZ120|Dot and Penny's Top-Secret Mission!]]'', as part of the guard Pokémon protecting [[Exceed]] Museum.
+
+A Trainer's Luxio appeared in ''[[HZ130|Hamber's Moonlight Battle]]''; where it battled a {{p|Charmeleon}} whilst under the influence of the [[Strong Sphere]].
+
+A Trainer's Luxio appeared in [[HZ147]].
+
+===Pokédex entries===
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP109|Luxio|Ash's Pokédex|Luxio, the Spark Pokémon. By touching friends with its front paws, Luxio is able to communicate through the sparks it emits.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY048|Luxio|Ash's Pokédex|Luxio, the Spark Pokémon, and the evolved form of Shinx. Luxio's sharp claws conduct electricity, and the slightest scratch can knock out an opponent.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+==In the manga==
+[[File:Rayler Luxio.png|thumb|250px|Luxio in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+{{main|Rayler}}
+{{adv|Platinum}} was attacked by a pack of {{pkmn2|wild}} {{p|Shinx}} and Luxio in ''[[PS340|Extreme Luxio]]''. One of them, due to his broken claws, was unable to communicate with his group and was shunned by them. In an attempt to regain his group's favor, he battled with {{adv|Diamond}}'s Pokémon. {{adv|Pearl}} eventually managed to get his comrades' trust and befriended the Luxio. Later, he evolved into a Luxray and joined Pearl's team after being named Rayler.
+
+Multiple Luxio appeared in ''[[PS349|Passing by Probopass and Maneuvering around Magnezone]]''.
+
+Two Luxio appeared in ''[[PS389|Cautious Clefairy]]''.
+
+In ''[[PS435|The Final Dimensional Duel V]]'', a Luxio appeared on [[Fullmoon Island]] in [[Palmer]]'s flashback.
+
+A Trainer's Luxio appeared in ''[[PASV12|Stream! Iono Zone!!]]''.
+
+===Pokémon Diamond and Pearl Adventure!===
+{{main|Hareta's Luxio}}
+[[Hareta]]'s {{p|Shinx}} evolved into Luxio after defeating [[B-2]] on [[Iron Island]] in ''[[DPA10|Serious Training on Iron Island!!]]''. His {{pkmn|Trainer}} attempted to use him against [[Cyrus]]'s {{p|Gyarados}} at [[Lake Valor]], but he was instead ambushed by [[Saturn]]'s {{p|Rhyperior}}, who had been [[revive]]d after being [[Fainting|knocked out]]. Later, he evolved into {{p|Luxray}} during Hareta's {{si|Pokémon League}} {{pkmn|battle}} with [[Koya]].
+
+===Pokémon + Nobunaga's Ambition ~ Ranse's Color Picture Scroll ~===
+A Luxio appeared in [[PNA2]], under the ownership of [[Ginchiyo]].
+
+==In the TCG==
+{{main|Luxio (TCG)}}
+
+==Trivia==
+* Luxio is the only {{OBP|Pokémon|species}} with a base stat total of 363.
+* The official Japanese Pokémon website (Pokemon.co.jp) has a picture of Luxio on its {{wp|HTTP 404}} error page.<ref>[https://www.pokemon.co.jp/404 Pokemon.co.jp sample 404 error page]</ref> This alludes to Luxio's [[List of Pokémon by National Pokédex number|National Pokédex number]], 0404.
+
+===Origin===
+Luxio resembles the {{wp|sphinx}}, which has a {{wp|lion|lion}}'s body and a humanoid head, and an adolescent male lion. The star on the end of its tail maybe a reference to the constellations, {{wp|Leo (constellation)|Leo}} and/or {{wp|Leo Minor}}. It may also be a reference to an {{wp|electric spark}}. Luxio may also be based on a {{wp|lynx}}, also seeming to take elements from the {{wp|Lynx (constellation)|constellation Lynx}}, as well as depictions of the {{wp|lynx (mythology)|lynx in mythology}}, which medieval bestiaries sometimes depicted as a lion-like creature.
+
+====Name origin====
+Luxio may be a combination of ''{{wp|lux}}'' (Latin for "light") and ''leo'' (Latin for "lion").
+
+==In other languages==
+{{Other languages|type=Electric|type2=Electric
+|ja=ルクシオ ''Luxio''|jameaning=From ''{{wp|lux}}'' (Latin for ""light"; unit of {{wp|illuminance}}") and possibly ''lynx'' or a corruption of ''{{tt|leo|Latin for lion}}''
+|fr=Luxio|frmeaning=Same as English/Japanese name
+|es=Luxio|esmeaning=Same as English/Japanese name
+|de=Luxio|demeaning=Same as English/Japanese name
+|it=Luxio|itmeaning=Same as English/Japanese name
+|ko=럭시오 ''Leoksio''|komeaning=Transcription of Japanese name
+|zh_cmn=勒克貓 / 勒克猫 ''Lèkèmāo''|zh_cmnmeaning=From 勒克斯 ''lèkèsī'' (lux) and 貓 / 猫 ''māo'' (cat) or 山貓 / 山猫 ''shānmāo'' (lynx; mountain cat)
+|zh_yue=勒克貓 ''Laahkhāakmāau''|zh_yuemeaning=From 勒克斯 ''laahkhāaksī'' (lux) and 貓 ''māau'' (cat) or 山貓 / 山猫 ''sāanmāau'' (lynx; mountain cat)
+|pt_br=Luxio|pt_brmeaning=Same as English/Japanese name
+|hi=रोशनीयर ''Roshnear''|himeaning=From रोशनी ''roshni'' (light) and ''ear'' or ''near''
+|th=ลุคซิโอ ''Luksio''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Clemont's Luxio]]
+* [[Rayler]]
+* [[Hareta's Luxio]]
+* [[Amp Plains tribes]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/4|ndex=0404|name=Luxio|url=luxio}}
+
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0403|prev=Shinx|nextnum=0405|next=Luxray}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Luxio]]
+[[es:Luxio]]
+[[fr:Luxio]]
+[[it:Luxio]]
+[[ja:ルクシオ]]
+[[zh:勒克猫]]

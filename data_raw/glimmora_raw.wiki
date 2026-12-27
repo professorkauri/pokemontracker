@@ -1,0 +1,518 @@
+{{PokémonPrevNext/Head|type=Rock|type2=Poison}}
+{{PokémonPrevNext/GO|species=Glimmora}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0969|prev=Glimmet|nextnum=0971|next=Greavard|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Glimmora
+|jname=キラフロル
+|jtranslit=Kirafuroru
+|tmname=Kiraflor
+|ndex=0970
+|type1=Rock
+|type2=Poison
+|forme=2
+|form2=Mega Glimmora
+|image2=0970Glimmora-Mega.png 
+|mega=Glimmoranite
+|category=Ore
+|height-ftin=4'11"
+|height-m=1.5
+|weight-lbs=99.2
+|weight-kg=45.0
+|abilitylayout=2+1
+|abilitycolm=2
+|abilityn=1
+|ability1=Toxic Debris
+|ability2=
+|abilityd=Corrosion
+|abilitym=Adaptability
+|egggroupn=1
+|egggroup1=Mineral
+|egggroup2=
+|eggcycles=30
+|evtotal=2
+|evhp=0
+|evat=0
+|evde=0
+|evsa=2
+|evsd=0
+|evsp=0
+|expyield=184
+|lv100exp=1059860
+|gendercode=127
+|color=Blue
+|catchrate=25
+|body=01
+|generation=9
+|friendship=50
+|height-m2=2.8|height-ftin2=9'02"|weight-kg2=77.0|weight-lbs2=169.8}}
+'''Glimmora''' ([[List of Japanese Pokémon names|Japanese]]: '''キラフロル''' ''Kiraflor'') is a dual-type {{2t|Rock|Poison}} {{OBP|Pokémon|species}} introduced in [[Generation IX]].
+
+It [[Evolution|evolves]] from {{p|Glimmet}} starting at [[level]] 35.
+
+Glimmora can [[Mega Evolution|Mega Evolve]] into '''Mega Glimmora''' using the [[Glimmoranite]]. Mega Glimmora was introduced in the [[Mega Dimension]] [[Downloadable content|DLC]] for {{g|Legends: Z-A}}.
+
+==Biology==
+[[File:970Glimmora Dream 3.png|thumb|left|200px|Glimmora with its petals opened]]
+Glimmora is a conical, flower-like {{OBP|Pokémon|species}}. It has a translucid black cone and yellow eyes for a head, and its body is composed of a series of layered petals made of crystallized poison: the outermost corolla has six dark blue petals ending in light green rectangle shapes, followed by four light purple petals, which, in turn, surround the innermost corolla of three light green petals. Each of the dark blue petals have two light green lines running through the center, while the light purple petals each have one.
+
+Glimmora can latch onto walls, disguising itself as a plant, and then suck out energy and nutrients. Should Glimmora sense danger, it will open up its petals and start firing beams from its body. It is also known to work together with groups of {{p|Glimmet}} to fend off enemies. While not completely understood, it is thought that Glimmora has a connection to the [[Terastal phenomenon]], considering the resemblance of its petals to Tera Jewels, its presence in [[Paldea]]'s [[Area Zero]] and its [[Area Zero Underdepths|underdepths]], as well as in [[Kitakami]]'s [[Crystal Pool]], and the requirement of [[TM Material|Glimmet Crystals]] to make the [[TM]] for {{m|Tera Blast}}.
+
+Glimmora and its pre-evolved form, Glimmet, are the [[Signature Ability|only known Pokémon]] that can have {{a|Toxic Debris}} as an [[Ability]].
+
+===Forms===
+[[File:Mega Glimmora Bulb Opening.jpg|250px|thumb|Mega Glimmora's bulb opening when attacking]]
+Glimmora can [[Mega Evolution|Mega Evolve]] into Mega Glimmora.
+
+As a result of Mega Evolution, Mega Glimmora's outermost petals have grown larger and separated from its main body, now constantly orbiting around it. The translucid cone that makes up its head has greatly extended, and its eyes turned red. Mega Glimmora, unlike regular Glimmora, keeps its body open, displaying the layers of crystalline petals. Around the base of the cone, there are six small, light green petals, which are directly over a much larger light purple corolla, with light green lines running through the center of each of the twelve petals. Behind this flower, there are another three light green petals, with a light purple, bud-like structure, similar in appearance to a Glimmet's body, coming out from the center.
+
+Mega Glimmora's orbiting petals grant it better defenses and allow it to scatter poisonous debris over a larger area.
+
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{rock color}}; {{roundy|10px}} border: 3px solid #{{poison color dark}}"
+|-
+| {{color2|000|Mega Evolution|Mega}} Glimmora
+|-
+| style="{{roundy|96px}} border: 2px solid #{{poison color dark}}; background: #{{rock color light}}; width:96px; height:96px"| [[File:0970Glimmora-Mega.png|100px]]
+|}
+|}
+
+===Evolution===
+Glimmora evolves from {{p|Glimmet}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Rock
+|type2=Poison
+|pictype=art
+|no1=0969
+|name1=Glimmet
+|type1-1=Rock
+|type2-1=Poison
+|evo1=
+|no2=0970
+|name2=Glimmora
+|type1-2=Rock
+|type2-2=Poison}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Rock|type2=Poison}}
+{{Dex/NA|gen=IX}}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=309|reg2=Kitakami|num2=157|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=021}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=When this Pokémon detects danger, it will open up its crystalline petals and fire beams from its conical body.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Glimmora's petals are made of crystallized poison energy. It has recently become evident that these petals resemble Tera Jewels.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Glimmora blooms into a large flower made of poisonous components. It works together with groups of {{p|Glimmet}} to repel enemies.}}
+{{Dex/Form|Mega Glimmora}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Glimmora's petals—now larger and separated from its main body—rotate around it to provide defense while scattering poisonous fragments.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=204}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=When this Pokémon detects danger, it will open up its crystalline petals and fire beams from its conical body.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{poison color dark}}; background:#{{rock color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{rock color light}}; background:#{{rock color light}} | [[File:Pokédex Image Glimmora SV.png|x200px]]
+|style="border:2px solid #{{rock color light}}; background:#{{rock color light}} | [[File:Pokédex Image Glimmora SV Kitakami.png|x200px]]
+|-
+| Glimmora in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Glimmora in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Rock|type2=Poison}}
+{{Availability/NA|gen=IX}}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=[[Area Zero]]<br>[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Paldea)|Glimmora|5★}}, {{DL|List of 6★ Tera Raid Battles (Paldea)|Glimmora|6★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Oni Mountain]], [[Crystal Pool]]<br>[[Area Zero Underdepths]]}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ [[List of Poison-type hyperspace wild zones|Poison-type]] & [[List of Rock-type hyperspace wild zones|Rock-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Rock|type2=Poison}}
+{{Availability/NA|gen=IX}}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Master Fair [[sync pair scout]]: {{sync|Geeta|Glimmora}}<br>[[Arc suit|Arc Suit]] Fair sync pair scout: {{sync|Geeta|Glimmora|arc=y}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Poké Portal News]]=====
+{{eventAvail/h|Tera Type|type=Rock|type2=Poison|lochide=yes}}
+{{eventAvail|{{gameabbrev9|SV}}|Glimmora the Unrivaled|Grass|hide|100|August 7 to 13, 2026|link=Poké Portal News#August 7 to 13, 2026 2}}
+|}
+
+===Held items===
+===Stats===
+====Base stats====
+=====Glimmora=====
+{{Stats
+|type=Rock
+|type2=Poison
+|HP=83
+|Attack=55
+|Defense=90
+|SpAtk=130
+|SpDef=81
+|Speed=86
+}}
+
+=====Mega Glimmora=====
+{{Stats
+|type=Rock
+|type2=Poison
+|HP=83
+|Attack=90
+|Defense=105
+|SpAtk=150
+|SpDef=96
+|Speed=101
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Rock
+|type2=Poison
+|Normal=50
+|Fighting=100
+|Flying=50
+|Poison=25
+|Ground=400
+|Rock=100
+|Bug=50
+|Ghost=100
+|Steel=200
+|Fire=50
+|Water=200
+|Grass=100
+|Electric=100
+|Psychic=200
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=50}}
+
+===Learnset===
+Glimmora is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Glimmora|Rock|Poison|9}}
+{{learnlist/level9|1|Spiky Shield|Grass|Status|—|—|10}}
+{{learnlist/level9|1|Toxic Spikes|Poison|Status|—|—|20}}
+{{learnlist/level9|1|Rock Throw|Rock|Physical|50|90|15||'''}}
+{{learnlist/level9|1|Harden|Normal|Status|—|—|30}}
+{{learnlist/level9|1|Smack Down|Rock|Physical|50|100|15||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Mortal Spin|Poison|Physical|30|100|15||'''}}
+{{learnlist/level9|7|Acid Spray|Poison|Special|40|100|20||'''}}
+{{learnlist/level9|11|Ancient Power|Rock|Special|60|100|5||'''}}
+{{learnlist/level9|15|Rock Polish|Rock|Status|—|—|20}}
+{{learnlist/level9|18|Stealth Rock|Rock|Status|—|—|20}}
+{{learnlist/level9|22|Venoshock|Poison|Special|65|100|10||'''}}
+{{learnlist/level9|26|Sandstorm|Rock|Status|—|—|10}}
+{{learnlist/level9|29|Self-Destruct|Normal|Physical|200|100|5}}
+{{learnlist/level9|33|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/level9|39|Power Gem|Rock|Special|80|100|20||'''}}
+{{learnlist/level9|44|Acid Armor|Poison|Status|—|—|20}}
+{{learnlist/level9|50|Sludge Wave|Poison|Special|95|100|10||'''}}
+{{learnlist/levelf/9|Glimmora|Rock|Poison|9}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Glimmora|Rock|Poison|9}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|38|Toxic Spikes|Poison|Status|—|7}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|38|Meteor Beam|Rock|Special|120|12||'''}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|38|Mortal Spin|Poison|Physical|30|6||'''}}
+{{learnlist/levelZA|1|10|Rock Throw|Rock|Physical|50|6||'''}}
+{{learnlist/levelZA|1|10|Harden|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Spiky Shield|Grass|Status|—|15}}
+{{learnlist/levelZA|7|10|Acid Spray|Poison|Special|40|7||'''}}
+{{learnlist/levelZA|11|14|Ancient Power|Rock|Special|60|6||'''}}
+{{learnlist/levelZA|14|17|Confuse Ray|Ghost|Status|—|6}}
+{{learnlist/levelZA|18|21|Stealth Rock|Rock|Status|—|10}}
+{{learnlist/levelZA|25|28|Rock Blast|Rock|Physical|15|6||'''}}
+{{learnlist/levelZA|29|32|Self-Destruct|Normal|Physical|200|15}}
+{{learnlist/levelZA|33|36|Rock Slide|Rock|Physical|75|7||'''}}
+{{learnlist/levelZA|37|40|Power Gem|Rock|Special|80|8||'''}}
+{{learnlist/levelZA|41|44|Acid Armor|Poison|Status|—|9}}
+{{learnlist/levelZA|46|49|Sludge Wave|Poison|Special|95|8||'''}}
+{{learnlist/levelZA|55|58|Explosion|Normal|Physical|250|15}}
+{{learnlist/levelf/9|Glimmora|Rock|Poison|9}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Glimmora|Rock|Poison|9}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM013|Acid Spray|Poison|Special|40|100|20||'''}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15||'''}}
+{{learnlist/tm9|TM045|Venoshock|Poison|Special|65|100|10||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM051|Sandstorm|Rock|Status|—|—|10}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM074|Reflect|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM076|Rock Blast|Rock|Physical|25|90|10||'''}}
+{{learnlist/tm9|TM079|Dazzling Gleam|Fairy|Special|80|100|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/tm9|TM090|Spikes|Ground|Status|—|—|20}}
+{{learnlist/tm9|TM091|Toxic Spikes|Poison|Status|—|—|20}}
+{{learnlist/tm9|TM093|Flash Cannon|Steel|Special|80|100|10}}
+{{learnlist/tm9|TM101|Power Gem|Rock|Special|80|100|20||'''}}
+{{learnlist/tm9|TM102|Gunk Shot|Poison|Physical|120|80|5||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/tm9|TM116|Stealth Rock|Rock|Status|—|—|20}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10}}
+{{learnlist/tm9|TM148|Sludge Bomb|Poison|Special|90|100|10||'''}}
+{{learnlist/tm9|TM150|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM175|Toxic|Poison|Status|—|90|10}}
+{{learnlist/tm9|TM176|Sand Tomb|Ground|Physical|35|85|15}}
+{{learnlist/tm9|TM179|Smack Down|Rock|Physical|50|100|15||'''}}
+{{learnlist/tm9|TM214|Sludge Wave|Poison|Special|95|100|10||'''}}
+{{learnlist/tm9|TM220|Meteor Beam|Rock|Special|120|90|10||'''}}
+{{learnlist/tmf/9|Glimmora|Rock|Poison|9}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Glimmora|Rock|Poison|9}}
+{{learnlist/tmZA|TM007|Toxic|Poison|Status|—|10}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7||'''}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM019|Power Gem|Rock|Special|80|8||'''}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM036|Rock Tomb|Rock|Physical|60|10||'''}}
+{{learnlist/tmZA|TM037|Stealth Rock|Rock|Status|—|10}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6}}
+{{learnlist/tmZA|TM048|Self-Destruct|Normal|Physical|200|15}}
+{{learnlist/tmZA|TM052|Earth Power|Ground|Special|90|8}}
+{{learnlist/tmZA|TM053|Sludge Bomb|Poison|Special|90|7||'''}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM065|Stone Edge|Rock|Physical|100|10||'''}}
+{{learnlist/tmZA|TM080|Iron Defense|Steel|Status|—|9}}
+{{learnlist/tmZA|TM084|Flash Cannon|Steel|Special|80|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM088|Spikes|Ground|Status|—|7}}
+{{learnlist/tmZA|TM089|Toxic Spikes|Poison|Status|—|7}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8}}
+{{learnlist/tmZA|TM100|Gunk Shot|Poison|Physical|120|10||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM112|Acid Spray|Poison|Special|40|7||'''}}
+{{learnlist/tmZA|TM120|Ancient Power|Rock|Special|60|6||'''}}
+{{learnlist/tmZA|TM126|Magnet Bomb|Steel|Physical|95|8}}
+{{learnlist/tmZA|TM156|Meteor Beam|Rock|Special|120|12||'''}}
+{{learnlist/tmf/9|Glimmora|Rock|Poison|9}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Glimmora|Rock|Poison|9}}
+{{learnlist/breed9|{{MSP/H|0074|Geodude}}{{MSP/H|0074-Alola|Geodude}}{{MSP/H|0075|Graveler}}{{MSP/H|0075-Alola|Graveler}}{{MSP/H|0076|Golem}}{{MSP/H|0076-Alola|Golem}}{{MSP/H|0934|Garganacl}}|Explosion|Normal|Physical|250|100|5|grid=7}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Memento|Dark|Status|—|100|10|grid=7}}
+{{learnlist/breed9|{{bag/s|TM Poison|SV|TM175}}{{tt|*|No Pokémon in the Mineral Egg Group can learn Toxic via level-up. However, the move is available via TM175 and can be passed down from Varoom line and the Glimmet line, or copied via Mirror Herb.}}|Toxic|Poison|Status|—|90|10|grid=7}}
+{{learnlist/breedf/9|Glimmora|Rock|Poison|9}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Glimmora|Rock|Poison|9}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Glimmora|Rock|Poison|9}}
+
+====Special moves====
+{{learnlist/eventh/9|Glimmora|Rock|Poison|9}}
+{{learnlist/event9|[[Crystal Pool|Wild Tera Pokémon]]|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/event9|[[Crystal Pool|Wild Tera Pokémon]]<sup>{{tt|Lv.&nbsp;35|Before finishing The Way Home}}</sup>|Power Gem|Rock|Special|80|100|20||'''}}
+{{learnlist/event9|[[Crystal Pool|Wild Tera Pokémon]]<sup>{{tt|Lv.&nbsp;35|Before finishing The Way Home}}</sup>|Sludge Wave|Poison|Special|95|100|10||'''}}
+{{learnlist/eventf/9|Glimmora|Rock|Poison|9}}
+
+===Side game data===
+<!--====Glimmora====-->
+{{Spindata/Head|type=Rock|type2=Poison}}
+{{Spindata/GO|col=6|type=Rock|ndex=0970
+|hatch=N/A
+|buddy=3
+|evolution=N/A<!--{{Mega Energy|Glimmora}}{{tt||First time}}/{{tt||1st Mega Level}}/{{tt||2nd Mega Level}}/{{tt||3rd Mega Level}}-->
+|stamina=195
+|attack=246
+|defense=177
+|fast={{m|Rock Throw}}, {{m|Smack Down}}
+|special={{m|Dazzling Gleam}}, {{m|Power Gem}}, {{m|Sludge Wave}}, {{m|Meteor Beam}}
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Rock
+|type2=Poison
+|ndex=0970
+|dex=Default
+|pokodex=204
+|specialty1=Litter
+|habitatdex=Default
+|habitat1=119
+|habitat1name=Container snacking
+|habitat2=118
+|habitat2name=Creepy white rocks
+|idealhabitat=Dark
+|flavor=Bitter
+|favorite1=Stone stuff
+|favorite2=Hard stuff
+|favorite3=Garbage
+|favorite4=Shiny stuff
+|favorite5=Complicated stuff
+}}
+|}<!--
+
+====Mega Glimmora====
+{{Spindata/Head|type=Rock|type2=Poison}}
+{{Spindata/GO|col=6|type=Rock|ndex=0970M
+|hatch=N/A
+|buddy=3
+|evolution=N/A
+|stamina=195
+|attack=300
+|defense=214
+|fast={{m|Rock Throw}}, {{m|Smack Down}}
+|special={{m|Dazzling Gleam}}, {{m|Power Gem}}, {{m|Sludge Wave}}, {{m|Meteor Beam}}
+}}
+|}-->
+
+===Form data===
+====Mega Evolution====
+{{Evobox/Formes
+|sprite1=0970Glimmora
+|name1=Glimmora
+|type1-1=Rock
+|type2-1=Poison
+|forme1=Glimmora
+|loc1=Default
+|item1=Glimmoranite
+|itemfile1=Bag Glimmoranite Champs Sprite.png
+|itemsize1=40px
+|sprite2=0970Glimmora-Mega
+|forme2=Mega Glimmora
+|loc2={{color2|000|Held item|Held}} Glimmoranite
+}}
+
+===Evolution data===
+{{Evobox-2
+|type1=Rock
+|type2=Poison
+|pictype=art
+|no1=0969
+|name1=Glimmet
+|type1-1=Rock
+|type2-1=Poison
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 35}}
+|no2=0970
+|name2=Glimmora
+|type1-2=Rock
+|type2-2=Poison}}
+
+===Sprites===
+{{Spritebox/Header|type=rock|type2=poison}}
+{{Spritebox/NA|gen=IX}}
+<!--{{Spritebox/9|ndex=0970}}-->
+{{Spritebox/HOME/2Forms|ndex=0970|form1=M}}
+{{Spritebox/Footer|970|Glimmora}}
+
+==In animation==
+===Main series===
+[[File:Geeta Glimmora.png|thumb|250px|Glimmora in {{aniseries|HZ}}]]
+[[File:Geeta Glimmora Terastal.png|thumb|left|250px|{{Tera}}stallized Glimmora in ''Pokémon Horizons: The Series'']]
+====Major appearances====
+Glimmora made its debut in ''[[HZ079|Over the Top!]]'', under the ownership of Top Champion [[Geeta]]. She used it alongside her two {{p|Glimmet}} in her battle against [[Liko]], [[Roy]], and [[Dot]]. After defeating [[Roy's Crocalor]] and [[Dot's Quaxwell]], it was defeated by [[Liko's Floragato]].
+
+====Minor appearances====
+
+====Pokédex entries====
+{{Animedexheader|Paldea}}
+{{Animedexbody|HZ079|Glimmora|Dot's Rotom Phone|Glimmora, the Ore Pokémon. A {{t|Rock}} and {{t|Poison}} type. When this Pokémon detects danger, it will open up its crystalline petals and fire beams from its conical body.}}
+{{Animedexfooter/Pokémon|Paldea}}
+
+===Biri-Biri===
+A {{Tera}}stallized Glimmora appeared in the music video for [[Biri-Biri]].
+{{left clear}}
+
+==In the manga==
+[[File:Geeta Glimmora Adventures.png|thumb|220px|Glimmora in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Glimmora debuted in [[PASV21]], under the ownership of [[Geeta]].
+{{-}}
+
+==In the TCG==
+{{main|Glimmora (TCG)}}
+
+==Trivia==
+* Glimmora and {{p|Glimmet|its pre-Evolution}} share the same {{pkmn|category}} as {{p|Boldore}}. They are all known as the Ore Pokémon.
+* Mega Glimmora has the highest base {{stat|Special Attack}} stat of all non-Legendary and non-Mythical {{type|Rock}} Pokémon.
+
+===Origin===
+Glimmora's blue-like petals and bud-like shape may be based on {{wp|Passiflora|passionflowers}}, specifically the species ''{{wp|Passiflora caerulea}}'', a South American native plant that was introduced in {{wp|Spain}} and now grows in the wild. The blue passion flower has been used in traditional medicine as a sedative and liberates toxic substances such as {{wp|cyanide}} when boiled. Glimmora's Rock-type might be inspired by the extreme hard bark and external bud that protects the petals of the blue passion flower before blooming. Its appearance may also be based on cherry-like black fruits of {{wp|atropa belladonna|deadly nightshade}}, and purple petals and conical stamens of {{wp|solanum dulcamara|bittersweet nightshade}}; both of which are poisonous plants. Another loose inspiration may be {{wp|Lithops}}, which are also known as "pebble plants" or "living stones".
+
+Glimmora and its pre-evolved form may also be based on a variety of animals with sessile habits, like {{wp|barnacles}}, {{wp|sea anemones}}, {{wp|crinoids}}, and most notably some species of {{wp|sea sponge}}, some of which may bear resemblance to flowers, like the carnivorous {{wp|demosponge}}s of the clade {{wp|cladorhizidae}}. It's common for sponges to use mineralized {{wp|Sponge spicule|spicules}} and chemical deterrents as a form of defense mechanism, which may be the source of inspiration for its Toxic Debris ability.
+
+It may also reference {{wp|copper(II) sulfate}}, a toxic inorganic compound taking the form of blue crystals. Its flower-like characteristics may specifically be a reference to the copper(II) sulfate hydrate {{wp|chalcanthite}}.
+
+Mega Glimmora seems to take some elements from {{p|Glimmet}} such as the bulb at its rear part. Given the species' connection to the [[Terastal phenomenon]], Mega Glimmora's [[Ability]], {{a|Adaptability}}, may be a reference to how a Pokémon that Terastallizes into one of its own [[type]]s has its [[same-type attack bonus]] increased to 2×, the same boost provided by Adaptability.
+
+====Name origin====
+Glimmora may be a combination of ''glimmer'' and ''flora''. It may also include ''ore'' or ''mortal''.
+
+Kiraflor may be a combination of キラキラ ''kirakira'' (onomatopoeia for glittering), 煌めく ''kirameku'' (to glitter), ''killer'', and ''flor'' (Spanish and Portuguese for "flower").
+
+==In other languages==
+{{Other languages|type=Rock|type2=Poison
+|ja=キラフロル ''Kiraflor''|jameaning=From キラキラ ''kirakira'' (onomatopoeia for glittering), 煌めく ''kirameku'' (to glitter), ''killer'', and ''flor'' (Spanish and Portuguese for "flower")
+|fr=Floréclat|frmeaning=From ''flora'' (Latin for "flower") and ''éclat'' (radiance or shard)
+|es=Glimmora|esmeaning=Same as English name
+|de=Lumiflora|demeaning=From ''luminare'' (Latin for "to shine") and ''flora'' (Latin for "flower")
+|it=Glimmora|itmeaning=Same as English name
+|ko=킬라플로르 ''Killapeuroreu''|komeaning=Transcription of Japanese name
+|zh_cmn=晶光花 ''Jīngguānghuā''|zh_cmnmeaning=From 晶 ''jīng'' (crystal), 光 ''guāng'' (light), and 花 ''huā'' (flower)
+|zh_yue=晶光花 ''Jīnggwōngfā''|zh_yuemeaning=From 晶 ''jīng'' (crystal), 光 ''gwōng'' (light), and 花 ''fā'' (flower)
+|pt_br=Glimmora|pt_brmeaning=Same as English name
+|hi=ग्लोखिलार ''Glowkhiller''|himeaning=From ''glow'', खिलना ''khilnā'' (to bloom), and ''killer''
+|th=คิราฟลอร์ ''Khiraflo''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Mega Evolution]]
+* [[Rogue Mega Evolution]]
+==Notes==
+<references/>
+
+==External links==
+{{Links/9|ndex=0970|name=Glimmora|url=glimmora|overstrat=glimmora}}
+{{Mega Evolution}}
+{{PokémonPrevNext/Head|type=Rock|type2=Poison}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0969|prev=Glimmet|nextnum=0971|next=Greavard}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Mega Evolution Pokédex]]
+
+[[de:Lumiflora]]
+[[es:Glimmora]]
+[[fr:Floréclat]]
+[[it:Glimmora]]
+[[ja:キラフロル]]
+[[zh:晶光花]]

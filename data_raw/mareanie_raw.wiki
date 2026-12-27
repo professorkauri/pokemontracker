@@ -1,0 +1,417 @@
+{{PokémonPrevNext/Head|type=Poison|type2=Water}}
+{{PokémonPrevNext/GO|species=Mareanie}}
+{{PokémonPrevNext/Pokémon|type=Poison|prevnum=0746|prev=Wishiwashi|nextnum=0748|next=Toxapex|round=none}}
+{{PokémonPrevNext/Disambig|species=Mareanie}}
+|}
+{{Pokémon Infobox
+|name=Mareanie
+|jname=ヒドイデ
+|tmname=Hidoide
+|ndex=0747
+|type1=Poison
+|type2=Water
+|category=Brutal Star
+|height-ftin=1'04"
+|height-m=0.4
+|weight-lbs=17.6
+|weight-kg=8.0
+|abilityn=d
+|ability1=Merciless
+|ability2=Limber
+|abilityd=Regenerator
+|egggroupn=1
+|egggroup1=Water 1
+|eggcycles=20
+|evtotal=1
+|evde=1
+|expyield=61
+|lv100exp=1,000,000
+|gendercode=127
+|color=Blue
+|catchrate=190
+|body=05
+|generation=7
+|friendship=70
+}}
+'''Mareanie''' ([[List of Japanese Pokémon names|Japanese]]: '''ヒドイデ''' ''Hidoide'') is a dual-type {{2t|Poison|Water}} {{OBP|Pokémon|species}} introduced in [[Generation VII]].
+
+It [[Evolution|evolves]] into {{p|Toxapex}} starting at [[level]] 38.
+
+==Biology==
+[[File:Mareanie SM concept art.jpg|thumb|left|250px|[[:a:Category:Concept art from Pokémon Sun and Moon|Concept art]] featuring Mareanie from {{g|Sun and Moon}}]]
+Mareanie is an {{wp|echinoderm}} {{OBP|Pokémon|species}} with a purple, stalk-like body and head. It has blue eyes with yellow pupils and sclerae, and three pointed teeth. The body consists of two sections; the top section is slightly smaller and overlaps the lower. On top of its head is a starfish-like collection of ten tentacles. All of the tentacles reach the ground, except for the one directly in front, which is shorter and leaves its face exposed. The tentacles are light blue and covered in purple spines. On top of its head is a purple area with a collection of spikes with a larger, yellow spine in the center.
+
+Mareanie is able to regenerate any body part overnight, except its head. The lost limbs have a very bitter, astringent flavor, and thus they cannot be eaten as food. {{p|Bruxish}} feeds on Mareanie, which in turn eats the branches of {{p|Corsola}} — except in [[Galar]], where it has not yet learned to prey on them. Mareanie also eats broken-off {{p|Pincurchin}} spines, despite the risk of getting electrocuted. It uses the spike on top of its head to poison its prey and uses its tentacles to either trap its prey or deal the final blow. In the {{aniseries|SM}} episode, ''[[SM012|The Sun, the Scare, the Secret Lair!]]'', it is seen attaching itself with all of its tentacles and releasing poison through its spines. The poison causes numbness and intense itching. Mareanie live in groups and are found in beaches and the bottom of oceans.
+
+Mareanie and its Evolution, {{p|Toxapex}}, are the [[Signature Ability|only known Pokémon]] that can have {{a|Merciless}} as an [[Ability]].
+{{left clear}}
+
+===Evolution===
+Mareanie evolves into {{p|Toxapex}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Poison
+|type2=Water
+|pictype=art
+|no1=0747
+|name1=Mareanie
+|type1-1=Poison
+|type2-1=Water
+|evo1=
+|no2=0748
+|name2=Toxapex
+|type1-2=Poison
+|type2-2=Water}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Poison|type2=Water}}
+{{Dex/NA|gen=VII}}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=113|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=136|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=It plunges the poison spike on its head into its prey. When the prey has weakened, Mareanie deals the finishing blow with its 10 tentacles.}}
+{{Dex/Entry1|v=Moon|entry=It's found crawling on beaches and seafloors. The coral that grows on {{p|Corsola}}'s head is as good as a five-star banquet to this Pokémon.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=They eat {{p|Corsola}} branches, so Mareanie are hated by craftsmen who work with Corsola branches that have naturally fallen off.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Aside from its head, its body parts regenerate quickly if they're cut off. After a good night's sleep, Mareanie is back to normal.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=307|reg2=Isle of Armor|num2=127|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=The first symptom of its sting is numbness. The next is an itching sensation so intense that it's impossible to resist the urge to claw at your skin.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Unlike their Alolan counterparts, the Mareanie of the Galar region have not yet figured out that the branches of {{p|Corsola}} are delicious.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=344|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=This Pokémon wanders the seaside looking for food. It often gets electric shocks from broken {{p|Pincurchin}} spines that it tries to eat.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It has excellent regenerative capabilities. Legs that a Mareanie has lost have a very bitter, astringent flavor—they're not suitable as food.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia (Bubbly)|num1=037}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=The first symptom of its sting is numbness. The next is an itching sensation so intense that it's impossible to resist the urge to claw at your skin.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{water color dark}}; background:#{{poison color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{water color dark}}; background:#{{poison color light}}| [[File:Pokédex Image Mareanie SM.png|x200px]]
+|style="border:2px solid #{{poison color light}}; background:#{{poison color light}} | [[File:Pokédex Image Mareanie SV.png|x200px]]
+|-
+| Mareanie in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Mareanie in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Poison|type2=Water}}
+{{Availability/NA|gen=VII}}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area={{rt|9|Alola}}, [[Melemele Sea]] ([[SOS Battle]])}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area={{rt|9|Alola}}, [[Melemele Sea]] ([[SOS Battle]])}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area={{rt|9|Galar}}, [[Motostoke Riverbank]], [[Giant's Mirror]]<br>[[Motostoke Riverbank/Dens|Motostoke Riverbank]]{{sup/8|Sw}}, [[East Lake Axewell/Dens|East Lake Axewell]], [[West Lake Axewell/Dens|West Lake Axewell]], [[South Lake Miloch/Dens|South Lake Miloch]], [[North Lake Miloch/Dens|North Lake Miloch]], [[Bridge Field/Dens|Bridge Field]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Giant's Cap/Dens|Giant's Cap]]{{sup/8|Sw}}, [[Lake of Outrage/Dens|Lake of Outrage]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Loop Lagoon]]<br>[[Loop Lagoon/Dens|Loop Lagoon]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=East Province: [[East Province (Area Two)|Area 2]], [[East Paldean Sea]]<br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Paldea)|Mareanie|3★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Poison|type2=Water}}
+{{Availability/NA|gen=VII}}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Rowlet Sea]], [[Rowlet Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Blushing Beach]]<sup><span style="color:#3A546B;">Night</span></sup>, [[Maricopia Reef]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Great Challenge|Mareanie Appears]]''}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Region|type=Poison|type2=Water}}
+{{eventAvail|{{gameabbrev7|SM}}|Easter Mareanie Egg|All|Japan|1|March 18 to April 9, 2017|link=List of local event Pokémon distributions in Pokémon Sun, Moon, Ultra Sun, and Ultra Moon#Mareanie 2}}
+{{eventAvail|{{gameabbrev7|SM}}|Korean Mareanie Egg|All|South Korea|1|April 29 to May 7, 2017|link=List of local event Pokémon distributions in Pokémon Sun, Moon, Ultra Sun, and Ultra Moon#Mareanie}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Poison|type2=Water}}
+{{HeldItems/Games2|Sun|Moon|Pokémon Sun and Moon}}
+{{HeldItems/Items1|Poison Barb|5|rows=3}}
+{{HeldItems/Games2|Ultra Sun|Ultra Moon|tcolor1=FFF|tcolor2=FFF|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Poison
+|type2=Water
+|HP=50
+|Attack=53
+|Defense=62
+|SpAtk=43
+|SpDef=52
+|Speed=45
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Poison
+|type2=Water
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=50
+|Ground=200
+|Rock=100
+|Bug=50
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=50
+|Grass=100
+|Electric=200
+|Psychic=200
+|Ice=50
+|Dragon=100
+|Dark=100
+|Fairy=50
+}}
+
+===Learnset===
+Mareanie is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Mareanie|Poison|Water|7}}
+{{learnlist/level9|1|Poison Sting|Poison|Physical|15|100|35||'''}}
+{{learnlist/level9|1|Peck|Flying|Physical|35|100|35}}
+{{learnlist/level9|5|Wide Guard|Rock|Status|—|—|10}}
+{{learnlist/level9|10|Bite|Dark|Physical|60|100|25}}
+{{learnlist/level9|15|Venoshock|Poison|Special|65|100|10||'''}}
+{{learnlist/level9|20|Recover|Normal|Status|—|—|5}}
+{{learnlist/level9|25|Pin Missile|Bug|Physical|25|95|20}}
+{{learnlist/level9|30|Toxic Spikes|Poison|Status|—|—|20}}
+{{learnlist/level9|35|Liquidation|Water|Physical|85|100|10||'''}}
+{{learnlist/level9|40|Acid Spray|Poison|Special|40|100|20||'''}}
+{{learnlist/level9|45|Poison Jab|Poison|Physical|80|100|20||'''}}
+{{learnlist/level9|50|Toxic|Poison|Status|—|90|10}}
+{{learnlist/levelf/9|Mareanie|Poison|Water|7}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Mareanie|Poison|Water|7}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM011|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/tm9|TM013|Acid Spray|Poison|Special|40|100|20||'''}}
+{{learnlist/tm9|TM021|Pounce|Bug|Physical|50|100|20}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm9|TM045|Venoshock|Poison|Special|65|100|10||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM091|Toxic Spikes|Poison|Status|—|—|20}}
+{{learnlist/tm9|TM102|Gunk Shot|Poison|Physical|120|80|5||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10||'''}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tm9|TM124|Ice Spinner|Ice|Physical|80|100|15}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10}}
+{{learnlist/tm9|TM142|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5}}
+{{learnlist/tm9|TM148|Sludge Bomb|Poison|Special|90|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM174|Haze|Ice|Status|—|—|30}}
+{{learnlist/tm9|TM175|Toxic|Poison|Status|—|90|10}}
+{{learnlist/tm9|TM185|Lunge|Bug|Physical|80|100|15}}
+{{learnlist/tm9|TM202|Pain Split|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM209|Muddy Water|Water|Special|90|85|10||'''}}
+{{learnlist/tm9|TM214|Sludge Wave|Poison|Special|95|100|10||'''}}
+{{learnlist/tmf/9|Mareanie|Poison|Water|7}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Mareanie|Poison|Water|7}}
+{{learnlist/breed9|{{MSP/H|0194|Wooper}}{{MSP/H|0195|Quagsire}}{{MSP/H|0283|Surskit}}{{MSP/H|0658|Greninja}}|Haze|Ice|Status|—|—|30|grid=4}}
+{{learnlist/breed9|{{MSP/H|0751|Dewpider}}{{MSP/H|0752|Araquanid}}|Infestation|Bug|Special|20|100|20|grid=4}}
+{{learnlist/breed9|{{MSP/H|0279|Pelipper}}{{MSP/H|0845|Cramorant}}|Spit Up|Normal|Special|—|100|10|grid=4}}
+{{learnlist/breed9|{{MSP/H|0279|Pelipper}}{{MSP/H|0845|Cramorant}}|Stockpile|Normal|Status|—|—|20|grid=4}}
+{{learnlist/breed9|{{MSP/H|0279|Pelipper}}{{MSP/H|0845|Cramorant}}|Swallow|Normal|Status|—|—|10|grid=4}}
+{{learnlist/breedf/9|Mareanie|Poison|Water|7}}
+
+===Side game data===
+{{Spindata/Head|type=Poison|type2=Water}}
+{{Spindata/Shuffle|col=6|type=Poison|ndex=747|num=786
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Constrict
+|skilldesc=Delays your opponent's disruptions even more.
+|amelia=1
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Poison|ndex=747
+|walk=2.92
+|hp=48
+|attack=68
+|defense=50
+|speed=60
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Poison|ndex=747|pdex=105
+|dex=Mareanie live together in groups, and each one has 10 tentacles and a poison spike on its head. You may spot Mareanie chasing {{p|Corsola}} now and then—they love the taste of Corsola branches.}}
+|-
+{{Spindata/GO|col=6|type=Poison|ndex=747
+|hatch=N/A
+|buddy=3
+|candy=Mareanie
+|evocandy=50
+|stamina=137
+|attack=98
+|defense=110
+|fast={{m|Bite}}, {{m|Poison Sting}}
+|special={{m|Sludge Wave}}, {{m|Gunk Shot}}, {{m|Brine}}
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Poison
+|type2=Water
+|ndex=0747
+|dex=Bubbly
+|pokodex=037
+|specialty1=Recycle
+|habitatdex=Bubbly
+|habitat1=004
+|habitat1name=Swaying flower bed and coral
+|idealhabitat=Warm
+|flavor=Bitter
+|favorite1=Garbage
+|favorite2=Lots of water
+|favorite3=Sharp stuff
+|favorite4=Colorful stuff
+|favorite5=Shiny stuff
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Poison
+|type2=Water
+|pictype=art
+|no1=0747
+|name1=Mareanie
+|type1-1=Poison
+|type2-1=Water
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 38}}
+|no2=0748
+|name2=Toxapex
+|type1-2=Poison
+|type2-2=Water}}
+
+===Sprites===
+{{Spritebox/Header|type=Poison|type2=Water}}
+{{Spritebox/NA|gen=VII}}
+{{Spritebox/7|ndex=747|crop=72}}
+{{Spritebox/8|ndex=747}}
+<!--{{Spritebox/9|ndex=0747}}-->
+{{Spritebox/HOME|ndex=0747}}
+{{Spritebox/Footer|747|Mareanie}}
+
+==In animation==
+[[File:James Mareanie.png|thumb|left|250px|Mareanie in {{aniseries|SM}}]]
+[[File:Alternately Colored Mareanie.png|thumb|250px|Differently colored Mareanie in ''Pokémon the Series: Sun & Moon'']]
+===Major appearances===
+====[[James's Mareanie]]====
+A female Mareanie debuted in ''[[SM012|The Sun, the Scare, the Secret Lair!]]'', where she was {{pkmn2|caught}} by [[James]]. She has a very strong affection for James.
+
+====Other====
+A [[List of alternately colored Pokémon in animation|differently colored]] Mareanie appeared in ''[[SM058|Fighting Back the Tears!]]'', where he evolved into a {{p|Toxapex}}. He used to have a crush on James's Mareanie. This one has purple tentacles, and green irises, which gives it a slight resemblance to James, especially the appearance he adopts when afflicted with Mareanie's poison.
+
+===Minor appearances===
+Multiple Mareanie debuted in ''[[SM012|The Sun, the Scare, the Secret Lair!]]'', where they scared off a group of {{p|Corsola}} that {{Ash}} was hoping to catch. {{an|Kiawe}} warned Ash that they were dangerous, causing them to flee.
+
+===Pokédex entries===
+{{Animedexheader|Alola}}
+{{Animedexbody|SM012|Mareanie|Rotom Dex|Mareanie, the Brutal Star Pokémon. A {{t|Poison}} and {{t|Water}} type. Their head spikes are poisonous and when they attack, they turn upside down and trap prey with their 10 legs.}}
+{{Animedexfooter/Pokémon|Alola}}
+
+==In the manga==
+[[File:Moon Mareanie Adventures.png|thumb|170px|Mareanie in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Mareanie debuted in ''[[PASM06|The Party Crasher and Guzma the Destroyer]]'', under the ownership of {{adv|Moon}}.
+{{-}}
+
+==In the TCG==
+{{main|Mareanie (TCG)}}
+==Trivia==
+* When encountered in an [[SOS Battle]] as an ally called by {{p|Corsola}}, Mareanie will attack the {{pkmn2|wild}} Corsola instead of attacking the player's Pokémon.
+
+===Origin===
+Mareanie appears to be based on a {{wp|crown-of-thorns starfish}}, a venomous starfish that preys on coral polyps (similar to how Mareanie preys on Corsola). The pointy top of its head appears to be based on a {{wp|crown}}. The lighter colors of its {{Shiny}} variant, in comparison to its normal colors, may reference how juvenile crown-of-thorns starfish have brightly-colored bodies that darken as they age.
+
+====Name origin====
+Mareanie may be a combination of ''marine'' and ''meanie''.
+
+Hidoide may be a combination of 酷い ''hidoi'' (cruel) and 海星 ''hitode'' (sea star).
+
+==In other languages==
+{{Other languages|type=Poison|type2=Water
+|ja=ヒドイデ ''Hidoide''|jameaning=From 酷い ''hidoi'' (cruel) and 海星 ''hitode'' (sea star)
+|fr=Vorastérie|frmeaning=From ''vorace'' (voracious) and ''astérie'' (sea star)
+|es=Mareanie|esmeaning=Same as English name
+|de=Garstella|demeaning=From ''garstig'' (nasty) and ''stella marina'' (Latin for "sea star")
+|it=Mareanie|itmeaning=Same as English name
+|ko=시마사리 ''Simasari''|komeaning=From 심하다 ''simhada'' (severe) and 불가사리 ''bulgasari'' (sea star)
+|zh_cmn=好壞星 / 好坏星 ''Hǎohuàixīng''|zh_cmnmeaning=From 好壞 / 好坏 ''hǎohuài'' (very bad) and 海星 ''hǎixīng'' (sea star)
+|zh_yue=好壞星 ''Hóuwaaihsīng''|zh_yuemeaning=From 好壞 ''hóuwaaih'' (very bad) and 海星 ''hóisīng'' (sea star)
+|pt_br=Mareanie|pt_brmeaning=Same as English name
+|hi=मीनटारा ''Meantaara''|himeaning=From मीन ''mīn'' (fish) or ''mean'' and तारा ''tārā'' (star)
+|ru=Марини ''Marini''|rumeaning=Transcription of English name
+|th=ฮิโดอิเดะ ''Hidoide''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[James's Mareanie]]
+<!--
+==References==
+<references/>-->
+
+==External links==
+{{Links/7|ndex=0747|name=Mareanie|url=mareanie}}
+
+{{PokémonPrevNext/Head|type=Poison|type2=Water}}
+{{PokémonPrevNext/Pokémon|type=Poison|prevnum=0746|prev=Wishiwashi|nextnum=0748|next=Toxapex}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category:Pokémon in the Lental Photodex]]
+
+[[de:Garstella]]
+[[es:Mareanie]]
+[[fr:Vorastérie]]
+[[it:Mareanie]]
+[[ja:ヒドイデ]]
+[[zh:好坏星]]

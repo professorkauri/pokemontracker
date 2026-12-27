@@ -1,0 +1,366 @@
+{{PokémonPrevNext/Head|type=Fairy|type2=Fighting}}
+{{PokémonPrevNext/GO|species=Iron Valiant}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=1005|prev=Roaring Moon|nextnum=1007|next=Koraidon|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Iron Valiant
+|jname=テツノブジン
+|tmname=Tetsunobujin
+|ndex=1006
+|type1=Fairy
+|type2=Fighting
+|category=Paradox
+|height-ftin=4'07"
+|height-m=1.4
+|weight-lbs=77.2
+|weight-kg=35.0
+|abilitylayout=1
+|ability1=Quark Drive
+|ability2=
+|abilityd=
+|egggroupn=0
+|egggroup1=No Eggs Discovered
+|egggroup2=
+|eggcycles=50
+|evtotal=3
+|evhp=0
+|evat=3
+|evde=0
+|evsa=0
+|evsd=0
+|evsp=0
+|expyield=295
+|lv100exp=1250000
+|gendercode=255
+|color=White
+|catchrate=10
+|body=12
+|generation=9
+|friendship=0
+}}
+'''Iron Valiant''' ([[List of Japanese Pokémon names|Japanese]]: '''テツノブジン''' ''Tetsunobujin'') is a dual-type {{2t|Fairy|Fighting}} [[Paradox Pokémon]] introduced in [[Generation IX]].
+
+While it is not known to [[Evolution|evolve]] into or from any other Pokémon, Iron Valiant is said to be a future relative of {{p|Gardevoir}} and {{p|Gallade}} or a version of them from a parallel timeline.
+
+==Biology==
+Iron Valiant is a mechanical, bipedal Pokémon whose appearance retains numerous visual traits from both Gardevoir and Gallade. Its arms consist of gauntlets with large magenta blades protruding from the sides, which it can detach and combine to serve as a deadly double-edged weapon. The blades can be coated in a {{m|Psycho Cut|magical energy}} for additional offensive power. Its head spikes outward twice from both sides and is covered by a green curved piece resembling hair with two cone-shaped structures at the back of its head, and a teal head crest, somewhat akin to a gladiator's helmet. The centerpiece on its chest is a hollow magenta core, which can extend in order to fire ranged attacks akin to a cannon. Five petal-shaped white and green guards tinged with magenta at the ends adorn its torso, resembling a dress.
+
+According to an article from an April issue of {{DL|Magazines in the Pokémon world|Occulture}} magazine, Iron Valiant's name is borrowed from that of an object described in the [[Violet Book]]. An unproven theory claims that it is a robot built as the product of a mad scientist's efforts to create the most powerful psychic Pokémon. According to eyewitnesses, Iron Valiant is similar in appearance to both {{p|Gardevoir}} and {{p|Gallade}}. It is also said to be a cruel Pokémon, willing to take its shining blade and cut down anyone confronting it without hesitation. Alternatively, it can keep the blades connected to its arms and attack by spinning the upper half of its body independently from the lower half. When it falls asleep, it turns itself off, causing the pink energy on its "ponytails", cannon, blades, feet and dress to turn black.
+
+According to [[AI Turo]], Iron Valiant is a descendant of both Gardevoir and Gallade from the distant future. However, according to a version of [[Professor Turo]] that was summoned at the [[Crystal Pool]], Iron Valiant is a counterpart of Gardevoir and Gallade from {{Pkmn|multiverse|another timeline}}. Its true origin is unknown. Iron Valiant was brought to the depths of [[Area Zero]] by a [[time machine]] built by Professor Turo ten years ago. 200 years ago, [[Heath]] also encountered Iron Valiant, as seen in the Violet Book, though it is unclear how it arrived there at the time.
+<gallery widths=150px heights=150px>
+1006Iron Valiant Dream.png|Iron Valiant with its blades attached
+IronValiantChestCore.png|Engaging its chest cannon while using {{m|Shadow Ball}}
+Iron Valiant spin.png|Performing a spin attack with its upper body
+</gallery>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fairy|type2=Fighting}}
+{{Dex/NA|gen=IX}}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=398|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It has some similarities to a mad scientist’s invention covered in a paranormal magazine.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It's possible that this is the object listed as Iron Valiant in a [[Violet Book|certain expedition journal.]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{fighting color dark}}; background:#{{fairy color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{fairy color light}}; background:#{{fairy color light}} | [[File:Pokédex Image Iron Valiant SV.png|x200px]]
+|-
+| Iron Valiant in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Fairy|type2=Fighting}}
+{{Availability/NA|gen=IX}}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1/None|1|v=Scarlet|area=[[Union Circle]]}}
+{{Availability/Entry1|1|v=Violet|t=FFF|area=[[Area Zero]]}}
+{{Availability/Entry1/None|1|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fairy|type2=Fighting}}
+{{Availability/NA|gen=IX}}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Poké Fair [[sync pair scout]]: {{sync|Bede|Iron Valiant|sygna=y}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Language/Region|type=Fairy|type2=Fighting}}
+{{eventAvail|{{gameabbrev9|SV}}|CoroCoro Iron Valiant|All|Online|75|December 15, 2023 to February 14, 2024|link=List of event Pokémon distributions in Pokémon Scarlet and Violet#CoroCoro Roaring Moon & Iron Valiant}}
+|}
+
+=====[[Poké Portal News]]=====
+{{eventAvail/h|Tera Type|type=Fairy|type2=Fighting|lochide=yes}}
+{{eventAvail|{{gameabbrev9|V}}|Roaring Moon and Iron Valiant the Unrivaled|Fairy|hide|100|October 3 to 12, 2025|link=Poké Portal News/2025#October 3 to 12, 2025}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Fairy|type2=Fighting}}
+{{HeldItems/Games2|Scarlet|Violet|gcolor1=FFF|tcolor1={{Scarlet color}}|tcolor2=FFF|Pokémon Scarlet and Violet}}
+{{HeldItems/Items1|Booster Energy|size=24px|5}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Fairy
+|type2=Fighting
+|HP=74
+|Attack=130
+|Defense=90
+|SpAtk=120
+|SpDef=60
+|Speed=116
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Fairy
+|type2=Fighting
+|Normal=100
+|Fighting=50
+|Flying=200
+|Poison=200
+|Ground=100
+|Rock=50
+|Bug=25
+|Ghost=100
+|Steel=200
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=200
+|Ice=100
+|Dragon=0
+|Dark=25
+|Fairy=200
+|notes=yes
+|fairy=yes
+|newdragon=1
+}}
+
+===Learnset===
+Iron Valiant is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Iron Valiant|Fairy|Fighting|9}}
+{{learnlist/level9|1|Disable|Normal|Status|—|100|20}}
+{{learnlist/level9|1|Double Team|Normal|Status|—|—|15}}
+{{learnlist/level9|1|Shadow Sneak|Ghost|Physical|40|100|30}}
+{{learnlist/level9|1|Fury Cutter|Bug|Physical|40|95|20}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/level9|7|Hypnosis|Psychic|Status|—|60|20}}
+{{learnlist/level9|14|Feint|Normal|Physical|30|100|10}}
+{{learnlist/level9|21|Future Sight|Psychic|Special|120|100|10}}
+{{learnlist/level9|28|Dazzling Gleam|Fairy|Special|80|100|10||'''}}
+{{learnlist/level9|35|Psycho Cut|Psychic|Physical|70|100|20}}
+{{learnlist/level9|42|Night Slash|Dark|Physical|70|100|15}}
+{{learnlist/level9|49|Leaf Blade|Grass|Physical|90|100|15}}
+{{learnlist/level9|56|Moonblast|Fairy|Special|95|100|15||'''}}
+{{learnlist/level9|63|Close Combat|Fighting|Physical|120|100|5||'''}}
+{{learnlist/level9|70|Knock Off|Dark|Physical|65|100|20}}
+{{learnlist/level9|77|Destiny Bond|Ghost|Status|—|—|5}}
+{{learnlist/level9|84|Wide Guard|Rock|Status|—|—|10}}
+{{learnlist/level9|84|Quick Guard|Fighting|Status|—|—|15}}
+{{learnlist/level9|91|Spirit Break|Fairy|Physical|75|100|15||'''}}
+{{learnlist/levelf/9|Iron Valiant|Fairy|Fighting|9}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Iron Valiant|Fairy|Fighting|9}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20||'''}}
+{{learnlist/tm9|TM016|Psybeam|Psychic|Special|65|100|20}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/tm9|TM029|Hex|Ghost|Special|65|100|10}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm9|TM041|Stored Power|Psychic|Special|20|100|10}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM054|Psyshock|Psychic|Special|80|100|10}}
+{{learnlist/tm9|TM057|False Swipe|Normal|Physical|40|100|40}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM061|Shadow Claw|Ghost|Physical|70|100|15}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM073|Drain Punch|Fighting|Physical|75|100|10||'''}}
+{{learnlist/tm9|TM074|Reflect|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM079|Dazzling Gleam|Fairy|Special|80|100|10||'''}}
+{{learnlist/tm9|TM080|Metronome|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM092|Imprison|Psychic|Status|—|—|10}}
+{{learnlist/tm9|TM098|Skill Swap|Psychic|Status|—|—|10}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM105|X-Scissor|Bug|Physical|80|100|15}}
+{{learnlist/tm9|TM109|Trick|Psychic|Status|—|100|10}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10}}
+{{learnlist/tm9|TM112|Aura Sphere|Fighting|Special|80|—|20||'''}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tm9|TM117|Hyper Voice|Normal|Special|90|100|10}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10}}
+{{learnlist/tm9|TM122|Encore|Normal|Status|—|100|5}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15||'''}}
+{{learnlist/tm9|TM136|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/tm9|TM138|Psychic Terrain|Psychic|Status|—|—|10}}
+{{learnlist/tm9|TM139|Misty Terrain|Fairy|Status|—|—|10}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5||'''}}
+{{learnlist/tm9|TM161|Trick Room|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM167|Close Combat|Fighting|Physical|120|100|5||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20}}
+{{learnlist/tm9|TM184|Vacuum Wave|Fighting|Special|40|100|30||'''}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM213|Coaching|Fighting|Status|—|—|10}}
+{{learnlist/tm9|TM217|Future Sight|Psychic|Special|120|100|10}}
+{{learnlist/tm9|TM218|Expanding Force|Psychic|Special|80|100|10}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tmf/9|Iron Valiant|Fairy|Fighting|9}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Iron Valiant|Fairy|Fighting|9}}
+{{learnlist/breed9null}}
+{{learnlist/breedf/9|Iron Valiant|Fairy|Fighting|9}}
+
+===Side game data===
+{{Spindata/Head|type=Fairy|type2=Fighting}}
+{{Spindata/GO|col=6|type=Fairy|ndex=1006
+|hatch=N/A
+|buddy=20
+|evolution=N/A
+|stamina=179
+|attack=279
+|defense=171
+|fast=
+|special=
+}}
+|}
+
+===Evolution data===
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-1
+|type1=Fairy
+|type2=Fighting
+|pictype=art
+|no1=1006
+|name1=Iron Valiant
+|type1-1=Fairy
+|type2-1=Fighting}}
+</div>
+
+===Sprites===
+{{Spritebox/Header|type=fairy|type2=fighting}}
+{{Spritebox/NA|gen=IX}}
+<!--{{Spritebox/9|ndex=1006}}-->
+{{Spritebox/HOME|ndex=1006}}
+{{Spritebox/Footer|1006|Iron Valiant}}
+
+==In animation==
+===Main series===
+====Major appearances====
+====Minor appearances====
+
+==In the manga==
+==In the TCG==
+{{main|Iron Valiant (TCG)}}
+
+==Trivia==
+* No other Pokémon has the same [[List of Pokémon with unique type combinations|type combination]] as Iron Valiant.
+** Its types are the secondary types of the Pokémon it is based on.
+** It is also the only future Paradox Pokémon with a unique type combination.
+* Iron Valiant is the only Fighting type that is unable to learn {{m|Facade}}.
+* Iron Valiant is the only [[Paradox Pokémon]] to be based on more than one Pokémon.
+** It is also the only one to be based on a [[Generation IV]] Pokémon.
+* Although Iron Valiant can learn {{m|Skill Swap}} via [[TM]], normally it will fail as {{a|Quark Drive}} cannot be swapped.
+** However, Iron Valiant can use this move if Quark Drive is first replaced by another ability due to moves like {{m|Simple Beam}} or {{m|Worry Seed}}.
+* Iron Valiant and {{p|Roaring Moon}} can be considered counterparts of one another.
+** They share a base stat total of 590 instead of the 570 found in most other non-{{pkmn2|Legendary}} Paradox Pokémon.
+** Both possess a weakness to their primary type and a resistance to their secondary type. Iron Valiant, Fairy/Fighting, is weak to Fairy and resistant to Fighting; Roaring Moon, Dragon/Dark, is weak to Dragon and resistant to Dark.
+** Both are separated from the other non-Legendary Paradox Pokémon in [[List of Pokémon by Paldea Pokédex number|Paldea Pokédex]] and [[List of Pokémon by National Pokédex number|National Pokédex]] numbering.
+** Both are not covered in any editions of {{DL|Magazines in the Pokémon world|Occulture}} magazine in the [[Naranja Academy]]{{sup/9|S}}/[[Uva Academy]]{{sup/9|V}} entrance hall, with the editions covering them being found in the lab on [[Poco Path]] instead.
+** They are both the final and highest-[[level]]ed Pokémon used by [[Professor Sada]]{{sup/9|S}}/[[Professor Turo]]{{sup/9|V}} in their first {{pkmn|battle}}, as well as the only Pokémon on their team with the held item [[Booster Energy]].
+** Both became 7 star raids at the same time.
+
+===Origin===
+Iron Valiant is based on a fusion of {{p|Gardevoir}} and {{p|Gallade}}, including traits from the [[Mega Evolution|Mega-Evolved]] forms of both Pokémon. It also seems to be based on a {{wp|paladin}}. Like Gallade, Iron Valiant's blades resemble {{wp|tonfa}}s while sheathed in its arms, but form a sort of dual-headed {{wp|glaive}} or other similar bladed {{wp|polearm}} when joined together. Its lack of the red "spikes" in its chest that were described as Gardevoir's "heart" is possibly a pun on "heartless".
+
+====Name origin====
+Iron Valiant is literally ''iron valiant''.
+
+Tetsunobujin can be taken literally as 鉄の武人 ''tetsu no bujin'' (iron warrior).
+
+==In other languages==
+{{Other languages|type=Fairy|type2=Fighting
+|ja=テツノブジン ''Tetsunobujin''|jameaning=From 鉄の武人 ''tetsu no bujin'' (iron warrior)
+|fr=Garde-de-Fer|frmeaning=From ''garde de fer'' (iron guard)
+|es=Ferropaladín|esmeaning= From the prefix ''{{wp|ferro}}-'' (iron) and ''paladín'' (paladin)
+|de=Eisenkrieger|demeaning=From ''Eisen'' (iron) and ''Krieger'' (warrior)
+|it=Eroeferreo|itmeaning=From ''eroe'' (hero) and ''ferreo'' (iron)
+|ko=무쇠무인 ''Musoemuin''|komeaning=From 무쇠 ''musoe'' (cast iron) and 무인 (武人) ''muin'' (warrior)
+|zh_cmn=鐵武者 / 铁武者 ''Tiěwǔzhě''|zh_cmnmeaning=From 鐵 / 铁 ''tiě'' (iron) and 武者 ''wǔzhě'' (warrior)
+|zh_yue=鐵武者 ''Titmóuhjé''|zh_yuemeaning=From 鐵 ''tit'' (iron) and 武者 ''móuhjé'' (warrior)
+|pt_br=Valentia Férrea|pt_brmeaning=From ''valentia'' (valiantness) and ''férrea'' (ferrous)
+|hi=आइरनयोद्धा ''Ironyoddha''|himeaning=From ''iron'' and योद्धा ''yoddhā'' (warrior, fighter)
+|ru=Железный Воин ''Zheleznyy Voin''|rumeaning=From железный ''zheleznyy'' (of iron) and воин ''voin'' (warrior)
+|th=นักรบเหล็ก ''Nakroplek''|thmeaning=From นักรบ ''nakrop'' (warrior) and เหล็ก ''lek'' (iron)
+}}
+
+==Related articles==
+* [[Paradox Pokémon]]
+* [[Violet Book]]
+* [[Artificial Pokémon]]
+* [[Weaponry in the Pokémon world]]
+<!--
+==References==
+<references/>-->
+
+==External links==
+{{Links/9|ndex=1006|name=Iron Valiant|url=iron-valiant|overstrat=iron-valiant}}
+
+{{Paradox Pokémon}}
+
+{{PokémonPrevNext/Head|type=Fairy|type2=Fighting}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=1005|prev=Roaring Moon|nextnum=1007|next=Koraidon}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Paradox Pokémon]]
+[[Category:Future Pokémon]]
+
+[[de:Eisenkrieger]]
+[[es:Ferropaladín]]
+[[fr:Garde-de-Fer]]
+[[it:Eroeferreo]]
+[[ja:テツノブジン]]
+[[zh:铁武者]]

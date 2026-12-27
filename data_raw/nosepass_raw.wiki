@@ -1,0 +1,604 @@
+{{PokémonPrevNext/Head|type=Rock}}
+{{PokémonPrevNext/GO|species=Nosepass}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0298|prev=Azurill|nextnum=0300|next=Skitty|round=none}}
+{{PokémonPrevNext/Disambig|species=Nosepass}}
+|}
+{{Pokémon Infobox
+|name=Nosepass
+|jname=ノズパス
+|jtranslit=Nozupasu
+|tmname=Nosepass
+|ndex=0299
+|type1=Rock
+|category=Compass
+|height-ftin=3'03"
+|height-m=1.0
+|weight-lbs=213.8
+|weight-kg=97.0
+|abilitylayout=2
+|ability1=Sturdy
+|ability2=Magnet Pull
+|abilityd=Sand Force
+|egggroupn=1
+|egggroup1=Mineral
+|eggcycles=20
+|evtotal=1
+|evde=1
+|expyield=75
+|oldexp=108
+|lv100exp=1,000,000
+|gendercode=127
+|color=Gray
+|catchrate=255
+|body=12
+|generation=3
+|friendship=70
+}}
+'''Nosepass''' ([[List of Japanese Pokémon names|Japanese]]: '''ノズパス''' ''Nosepass'') is a {{type|Rock}} {{OBP|Pokémon|species}} introduced in [[Generation III]].
+
+It [[Evolution|evolve]]s into {{p|Probopass}} when [[level]]ed up in a [[special magnetic field]] or when exposed to a [[Thunder Stone]].
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.)
+
+==Biology==
+Nosepass is a blue, angular, bipedal {{OBP|Pokémon|species}} that closely resembles a {{wp|Moai}}. Its bright red, triangular nose is highly magnetic and slightly resembles a 3D arrow. This nose functions as an {{wp|electromagnet}} and always points north. Nosepass's body is composed of a {{a|Sturdy|durable substance}} resembling volcanic rock. It has arms and legs without any visible joints and small, circular holes on the undersides. Its arms resemble compass needles. It has similar circular holes on the sides of its head. Its eyes, covered by dark, somewhat mask-like markings, have the appearance of being closed.
+
+Nosepass cannot go near others, since it would repel them with its magnetic nose. Its magnetism becomes stronger in cold seasons. To protect itself when in danger, it raises its magnetism and draws iron objects to its body. This technique is also used to capture prey, though it can pull natural enemies close too. Because it always points north, Nosepass has historically been used as a compass for travelers. Nosepass only moves a little over 3/8 of an inch each year, but can quickly spin its body into the ground like a drill during emergency situations. It lives in {{DL|List of Pokémon by habitat|Cave Pokémon|caves}}. {{p|Metang}} are natural predators of Nosepass.
+
+===Evolution===
+Nosepass evolves into {{p|Probopass}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Rock
+|pictype=art
+|no1=0299
+|name1=Nosepass
+|type1-1=Rock
+|evo1=
+|no2=0476
+|name2=Probopass
+|type1-2=Rock
+|type2-2=Steel}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Rock}}
+{{Dex/NA|gen=III}}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|num1=060|reg2=Kanto}}
+{{Dex/Entry1|v=Ruby|t=FFF|entry=<sc>Nosepass</sc>'s magnetic nose is always pointed to the north. If two of these {{ScPkmn}} meet, they cannot turn their faces to each other when they are close because their magnetic noses repel one another.}}
+{{Dex/Entry1|v=Sapphire|t=FFF|entry=<sc>Nosepass</sc> had been said to be completely unmoving, with its magnetic nose pointed due north. However, close observation has revealed that the {{ScPkmn}} actually moves by a little over {{tt|3/8 of an inch|1 centimeter}} every year.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=Its body emits a powerful magnetism. It feeds on prey that is pulled in by the force. Its magnetism is stronger in cold seasons.}}
+{{Dex/Entry2|v=FireRed|v2=LeafGreen|entry=Its magnetic nose consistently faces north. Travelers check <sc>Nosepass</sc> to get their bearings.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=155|label1={{gameIcon|Pt}}:|reg2=Johto}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=Its nose is a magnet. As a result, this Pokémon always keeps its face pointing north.}}
+{{Dex/Entry1|v=Platinum|entry=When endangered, it may protect itself by raising its magnetism and drawing iron objects to its body.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=If two of these meet, they cannot get too close because their noses repel each other.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=164|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=When endangered, it may protect itself by raising its magnetism and drawing iron objects to its body.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Its magnetic nose always faces north and draws iron objects to its body to protect itself better.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=093|reg3=Mountain Kalos|reg4=Hoenn|num4=061}}
+{{Dex/Entry1|v=X|t=FFF|entry=Its magnetic nose always faces north and draws iron objects to its body to protect itself better.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Its magnetic nose consistently faces north. Travelers check Nosepass to get their bearings.}}
+{{Dex/Entry1|t=FFF|v=Omega Ruby|entry=Nosepass's magnetic nose is always pointed to the north. If two of these Pokémon meet, they cannot turn their faces to each other when they are close because their magnetic noses repel one another.}}
+{{Dex/Entry1|t=FFF|v=Alpha Sapphire|entry=Nosepass had been said to be completely unmoving, with its magnetic nose pointed due north. However, close observation has revealed that the Pokémon actually moves by a little over 3/8 of an inch every year.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=198|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=254|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=The magnet in Nosepass's nose provides an unerring compass, making it an excellent partner for Trainers going on a journey.}}
+{{Dex/Entry1|v=Moon|entry=It uses powerful magnetism to drag its prey toward it. It's also been known to pull in metal, which it collects and uses to protect itself.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It moves less than an inch a year, but when it's in a jam, it will spin and drill down into the ground in a split second.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=It hunts without twitching a muscle by pulling in its prey with powerful magnetism. But sometimes it pulls natural enemies in close.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=190}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword and Shield]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=Its nose is a magnet. As a result, this Pokémon always keeps its face pointing north.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Once the people of Hisui discovered that its red nose always points north, they grew to rely on it greatly when traveling afar. The nose seems to work in a similar way to ancient compasses.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=107|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The magnet in Nosepass's nose provides an unerring compass, making this Pokémon an excellent partner for Trainers going on a journey.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=When endangered, it may protect itself by increasing its magnetism and drawing nearby iron objects to its body.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{rock color dark}}; background:#{{rock color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="{{roundy|20px}} border:2px solid #{{rock color dark}}; background:#{{rock color light}};" | [[File:Pokédex Image Nosepass SM.png|x200px]]
+| style="border:2px solid #{{rock color dark}}; background:#{{rock color light}}; {{roundy|5px}};" | [[File:Pokédex Image Nosepass SV Kitakami.png|x200px]]
+|-
+| Nosepass in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Nosepass in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Rock}}
+{{Availability/NA|gen=III}}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|area=[[Granite Cave]] ({{m|Rock Smash}})}}
+{{Availability/Entry1|v=Emerald|t=FFF|area=[[Granite Cave]] ({{m|Rock Smash}})}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Pyrite Colosseum]], [[Realgam Colosseum]], [[Poké Spot]]s {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area={{rt|206|Sinnoh}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry1|v=Platinum|area=[[Mt. Coronet]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{safari|Johto}} (tall grass in Meadow with 35 Peak points)}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2/None|v=Black|v2=White}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[Chargestone Cave]], [[Clay Tunnel]], [[Underground Ruins]]<br>{{rt|6|Unova}} ([[Hidden Grotto]]){{tt|*|Near Mistralton Cave}}}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Icy Cave}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|10|Kalos}} ([[Horde Encounter]])<br>[[Friend Safari]] ([[Friend Safari#Rock-type Safari|Rock]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[Granite Cave]] ({{m|Rock Smash}})}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Akala Outskirts]]}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Akala Outskirts]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area={{rt|206|Sinnoh}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Coronet Highlands]]:''' [[Celestica Ruins]], [[Primeval Grotto]] and nearby, massive [[mass outbreak]]s
+<div style="border-bottom: 1px solid black;"></div>
+'''Coronet Highlands:''' Primeval Grotto, [[Sacred Plaza]], [[Cloudcap Pass]]<sup>Shaking ore deposits</sup>}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Oni Mountain]], [[Oni's Maw]], [[Wistful Fields]], [[Paradise Barrens]], [[Kitakami Wilds]]<br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Kitakami)|Nosepass|3★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Rock}}
+{{Availability/NA|gen=III}}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Pinball: R&S|link=Pokémon Pinball: Ruby & Sapphire|color={{ruby color}}|t=fff|area=Cave ([[Ruby Field|Both]] [[Sapphire Field|Fields]])}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 44, Forever Level 9, Pair Trozei, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Frosty Forest]] (3F-6F), [[Desert Region]] (1F-6F), [[Oddity Cave]] (B11F-B12F)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Blizzard Island]] (1F-20F), [[Crevice Cave]] (B1F-B10F, Lower Crevice Cave B1F-B4F), [[Mt. Avalanche]] (1F-19F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Blizzard Island]] (1F-20F), [[Crevice Cave]] (B1F-B10F, Lower Crevice Cave B1F-B4F), [[Mt. Avalanche]] (1F-19F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|color={{SoA color}}|link=Pokémon Ranger: Shadows of Almia|area={{OBP|Marine Cave|Ranger}}}}
+<!--{{Availability/Entry1|v=MD Stormy|link=Pokémon Mystery Dungeon (WiiWare)|color={{water color}}|area=}}-->
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Cave: [[Everspring Valley]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Model Train Room#Working Gears|Model Train Room: Working Gears]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Pitch-Black Cavern#Stage 2|Pitch-Black Cavern: Stage 2]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dark Land#Murky Cavern|Dark Land: Murky Cavern]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Pinsir Sea]], [[Jirachi Sea]], [[Rayquaza Sea]], [[Arceus Sea]], [[Jirachi Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Frosty Forest]] (4F-9F), [[Desert Region]] (1F-6F), [[Fantasy Strait]] (22F-24F)<br/>Fainted Pokémon: [[Lapis Cave]], [[Silver Trench]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 272]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Roxanne|Nosepass}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Rock}}
+{{HeldItems/Games2|Diamond|Pearl|Pokémon Diamond and Pearl Versions}}
+{{HeldItems/Items1|Hard Stone|5|rows=6}}
+{{HeldItems/Games1|Platinum|Pokémon Platinum Version}}
+{{HeldItems/Games2|HeartGold|SoulSilver|Pokémon HeartGold and SoulSilver Versions}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=FFF|Pokémon Black and White Versions 2}}
+{{HeldItems/Games2|X|Y|tcolor1=fff|Pokémon X and Y}}
+{{HeldItems/Games2|Omega Ruby|Alpha Sapphire|tcolor1=fff|tcolor2=fff|Pokémon Omega Ruby and Alpha Sapphire}}
+{{HeldItems/Games2|Sun|Moon|Pokémon Sun and Moon}}
+{{HeldItems/Items1|Magnet|5|rows=3}}
+{{HeldItems/Games2|Ultra Sun|Ultra Moon|tcolor1=FFF|tcolor2=FFF|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Games2|Brilliant Diamond|Shining Pearl|Pokémon Brilliant Diamond and Shining Pearl}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Iron Chunk|30|Ball of Mud|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Rock
+|HP=      30
+|Attack=  45
+|Defense=135
+|SpAtk=   45
+|SpDef=   90
+|Speed=   30}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Rock
+|Speed=1
+|SpeedMax=2
+|Power=3
+|PowerMax=4
+|Technique=2
+|TechniqueMax=3
+|Stamina=4
+|StaminaMax=5
+|Jump=2
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Rock
+|Normal=   50
+|Fighting=200
+|Flying=   50
+|Poison=   50
+|Ground=  200
+|Rock=    100
+|Bug=     100
+|Ghost=   100
+|Steel=   200
+|Fire=     50
+|Water=   200
+|Grass=   200
+|Electric=100
+|Psychic= 100
+|Ice=     100
+|Dragon=  100
+|Dark=    100
+|Fairy=   100}}
+
+===Learnset===
+Nosepass is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Nosepass|Rock|Rock|3}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35||}}
+{{learnlist/level9|4|Harden|Normal|Status|—|—|30||}}
+{{learnlist/level9|7|Block|Normal|Status|—|—|5||}}
+{{learnlist/level9|10|Rock Throw|Rock|Physical|50|90|15||'''}}
+{{learnlist/level9|13|Thunder Wave|Electric|Status|—|90|20||}}
+{{learnlist/level9|16|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/level9|19|Spark|Electric|Physical|65|100|20||}}
+{{learnlist/level9|22|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/level9|25|Power Gem|Rock|Special|80|100|20||'''}}
+{{learnlist/level9|28|Rock Blast|Rock|Physical|25|90|10||'''}}
+{{learnlist/level9|31|Discharge|Electric|Special|80|100|15||}}
+{{learnlist/level9|34|Sandstorm|Rock|Status|—|—|10||}}
+{{learnlist/level9|37|Earth Power|Ground|Special|90|100|10||}}
+{{learnlist/level9|40|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/level9|43|Lock-On|Normal|Status|—|—|5||}}
+{{learnlist/level9|43|Zap Cannon|Electric|Special|120|50|5||}}
+{{learnlist/levelf/9|Nosepass|Rock|Rock|3}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Nosepass|Rock|Rock|3}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20||}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM048|Volt Switch|Electric|Special|70|100|20||}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm9|TM051|Sandstorm|Rock|Status|—|—|10||}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15||}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15||}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15||}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM076|Rock Blast|Rock|Physical|25|90|10||'''}}
+{{learnlist/tm9|TM079|Dazzling Gleam|Fairy|Special|80|100|10||}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20||}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10||}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20||}}
+{{learnlist/tm9|TM089|Body Press|Fighting|Physical|80|100|10||}}
+{{learnlist/tm9|TM093|Flash Cannon|Steel|Special|80|100|10||''}}
+{{learnlist/tm9|TM101|Power Gem|Rock|Special|80|100|20||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15||}}
+{{learnlist/tm9|TM116|Stealth Rock|Rock|Status|—|—|20||}}
+{{learnlist/tm9|TM121|Heavy Slam|Steel|Physical|—|100|10||''}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10||}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||}}
+{{learnlist/tm9|TM150|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||}}
+{{learnlist/tm9|TM170|Steel Beam|Steel|Special|140|95|5||''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM176|Sand Tomb|Ground|Physical|35|85|15||}}
+{{learnlist/tm9|TM178|Gravity|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM179|Smack Down|Rock|Physical|50|100|15||'''}}
+{{learnlist/tm9|TM186|High Horsepower|Ground|Physical|95|95|10||}}
+{{learnlist/tm9|TM202|Pain Split|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM220|Meteor Beam|Rock|Special|120|90|10||'''}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Nosepass|Rock|Rock|3}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Nosepass|Rock|Rock|3}}
+{{learnlist/breed9|{{MSP/H|0074|Geodude}}{{MSP/H|0074-Alola|Geodude}}{{MSP/H|0075|Graveler}}{{MSP/H|0075-Alola|Graveler}}{{MSP/H|0076|Golem}}{{MSP/H|0076-Alola|Golem}}{{MSP/H|0185|Sudowoodo}}{{MSP/H|0712|Bergmite}}{{MSP/H|0713|Avalugg}}{{MSP/H|0713-Hisui|Avalugg}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}|Double-Edge|Normal|Physical|120|100|15|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0185|Sudowoodo}}|Head Smash|Rock|Physical|150|80|5||'''|grid=6}}
+{{learnlist/breed9|{{MSP/H|0074|Geodude}}{{MSP/H|0074-Alola|Geodude}}{{MSP/H|0075|Graveler}}{{MSP/H|0075-Alola|Graveler}}{{MSP/H|0878|Cufant}}{{MSP/H|0879|Copperajah}}|Rollout|Rock|Physical|30|90|20||'''|grid=6}}
+{{learnlist/breed9|{{MSP/H|0476|Probopass}}{{MSP/H|0713|Avalugg}}{{MSP/H|0713-Hisui|Avalugg}}{{MSP/H|0874|Stonjourner}}{{MSP/H|0934|Garganacl}}|Wide Guard|Rock|Status|—|—|10|||grid=6}}
+{{learnlist/breedf/9|Nosepass|Rock|Rock|3}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg fighting color}}; border: 3px solid #{{tcg fighting color dark}}"
+|-
+! style="background: #{{tcg fighting color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg fighting color light}}; {{roundytr|5px}}" | Card
+|- style="background:#fff"
+| {{m|Sharpen}}
+| [[Nosepass (Legends Awakened 109)]]<br>[[Nosepass (EX Deoxys 42)]]
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Supersonic}}
+| style="background:#fff; {{roundybr|5px}}" | [[Nosepass (EX Holon Phantoms 25)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Rock}}
+{{Spindata/PinballRS|col=3|type=Rock|ndex=299|acquisition=Catch}}
+{{Spindata/Trozei|col=3|type=Rock|ndex=299|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Rock|ndex=299
+|body=1
+|rate=7.4
+|area=Echo Cave
+|P1=This nose is a magnet!
+|P2=Hmm... I think my health has fallen to about halfway.
+|P3=I can't take much more... Even my nose is losing magnetism...
+|PL=OK! I went up a level! I can pinpoint north now!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Rock|ndex=299
+|body=1
+|rate=6.4
+|IQ=E
+}}
+|-
+{{Spindata/PSMD|col=6|type=Rock|ndex=299
+|coset=3
+|conto={{p|Dwebble}}, {{p|Crustle}}, {{p|Spewpa}}
+|recruitment=Talk to in [[Sahra Town]]
+|P1=Let's get on with it. I don't mind making money during one of these adventures.
+|P2=Argh... It's almost more than I can take...
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Rock
+|group=Rock
+|assist=Rock
+|field=Crush
+|fieldpower=2
+|num=044
+|browser=It {{m|rock Throw|hurls stones}} to attack.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Rock
+|att=1
+|def=5
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Rock|ndex=299
+|walk=1.58
+|hp=41
+|attack=71
+|defense=61
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Rock|ndex=299
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Rock|ndex=299|num=406
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Block Smash
+|skilldesc=Clears one unbreakable-block disruption without fail.
+}}
+|-
+{{Spindata/GO|col=6|type=Rock|ndex=299
+|hatch=N/A
+|buddy=3
+|candy=Nosepass
+|evolution={{candy|Nosepass}}50 + {{bag/GO|Magnetic Lure Module}}
+|stamina=102
+|attack=82
+|defense=215
+|fast={{m|Rock Throw}}, {{m|Spark}}
+|special={{m|Rock Blast}}, {{m|Rock Slide}}, {{m|Thunderbolt}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+Nosepass [[Evolution|evolve]]s into {{p|Probopass}} when [[level]]ed up in a [[special magnetic field]]. Nosepass cannot evolve into Probopass in {{game|HeartGold and SoulSilver|s}}, due to there being no area in [[Kanto]] or [[Johto]] with a special magnetic field. From {{g|Legends: Arceus}} onwards, Nosepass is also able to evolve into Probopass when exposed to a [[Thunder Stone]].
+{{Evobox-2
+|type1=Rock
+|pictype=art
+|no1=0299
+|name1=Nosepass
+|type1-1=Rock
+|evo1={{bag/s|Rare Candy|SV}} + [[File:Town Map Icon BDSP.png|40px]]<br>{{color2|000|Level|Level up}}<br><small>in areas with a<br>{{color2|000|special magnetic field}}</small><br><big><big>→</big></big><br>{{Bag/s|Thunder Stone|SV}}<br>{{color2|000|Thunder Stone}}<br><small>{{gameIcon|LA}} onwards</small>
+|no2=0476
+|name2=Probopass
+|type1-2=Rock
+|type2-2=Steel}}
+
+===Sprites===
+{{Spritebox/Header|type=Rock}}
+{{Spritebox/NA|gen=III}}
+{{Spritebox/3|ndex=299}}
+{{Spritebox/4|ndex=299}}
+{{Spritebox/5|ndex=299|no_v2=y}}
+{{Spritebox/6|ndex=299|crop=61}}
+{{Spritebox/7|ndex=299|crop=61}}
+{{Spritebox/8/LA|ndex=299|LAcrop=113}}
+<!--{{Spritebox/9|ndex=0299}}-->
+{{Spritebox/HOME|ndex=0299}}
+{{Spritebox/Footer|299|Nosepass}}
+
+==In animation==
+===Main series===
+[[File:RVT Nosepass.png|thumb|250px|Nosepass in {{aniseries|HZ}}]]
+====Major appearances====
+=====[[Roxanne's Nosepass]]=====
+Nosepass debuted in ''[[AG016|A Winner By a Nosepass]]'', under the ownership of [[Roxanne]]. It was used in her [[Gym]] {{pkmn|battle}} against {{Ash}}, where it was eventually defeated by {{AP|Pikachu}}'s {{m|Iron Tail}}.
+
+=====Other=====
+In ''[[AG183|Aipom and Circumstance]]'', [[Hank]] used a Nosepass to track down Ash's missing {{AP|Aipom}}. It then participated in the fight against {{TRT}}.
+
+In ''[[DP058|Nosing 'Round the Mountain!]]'', [[Alan]] used a Nosepass against Ash at [[Mount Coronet]], which caused it to evolve into a {{p|Probopass}}.
+
+In the original timeline of ''[[M12|Arceus and the Jewel of Life]]'', four Nosepass were used by [[Damos]], who was under {{m|Hypnosis}}, to attack {{OBP|Arceus|M12}} with {{m|Shock Wave}}. When Ash and {{ashfr}} traveled to the past to prevent this, [[Marcus]], the one responsible for hypnotizing Damos, managed to use the Nosepass again to attack Arceus.
+
+A Nosepass first appeared in ''[[HZ002|The Pendant That Starts It All (Part Two)]]'', onboard the [[Brave Olivine]]. It is {{aniseries|HZ|often seen}} in the Captain's deck, acting as the airship's compass.
+
+====Minor appearances====
+A Nosepass appeared in the opening sequence of ''[[M07|Destiny Deoxys]]''.
+
+A Nosepass appeared in the opening sequence of ''[[M08|Lucario and the Mystery of Mew]]''.
+
+In ''[[DP095|Battling The Generation Gap!]]'', a {{pkmn|Coordinator}}'s Nosepass competed in the [[Appeal|Performance Stage]] of the {{to|Celestic}} {{pkmn|Contest}}.
+
+Multiple Nosepass appeared in ''[[DP112|Cheers on Castaways Isle!]]''.
+
+In ''[[DP183|League Unleashed!]]'', a {{pkmn|Trainer}}'s Nosepass competed in the [[Lily of the Valley Conference]] but was defeated by [[Barry's Empoleon]].
+
+A {{tc|Student}}'s Nosepass appeared in ''[[HZ101|Terastallization vs. Mega Evolution!]]''.
+
+====Pokédex entries====
+{{Animedexheader|Hoenn}}
+{{Animedexbody|AG016|Nosepass|Ash's Pokédex|Nosepass, the Compass Pokémon. Nosepass has a nose that functions as an electromagnet and determines location by moving its nose about.}}
+{{Animedexfooter/Pokémon|Hoenn}}
+{{Animedexheader|Emerald}}
+{{Animedexbody|AG183|Nosepass|Ash's Pokédex|Nosepass, the Compass Pokémon. Its nose can point to the north like a compass needle. Travelers can use Nosepass to check directions.}}
+{{Animedexfooter/Pokémon|Emerald}}
+
+===Pokémon Omega Ruby and Alpha Sapphire Animated Trailer===
+====[[Roxanne's Nosepass]]====
+[[File:Roxanne Nosepass ORAS Trailer.png|thumb|250px|Nosepass in the animated trailer]]
+In the [[Pokémon Omega Ruby and Pokémon Alpha Sapphire Animated Trailer]], [[Roxanne]]'s Nosepass battled {{ga|May}}'s {{p|Mudkip}}.
+{{-}}
+
+==In the manga==
+[[File:Roxanne Nosepass Adventures.png|thumb|200px|Nosepass in [[Pokémon Adventures]]]]
+===Ash & Pikachu===
+{{main|Roxanne's Nosepass}}
+Similar to the animated series, Roxanne used a Nosepass during her Gym battle against {{Ash}}.
+
+===Pokémon Adventures===
+{{main|Roxanne's Nosepass}}
+In [[Pokémon Adventures]], [[Roxanne]]'s main Pokémon is a Nosepass. It first appeared in ''[[PS190|Blowing Past Nosepass I]]''. During her battle against {{adv|Sapphire}}, she used Nosepass's {{a|Magnet Pull}} so that her {{p|Aron}} cannot be switched. She saves its Poké Ball inside a hollowed-out book. Later when fighting against [[Team Magma]] in [[Lilycove City]], Nosepass uses its {{m|Block}} attack to stop {{p|Groudon}} from moving. Unfortunately, Roxanne allows Team Magma to knock Nosepass out to protect some civilians.
+
+In ''[[PS349|Passing by Probopass and Maneuvering around Magnezone]]'', [[Cyrus]] attacks {{adv|Diamond}}, {{adv|Pearl}}, and {{adv|Platinum}} with a Nosepass and {{p|Magneton}} at [[Mt. Coronet]]. Due to Mt. Coronet's magnetic field, the Pokémon quickly evolve into {{p|Probopass}} and {{p|Magnezone}}, respectively.
+
+===Pokémon Ruby-Sapphire===
+{{main|Roxanne's Nosepass}}
+[[Roxanne]]'s main Pokémon is Nosepass, as seen in ''[[PMRS09|Clefairy's Training Camp!!]]''.
+
+==In the TCG==
+{{main|Nosepass (TCG)}}
+
+==Trivia==
+* Nosepass is the only {{OBP|Pokémon|species}} with a base stat total of 375.
+** It is also the only Pokémon that can have Magnet Pull as its Ability, yet is not {{type|Electric}} or {{type|Steel}}.
+** It is also the only non-Electric-type Pokémon that evolves via a Thunder Stone without gaining the Electric type.
+* Unlike {{p|Magneton}}, which also evolves in a [[special magnetic field]], Nosepass cannot additionally evolve by using a [[Thunder Stone]] in {{g|Brilliant Diamond and Shining Pearl}}, most likely due to not being in {{g|Sword and Shield}}. It can do so, however, from {{g|Legends: Arceus}} onward.
+* In {{game|HeartGold and SoulSilver|s}}, Nosepass is programmed to be able to learn {{m|Head Smash}} through {{pkmn|breeding}}, but no other Pokémon in the {{egg2|Mineral}} can legitimately learn it to pass down as an [[Egg Move]] in those games. It was removed from Nosepass's Egg Move list in [[Generation V]], but in more recent games, some Pokémon in the Mineral Egg Group have become able to pass it down. It regained the Egg Move in [[Generation IX]].
+* Excluding [[Legendary Pokémon|Legendary]] and [[Mythical Pokémon]] that gain the Steel type through [[item]]s or {{Abilities}}, and {{p|Mew}}, who can learn all [[TM]] [[move]]s, Nosepass is the only non-Steel-type Pokémon that can learn {{m|Steel Beam}}. However, it does gain the Steel type upon evolving into Probopass.
+* Due to [[List of censored words in Generation V|the censor]] that prevents Pokémon with offensive [[nickname]]s being traded on the [[GTS]], an English language Nosepass cannot be traded on the GTS without a nickname in {{game|Black and White|s}}.
+* When wild Nosepass appear as a [[symbol encounter]], they always face north if not disturbed.
+** This behavior first appeared in {{g|GO}}, in which its model will always face north when displayed on the overworld map. Normally, when a player enters then exits an encounter with a wild Pokémon, that Pokémon's model will turn facing the player. However, in Nosepass's case, it will turn back to face north after a few seconds.
+
+===Origin===
+{{bulbanews|On the Origin of Species: Nosepass and Probopass}}
+Nosepass appears to be based on the {{wp|Moai}} statues of {{wp|Easter Island}}, as well as a {{wp|compass}}.
+
+Its nasal compass may be based on the expression "{{wp|follow one's nose}}", meaning "to trust to one's instincts". Alternatively, it may be a pun on the English words "nose" (Japanese: ノーズ ''nōzu'') and "north" (Japanese: ノース ''nōsu''). It could also be based on the {{wp|ethmoid bone}} that is located between the {{wp|nasal cavity}} and the brain, and is known to give some species their sense of direction via {{wp|magnetoreception}}.
+
+====Name origin====
+Nosepass may be a combination of ''nose'' or a corruption of ''north'' and ''{{wp|compass}}''. NOSE is also a mnemonic for the cardinal directions in French (''{{tt|'''n'''ord|north}}, {{tt|'''o'''uest|west}}, {{tt|'''s'''ud|south}}, {{tt|'''e'''st''|east}}).
+
+==In other languages==
+{{Other languages|type=Rock|type2=Rock
+|ja=ノズパス ''Nosepass''|jameaning=From ノーズ ''nōzu'' (nose), ノース ''nōsu'' (north), and ''compass''
+|fr=Tarinor|frmeaning=From ''tarin'' (slang for nose) and ''nord'' (north)
+|es=Nosepass|esmeaning=Same as English/Japanese name
+|de=Nasgnet|demeaning=From ''Nase'' (nose) and ''Magnet''
+|it=Nosepass|itmeaning=Same as English/Japanese name
+|ko=코코파스 ''Kokopas''|komeaning=From 코 ''ko'' (nose) and ''compass''
+|zh_cmn=朝北鼻 ''Cháoběibí''|zh_cmnmeaning=From 朝北 ''cháoběi'' (to face north) and 鼻 ''bí'' (nose)
+|zh_yue=朝北鼻 ''Chìuhbākbeih''|zh_yuemeaning=From 朝北 ''chìuhbāk'' (to face north) and 鼻 ''beih'' (nose)
+|pt_br=Nosepass|pt_brmeaning=Same as English/Japanese name
+|he=נוזפאס ''Nozpass''|hemeaning=Transcription of English name
+|hi=मैगनाक ''Magnaak''|himeaning=From ''magnet'' and नाक ''naak'' (nose)
+|ru=Ноузпасс ''Nouzpass''|rumeaning=Transcription of English name
+|th=โนซพาส ''Nosphat''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Roxanne's Nosepass]]
+
+==External links==
+{{Links/3|ndex=0299|name=Nosepass|url=nosepass}}
+
+{{PokémonPrevNext/Head|type=Rock}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0298|prev=Azurill|nextnum=0300|next=Skitty}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category:Shadow Pokémon in Pokémon XD]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Pokémon that evolve by training in a certain location]]
+[[Category:Pokémon that evolve by training in a special magnetic field]]
+[[Category:Pokémon that evolve by Evolution stone]]<!--In LA onward-->
+[[Category:Pokémon that evolve using Thunder Stone]]<!--In LA onward-->
+
+[[de:Nasgnet]]
+[[es:Nosepass]]
+[[fr:Tarinor]]
+[[it:Nosepass]]
+[[ja:ノズパス]]
+[[zh:朝北鼻]]

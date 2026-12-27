@@ -1,0 +1,605 @@
+{{PokémonPrevNext/Head|type=Grass}}
+{{PokémonPrevNext/GO|species=Snivy}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0494|prev=Victini|nextnum=0496|next=Servine|round=none}}
+{{PokémonPrevNext/Disambig|species=Snivy}}
+|}
+{{Pokémon Infobox
+|name=Snivy
+|jname=ツタージャ
+|jtranslit=Tsutāja
+|tmname=Tsutarja
+|category=Grass Snake
+|type1=Grass
+|abilitylayout=2
+|ability1=Overgrow
+|abilityd=Contrary
+|ndex=0495
+|height-ftin=2'00"
+|height-m=0.6
+|weight-lbs=17.9
+|weight-kg=8.1
+|egggroupn=2
+|egggroup1=Field
+|egggroup2=Grass
+|expyield=62<!--28 in Gen V-VI-->
+|gendercode=31
+|eggcycles=20
+|lv100exp=1,059,860
+|color=Green
+|catchrate=45
+|body=06
+|evtotal=1
+|evsp=1
+|generation=5
+|friendship=70
+}}
+'''Snivy''' ([[List of Japanese Pokémon names|Japanese]]: '''ツタージャ''' ''Tsutarja'') is a {{type|Grass}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It [[Evolution|evolves]] into {{p|Servine}} starting at level 17, which evolves into {{p|Serperior}} starting at level 36.
+
+Along with {{p|Tepig}} and {{p|Oshawott}}, Snivy is one of the three [[Unova first partner Pokémon|first partner Pokémon of Unova]] available at the beginning of {{game|Black and White|s|Pokémon Black, White}}, {{B2W2|Black 2, and White 2}}.
+
+==Biology==
+Snivy is a bipedal, reptilian {{OBP|Pokémon|species}} with a slender build. Most of its body is green with a cream underside. A yellow stripe runs down the length of its back and tail and has yellow markings around its large eyes. Two curved yellow structures that resemble leaves or small wings protrude from its shoulders and bend backward. Its slender arms have three fingers, while its tiny feet have no digits. It has a large, palmate leaf with three prongs on the end of its tail.
+
+This tail can perform photosynthesis, allowing Snivy to move more quickly and adding an edge to its moves. However, the tail will begin to droop when Snivy loses energy. Snivy can use its vines with incredible adaptive and dexterity skills, to make up for having short arms. This Pokémon has a calm, collected demeanor and is very intelligent. Snivy prefers to be alone and avoid groups whenever it can. It has been recently seen living in the [[Terarium]] of [[Blueberry Academy]].
+
+===Evolution===
+Snivy evolves into {{p|Servine}}, which evolves into {{p|Serperior}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">{{evobox-3
+|type1=Grass
+|pictype=art
+|no1=0495
+|name1=Snivy
+|type1-1=Grass
+|evo1=
+|no2=0496
+|name2=Servine
+|type1-2=Grass
+|evo2=
+|no3=0497
+|name3=Serperior
+|type1-3=Grass}}</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Grass}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=001}}
+{{Dex/Entry1|v=Black|t=FFF|entry=It is very intelligent and calm. Being exposed to lots of sunlight makes its movements swifter.}}
+{{Dex/Entry1|v=White|entry=They photosynthesize by bathing their tails in sunlight. When they are not feeling well, their tails droop.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Being exposed to sunlight makes its movements swifter. It uses vines more adeptly than its hands.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Being exposed to sunlight makes its movements swifter. It uses vines more adeptly than its hands.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=They photosynthesize by bathing their tails in sunlight. When they are not feeling well, their tails droop.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Being exposed to sunlight makes its movements swifter. It uses vines more adeptly than its hands.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=They photosynthesize by bathing their tails in sunlight. When they are not feeling well, their tails droop.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Generation VIII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=200|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The leaf on Snivy’s tail generates energy when exposed to sunlight, making Snivy swifter and adding an edge to its moves.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It prefers to avoid groups. In its day-to-day life, it dexterously controls its vines to compensate for its short arms.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=248}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=The leaf on Snivy’s tail generates energy when exposed to sunlight, making Snivy swifter and adding an edge to its moves.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{grass color dark}}; background:#{{grass color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{grass color light}}; background:#{{grass color light}} | [[File:Pokédex Image Snivy SV Blueberry.png|x200px]]
+|-
+| Snivy in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Grass}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area=[[First partner Pokémon]] from [[Professor Juniper]] in [[Nuvema Town]]}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[First partner Pokémon]] from [[Bianca]] in [[Aspertia City]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2/None|v=X|v2=Y}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[List of in-game event Pokémon in Pokémon Omega Ruby and Alpha Sapphire#Snivy|Received]] from [[Professor Birch]] on {{rt|101|Hoenn}} after completing the [[Delta Episode]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area={{pkmn|breeding|Breed}} {{p|Serperior}}}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 3.0.0+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Savanna Biome]] (after {{DL|League Club Room|Terarium Club|boosting biodiversity}} in the Savanna Biome)}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Grass}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Autumnwood: [[Volcanic Slope]]; Forest: [[Echo Valley]], [[Trailhead Field]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Greenleaf]]}}
+{{Availability/Entry1|1|v=MD GTI|link=Pokémon Mystery Dungeon: Gates to Infinity|color={{silver color}}|area=[[Hero Pokémon]], {{mdc|Partner Pokémon}}, [[Moonlit Forest]] (Uncharted Road), [[Rusty Mountain]] (Uncharted Road), [[Ivy Park]] (1F-14F)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Jungle Area#Serperior Jungle|Jungle Area: Serperior Jungle]], [[Adventure Area#Unexpected Land|Adventure Area: Unexpected Land]],<br>[[Variety Battle#Get 1,000 Combos!|Variety Battle: Get 1,000 Combos!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Colossal Forest#Stage 3|Colossal Forest: Stage 3]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Sapphire Sea#Sunlit Forest|Sapphire Sea: Sunlit Forest]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|color={{gold color}}|link=Pokémon Super Mystery Dungeon|area=[[Hero Pokémon]], [[Partner Pokémon (Mystery Dungeon)|Partner Pokémon]]}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 13|Area 13: Stage 01]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Pinsir Sea]], [[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Prasino Woods|Prasino Woods: Stage 593]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[PML arc]] (''{{DL|PML arc|Chapter 1: New Adventure, New Goal}}''): {{sync|Rosa|Snivy}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Grass}}
+{{eventAvail|{{gameabbrev5|BW}}|Pokémon Center Tohoku Snivy|Japanese|Japan|5|December 4 to December 18, 2011|link=List of local Japanese event Pokémon distributions in Generation V#Pokémon Center Tohoku Snivy}}
+|}
+
+===Held items===
+{{HeldItems
+|type=Grass
+|event1=Muscle Band|event1type=None|event1rar=100
+}}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Grass
+|HP=45
+|Attack=45
+|Defense=55
+|SpAtk=45
+|SpDef=55
+|Speed=63}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Grass
+|Normal=100
+|Fighting=100
+|Flying=200
+|Poison=200
+|Ground=50
+|Rock=100
+|Bug=200
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=50
+|Grass=50
+|Electric=50
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100}}
+
+===Learnset===
+Snivy is available in {{pkmn|Scarlet and Violet}} Version 3.0.0+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Snivy|Grass|Grass|5}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|4|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|7|Vine Whip|Grass|Physical|45|100|25||'''}}
+{{learnlist/level9|10|Wrap|Normal|Physical|15|90|20}}
+{{learnlist/level9|13|Growth|Normal|Status|—|—|20}}
+{{learnlist/level9|16|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/level9|19|Leech Seed|Grass|Status|—|90|10}}
+{{learnlist/level9|22|Mega Drain|Grass|Special|40|100|15||'''}}
+{{learnlist/level9|25|Slam|Normal|Physical|80|75|20}}
+{{learnlist/level9|28|Leaf Blade|Grass|Physical|90|100|15||'''}}
+{{learnlist/level9|31|Coil|Poison|Status|—|—|20}}
+{{learnlist/level9|34|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/level9|37|Gastro Acid|Poison|Status|—|100|10}}
+{{learnlist/level9|40|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/levelf/9|Snivy|Grass|Grass|5}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Snivy|Grass|Grass|5}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM056|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM074|Reflect|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM137|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tm9|TM146|Grass Pledge|Grass|Special|80|100|10||'''}}
+{{learnlist/tm9|TM159|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20}}
+{{learnlist/tm9|TM194|Grassy Glide|Grass|Physical|55|100|20||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM206|Petal Blizzard|Grass|Physical|90|100|15||'''}}
+{{learnlist/tmf/9|Snivy|Grass|Grass|5}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Snivy|Grass|Grass|5}}
+{{learnlist/breed9|{{MSP/H|0023|Ekans}}{{MSP/H|0024|Arbok}}{{MSP/H|0206|Dunsparce}}{{MSP/H|0982|Dudunsparce}}{{MSP/H|0336|Seviper}}{{MSP/H|0843|Silicobra}}{{MSP/H|0844|Sandaconda}}|Glare|Normal|Status|—|100|30|grid=7}}
+{{learnlist/breed9|{{MSP/H|0025|Pikachu}}{{MSP/H|0026|Raichu}}{{MSP/H|0026-Alola|Raichu}}{{MSP/H|0968|Orthworm}}|Iron Tail|Steel|Physical|100|75|15|grid=7}}
+{{learnlist/breed9|{{MSP/H|0197|Umbreon}}{{MSP/H|0678|Meowstic}}|Mean Look|Normal|Status|—|—|5|grid=7}}
+{{learnlist/breed9|{{MSP/H|0471|Glaceon}}{{MSP/H|0930|Arboliva}}|Mirror Coat|Psychic|Special|—|100|20|grid=7}}
+{{learnlist/breed9|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0043|Oddish}}{{MSP/H|0044|Gloom}}{{MSP/H|0045|Vileplume}}{{MSP/H|0182|Bellossom}}{{MSP/H|0069|Bellsprout}}{{MSP/H|0070|Weepinbell}}{{MSP/H|0071|Victreebel}}{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}{{MSP/H|0216|Teddiursa}}{{MSP/H|0217|Ursaring}}{{MSP/H|0901|Ursaluna}}{{MSP/H|0357|Tropius}}{{MSP/H|0590|Foongus}}{{MSP/H|0591|Amoonguss}}{{MSP/H|0753|Fomantis}}{{MSP/H|0754|Lurantis}}{{MSP/H|0764|Comfey}}{{MSP/H|0842|Appletun}}{{MSP/H|1011|Dipplin}}{{MSP/H|1019|Hydrapple}}{{MSP/H|0928|Smoliv}}{{MSP/H|0929|Dolliv}}{{MSP/H|0930|Arboliva}}|Sweet Scent|Normal|Status|—|100|20|grid=7}}
+{{learnlist/breed9|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0102|Exeggcute}}{{MSP/H|0103|Exeggutor}}{{MSP/H|0103-Alola|Exeggutor}}{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}{{MSP/H|0187|Hoppip}}{{MSP/H|0188|Skiploom}}{{MSP/H|0189|Jumpluff}}{{MSP/H|0191|Sunkern}}{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0357|Tropius}}{{MSP/H|0387|Turtwig}}{{MSP/H|0388|Grotle}}{{MSP/H|0389|Torterra}}{{MSP/H|0470|Leafeon}}{{MSP/H|0590|Foongus}}{{MSP/H|0591|Amoonguss}}{{MSP/H|0672|Skiddo}}{{MSP/H|0673|Gogoat}}{{MSP/H|0753|Fomantis}}{{MSP/H|0754|Lurantis}}{{MSP/H|0764|Comfey}}|Synthesis|Grass|Status|—|—|5|grid=7}}
+{{learnlist/breed9|{{MSP/H|0841|Flapple}}|Twister|Dragon|Special|40|100|20|grid=7}}
+{{learnlist/breedf/9|Snivy|Grass|Grass|5}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg grass color}}; border: 3px solid #{{tcg grass color dark}}"
+|-
+! style="background: #{{tcg grass color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg grass color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Razor Leaf}}
+| style="background:#fff; {{roundybr|5px}}" | [[Snivy (Legendary Treasures RC1)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Grass}}
+{{Spindata/PSMD|col=6|type=Grass|ndex=495
+|coset=1
+|conto={{p|Servine}}, {{p|Tepig}}, {{p|Oshawott}}
+|recruitment=Talk to in [[Capim Town]]
+|P1=I love sunlight! I feel great when I sunbathe!
+|P2=It's tough going...
+|protag=1
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Grass
+|att=1
+|def=2
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Grass|ndex=495
+|walk=2.08
+|hp=46
+|attack=68
+|defense=49
+|speed=60
+}}
+|-
+{{Spindata/Conquest|col=6|type=Grass|ndex=495
+|HP=2
+|atk=1
+|def=2
+|spd=3
+|range=4
+|move=Vine Whip
+|ability1=Overgrow
+|ability2=Grass Cloak
+|ability3=Instinct
+|evo=Evolves into {{p|Servine}} when its Speed is 56 or higher
+|link=[[Takamoto]] and [[Ujisato]]
+}}
+|-
+{{Spindata/Picross|col=6|type=Grass|pokemon=Snivy
+|skill=Auto Fix
+|maxsize=10
+|rank=Normal
+|activation=Automatic
+|recovery=00:30
+|effect=It automatically fixes squares when you incorrectly fill them in.
+|squares=7
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Grass|ndex=495
+|power=1
+}}
+|-
+{{Spindata/Shuffle|col=3|type=Grass|ndex=495|num=258
+|min=50
+|max=120
+|raisemaxlevel=15
+|skill=Absorb
+|skilldesc=Damage varies depending on the opponent's remaining HP.
+|amelia=1
+}}
+{{Spindata/Shuffle|col=3|type=Grass|ndex=495Winking|num=258
+|form=Winking
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Flash Mob
+|skilldesc=Increases damage when there are more Pokémon with the same type in the puzzle area.
+|swapper={{sk|Hammering Streak}}
+|amelia=1
+|psb=[[Great Challenge#Week 17|Great Challenge (Week 17)]]
+}}
+|-
+{{Spindata/GO
+| col = 6
+| type = Grass
+| ndex = 495
+| hatch = 5 km
+| buddy = 3
+| candy = Snivy
+| evocandy = 25
+| stamina = 128
+| attack = 88
+| defense = 107
+| fast = {{m|Tackle}}, {{m|Vine Whip}}
+| special = {{m|Energy Ball}}, {{m|Seed Bomb}}, {{m|Wrap}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Grass
+|ndex=0495
+|dex=Default
+|pokodex=248
+|specialty1=Grow
+|specialty2=Litter
+|habitatdex=Default
+|habitat1=165
+|habitat1name=Playland
+|idealhabitat=Humid
+|flavor=Sour
+|favorite1=Lots of nature
+|favorite2=Wooden stuff
+|favorite3=Lots of water
+|favorite4=Wobbly stuff
+|favorite5=Shiny stuff
+}}
+|}
+
+In {{g|GO}}, Snivy can be obtained by completing 1/4 of the {{OBP|Ticketed event|GO|Ticketed Special Research}}, ''Snivy in the Sunshine''.
+
+===Evolution data===
+{{evobox-3
+|type1=Grass
+|pictype=art
+|no1=0495
+|name1=Snivy
+|type1-1=Grass
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 17}}
+|no2=0496
+|name2=Servine
+|type1-2=Grass
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 36}}
+|no3=0497
+|name3=Serperior
+|type1-3=Grass
+}}
+
+===Sprites===
+{{Spritebox/Header|type=Grass}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=495}}
+{{Spritebox/6|ndex=495|crop=56}}
+{{Spritebox/7|ndex=495|crop=65}}
+{{Spritebox/NA|gen=VIII|is=yes}}
+<!--{{Spritebox/9|ndex=0495}}-->
+{{Spritebox/HOME|ndex=0495}}
+{{Spritebox/Footer|495|Snivy}}
+
+==In animation==
+===Main series===
+[[File:Ash Snivy.png|thumb|250px|Snivy in {{aniseries|JN}}]]
+====Major appearances====
+=====[[Trip's Snivy]]=====
+Snivy debuted in ''[[BW001|In The Shadow of Zekrom!]]'', where [[Professor Juniper]] gave it to [[Trip]] as his [[first partner Pokémon]]. He was able to defeat [[Ash's Pikachu]] with {{m|Leaf Tornado}} in a {{pkmn|battle}} they had, due to Pikachu being unable to use {{type|Electric}} attacks at the time. Eventually, when {{Ash}} and Trip met again in ''[[BW010|A Rival Battle for Club Champ!]]'', his Snivy had evolved into Servine.
+
+=====[[Ash's Snivy]]=====
+{{Ash}}'s Snivy debuted in ''[[BW007|Snivy Plays Hard to Catch!]]''. She knows {{m|Attract}}, much to the dismay of Ash, who kept trying to {{pkmn2|caught|catch}} her, but would fail because most of his team was male. She was defeated by {{AP|Pidove}} due to both of them having the same gender, and Ash successfully caught her.
+
+=====Other=====
+In ''[[BW109|New Places... Familiar Faces!]]'', Professor Juniper offered a Snivy for [[Nanette]] as a [[first partner Pokémon]]. However, she chose {{p|Tepig}} instead.
+
+====Minor appearances====
+In ''[[BW019|A Connoisseur's Revenge!]]'', multiple {{pkmn|Trainer}}s' Snivy were at a [[Poké Mart]] near [[Castelia City]].
+
+A Snivy appeared in a fantasy in ''[[BW120|Ash and N: A Clash of Ideals!]]''.
+
+A Trainer's Snivy appeared in ''[[SM128|League Offenders and Defenders!]]''.
+
+A Snivy appeared in a fantasy alongside the other [[first partner Pokémon]] in ''[[JN046|Getting More Than You Battled For!]]''.
+
+A Snivy appeared in ''[[HZ001|The Pendant That Starts It All (Part One)]]'', under the ownership of a student of [[Indigo Academy]].
+
+====Pokédex entries====
+{{Animedexheader|Unova}}
+{{Animedexbody|BW001|Snivy|Trip's Pokédex|Snivy, the Grass Snake Pokémon. Cool, calm, and collected, Snivy uses photosynthesis to collect energy with the leaf on its tail.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+===Pokémon Masters Animated Trailer===
+[[File:Rosa Snivy Masters Trailer.png|thumb|250px|Snivy in the [[Pokémon Masters Animated Trailer]]]]
+A Snivy appeared in the [[Pokémon Masters Animated Trailer]], under the ownership of {{mas|Rosa}}. Alongside [[Scottie]]'s {{p|Pikachu}} and [[Brock's Onix]], it battled {{mas|Erika}}'s {{p|Vileplume}}, as well as a {{tc|Beauty}}'s {{p|Lotad}} and a {{tc|Lass}}'s {{p|Whimsicott}}. After freeing Onix from Whimsicott's {{m|Leech Seed}} with {{m|Leaf Storm}}, Snivy was injured by Lotad's {{m|Energy Ball}}, but {{mas|Brock}} caught it and healed it with a [[Potion]].
+
+===GOTCHA!===
+A Snivy briefly appeared in [[GOTCHA!]].
+
+===Pokémon Evolutions===
+A Snivy briefly appeared in ''[[PE04|The Plan]]'', under the ownership of a Trainer who was listening to [[Ghetsis]]'s speech in [[Accumula Town]].
+
+==In the manga==
+[[File:Cheren Snivy Adventures.png|thumb|200px|Snivy in [[Pokémon Adventures]]]]
+===Be the Best! Pokémon B+W===
+{{main|Monta's Serperior}}
+Snivy is [[Monta]]'s [[first partner Pokémon]] in [[Be the Best! Pokémon B+W]], a "walkthrough comic" based on the Black and White games. It later evolved into its final form.
+
+===Pocket Monsters BW===
+A Snivy appeared in [[PMBW01]].
+
+===Pokémon Adventures===
+{{main|Cheren's Snivy}}
+{{main|N's Snivy}}
+Snivy is featured as one of the first partner Pokémon in [[Professor Juniper]]'s lab. While talking on the phone to [[Fennel]], {{p|Tepig}} spilled some {{Berries}} on Snivy, causing him to fight with [[Tep]]ig. Eventually, Oshawott joined in on the commotion until the three first partner Pokémon had managed to make a mess of her office, after which Juniper returned them to their {{i|Poké Ball}}s, commenting that she was worried that the three might be too much for their future Trainers. Snivy was given to {{adv|Cheren}} by {{adv|Bianca}} because she thought he resembled him. He first appeared in ''[[PS461|Fussing and Fighting]]''.
+
+Professor [[Cedric Juniper]]'s Snivy was supposed to be given to new Trainers but was liberated by {{adv|N}}. Snivy went with N, and evolved into a Servine while with N, and was then given to {{adv|White}}. She first appeared in ''[[PS479|The Case of the Missing Pokémon]]''.
+
+A {{tc|Team Plasma Grunt}}'s Snivy first appeared in ''[[PS547|The Final Battle]]''.
+{{-}}
+
+==In the TCG==
+{{main|Snivy (TCG)}}
+
+==Other appearances==
+===[[Super Smash Bros. for Nintendo 3DS/Wii U]]===
+[[File:Snivy SSB4.png|220px|thumb|Snivy in Super Smash Bros. for 3DS]]
+Snivy appears as a Pokémon released from a {{i|Poké Ball}} in [[Super Smash Bros. for Nintendo 3DS/Wii U]]. When released, it uses {{m|Razor Leaf}}, a move that it [[Game move errors|cannot legally learn]].
+
+[[File:Snivy 3DS trophy SSB4.png|thumb|left|150px|Snivy trophy in Super Smash Bros. for 3DS]]
+Snivy also appears as a trophy in both versions of the game.
+====Trophy information====
+'''NA''': ''Along with Ekans and Onyx{{sic}}, this Pokémon is considered to be a snake Pokémon, even though it has two legs. When it evolves into Serperior, however, it sheds those legs. In Smash Bros., Snivy unleashes Razor Leaf on fighters, sending sharp leaves flying and damaging anything in range.''
+
+'''PAL''': ''Like Ekans and Onix, Snivy is known as a snake Pokémon. Unlike those Pokémon, it has two legs. When it eventually evolves into Serperior, though, it loses them. It attacks using Razor Leaf, which sends super sharp leaves flying into fighters in front of it, potentially hitting them over and over again. ''
+
+===[[Super Smash Bros. Ultimate]]===
+Snivy returns as a Pokémon summoned from the Poké Ball, retaining its behavior from the previous game.
+
+===[[PokéPark 2: Wonders Beyond]]===
+[[File:PP2 Snivy.png|thumb|160px|Snivy in PokéPark 2: Wonders Beyond]]
+Snivy appears as one of the [[player character]]s in [[PokéPark 2: Wonders Beyond]]. She is the daughter of Queen {{p|Serperior}}, which makes her Princess of the [[Arbor Area]]. Much to her mother's dismay, she is quite rambunctious and prefers playing and getting dirty than being elegant and proper. Upon hearing of {{OBP|Pikachu|PokéPark}} and {{p|Oshawott}}'s task to save the PokéPark, she helps them to open the [[Wish Park]] portal in the Arbor Area, on the condition that they take her with them. Her special skill is the ability to jump higher and run faster than the other player characters.
+
+==={{g|Mystery Dungeon series}}===
+Snivy is also playable in {{g|Mystery Dungeon: Gates to Infinity}}. The player may either choose to be transformed into Snivy, or have the {{OBP|Partner Pokémon|Mystery Dungeon|partner}} be one. The same also applies to {{g|Super Mystery Dungeon}}.
+{{-}}
+
+==Trivia==
+[[File:PokéSun May09 10.png|thumb|250px|The three silhouettes on [[Pokémon Sunday]]]]
+* Snivy and the other {{2v2|Black|White}} [[first partner Pokémon]] were first revealed as silhouettes on the May 9, 2010 episode of [[Pokémon Sunday]]. They were later revealed in full in the June 2010 issue of [[CoroCoro]].
+* Snivy is the only {{type|Grass}} first partner Pokémon that is not listed as the first Pokémon in its [[regional Pokédex]], although it is still marked as #001; this is because {{p|Victini}}, the Pokémon before it, has a Pokédex number of #000. It is also the only Grass-type first partner Pokémon that is not the first Pokémon of its generation in [[National Pokédex]] order.
+* Snivy has the lowest base stat total of all {{type|Grass}} first partner Pokémon.
+* In {{game|Black and White|s}}, Snivy, along with {{p|Tepig}} and {{p|Oshawott}}, has the lowest [[experience]] yield of all Pokémon, with a base value of 28. This was done specifically for the first two battles of the games, so the player's first partner Pokémon wouldn't level up after defeating [[Bianca]] and thus have a level advantage over [[Cheren]].
+** From {{B2W2}} onward, their base experience yield was raised to 62 to bring them in line with the other [[first partner Pokémon]] in the series.
+* Snivy is the only one of the [[Unova first partner Pokémon]] to not be a first partner Pokémon outside of Unova.
+* Along with {{p|Litten}} and {{p|Popplio}}, Snivy is currently one of the three pre-[[Generation VIII]] [[first partner Pokémon]] that cannot be transferred to any {{DL|Core series|Pokémon Legends}} game.
+* Snivy is the only one of a first partner Pokémon in {{g|GO}} to have its [[Shiny Pokémon (GO)|Shiny form]] not be released during a [[Community Day]].
+* Snivy is the only Pokémon to weigh 17.9&nbsp;lbs. (8.1&nbsp;kg).
+
+===Concept and development===
+[[File:Snivy BW concept art.jpg|thumb|200px|[[:a:Category:Concept art from Pokémon Black and White|Concept art]] featuring Snivy from {{game|Black and White|s}}]]
+Snivy was designed by [[Reiko Tanoue]].<ref name=Pokebeach>[http://raim2005.blog18.fc2.com/blog-entry-911.html Pokémon Peer interview] ([http://pokebeach.com/2010/09/pokemon-peer-interview-translations Translation by Pokebeach]; note that in this translation, her name is incorrectly transliterated as "Tagami".)</ref>
+
+Designer Reiko Tanoue mentioned that its design was inspired by a picture book describing snakes that resemble vines.<ref name=Pokebeach/> Unlike real snakes, Snivy was given arms and legs to make it appear less threatening and more appealing to players. As it evolves, it gradually becomes more snake-like.<ref name=ND201>''Nintendo Dream'' Vol. 201, January 2011 ([http://lavacutcontent.com/ken-sugimori-nintendo-dream-3/ Translation by Dr. Lava])</ref>
+
+[[Ken Sugimori]] has said that Snivy, {{p|Servine}}, and {{p|Serperior}} are based on Western culture, specifically mentioning the manga series ''{{wp|The Rose of Versailles}}'' as an inspiration.<ref name=Pokebeach/><ref name=ND201/> Snivy, {{p|Tepig}}, and {{p|Oshawott}}'s evolutionary lines represents the diverse cultural influences of the [[Unova]] region, with their evolutionary lines inspired by Western, Chinese, and Japanese cultures, respectively.<ref name=ND201/>
+
+===Cultural impact===
+Shortly after its release, much like many other [[Generation V]] Pokémon newly introduced, Snivy received the fan-made moniker, "Smugleaf". This name was picked up on and published in an article on the video gaming-focused blog [http://kotaku.com/5538319/pokemons-smugleaf-a-meme-in-the-making/ Kotaku] and later in an issue of [[Media:NZAU Magazine Scan.jpg|Official Nintendo Magazine Australia and New Zealand]], as well as its United Kingdom counterpart.
+
+===Merchandise===
+* Snivy was featured as a toy that rolls forward when pushed in the [[2011 McDonald's promotional Pokémon toys]].
+* Snivy was featured as a toy with a rotating tail and flailing arms in the [[2016 McDonald's promotional Pokémon toys]].
+* Snivy was featured as a [[Pokémon Trading Card Game|TCG]] card in the [[2021 McDonald's promotional Pokémon toys]].
+
+===Origin===
+Snivy is based on a {{wp|snake}}. The specific species referenced may include the {{wp|vine snake}}, {{wp|tree snake}}, or {{wp|Opheodrys|green snake}}.
+
+Additionally, some of Snivy's features may be inspired by {{wp|legless lizard}}s, {{wp|grass lizard}}s, {{wp|Asian grass lizard}}s, or {{wp|skinks}}. The shape of its head, body, and shoulder protrusions may be based on the {{wp|Strelitzia|bird of paradise}} or {{wp|Heliconia|false bird of paradise}} flowers. The former, also called "Strelitzia," is named after Queen {{wp|Charlotte of Mecklenburg-Strelitz}}, reinforcing Snivy's regal theme.
+
+====Name origin====
+Snivy may be a combination of ''{{wp|snake|snake}}'' and ''{{wp|ivy|ivy}}''. It may also involve ''[[wiktionary:snide#Adjective|snide]]'', ''[[wiktionary:sly#English|sly]]'', ''[[wiktionary:snark#Noun|snark]]'' (a snide remark), ''[[wiktionary:snicker|snicker]]'' (a sly or snide laugh), and/or ''[[wiktionary:savvy#Adjective|savvy]]''.
+
+Tsutarja is a combination of [[wiktionary:蔦#Japanese|蔦]] ''tsuta'' ({{wp|Parthenocissus tricuspidata|Japanese creeper}}) and [[wiktionary:蛇#Japanese|蛇]] ''ja'' (snake).<ref>[http://web.archive.org/web/20101230153448/http://www.nintendo.co.jp/ds/interview/irbj/sp/index5.html Page 5 of interview with Game Freak, hosted on Nintendo's official website] (Japanese, archived)</ref>
+
+==In other languages==
+{{Other languages|type=Grass|type2=Grass
+|ja=ツタージャ ''Tsutarja''|jameaning=From 蔦 ''tsuta'' (Japanese creeper) and 蛇 ''ja'' (snake)
+|fr=Vipélierre|frmeaning=From ''vipère'' (viper) and ''lierre'' (ivy)
+|es=Snivy|esmeaning=Same as English name
+|de=Serpifeu|demeaning=From the suborder ''{{wp|Snake|Serpentes}}'' and ''Efeu'' (ivy)
+|it=Snivy|itmeaning=Same as English name
+|ko=주리비얀 ''Juribiyan''|komeaning=From 줄기 ''julgi'' (stem, branch), ''ivy'', and 비암 ''biam'' (dialectal word for snake)
+|zh_cmn=藤藤蛇 ''Téngténgshé''|zh_cmnmeaning=From 藤 ''téng'' (vine) and 蛇 ''shé'' (snake)
+|zh_yue=藤藤蛇 ''Tàhngtàhngsèh''|zh_yuemeaning=From 藤 ''tàhng'' (vine) and 蛇 ''sèh'' (snake)
+|pt_br=Snivy|pt_brmeaning=Same as English name
+|hr=Snivjja|hrmeaning=From English name
+|hi=वाईनेक ''Vainek''|himeaning=From ''vine'' and ''snake''
+|ru=Снайви ''Snayvi''|rumeaning=Transcription of English name
+|th=สึทาจะ ''Suethacha''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+
+==See also==
+* [[Ash's Snivy]]
+* [[Trip's Snivy]]
+* [[Cheren's Snivy]]
+* [[N's Snivy]]
+* [[Monta's Snivy]]
+* [[First partner Pokémon]]
+* [[Partner Pokémon (Mystery Dungeon)]]
+
+==References==
+<references />
+
+==External links==
+{{Links/5|ndex=0495|name=Snivy|url=snivy}}
+
+{{First partner trios|Grass}}
+{{Smash Bros.}}{{PokémonPrevNext/Head|type=Grass}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0494|prev=Victini|nextnum=0496|next=Servine}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:First partner Pokémon|494]]
+[[Category:Animation characters' first Pokémon|Snivy]]
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Serpifeu]]
+[[es:Snivy]]
+[[fr:Vipélierre]]
+[[it:Snivy]]
+[[ja:ツタージャ]]
+[[zh:藤藤蛇]]

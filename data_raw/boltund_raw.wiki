@@ -1,0 +1,318 @@
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/GO|species=Boltund}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0835|prev=Yamper|nextnum=0837|next=Rolycoly|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Boltund
+|jname=パルスワン
+|jtranslit=Parusuwan
+|tmname=Pulsewan
+|ndex=0836
+|type1=Electric
+|category=Dog
+|height-ftin=3'03"
+|height-m=1.0
+|weight-lbs=75.0
+|weight-kg=34.0
+|abilityn=d
+|ability1=Strong Jaw
+|abilityd=Competitive
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|evtotal=2
+|evsp=2
+|expyield=172
+|lv100exp=800,000
+|gendercode=127
+|color=Yellow
+|catchrate=45
+|body=08
+|generation=8
+|friendship=50
+}}
+'''Boltund''' ([[List of Japanese Pokémon names|Japanese]]: '''パルスワン''' ''Pulsewan'') is an {{type|Electric}} {{OBP|Pokémon|species}} introduced in [[Generation VIII]].
+
+It [[Evolution|evolves]] from {{p|Yamper}} starting at [[level]] 25.
+
+==Biology==
+Boltund is a quadrupedal, canine {{OBP|Pokémon|species}}. Its two front paws are white with a yellow stripe on each leg above the white part, which leads to its desaturated green legs. Its two back paws are a darker yellow with a lighter yellow on top of it that also leads to desaturated green legs. It has a thin, yellow tail and hind legs with two spikes on the top of each of them. When it raises its tail, the tail takes the shape of a lightning bolt. The bottom half of its body is mainly desaturated green, while the upper part is mainly yellow. Boltund's head is yellow with white markings that extend over its muzzle, under its eyes, and in between its eyes, going up to its forehead. This white spot also goes down and ends in a triangle shape on the front of its chest. Its eyes are yellow, mint-green, white, and black with no distinct pupil. An outer ring of a light yellow is also around each eye. The inside of its ears is yellow with an outer ring of black. The desaturated green and yellow halves of its body connect on Boltund's shoulders, with the yellow part extending down in its front to cover Boltund's underbelly.
+
+Boltund can channel the electricity that it generates to its legs in order to keep them strong, boosting its strength and allowing it to run nonstop for three full days. It can easily run faster than {{tt|50 mph|80 km/h}} at top speed. It serves as the enemy of {{p|Thievul}}.
+
+===Evolution===
+Boltund evolves from {{p|Yamper}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Electric
+|pictype=art
+|no1=0835
+|name1=Yamper
+|type1-1=Electric
+|evo1=
+|no2=0836
+|name2=Boltund
+|type1-2=Electric}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Electric}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=047|reg2=Isle of Armor|reg3=Crown Tundra|num3=156|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=This Pokémon generates electricity and channels it into its legs to keep them going strong. Boltund can run nonstop for three full days.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It sends electricity through its legs to boost their strength. Running at top speed, it easily breaks {{tt|50 mph|80 km/h}}.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Electric}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Dusty Bowl]], [[Lake of Outrage]], [[Motostoke Riverbank]]<br>[[North Lake Miloch]] ([[Wanderer]])<br>[[Motostoke Riverbank/Dens|Motostoke Riverbank]], [[Lake of Outrage/Dens|Lake of Outrage]], [[Giant's Mirror/Dens|Giant's Mirror]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Ballimere Lake]]<br>[[Fields of Honor/Dens|Fields of Honor]], [[Forest of Focus/Dens|Forest of Focus]], [[Challenge Beach/Dens|Challenge Beach]], [[Honeycalm Sea/Dens|Honeycalm Sea]], [[Frostpoint Field/Dens|Frostpoint Field]], [[Giant's Bed/Dens|Giant's Bed]], [[Frigid Sea/Dens|Frigid Sea]], [[Three-Point Pass/Dens|Three-Point Pass]], [[Ballimere Lake/Dens|Ballimere Lake]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+<!--====In side games====-->
+
+====In events====
+======[[Wild Area News]]======
+{{eventAvail/h|Gigantamax|type=Electric|lochide=yes}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|30, 40, 50, 60|September 1 to 30, 2020|link=Wild Area News#September 1 to 30, 2020}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Electric
+|HP=69
+|Attack=90
+|Defense=60
+|SpAtk=90
+|SpDef=60
+|Speed=121
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Electric
+|Normal=100
+|Fighting=100
+|Flying=50
+|Poison=100
+|Ground=200
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=50
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+}}
+
+===Learnset===
+====By [[Level|leveling up]]====
+{{learnlist/levelh/8|Boltund|Electric|Electric|8}}
+{{learnlist/level8|1|Electrify|Electric|Status|—|—|20}}
+{{learnlist/level8|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level8|1|Tail Whip|Normal|Status|—|100|30}}
+{{learnlist/level8|1|Nuzzle|Electric|Physical|20|100|20||'''}}
+{{learnlist/level8|1|Bite|Dark|Physical|60|100|25}}
+{{learnlist/level8|15|Roar|Normal|Status|—|—|20}}
+{{learnlist/level8|20|Spark|Electric|Physical|65|100|20||'''}}
+{{learnlist/level8|28|Charm|Fairy|Status|—|100|20}}
+{{learnlist/level8|34|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/level8|41|Charge|Electric|Status|—|—|20}}
+{{learnlist/level8|48|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/level8|55|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/level8|62|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/levelf/8|Boltund|Electric|Electric|8}}
+
+====By [[TM]]/[[TR]]====
+{{learnlist/tmh/8|Boltund|Electric|Electric|8}}
+{{learnlist/tm8|TM08|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm8|TM09|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm8|TM14|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm8|TM15|Dig|Ground|Physical|80|100|10}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM29|Charm|Fairy|Status|—|100|20}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM40|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm8|TM41|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm8|TM66|Thunder Fang|Electric|Physical|65|95|15||'''}}
+{{learnlist/tm8|TM68|Fire Fang|Fire|Physical|65|95|15}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tm8|TM80|Volt Switch|Electric|Special|70|100|20||'''}}
+{{learnlist/tm8|TM85|Snarl|Dark|Special|55|95|15}}
+{{learnlist/tm8|TM90|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/tm8|TM93|Eerie Impulse|Electric|Status|—|100|15}}
+{{learnlist/tr|TR08|Thunderbolt|Electric|Special|90|100|15||'''}}
+{{learnlist/tr|TR09|Thunder|Electric|Special|110|70|10||'''}}
+{{learnlist/tr|TR12|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tr|TR13|Focus Energy|Normal|Status|—|—|30}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR32|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/tr|TR35|Uproar|Normal|Special|90|100|10}}
+{{learnlist/tr|TR42|Hyper Voice|Normal|Special|90|100|10}}
+{{learnlist/tr|TR48|Bulk Up|Fighting|Status|—|—|20}}
+{{learnlist/tr|TR80|Electro Ball|Electric|Special|—|100|10||'''}}
+{{learnlist/tr|TR86|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/tr|TR90|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/tr|TR97|Psychic Fangs|Psychic|Physical|85|100|10}}
+{{learnlist/tmf/8|Boltund|Electric|Electric|8}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/8|Boltund|Electric|Electric|8}}
+{{learnlist/breed8|{{MSP/8c|025|Pikachu}}{{MSP/8c|026|Raichu}}{{MSP/8c|026A|Raichu}}{{MSP/8c|135|Jolteon}}{{MSP/8c|309|Electrike}}{{MSP/8c|310|Manectric}}{{MSP/8c|403|Shinx}}{{MSP/8c|404|Luxio}}{{MSP/8c|405|Luxray}}{{MSP/8c|777|Togedemaru}}|Discharge|Electric|Special|80|100|15||'''}}
+{{learnlist/breed8|{{MSP/8c|128|Tauros}}{{MSP/8c|133|Eevee}}{{MSP/8c|134|Vaporeon}}{{MSP/8c|135|Jolteon}}{{MSP/8c|136|Flareon}}{{MSP/8c|196|Espeon}}{{MSP/8c|197|Umbreon}}{{MSP/8c|470|Leafeon}}{{MSP/8c|471|Glaceon}}{{MSP/8c|700|Sylveon}}{{MSP/8c|206|Dunsparce}}{{MSP/8c|263|Zigzagoon}}{{MSP/8c|263G|Zigzagoon}}{{MSP/8c|264|Linoone}}{{MSP/8c|264G|Linoone}}{{MSP/8c|862|Obstagoon}}{{MSP/8c|449|Hippopotas}}{{MSP/8c|450|Hippowdon}}{{MSP/8c|759|Stufful}}{{MSP/8c|760|Bewear}}{{MSP/8c|766|Passimian}}{{MSP/8c|813|Scorbunny}}{{MSP/8c|814|Raboot}}{{MSP/8c|815|Cinderace}}{{MSP/8c|831|Wooloo}}{{MSP/8c|832|Dubwool}}|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/breed8|{{MSP/8c|077|Ponyta}}{{MSP/8c|078|Rapidash}}{{MSP/8c|255|Torchic}}{{MSP/8c|256|Combusken}}{{MSP/8c|257|Blaziken}}{{MSP/8c|813|Scorbunny}}{{MSP/8c|814|Raboot}}{{MSP/8c|815|Cinderace}}|Flame Charge|Fire|Physical|50|100|20}}
+{{learnlist/breed8|{{MSP/8c|058|Growlithe}}{{MSP/8c|059|Arcanine}}{{MSP/8c|293|Whismur}}{{MSP/8c|294|Loudred}}{{MSP/8c|295|Exploud}}{{MSP/8c|309|Electrike}}{{MSP/8c|310|Manectric}}{{MSP/8c|744|Rockruff}}{{MSP/8c|745|Lycanroc}}{{MSP/8c|745Mn|Lycanroc}}{{MSP/8c|745D|Lycanroc}}|Howl|Normal|Status|—|—|40}}
+{{learnlist/breed8|{{MSP/8c|027|Sandshrew}}{{MSP/8c|028|Sandslash}}{{MSP/8c|050|Diglett}}{{MSP/8c|050A|Diglett}}{{MSP/8c|051|Dugtrio}}{{MSP/8c|051A|Dugtrio}}{{MSP/8c|083|Farfetch'd}}{{MSP/8c|083G|Farfetch'd}}{{MSP/8c|865|Sirfetch'd}}{{MSP/8c|133|Eevee}}{{MSP/8c|134|Vaporeon}}{{MSP/8c|135|Jolteon}}{{MSP/8c|136|Flareon}}{{MSP/8c|196|Espeon}}{{MSP/8c|197|Umbreon}}{{MSP/8c|470|Leafeon}}{{MSP/8c|471|Glaceon}}{{MSP/8c|700|Sylveon}}{{MSP/8c|255|Torchic}}{{MSP/8c|256|Combusken}}{{MSP/8c|257|Blaziken}}{{MSP/8c|263|Zigzagoon}}{{MSP/8c|263G|Zigzagoon}}{{MSP/8c|264|Linoone}}{{MSP/8c|264G|Linoone}}{{MSP/8c|862|Obstagoon}}{{MSP/8c|449|Hippopotas}}{{MSP/8c|450|Hippowdon}}{{MSP/8c|509|Purrloin}}{{MSP/8c|510|Liepard}}{{MSP/8c|551|Sandile}}{{MSP/8c|552|Krokorok}}{{MSP/8c|553|Krookodile}}{{MSP/8c|559|Scraggy}}{{MSP/8c|560|Scrafty}}{{MSP/8c|744|Rockruff}}{{MSP/8c|745|Lycanroc}}{{MSP/8c|745Mn|Lycanroc}}{{MSP/8c|745D|Lycanroc}}{{MSP/8c|843|Silicobra}}{{MSP/8c|844|Sandaconda}}|Sand Attack|Ground|Status|—|100|15}}
+{{learnlist/breedf/8|Boltund|Electric|Electric|8}}
+
+====By [[Move Tutor|tutoring]]====
+{{learnlist/tutorh/8|Boltund|Electric|Electric|8}}
+{{learnlist/tutor8|Rising Voltage|Electric|Special|70|100|20||'''|no|yes}}
+{{learnlist/tutorf/8|Boltund|Electric|Electric|8}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/8|Boltund|Electric|Electric|8}}
+{{learnlist/prevo8null}}
+{{learnlist/prevof/8|Boltund|Electric|Electric|8}}
+
+===Side game data===
+{{Spindata/Head|type=Electric}}
+{{Spindata/GO|col=6|type=Electric|ndex=0836
+|hatch=N/A
+|buddy=1
+|candy=Yamper
+|evolution=N/A
+|stamina=170
+|attack=197
+|defense=131
+|fast={{m|Spark}}, {{m|Bite}}
+|special={{m|Thunder}}, {{m|Crunch}}
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Electric
+|pictype=art
+|no1=0835
+|name1=Yamper
+|type1-1=Electric
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 25}}
+|no2=0836
+|name2=Boltund
+|type1-2=Electric}}
+
+===Sprites===
+{{Spritebox/Header|type=Electric}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8|ndex=836}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0836}}
+{{Spritebox/Footer|836|Boltund}}
+
+==In animation==
+===Main series===
+[[File:Boltund anime.png|thumb|250px|Boltund in {{aniseries|HZ}}]]
+====Major appearances====
+====Minor appearances====
+Boltund debuted in ''[[M23|Secrets of the Jungle]]''.
+
+Two Boltund made their animated series debut in ''[[HZ027|As Long as I'm with My Friends]]''.
+{{-}}
+===Dragonite and the Special Delivery===
+[[File:Rio Family Boltund.png|250px|thumb|Boltund in ''[[Dragonite and the Special Delivery]]'']]
+In the epilogue of ''[[Dragonite and the Special Delivery]]'', it was revealed that [[Rio]]'s family's {{p|Yamper}} evolved into a Boltund.
+{{-}}
+
+==In the manga==
+[[File:Sonia Boltund Adventures.png|thumb|150px|Boltund in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Boltund debuted in ''[[PASS43|Fwoom!! Goodbye, Galar]]'', where [[Sonia]]'s Yamper was revealed to have evolved into one.
+{{-}}
+
+==In the TCG==
+{{main|Boltund (TCG)}}
+==Trivia==
+[[File:Company Icon DENSOKU.png|thumb|150px|Icon of DENSOKU]]
+* Boltund shares its {{pkmn|category}} with {{p|Dachsbun}}. They are both known as the Dog Pokémon.
+* Boltund is the only Pokémon capable of having {{a|Strong Jaw}} naturally as an Ability that cannot learn {{m|Ice Fang}}.
+* The company logo for [[Poké Job|DENSOKU]] depicts a silhouette of Boltund.
+
+===Origin===
+Boltund appears to be based on a {{wp|greyhound}} and an {{wp|English Foxhound}}. It could also be based on the {{wp|lurcher}} or {{wp|longdog}} given its generic {{wp|sighthound}} appearance. Boltund's relationship with {{p|Thievul}} may be a reference to {{wp|fox hunting}}, where {{wp|red fox}}es were hunted by foxhounds.
+
+====Name origin====
+Boltund may be a combination of ''bolt'' and ''Hund'' (German and Swedish for dog) or ''hound''.
+
+Pulsewan may be a combination of ''{{wp|Pulse (physics)|pulse}}'' and ワンワン ''wanwan'' (onomatopoeia for barking). It could also be a [[List of references to Pulseman|reference]] to {{wp|Pulseman}}, a video game developed by [[Game Freak]].
+
+==In other languages==
+{{Other languages|type=Electric|type2=Electric
+|ja=パルスワン ''Pulsewan''|jameaning=From ''pulse'' and ワンワン ''wanwan'' (onomatopoeia for barking)
+|fr=Fulgudog|frmeaning=From ''fulgur'' (Latin for "lightning, thunderbolt") and ''dog''
+|es=Boltund|esmeaning=Same as English name
+|de=Bellektro|demeaning=From ''bellen'' (to bark) and ''elektro-'' (electro-)
+|it=Boltund|itmeaning=Same as English name
+|ko=펄스멍 ''Pulsemeong''|komeaning=From ''pulse'' and 멍멍 ''meongmeong'' (onomatopoeia for barking)
+|zh_cmn=逐電犬 / 逐电犬 ''Zhúdiànquǎn''|zh_cmnmeaning=From 追風逐電 / 追风逐电 ''zhuīfēng-zhúdiàn'' ((lit. to chase wind and pursue lightning) proceeding at a tremendous pace) and 犬 ''quǎn'' (dog)
+|zh_yue=逐電犬 ''Juhkdihnhyún''|zh_yuemeaning=From 追風逐電 ''jēuifūng-juhkdihn'' ((lit. to chase wind and pursue lightning) proceeding at a tremendous pace) and 犬 ''hyún'' (dog)
+|pt_br=Boltund|pt_brmeaning=Same as English name
+|hi=वोलश्वान ''Volshvaan''|himeaning=From ''volt'' and श्वान ''śvān'' (dog/hound)
+|th=พัลส์วัน ''Phanwan''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+<!--
+==References==
+<references/>-->
+
+==External links==
+{{Links/8|ndex=0836|name=Boltund|url=boltund}}
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0835|prev=Yamper|nextnum=0837|next=Rolycoly}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Bellektro]]
+[[es:Boltund]]
+[[fr:Fulgudog]]
+[[it:Boltund]]
+[[ja:パルスワン]]
+[[zh:逐电犬]]

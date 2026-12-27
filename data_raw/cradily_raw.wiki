@@ -1,0 +1,631 @@
+{{PokémonPrevNext/Head|type=Rock|type2=Grass}}
+{{PokémonPrevNext/GO|species=Cradily}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0345|prev=Lileep|nextnum=0347|next=Anorith|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Cradily
+|jname=ユレイドル
+|jtranslit=Yureidoru
+|tmname=Yuradle
+|ndex=0346
+|typebox=1
+|type1=Rock
+|type2=Grass
+|category=Barnacle
+|height-ftin=4'11"
+|height-m=1.5
+|weight-lbs=133.2
+|weight-kg=60.4
+|abilityn=d
+|ability1=Suction Cups
+|abilityd=Storm Drain
+|egggroupn=1
+|egggroup1=Water 3
+|eggcycles=30
+|evtotal=2
+|evsd=2
+|expyield=173
+|oldexp=201
+|g4exp=199
+|lv100exp=600,000
+|gendercode=31
+|color=Green
+|catchrate=45
+|body=05
+|generation=3
+|friendship=70
+}}
+'''Cradily''' ([[List of Japanese Pokémon names|Japanese]]: '''ユレイドル''' ''Yuradle'') is a dual-type {{2t|Rock|Grass}} [[Fossil|Fossil Pokémon]] introduced in [[Generation III]].
+
+It [[Evolution|evolves]] from {{p|Lileep}} starting at [[level]] 40.
+
+==Biology==
+Cradily is a green, plant-like {{wp|echinoderm}} {{OBP|Pokémon|species}} with various yellow markings on its head, neck, and torso. There are circular, yellow eyespots on its head. However, its true eyes are concealed inside the dark, crescent opening on its head. Surrounding its head at the base are eight pink tentacles, which somewhat resemble flower petals. Its long, flexible neck has yellow bands in the center, and it can be extended to assist in capturing prey. Its body is short and squat with four stubby growths and a yellow, oval, target-like pattern on the chest.
+
+Similar to a {{wp|crinoid}}, Cradily's heavy body acts as an anchor, preventing it from getting washed away by rough ocean currents. In ancient times, it {{DL|List of Pokémon by habitat|Sea Pokémon|built its nest in the shallows of warm seas}}. When the tide went out, it came up on land to search for prey. However, Cradily cannot move very fast due to its short legs. Instead, Cradily can extend its neck and tentacles by three times its usual length.  It then uses its tentacles to capture them and melts them with strong digestive acidic fluid secreted by the tentacles.
+
+===Evolution===
+Cradily evolves from {{p|Lileep}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Rock
+|type2=Grass
+|pictype=art
+|no1=0345
+|name1=Lileep
+|type1-1=Rock
+|type2-1=Grass
+|evo1=
+|no2=0346
+|name2=Cradily
+|type1-2=Rock
+|type2-2=Grass}}
+</div>
+
+==Game data==
+===NPC appearances===
+* [[Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|Pokémon Mystery Dungeon]]: Cradily is a member of Team Constrictor.
+
+===Pokédex entries===
+{{Dex/Header|type=Rock|type2=Grass}}
+{{Dex/NA|gen=III}}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|num1=134|reg2=Kanto}}
+{{Dex/Entry1|v=Ruby|t=FFF|entry=<sc>Cradily</sc> roams around the ocean floor in search of food. This {{ScPkmn}} freely extends its tree trunk-like neck and captures unwary prey using its eight tentacles.}}
+{{Dex/Entry1|v=Sapphire|t=FFF|entry=<sc>Cradily</sc>'s body serves as an anchor, preventing it from being washed away in rough seas. This {{ScPkmn}} secretes a strong digestive fluid from its tentacles.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=It drags its heavy body along the seafloor. It makes its nest in the shallows of warm seas. <sc>Cradily</sc> can be seen on beaches when the tide goes out.}}
+{{Dex/Entry2|v=FireRed|v2=LeafGreen|entry=It ensnares prey with its eight tentacles. It then melts the prey with a strong acid before feeding.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=It lives in the shallows of warm seas. When the tide goes out, it digs up prey from beaches.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=It lives in warm seas. Its heavy body weighs it down so it won't get washed away in rough weather.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It lives in the shallows of warm seas. When the tide goes out, it digs up prey from beaches.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It lives in the shallows of warm seas. When the tide goes out, it digs up prey from beaches.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn|num4=139}}
+{{Dex/Entry1|v=X|t=FFF|entry=It lives in the shallows of warm seas. When the tide goes out, it digs up prey from beaches.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It ensnares prey with its eight tentacles. It then melts the prey with a strong acid before feeding.}}
+{{Dex/Entry1|t=FFF|v=Omega Ruby|entry=Cradily roams around the ocean floor in search of food. This Pokémon freely extends its tree trunk-like neck and captures unwary prey using its eight tentacles.}}
+{{Dex/Entry1|t=FFF|v=Alpha Sapphire|entry=Cradily's body serves as an anchor, preventing it from being washed away in rough seas. This Pokémon secretes a strong digestive fluid from its tentacles.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|num1=232|label1={{gameIcon|US}}{{gameIcon|UM}}:|reg2=Kanto}}
+{{Dex/NE|[[Pokémon Sun and Moon|Sun, Moon]], [[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Normally, it lived on shallow sea shoals. When the tide went out, this Pokémon came up on land to search for prey.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=This carnivorous Pokémon lived in primordial seas. It catches prey in its eight tentacles and dissolves them with digestive fluid as it eats.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|num3=184|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It has short legs and can't walk very fast, but its neck and tentacles can extend to over three times their usual length to nab distant prey.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Once Cradily catches prey in its tentacles, it digests them whole and absorbs their nutrients.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It lives in the shallows of warm seas. When the tide goes out, it digs up prey from beaches.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{grass color dark}}; background:#{{rock color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{grass color dark}}; background:#{{rock color light}}| [[File:Pokédex Image Cradily USUM.png|x200px]]
+|-
+| Cradily in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Rock|type2=Grass}}
+{{Availability/NA|gen=III}}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+{{Availability/Entry1|v=Emerald|t=FFF|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+{{Availability/Entry1/None|v=HeartGold}}
+{{Availability/Entry1|v=SoulSilver|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|ocean}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Sea}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|2|v=X|t=FFF|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+{{Availability/Entry1/None|2|v=Y}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.3.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Slippery Slope/Dens|Slippery Slope]], [[Snowslide Slope/Dens|Snowslide Slope]], [[Crown Shrine/Dens|Crown Shrine]], [[Giant's Foot/Dens|Giant's Foot]], [[Ballimere Lake/Dens|Ballimere Lake]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Rock|type2=Grass}}
+{{Availability/NA|gen=III}}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Pinball: R&S|link=Pokémon Pinball: Ruby & Sapphire|color={{ruby color}}|t=fff|area=[[Evolution|Evolve]] {{p|Lileep}}}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 57, Forever Level 7, Pair Trozei, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Silver Trench]] (90F-98F)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Miracle Sea]] (B1F-B18F, Deep Miracle Sea B1F-B4F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Miracle Sea]] (B1F-B18F, Deep Miracle Sea B1F-B4F)}}
+<!--{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=}}-->
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Beach: [[Sunny Seashore]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Entranceway#The Hidden Basement|Entranceway: The Hidden Basement]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Thursday Stage 2|Safari Jungle: Stage 2]]{{dotw|Th}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Sapphire Sea#Sea of Origin|Sapphire Sea: Sea of Origin]] <small>(Center Boss, Back, Special)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Jirachi Sea]], [[Buzzwole Sea]], [[Rayquaza Sea]], [[Jirachi Sea]]<sup>Final</sup>, [[Buzzwole Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Silver Trench]] (90F-98F)<br/>Fainted Pokémon: [[Stormy Sea]], [[Far-Off Sea]]}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Lental Seafloor]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Great Challenge|Cradily Appears]]''<br>Event: ''[[Daily Pokémon#Great Daily (second release)|Great Daily Pokémon]]'' <small>(Second release)</small>}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Trainer Lodge]] Friendship Level 100: {{sync|Steven|Cradily}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Region|type=Rock|type2=Grass}}
+{{eventAvail|{{gameabbrev3|RS}}|Pokémon Center New York Campaign 5 Cradily|English|United States|40|August 14 to 20, 2004|link=List of PCNY event Pokémon distributions in Generation III#Cradily}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Rock
+|type2=Grass
+|HP=     86
+|Attack= 81
+|Defense=97
+|SpAtk=  81
+|SpDef= 107
+|Speed=  43}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Rock
+|type2=Grass
+|Speed=1
+|SpeedMax=1
+|Power=4
+|PowerMax=4
+|Technique=2
+|TechniqueMax=3
+|Stamina=5
+|StaminaMax=5
+|Jump=2
+|JumpMax=2
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Rock
+|type2=Grass
+|Normal=   50
+|Fighting=200
+|Flying=  100
+|Poison=  100
+|Ground=  100
+|Rock=    100
+|Bug=     200
+|Ghost=   100
+|Steel=   200
+|Fire=    100
+|Water=   100
+|Grass=   100
+|Electric= 50
+|Psychic= 100
+|Ice=     200
+|Dragon=  100
+|Dark=    100
+|Fairy=   100
+|notes=yes
+|stormdrain=maybe}}
+
+===Learnset===
+Cradily is available in {{pkmn|Sword and Shield}} Version 1.3.0+ and {{pkmn|Brilliant Diamond and Shining Pearl}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/8|Cradily|Rock|Grass|3}}
+{{learnlist/level8|1|Leech Seed|Grass|Status|—|90|10}}
+{{learnlist/level8|1|Wrap|Normal|Physical|15|90|20}}
+{{learnlist/level8|1|Astonish|Ghost|Physical|30|100|15}}
+{{learnlist/level8|1|Acid|Poison|Special|40|100|30}}
+{{learnlist/level8|1|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/level8|12|Ingrain|Grass|Status|—|—|20}}
+{{learnlist/level8|16|Ancient Power|Rock|Special|60|100|5||'''}}
+{{learnlist/level8|20|Mega Drain|Grass|Special|40|100|15||'''}}
+{{learnlist/level8|24|Brine|Water|Special|65|100|10}}
+{{learnlist/level8|28|Amnesia|Psychic|Status|—|—|20}}
+{{learnlist/level8|32|Gastro Acid|Poison|Status|—|100|10}}
+{{learnlist/level8|36|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/level8|43|Stockpile|Normal|Status|—|—|20}}
+{{learnlist/level8|43|Spit Up|Normal|Special|—|100|10}}
+{{learnlist/level8|43|Swallow|Normal|Status|—|—|10}}
+{{learnlist/level8|48|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/levelf/8|Cradily|Rock|Grass|3}}
+
+====By [[TM]]/[[TR]]====
+{{gameabbrev8|SwSh}}
+{{learnlist/tmh/8|Cradily|Rock|Grass|3}}
+{{learnlist/tm8|TM08|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm8|TM09|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm8|TM11|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm8|TM15|Dig|Ground|Physical|80|100|10}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM22|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM28|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM32|Sandstorm|Rock|Status|—|—|10}}
+{{learnlist/tm8|TM34|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM48|Rock Tomb|Rock|Physical|60|95|15||'''}}
+{{learnlist/tm8|TM50|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm8|TM53|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm8|TM54|Rock Blast|Rock|Physical|25|90|10||'''}}
+{{learnlist/tm8|TM55|Brine|Water|Special|65|100|10}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tm8|TM81|Bulldoze|Ground|Physical|60|100|20}}
+{{learnlist/tm8|TM88|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tr|TR00|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tr|TR01|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tr|TR10|Earthquake|Ground|Physical|100|100|10}}
+{{learnlist/tr|TR17|Amnesia|Psychic|Status|—|—|20}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR22|Sludge Bomb|Poison|Special|90|100|10}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR59|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tr|TR65|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tr|TR67|Earth Power|Ground|Special|90|100|10}}
+{{learnlist/tr|TR72|Power Whip|Grass|Physical|120|85|10||'''}}
+{{learnlist/tr|TR75|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/tr|TR76|Stealth Rock|Rock|Status|—|—|20}}
+{{learnlist/tr|TR77|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tr|TR78|Sludge Wave|Poison|Special|95|100|10}}
+{{learnlist/tmf/8|Cradily|Rock|Grass|3}}
+
+{{gameabbrev8|BDSP}}
+{{learnlist/tmh/8|Cradily|Rock|Grass|3}}
+{{learnlist/tm8|TM09|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm8|TM11|Sunny Day|Fire|Status|&mdash;|&mdash;|5||}}
+{{learnlist/tm8|TM15|Hyper Beam|Normal|Special|150|90|5||}}
+{{learnlist/tm8|TM17|Protect|Normal|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM19|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm8|TM22|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm8|TM26|Earthquake|Ground|Physical|100|100|10||}}
+{{learnlist/tm8|TM28|Dig|Ground|Physical|80|100|10||}}
+{{learnlist/tm8|TM32|Double Team|Normal|Status|&mdash;|&mdash;|15||}}
+{{learnlist/tm8|TM36|Sludge Bomb|Poison|Special|90|100|10||}}
+{{learnlist/tm8|TM37|Sandstorm|Rock|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM39|Rock Tomb|Rock|Physical|60|95|15||'''}}
+{{learnlist/tm8|TM42|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm8|TM44|Rest|Psychic|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM45|Attract|Normal|Status|&mdash;|100|15||}}
+{{learnlist/tm8|TM53|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm8|TM55|Brine|Water|Special|65|100|10||}}
+{{learnlist/tm8|TM58|Endure|Normal|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM68|Giga Impact|Normal|Physical|150|90|5||}}
+{{learnlist/tm8|TM69|Rock Polish|Rock|Status|&mdash;|&mdash;|20||}}
+{{learnlist/tm8|TM70|Flash|Normal|Status|&mdash;|100|20||}}
+{{learnlist/tm8|TM71|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/tm8|TM75|Swords Dance|Normal|Status|&mdash;|&mdash;|20||}}
+{{learnlist/tm8|TM76|Stealth Rock|Rock|Status|&mdash;|&mdash;|20||}}
+{{learnlist/tm8|TM80|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/tm8|TM82|Sleep Talk|Normal|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM83|Bulldoze|Ground|Physical|60|100|20||}}
+{{learnlist/tm8|TM86|Grass Knot|Grass|Special|&mdash;|100|20||'''}}
+{{learnlist/tm8|TM87|Swagger|Normal|Status|&mdash;|85|15||}}
+{{learnlist/tm8|TM90|Substitute|Normal|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM96|Strength|Normal|Physical|80|100|15||}}
+{{learnlist/tm8|TM98|Rock Smash|Fighting|Physical|40|100|15||}}
+{{learnlist/tmf/8|Cradily|Rock|Grass|3}}
+
+====By {{pkmn|breeding}}====
+{{gameabbrev8|SwSh}}
+{{learnlist/breedh/8|Cradily|Rock|Grass|3}}
+{{learnlist/breed8|{{MSP/8c|138|Omanyte}}{{MSP/8c|139|Omastar}}|Bind|Normal|Physical|15|85|20|grid=4}}
+{{learnlist/breed8|{{MSP/8c|222G|Corsola}}{{MSP/8c|864|Cursola}}{{MSP/8c|564|Tirtouga}}{{MSP/8c|565|Carracosta}}|Curse|Ghost|Status|—|—|10|grid=4}}
+{{learnlist/breed8|{{MSP/8c|222|Corsola}}{{MSP/8c|222G|Corsola}}{{MSP/8c|864|Cursola}}|Mirror Coat|Psychic|Special|—|100|20|grid=4}}
+{{learnlist/breed8|{{MSP/8c|222|Corsola}}|Recover|Normal|Status|—|—|10|grid=4}}
+{{learnlist/breed8|{{MSP/8c|138|Omanyte}}{{MSP/8c|139|Omastar}}|Tickle|Normal|Status|—|100|20|*|grid=4}}
+{{learnlist/breedf/8|Cradily|Rock|Grass|3}}
+
+{{gameabbrev8|BDSP}}
+{{learnlist/breedh/8|Cradily|Rock|Grass|3}}
+{{learnlist/breed8|{{MSP/H|0138|Omanyte}}{{MSP/H|0139|Omastar}}|Bind|Normal|Physical|15|85|20|||grid=2}}
+{{learnlist/breed8|{{MSP/H|0222|Corsola}}|Curse|Ghost|Status|&mdash;|&mdash;|10|*||grid=2}}
+{{learnlist/breed8|{{MSP/H|0345|Lileep}}{{MSP/H|0346|Cradily}}|Mega Drain|Grass|Special|40|100|15||'''|grid=2}}
+{{learnlist/breed8|{{MSP/H|0222|Corsola}}|Mirror Coat|Psychic|Special|&mdash;|100|20|||grid=2}}
+{{learnlist/breed8|{{MSP/H|0222|Corsola}}|Recover|Normal|Status|&mdash;|&mdash;|10|||grid=2}}
+{{learnlist/breed8|{{MSP/H|0138|Omanyte}}{{MSP/H|0139|Omastar}}|Tickle|Normal|Status|&mdash;|100|20|*||grid=2}}
+{{learnlist/breedf/8|Cradily|Rock|Grass|3}}
+
+====By [[Move Tutor|tutoring]]====
+{{learnlist/tutorh/8|Cradily|Rock|Grass|3}}
+{{learnlist/tutor8|Meteor Beam|Rock|Special|120|90|10||'''|no|yes}}
+{{learnlist/tutorf/8|Cradily|Rock|Grass|3}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/8|Cradily|Rock|Grass|3}}
+{{learnlist/prevo8null}}
+{{learnlist/prevof/8|Cradily|Rock|Grass|3}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Cradily|Rock|Grass|3}}
+{{learnlist/prevgen8|Cradily|3|Barrier|Psychic|Status|—|—|20|III=yes<!--breed-->|IV=yes<!--breed-->|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgen8|Cradily|3|Block|Normal|Status|—|—|5|IV=yes<!--tutor-->|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cradily|3|Captivate|Normal|Status|—|100|20|IV=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cradily|3|Confide|Normal|Status|—|—|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Cradily|3|Constrict|Normal|Physical|10|100|35|III=yes<!--level,level-->|IV=yes<!--level-->|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Cradily|3|Double Team|Normal|Status|—|—|15|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Cradily|3|Double-Edge|Normal|Physical|120|100|15|III=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cradily|3|Flash|Normal|Status|—|100|20|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cradily|3|Frustration|Normal|Physical|—|100|20|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cradily|3|Headbutt|Normal|Physical|70|100|15|IV=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cradily|3|Hidden Power|Normal|Special|60|100|15|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cradily|3|Infestation|Bug|Special|20|100|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Cradily|3|Mimic|Normal|Status|—|—|10|III=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cradily|3|Mud-Slap|Ground|Special|20|100|10|III=yes<!--tutor-->|IV=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cradily|3|Natural Gift|Normal|Physical|—|100|15|IV=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cradily|3|Pain Split|Normal|Status|—|—|20|IV=yes<!--tutor-->|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cradily|3|Psych Up|Normal|Status|—|—|10|III=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cradily|3|Return|Normal|Physical|—|100|20|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cradily|3|Rock Polish|Rock|Status|—|—|20|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Cradily|3|Rock Smash|Fighting|Physical|40|100|15|V=yes<!--TM-->|VI=yes<!--TM,TM-->}}
+{{learnlist/prevgen8|Cradily|3|Secret Power|Normal|Physical|70|100|20|III=yes<!--TM-->|IV=yes<!--TM-->|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cradily|3|Smack Down|Rock|Physical|50|100|15||'''|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Cradily|3|Strength|Normal|Physical|80|100|15|V=yes<!--TM-->|VI=yes<!--TM-->}}
+{{learnlist/prevgen8|Cradily|3|String Shot|Bug|Status|—|95|40|IV=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cradily|3|Swagger|Normal|Status|—|85|15|III=yes<!--tutor-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Cradily|3|Synthesis|Grass|Status|—|—|5|IV=yes<!--tutor-->|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cradily|3|Toxic|Poison|Status|—|90|10|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Cradily|3|Worry Seed|Grass|Status|—|100|10|IV=yes<!--tutor-->|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cradily|3|Wring Out|Normal|Special|—|100|5|IV=yes<!--level,breed-->|V=yes<!--level,breed-->|VI=yes<!--level,level,breed-->|VII=yes<!--level,level,breed-->|x=yes}}
+{{learnlist/prevgenf/8|Cradily|Rock|Grass|3}}
+
+===Side game data===
+{{Spindata/Head|type=Rock|type2=Grass}}
+{{Spindata/PinballRS|col=3|type=Rock|ndex=346|acquisition=Evolve|evolved=yes}}
+{{Spindata/Trozei|col=3|type=Rock|ndex=346|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Rock|ndex=346
+|body=1
+|rate=-30
+|area=Deep-Sea Floor
+|P1=Don't get dizzy looking at the patterns on my body!
+|P2=I think I've lost around half my HP.
+|P3=I can't keep going... Even waving my tentacles is too much...
+|PL=I did it! I leveled up! My digestive tract's working great, too!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Rock|ndex=346
+|body=1
+|rate=-4.5
+|IQ=F
+}}
+|-
+{{Spindata/PSMD|col=6|type=Rock|ndex=346
+|coset=3
+|conto={{form|Burmy and Wormadam|Plant Cloak}} {{p|Burmy}}
+|recruitment=Traveling Pokémon
+|P1=I sway at the bottom of the sea. Will you dance with me?
+|P2=You may wonder why I'm telling you this now, but I don't like the chilly ocean.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Rock
+|att=2
+|def=4
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Rock|ndex=346
+|walk=2.1
+|hp=57
+|attack=78
+|defense=60
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Rock|ndex=346
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Rock|ndex=346|num=659
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Eject+
+|skilldesc=Sometimes removes three non-Support Pokémon icons.
+|amelia=2
+|psb=[[Great Challenge#Week 11|Great Challenge (Week 11)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Rock|ndex=346
+|hatch=N/A
+|buddy=3
+|candy=Lileep
+|evolution=N/A
+|stamina=200|attack=152|defense=194
+|fast={{m|Acid}}, {{m|Infestation}}, {{m|Bullet Seed}}{{tt|*|From April 2, 2020 onward}}
+|special={{m|Grass Knot}}, {{m|Bulldoze}}, {{m|Stone Edge}}, {{m|Rock Slide}}{{tt|*|From June 1, 2023 onward}}, {{m|Rock Tomb}}{{tt|*|From March 4, 2025 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Rock|ndex=346|pdex=111
+|dex=Cradily’s body is so heavy, even rough seas can’t wash it away. It can’t move very fast, so it hides among seaweed and reaches out with its tentacles to catch prey.}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Rock
+|type2=Grass
+|pictype=art
+|no1=0345
+|name1=Lileep
+|type1-1=Rock
+|type2-1=Grass
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 40}}
+|no2=0346
+|name2=Cradily
+|type1-2=Rock
+|type2-2=Grass}}
+
+===Sprites===
+{{Spritebox/Header|type=Rock|type2=Grass}}
+{{Spritebox/NA|gen=III}}
+{{Spritebox/3|ndex=346}}
+{{Spritebox/4|ndex=346}}
+{{Spritebox/5|ndex=346}}
+{{Spritebox/6|ndex=346|crop=88}}
+{{Spritebox/7|ndex=346|crop=88}}
+{{Spritebox/8|ndex=346}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0346}}
+{{Spritebox/Footer|346|Cradily}}
+
+==In animation==
+[[File:Steven Cradily.png|thumb|250px|Cradily in {{aniseries|JN}}]]
+===Major appearances===
+Cradily debuted in ''[[AG102|Where's Armaldo?]]'' as a resident of [[Wales Island]]. It was first spotted by [[Max]] when he was out collecting firewood, but the others didn't believe him. Cradily was later found by [[Annie Proctor]] and taken back to the lab.
+
+In ''[[DP108|Dealing With Defensive Types!]]'', a Cradily sent {{TRT}} blasting off from the [[Canalave Gym]] with {{m|Energy Ball}}.
+
+In ''[[JN118|Battling as Hard as Stone!]]'', {{an|Steven Stone|Steven}} used his Cradily in his [[Masters Eight Tournament]] match against {{Ash}}. It battled and defeated {{AP|Gengar}} before losing to {{AP|Pikachu}}.
+
+===Minor appearances===
+In ''[[M08|Lucario and the Mystery of Mew]]'', a Cradily was a part of the feuding armies that were eventually placated by [[Sir Aaron]] in the past. Another was living in the [[Tree of Beginning]].
+
+A Cradily appeared in a fantasy in ''[[DP016|A Gruff Act to Follow!]]''.
+
+===Pokédex entries===
+{{Animedexheader|Hoenn}}
+{{Animedexbody|AG102|Cradily|May's Pokédex|Cradily, the Barnacle Pokémon. Cradily is believed to be able to extend its tree branch-like neck and catch prey with its tentacles.}}
+{{Animedexfooter/Pokémon|Hoenn}}
+{{Animedexheader|Galar}}
+{{Animedexbody|JN118|Cradily|Goh's Rotom Phone|Cradily, the Barnacle Pokémon. A {{t|Rock}} and {{t|Grass}} type. After grabbing {{pkmn|food}} with its tentacles, it gains nutrients by digesting the food whole.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+==In the manga==
+[[File:Roxanne Cradily Adventures.png|thumb|230px|Cradily in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+In ''[[PS248|The Beginning of the End with Kyogre & Groudon X]]'', [[Roxanne]] owns a Cradily, with which she battled [[Courtney]] and almost won until the {{tc|Magma Admin}} took three men hostage.
+
+In ''[[PS331|The Final Battle IV]]'', a Cradily helped {{adv|Emerald}} with his disabilities.
+
+A Cradily is used by the [[Advanced level Grunt]] of [[Team Galactic]]. It was used in an attempt to stop {{adv|Diamond}}, {{adv|Pearl}}, and {{adv|Platinum}} from releasing the {{adv|lake guardians}} from captivity. It first appeared in ''[[PS408|High-tailing It from Haunter]]''.
+{{-}}
+
+==In the TCG==
+{{main|Cradily (TCG)}}
+
+==Trivia==
+* Cradily and its pre-evolved form, {{p|Lileep}}, are the only:
+** {{type|Grass}} Pokémon that belong in the {{egg3|Water 3}}.
+** {{type|Rock}} {{DL|List of Pokémon by shape|Pokémon consisting of a head and a base}}.
+* Prior to [[Generation VIII]], the Lileep family had only been obtainable with their [[Hidden Ability]] in the [[Pokémon Dream World]]. Due to the closure of the [[Pokémon Global Link]], the Lileep family could no longer be obtained with their Hidden Ability except through {{pkmn|breeding}}. The Lileep family's Hidden Ability can currently be obtained via [[Max Raid Battle]]s or the [[Ability Patch]].
+* Cradily is the only Pokémon with [[Pokéathlon]] stats where each one is a different level.
+
+===Origin===
+{{Bulbanews|On the Origin of Species: Lileep and Cradily}}
+Cradily is based on {{wp|crinoid}}s (also known as sea lilies),<ref>[[Pokémon Fossil Museum]] exhibit</ref><ref>[[Pokémon Fossil Museum]] Japanese booklet, pp.24-25</ref> extant marine animals in the {{wp|Echinodermata}} phylum, which also includes starfish, sea urchins, and sea cucumbers. Crinoid fossils are particularly abundant, possibly inspiring Cradily's status as a [[Fossil|Fossil Pokémon]]. Its tentacles may also be inspired by those of the {{wp|sea anemone}}. It also bears resemblance to the {{wp|predatory tunicate}}. Cradily's {{wp|Eyespot (mimicry)|fake eyes}} are a type of animal mimicry. Cradily's English and Japanese names, along with the placement of its tentacles, indicate that it is possibly inspired by a {{wp|baby mobile}}.
+
+====Name origin====
+Cradily may be a combination of ''cradle'' and ''{{wp|crinoid|lily}}''. It may also involve ''crinoid'', ''crag'', and ''crazily''.
+
+Yuradle may be a combination of 海百合 ''umiyuri'' (sea lily), 揺れ ''yure'' (shaking), and ''cradle''.
+
+==In other languages==
+{{Other languages|type=Rock|type2=Grass
+|ja=ユレイドル ''Yuradle''|jameaning=From 百合 ''yuri'' (lily), 揺れ ''yure'' (shaking), and ''cradle''
+|fr=Vacilys|frmeaning=From  ''vague'' (wave), ''vaciller'' (to sway unsteadily) and ''lys'' (lily)
+|es=Cradily|esmeaning=Same as English name
+|de=Wielie|demeaning=From ''Wiege'' (cradle) and ''Lilie'' (lily)
+|it=Cradily|itmeaning=Same as English name
+|ko=릴리요 ''Lilriyo''|komeaning=From ''lily'' and 요람 (搖籃) ''yoram'' (cradle)
+|zh_cmn=搖籃百合 / 摇篮百合 ''Yáolánbǎihé''|zh_cmnmeaning=From 搖籃 / 摇篮 ''yáolán'' (cradle) and 百合 ''bǎihé'' (lily)
+|zh_yue=搖籃百合 ''Yìuhlàahmbaakhahp''|zh_yuemeaning=From 搖籃 ''yìuhlàahm'' (cradle) and 百合 ''baakhahp'' (lily)
+|pt_br=Cradily|pt_brmeaning=Same as English name
+|hi=हिलीगर ''Hillygar''|himeaning=From हिलना ''hilnā'' (to sway), ''lily'', and सागर ''sāgar'' (sea)''
+|ru=Крадили ''Kradili''|rumeaning=Transcription of English name
+|th=ยูเรเดิล ''Yuredoen''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+
+==References==
+<references/>
+
+==Related articles==
+* [[Fossil]]
+{{Fossil}}
+
+==External links==
+{{Links/3|ndex=0346|name=Cradily|url=cradily}}
+
+{{PokémonPrevNext/Head|type=Rock|type2=Grass}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0345|prev=Lileep|nextnum=0347|next=Anorith}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Akala Pokédex]]
+[[Category:Fossil Pokémon]]
+[[Category:Pokémon in the Lental Photodex]]
+
+[[de:Wielie]]
+[[es:Cradily]]
+[[fr:Vacilys]]
+[[it:Cradily]]
+[[ja:ユレイドル]]
+[[zh:摇篮百合]]

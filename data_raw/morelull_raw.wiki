@@ -1,0 +1,442 @@
+{{PokémonPrevNext/Head|type=Grass|type2=Fairy}}
+{{PokémonPrevNext/GO|species=Morelull}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0754|prev=Lurantis|nextnum=0756|next=Shiinotic|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Morelull
+|jname=ネマシュ
+|tmname=Nemasyu
+|jtranslit=Nemashu
+|ndex=0755
+|type1=Grass
+|type2=Fairy
+|category=Illuminating
+|height-ftin=0'08"
+|height-m=0.2
+|weight-lbs=3.3
+|weight-kg=1.5
+|abilityn=d
+|ability1=Illuminate
+|ability2=Effect Spore
+|abilityd=Rain Dish
+|egggroupn=1
+|egggroup1=Grass
+|eggcycles=20
+|evtotal=1
+|evsd=1
+|expyield=57
+|lv100exp=1,000,000
+|gendercode=127
+|color=Purple
+|catchrate=190
+|body=05
+|generation=7
+|friendship=70
+}}
+'''Morelull''' ([[List of Japanese Pokémon names|Japanese]]: '''ネマシュ''' ''Nemasyu'') is a dual-type {{2t|Grass|Fairy}} {{OBP|Pokémon|species}} introduced in [[Generation VII]].
+
+It [[Evolution|evolves]] into {{p|Shiinotic}} starting at [[level]] 24.
+
+==Biology==
+[[File:Morelull SM concept art.jpg|thumb|left|250px|[[:a:Category:Concept art from Pokémon Sun and Moon|Concept art]] featuring Morelull from {{g|Sun and Moon}}]]
+Morelull is a small, white {{OBP|Pokémon|species}} similar to a mushroom. It is one of the [[List of Pokémon by height|shortest]] {{type|Grass}} Pokémon. It has large, black eyes with pale green half-circle markings on the outer sides. Small bumps ring the top of its head, similar to hair. Its head is much larger than its thin, stem-like body. At the base, the stem splits into three green roots that act as feet. Three large mushrooms sprout from the center of its head. Each mushroom has a thin white stem and a darker ring of color around the base of the cap. The center and largest mushroom is light pink, while the other two mushrooms are smaller and a light purplish-blue. At night, Morelull can make the spores filling its mushroom caps glow.
+
+Morelull likes dark, damp areas such as dense jungles, but changes locations every night to avoid depriving the plants in any one area of too many nutrients. In addition to locomotion, its roots are also used to communicate with other Morelull.<ref>[http://www.pokemon-sunmoon.com/en-us/pokemon/morelull/ Pokémon Sun and Moon site | Morelull]</ref> When in danger, it scatters spores that burst into bright, glittering sparks. The pulsing light of the spores can induce drowsiness. It is rumored that once when a group of Morelull were disturbed and all threw out their spores at once, a plane passing overhead suffered a near brush with disaster.<ref>[http://www.pokemon.co.jp/ex/sun_moon/pokemon/160812_01.html Japanese Pokémon Sun and Moon site]</ref>. The caps on Morelull's head are a delicacy for Pokémon living in the forests and can grow back overnight.
+
+In [[Generation VII]], {{m|Strength Sap}} was its [[signature move]], but other Pokémon could still inherit it via {{pkmn|breeding}}.
+{{left clear}}
+
+===Evolution===
+Morelull evolves into {{p|Shiinotic}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Grass
+|type2=Fairy
+|pictype=art
+|no1=0755
+|name1=Morelull
+|type1-1=Grass
+|type2-1=Fairy
+|evo1=
+|no2=0756
+|name2=Shiinotic
+|type1-2=Grass
+|type2-2=Fairy}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Grass|type2=Fairy}}
+{{Dex/NA|gen=VII}}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=145|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=178|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=It scatters spores that flicker and glow. Anyone seeing these lights falls into a deep slumber.}}
+{{Dex/Entry1|v=Moon|entry=As it drowses the day away, it nourishes itself by sucking from tree roots. It wakens at the fall of night, wandering off in search of a new tree.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It scatters its shining spores around itself. Even though they're dangerous, nighttime tours of forests where Morelull live are popular.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=It likes damp dark places. When night falls, the spores filling the caps of its mushrooms glow.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=340|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Pokémon living in the forest eat the delicious caps on Morelull's head. The caps regrow overnight.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Morelull live in forests that stay dark even during the day. They scatter flickering spores that put enemies to sleep.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{fairy color dark}}; background:#{{grass color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{fairy color dark}}; background:#{{grass color light}}| [[File:Pokédex Image Morelull SM.png|x200px]]
+|style="{{roundy|20px}} border:2px solid #{{fairy color dark}}; background:#{{grass color light}}| [[File:Pokédex Image Morelull USUM.png|x200px]]
+|-
+| Morelull in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|SM}}</span>
+| Morelull in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Grass|type2=Fairy}}
+{{Availability/NA|gen=VII}}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area={{rt|11|Alola}}, [[Brooklet Hill]], [[Lush Jungle]]{{sup/t|Night}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Brooklet Hill]], [[Lush Jungle]]{{sup/t|Night}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Giant's Mirror]], [[Hammerlocke Hills]]<br>[[Rolling Fields/Dens|Rolling Fields]], [[Dappled Grove/Dens|Dappled Grove]], [[Bridge Field/Dens|Bridge Field]], [[Stony Wilderness/Dens|Stony Wilderness]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Hammerlocke Hills/Dens|Hammerlocke Hills]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Fields of Honor/Dens|Fields of Honor]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Grass|type2=Fairy}}
+{{Availability/NA|gen=VII}}
+{{Availability/Gen|gen=VII}}
+{{Availability/NA/Side|gen=VII}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Founja Jungle]]<sup><span style="color:#3A546B;">Night</span></sup>, [[Mightywide River]]<sup><span style="color:#3A546B;">Night</span></sup>}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: [[Pokémon Safari/2015-Feb. 2018#24th release|''Pokémon Safari'']] <small>(24th release)</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Grass|type2=Fairy}}
+{{HeldItems/Games2|Sun|Moon|Pokémon Sun and Moon}}
+{{HeldItems/Items2|Tiny Mushroom|50|Big Mushroom|5|rows=3}}
+{{HeldItems/Games2|Ultra Sun|Ultra Moon|tcolor1=FFF|tcolor2=FFF|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Grass
+|type2=Fairy
+|HP=40
+|Attack=35
+|Defense=55
+|SpAtk=65
+|SpDef=75
+|Speed=15
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Grass
+|type2=Fairy
+|Normal=100
+|Fighting=50
+|Flying=200
+|Poison=400
+|Ground=50
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=200
+|Fire=200
+|Water=50
+|Grass=50
+|Electric=50
+|Psychic=100
+|Ice=200
+|Dragon=0
+|Dark=50
+|Fairy=100
+|notes=yes
+|fairy=yes
+|newdragon=1
+}}
+
+===Learnset===
+Morelull is available in {{pkmn|Sword and Shield}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/8|Morelull|Grass|Fairy|7}}
+{{learnlist/level8|1|Absorb|Grass|Special|20|100|25||'''}}
+{{learnlist/level8|1|Astonish|Ghost|Physical|30|100|15}}
+{{learnlist/level8|4|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/level8|8|Ingrain|Grass|Status|—|—|20}}
+{{learnlist/level8|12|Mega Drain|Grass|Special|40|100|15||'''}}
+{{learnlist/level8|16|Sleep Powder|Grass|Status|—|75|15}}
+{{learnlist/level8|20|Moonlight|Fairy|Status|—|—|5}}
+{{learnlist/level8|25|Strength Sap|Grass|Status|—|100|10}}
+{{learnlist/level8|28|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/level8|32|Dazzling Gleam|Fairy|Special|80|100|10||'''}}
+{{learnlist/level8|36|Spore|Grass|Status|—|100|15}}
+{{learnlist/level8|40|Moonblast|Fairy|Special|95|100|15||'''}}
+{{learnlist/level8|44|Dream Eater|Psychic|Special|100|100|15}}
+{{learnlist/levelf/8|Morelull|Grass|Fairy|7}}
+
+====By [[TM]]/[[TR]]====
+{{learnlist/tmh/8|Morelull|Grass|Fairy|7}}
+{{learnlist/tm8|TM11|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm8|TM14|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm8|TM17|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm8|TM19|Safeguard|Normal|Status|—|—|25}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM28|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM34|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM71|Wonder Room|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM72|Magic Room|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tm8|TM87|Draining Kiss|Fairy|Special|50|100|10||'''}}
+{{learnlist/tr|TR17|Amnesia|Psychic|Status|—|—|20}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR22|Sludge Bomb|Poison|Special|90|100|10}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR59|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tr|TR65|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tr|TR77|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tr|TR92|Dazzling Gleam|Fairy|Special|80|100|10||'''}}
+{{learnlist/tr|TR96|Pollen Puff|Bug|Special|90|100|15}}
+{{learnlist/tmf/8|Morelull|Grass|Fairy|7}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/8|Morelull|Grass|Fairy|7}}
+{{learnlist/breed8|{{MSP/8c|001|Bulbasaur}}{{MSP/8c|002|Ivysaur}}{{MSP/8c|003|Venusaur}}{{MSP/8c|043|Oddish}}{{MSP/8c|044|Gloom}}{{MSP/8c|045|Vileplume}}{{MSP/8c|182|Bellossom}}{{MSP/8c|114|Tangela}}{{MSP/8c|465|Tangrowth}}{{MSP/8c|273|Seedot}}{{MSP/8c|274|Nuzleaf}}{{MSP/8c|275|Shiftry}}{{MSP/8c|315|Roselia}}{{MSP/8c|407|Roserade}}{{MSP/8c|420|Cherubi}}{{MSP/8c|421|Cherrim}}{{MSP/8c|546|Cottonee}}{{MSP/8c|547|Whimsicott}}{{MSP/8c|556|Maractus}}{{MSP/8c|590|Foongus}}{{MSP/8c|591|Amoonguss}}{{MSP/8c|708|Phantump}}{{MSP/8c|709|Trevenant}}{{MSP/8c|753|Fomantis}}{{MSP/8c|754|Lurantis}}{{MSP/8c|764|Comfey}}{{MSP/8c|841|Flapple}}{{MSP/8c|842|Appletun}}|Growth|Normal|Status|—|—|20}}
+{{learnlist/breed8|{{MSP/8c|001|Bulbasaur}}{{MSP/8c|002|Ivysaur}}{{MSP/8c|003|Venusaur}}{{MSP/8c|102|Exeggcute}}{{MSP/8c|103|Exeggutor}}{{MSP/8c|103A|Exeggutor}}{{MSP/8c|315|Roselia}}{{MSP/8c|407|Roserade}}{{MSP/8c|420|Cherubi}}{{MSP/8c|421|Cherrim}}{{MSP/8c|546|Cottonee}}{{MSP/8c|547|Whimsicott}}{{MSP/8c|556|Maractus}}{{MSP/8c|708|Phantump}}{{MSP/8c|709|Trevenant}}{{MSP/8c|764|Comfey}}{{MSP/8c|841|Flapple}}{{MSP/8c|842|Appletun}}|Leech Seed|Grass|Status|—|90|10}}
+{{learnlist/breed8|{{MSP/8c|001|Bulbasaur}}{{MSP/8c|002|Ivysaur}}{{MSP/8c|003|Venusaur}}{{MSP/8c|043|Oddish}}{{MSP/8c|044|Gloom}}{{MSP/8c|045|Vileplume}}{{MSP/8c|182|Bellossom}}{{MSP/8c|114|Tangela}}{{MSP/8c|465|Tangrowth}}{{MSP/8c|546|Cottonee}}{{MSP/8c|547|Whimsicott}}|Poison Powder|Poison|Status|—|75|35}}
+{{learnlist/breed8|{{MSP/8c|043|Oddish}}{{MSP/8c|044|Gloom}}{{MSP/8c|045|Vileplume}}{{MSP/8c|182|Bellossom}}{{MSP/8c|114|Tangela}}{{MSP/8c|465|Tangrowth}}{{MSP/8c|315|Roselia}}{{MSP/8c|407|Roserade}}{{MSP/8c|546|Cottonee}}{{MSP/8c|547|Whimsicott}}{{MSP/8c|590|Foongus}}{{MSP/8c|591|Amoonguss}}|Stun Spore|Grass|Status|—|75|30}}
+{{learnlist/breedf/8|Morelull|Grass|Fairy|7}}
+
+====By [[Move Tutor|tutoring]]====
+{{learnlist/tutorh/8|Morelull|Grass|Fairy|7}}
+{{learnlist/tutor8null}}
+{{learnlist/tutorf/8|Morelull|Grass|Fairy|7}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Morelull|Grass|Fairy|7}}
+{{learnlist/prevgen8|Morelull|7|After You|Normal|Status|—|—|15|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Morelull|7|Confide|Normal|Status|—|—|20|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Morelull|7|Double Team|Normal|Status|—|—|15|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Morelull|7|Flash|Normal|Status|—|100|20|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Morelull|7|Frustration|Normal|Physical|—|100|20|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Morelull|7|Hidden Power|Normal|Special|60|100|15|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Morelull|7|Magic Coat|Psychic|Status|—|—|15|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Morelull|7|Nature Power|Normal|Status|—|—|20|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Morelull|7|Recycle|Normal|Status|—|—|10|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Morelull|7|Return|Normal|Physical|—|100|20|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Morelull|7|Signal Beam|Bug|Special|75|100|15|VII=yes<!--tutor-->|x=yes}}
+{{learnlist/prevgen8|Morelull|7|Spotlight|Normal|Status|—|—|15|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Morelull|7|Swagger|Normal|Status|—|85|15|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Morelull|7|Synthesis|Grass|Status|—|—|5|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Morelull|7|Toxic|Poison|Status|—|90|10|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Morelull|7|Worry Seed|Grass|Status|—|100|10|VII=yes<!--tutor-->}}
+{{learnlist/prevgenf/8|Morelull|Grass|Fairy|7}}
+
+===Side game data===
+{{Spindata/Head|type=Grass|type2=Fairy}}
+{{Spindata/Shuffle|col=6|type=Grass|ndex=755|num=784
+|min=40
+|max=90
+|raisemaxlevel=5
+|skill=Stabilize++
+|skilldesc=Sometimes erases five of the foe's disruptions on the board.
+|amelia=2
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Grass|ndex=755
+|walk=2.08
+|hp=45
+|attack=67
+|defense=52
+|speed=50
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Grass|ndex=755|pdex=050
+|dex=Morelull stays hidden and sleeps during the day, but at night it becomes more active. Its spores can make you feel very drowsy.}}
+|-
+{{Spindata/GO|col=6|type=Grass|ndex=755
+|hatch=N/A
+|buddy=3
+|candy=Morelull
+|evocandy=50
+|stamina=120
+|attack=108
+|defense=119
+|fast={{m|Astonish}}
+|special={{m|Dazzling Gleam}}, {{m|Seed Bomb}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Grass
+|type2=Fairy
+|pictype=art
+|no1=0755
+|name1=Morelull
+|type1-1=Grass
+|type2-1=Fairy
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 24}}
+|no2=0756
+|name2=Shiinotic
+|type1-2=Grass
+|type2-2=Fairy}}
+
+===Sprites===
+{{Spritebox/Header|type=Grass|type2=Fairy}}
+{{Spritebox/NA|gen=VII}}
+{{Spritebox/7|ndex=755|crop=65}}
+{{Spritebox/8|ndex=755}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0755}}
+{{Spritebox/Footer|755|Morelull}}
+
+==In animation==
+[[File:Goh Morelull.png|thumb|250px|Morelull in {{aniseries|JN}}]]
+===Major appearances===
+Multiple Morelull debuted in ''[[SM029|Lulled to La-La Land!]]'', where they evolved into Shiinotic. One of them had been draining energy from {{Ash}} and {{ashcl}} to help sustain a tree.
+
+In ''[[JN055|The Tale of You and Glimwood Tangle!]]'', [[Goh]] caught a {{DL|List of Goh's Pokémon|Morelull}} in [[Glimwood Tangle]].
+
+===Minor appearances===
+Two Morelull appeared in ''[[SM039|Mallow and the Forest Teacher!]]'', where they helped provide light at [[Oranguru's place]]. One of them reappeared in ''[[SM062|Acting True to Form!]]''. The pair then reappeared in the [[Poké Problem]] segment of ''[[SM121|A Recipe for Success!]]''.
+
+A Morelull appeared in ''[[SM059|Tasting the Bitter with the Sweet!]]'', during a flashback.
+
+Multiple Morelull appeared in ''[[SM071|Dewpider Ascending!]]'', where they walked past a sleeping {{p|Dewpider}} and led it to a tree before falling asleep.
+
+A Morelull appeared in ''[[SM084|The Shape of Love to Come!]]'', where it was approached by [[Rapp]], who found it cute.
+
+A {{pkmn|Trainer}}'s Morelull appeared in ''[[SM099|We Know Where You're Going, Eevee!]]''.
+
+A Morelull appeared in ''[[M23|Secrets of the Jungle]]''.
+
+===Pokédex entries===
+{{Animedexheader|Alola}}
+{{Animedexbody|SM029|Morelull|Rotom Dex|Morelull, the Illuminating Pokémon. A {{t|Grass}} and {{t|Fairy}} type. Morelull can send out glowing spores that put its opponents to sleep. Then it drains their energy using its foot-like roots.}}
+{{Animedexfooter/Pokémon|Alola}}
+{{Animedexheader|Galar}}
+{{Animedexbody|JN055|Morelull|Goh's Rotom Phone|Morelull, the Illuminating Pokémon. A {{t|Grass}} and {{t|Fairy}} type. Morelull flickers with light. It puts its enemies to sleep by spreading spores.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===POKÉTOON===
+Three Morelull appeared in ''[[PT07|Snorunt's Summer Vacation]]''.
+
+==In the manga==
+===Pokémon Adventures===
+<!--[[File:Morelull Adventures.png|thumb|150px|Morelull in [[Pokémon Adventures]]]]-->
+Two Morelull debuted in ''[[PASM11|Homecoming and the Brilliant Professional Golfer]]''. One of them was seen helping {{adv|Moon}} and [[Mallow]] gather {{Berries}} at [[Lush Jungle]].
+
+A {{pkmn|Trainer}}'s Morelull appeared in ''[[PASM19|Truth and the Mastermind Behind Team Skull]]''.
+
+A Morelull appeared in ''[[PASS29|GRRR!! The Irrepairable Gears]]'' during the [[Darkest Day]].
+
+==In the TCG==
+{{main|Morelull (TCG)}}
+
+==Other appearances==
+==={{DetPikMov}}===
+Multiple Morelull appeared in {{DetPikMov}}. After {{OBP|Detective Pikachu|character}} was injured in the garden of {{pkmn2|giant}} {{p|Torterra}}, they assisted a group of {{pkmn2|wild}} {{p|Bulbasaur}} in leading [[Tim Goodman|Tim]] and Detective Pikachu to the hiding place of {{OBP|Mewtwo|Detective Pikachu}}.
+
+==Trivia==
+* Morelull is the first {{t|Grass}}/{{t|Fairy}} type to debut with this type combination, as the {{p|Cottonee}} family were pure Grass in their debut.
+* Morelull is the only Pokémon that can have the Ability {{a|Rain Dish}}, but cannot learn {{m|Rain Dance}}.
+* Morelull is tied with {{p|Cleffa}} and {{p|Igglybuff}} for having the lowest base {{stat|Speed}} stat of all {{type|Fairy}} Pokémon.
+* Morelull can be seen as a counterpart to {{p|Paras}}.
+** They are both {{wp|fungus|fungi}}-based Pokémon.
+** They are both part {{type|Grass}} Pokémon.
+** They share the same Medium Fast [[experience]] growth rate.
+** They have the same base experience yield of 57.
+** They have the same [[Base stats|base stat]] total of 285.
+*** They have the same base {{stat|Defense}} stat.
+** They both evolve starting at level 24.
+** In {{game|Sun and Moon|s}}, both can be found in the wild, with Morelull appearing at night and Paras appearing during the day.
+* In {{g|Sun and Moon}}, while Morelull can learn {{m|Sunny Day}} via [[TM]], its Evolution, {{p|Shiinotic}}, cannot learn it that way.
+
+===Origin===
+Morelull may be based on bioluminescent mushrooms such as those of the genus ''{{wp|Mycena}}'', although its name suggests inspiration from the genus ''{{wp|Morchella}}''. Its {{t|Fairy}} type may be due to {{wp|fairy ring}}s, or it may possibly be a reference to {{wp|foxfire|fairy fire}}.
+
+Given that some of the foreign names of {{p|Shiinotic|its Evolution}} include the word "lamp", and that Morelull shine lights and put people to sleep, it may also be based on a {{wp|nightlight}}. The connection between fungi and lights may be a pun on the homophonous Japanese words 発酵 ''hakkō'' (fermentation) and 発光 ''hakkō'' (luminescence) — Morelull and Shiinotic's Japanese {{pkmn|category}} is はっこうポケモン ''Hakkō Pokémon''.
+
+====Name origin====
+Morelull may be a combination of ''{{wp|Morchella|morel}}'' and ''lull''.
+
+Nemasyu may be a combination of 寝 ''ne'' (sleep) and ''mushroom''. It could also come from 寝ます ''nemasu'' (I'm going to sleep), with the ''su'' ending particle being corrupted into ''shu'' to indicate drowsiness.
+
+==In other languages==
+{{Other languages|type=Grass|type2=Fairy
+|ja=ネマシュ ''Nemasyu''|jameaning=From 寝 ''ne'' (sleep) and ''mushroom''
+|fr=Spododo|frmeaning=From ''spore'' and ''dodo'' (childish way of saying sleep)
+|es=Morelull|esmeaning=Same as English name
+|de=Bubungus|demeaning=From ''Bubu'' (childish way of saying sleep) and ''fungus''
+|it=Morelull|itmeaning=Same as English name
+|ko=자마슈 ''Jamashoo''|komeaning=From 잠 ''jam'' (sleep) and ''mushroom''
+|zh_cmn=睡睡菇 ''Shuìshuìgū''|zh_cmnmeaning=From 睡 ''shuì'' (to sleep) and 蘑菇 ''mógū'' (mushroom)
+|zh_yue=睡睡菇 ''Seuihseuihgū''|zh_yuemeaning=From 睡 ''seuih'' (to sleep) and 蘑菇 ''mòhgū'' (mushroom)
+|pt_br=Morelull|pt_brmeaning=Same as English name
+|hi=निन्नीमश ''Ninnimush''|himeaning=From नींद ''nīnd'' (sleep) and ''mushroom''
+|ru=Морилалл ''Morilall''|rumeaning=Transcription of English name
+|th=เนมาชู ''Nemachu''|thmeaning=Transcription of Japanese name
+}}
+
+==References==
+<references/>
+
+==External links==
+{{Links/7|ndex=0755|name=Morelull|url=morelull}}
+{{PokémonPrevNext/Head|type=Grass|type2=Fairy}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0754|prev=Lurantis|nextnum=0756|next=Shiinotic}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Pokémon in the Lental Photodex]]
+
+[[de:Bubungus]]
+[[es:Morelull]]
+[[fr:Spododo]]
+[[it:Morelull]]
+[[ja:ネマシュ]]
+[[zh:睡睡菇]]

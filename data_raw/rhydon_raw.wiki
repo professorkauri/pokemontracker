@@ -1,0 +1,819 @@
+{{PokémonPrevNext/Head|type=Ground|type2=Rock}}
+{{PokémonPrevNext/GO|species=Rhydon}}
+{{PokémonPrevNext/Pokémon|type=Ground|prevnum=0111|prev=Rhyhorn|nextnum=0113|next=Chansey|round=none}}
+{{PokémonPrevNext/Disambig|species=Rhydon}}
+|}
+{{Pokémon Infobox
+|name=Rhydon
+|jname=サイドン
+|jtranslit=Saidon
+|tmname=Sidon
+|ndex=0112
+|typebox=1
+|type1=Ground
+|type2=Rock
+|category=Drill
+|height-ftin=6'03"
+|height-m=1.9
+|weight-lbs=264.6
+|weight-kg=120.0
+|abilityn=d
+|ability1=Lightning Rod
+|ability2=Rock Head
+|abilityd=Reckless
+|egggroupn=2
+|egggroup1=Monster
+|egggroup2=Field
+|eggcycles=20
+|evtotal=2
+|evat=2
+|expyield=170
+|oldexp=204
+|lv100exp=1,250,000
+|gendercode=127
+|color=Gray
+|catchrate=60
+|body=06
+|generation=1
+|friendship=70
+}}
+'''Rhydon''' ([[List of Japanese Pokémon names|Japanese]]: '''サイドン''' ''Sidon'') is a dual-type {{2t|Ground|Rock}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+It [[Evolution|evolves]] from {{p|Rhyhorn}} starting at [[level]] 42 and evolves into {{p|Rhyperior}} when [[Trade Evolution|traded]] while holding a [[Protector]].
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.)
+
+==Biology==
+[[File:Scientist Rhydon Surf.png|thumb|left|200px|Rhydon using {{m|Surf}}]]
+Rhydon is a large, gray, bipedal {{OBP|Pokémon|species}} with features similar to both dinosaurs and rhinoceroses. It has narrow, red eyes and two fangs in its upper jaw. On the tip of Rhydon's snout is a cream-colored horn, which is smaller on a female than on a male. There are several other spikes and projections on its head: on top is a spike that curves forward, two triangular points resembling ears on the sides, a wide, wavy crest under each ear, and spiky ridges on each cheek. It has a cream-colored abdomen divided into strips by thin divots. A rocky plate on its chest slightly overlaps its abdomen. There is a row of spikes down its back and they have a long tail with thin, black stripes.
+
+Rhydon is a physically powerful Pokémon. It is recorded as being able to topple buildings with a sweeping blow of its tail, and its horn can bore through solid rock and shatter diamonds. Rhydon sharpens their horns by clashing them together. Its armor-like hide protects it from heat and physical blows. It is stated to be capable of passing unscathed through streams of magma (3,600 degrees Fahrenheit) and withstanding a direct blow from a cannonball without being harmed. However, because of this tough hide, it is insensitive. Despite its well-developed brain, it can be forgetful. Rhydon lives in [[List of Pokémon by habitat#Rough-terrain Pokémon|rough terrain]] like in caves or on top of mountains. Due to its [[Evolution]] allowing it to walk on two legs, it can claim a larger territory that what {{p|Rhyhorn}} was capable of. As depicted in [[HZ137]], Rhydon can use a log to travel on the water.
+{{left clear}}
+
+===Evolution===
+Rhydon evolves from Rhyhorn and evolves into {{p|Rhyperior}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Ground
+|type2=Rock
+|pictype=art
+|no1=0111
+|name1=Rhyhorn
+|type1-1=Ground
+|type2-1=Rock
+|evo1=
+|no2=0112
+|name2=Rhydon
+|type1-2=Ground
+|type2-2=Rock
+|evo2=
+|no3=0464
+|name3=Rhyperior
+|type1-3=Ground
+|type2-3=Rock}}
+</div>
+
+==Game data==
+===NPC appearances===
+* [[Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team]]: Rhydon leads an unnamed rescue team which gathers at [[Pokémon Square]] just before the player and partner are able to access [[Magma Cavern]].
+===Pokédex entries===
+{{Dex/Header|type=Ground|type2=Rock}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=112}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=Protected by an armor-like hide, it is capable of living in molten lava of {{tt|3,600 degrees|Fahrenheit; 2,000 degrees Celsius}}.}}
+{{Dex/Entry1|v=Yellow|entry=Walks on its hind legs. Shows signs of intelligence. Its armor-like hide even repels molten lava.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=Protected by an armor-like hide, it can survive in lava over {{tt|3,600 degrees|Fahrenheit; 2,000 degrees Celsius}}. Its horn can bore holes through boulders.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=207}}
+{{Dex/Entry1|v=Gold|entry=Its rugged hide protects it from even the heat of lava. However, the hide also makes it insensitive.}}
+{{Dex/Entry1|v=Silver|entry=Its brain developed when it began walking on hind legs. Its thick hide protects it even in magma.}}
+{{Dex/Entry1|v=Crystal|entry=By lightly spinning its drill-like horn, it can easily shatter even a diamond in the rough.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=Its rugged hide protects it from even the heat of lava. However, the hide also makes it insensitive. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Its brain developed when it began walking on hind legs. Its thick hide protects it even in magma. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|num1=170|reg2=Kanto|num2=112}}
+{{Dex/Entry1|v=Ruby|t=FFF|entry=<sc>Rhydon</sc>'s horn can crush even uncut diamonds. One sweeping blow of its tail can topple a building. This {{ScPkmn}}'s hide is extremely tough. Even direct cannon hits don't leave a scratch.}}
+{{Dex/Entry1|v=Sapphire|t=FFF|entry=<sc>Rhydon</sc> has a horn that serves as a drill. It is used for destroying rocks and boulders. This {{ScPkmn}} occasionally rams into streams of magma, but the armor-like hide prevents it from feeling the heat.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=Its horn, which rotates like a drill, destroys tall buildings with one strike. It stands on its hind legs, and its brain is well developed.}}
+{{Dex/Entry1|v=FireRed|entry=It begins walking on its hind legs after evolution. It can punch holes through boulders with its horn.}}
+{{Dex/Entry1|v=LeafGreen|entry=Protected by an armor-like hide, it is capable of living in molten lava of {{tt|3,600 degrees Fahrenheit|2,000 degrees Celsius}}.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=187|label1={{gameIcon|Pt}}:|reg2=Johto|num2=212}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=Its brain developed after it stood up on its hind legs. Its drill horn bores tunnels through solid rock.}}
+{{Dex/Entry1|v=Platinum|entry=Standing on its hind legs freed its forelegs and made it smarter. It is very forgetful, however.}}
+{{Dex/Entry1|v=HeartGold|entry=Its rugged hide protects it from even the heat of lava. However, the hide also makes it insensitive.}}
+{{Dex/Entry1|v=SoulSilver|entry=Its brain developed when it began walking on hind legs. Its thick hide protects it even in magma.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=Standing on its hind legs freed its forelegs and made it smarter. It is very forgetful, however.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Standing on its hind legs freed its forelegs and made it smarter. It is very forgetful, however.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=051|reg3=Mountain Kalos|reg4=Hoenn|num4=177}}
+{{Dex/Entry1|v=X|t=FFF|entry=Protected by an armor-like hide, it is capable of living in molten lava of {{tt|3,600 degrees Fahrenheit|2,000 degrees Celsius}}.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It begins walking on its hind legs after evolution. It can punch holes through boulders with its horn.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Rhydon's horn can crush even uncut diamonds. One sweeping blow of its tail can topple a building. This Pokémon's hide is extremely tough. Even direct cannon hits don't leave a scratch.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=fff|entry=Rhydon has a horn that serves as a drill. It is used for destroying rocks and boulders. This Pokémon occasionally rams into streams of magma, but the armor-like hide prevents it from feeling the heat.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto|num2=112}}
+{{Dex/NE|[[Pokémon Sun and Moon|Sun, Moon]], [[Pokémon Ultra Sun and Ultra Moon|Ultra Sun, and Ultra Moon]]}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=Its brain developed when it began walking on its hind legs. Its armor-like hide even repels molten lava.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=265|reg2=Isle of Armor|num2=184|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=121}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It begins walking on its hind legs after evolution. It can punch holes through boulders with its horn.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Protected by an armor-like hide, it is capable of living in molten lava of {{tt|3,600 degrees Fahrenheit|2,000 degrees Celsius}}.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=Its brain developed after it stood up on its hind legs. Its drill horn bores tunnels through solid rock.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Rapidly rotates its horn to bore through bedrock. It swaggers around volcanic regions, protected from the lava's heat by its tough, armorlike hide.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=6|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The horn of a Rhydon is powerful enough to crush raw diamonds. These Pokémon polish their horns by bashing them together.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It evolved to walk using only its hind legs, which has allowed it to expand its habitat even onto steep mountains.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{rock color dark}}; background:#{{ground color}}; font-size:80%; {{roundy|5px}};"
+|-
+| style="border:2px solid #{{rock color dark}}; background:#{{ground color light}}; {{roundy|5px}};" | [[File:Pokédex Image Rhydon SV Blueberry.png|x200px]]
+|-
+| Rhydon in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=ground|type2=rock}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry2|v=Red|v2=Blue|t2=fff|area=[[Cerulean Cave]]}}
+{{Availability/Entry1|v=Blue|ex=(Japan)|t=fff|link=Pokémon Blue Version (Japanese)|area=[[Cerulean Cave]]}}
+{{Availability/Entry1|v=Yellow|area=[[Cerulean Cave]]<br>[[In-game trade#Yellow|Trade]] {{p|Golduck}} at the [[Cinnabar Lab|Pokémon Lab]] on [[Cinnabar Island]]}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[In-game trade#Gold and Silver|Trade]] {{p|Dragonair}}{{female}} in [[Blackthorn City]]}}
+{{Availability/Entry1|v=Crystal|area={{ka|Victory Road}}{{Sup/t|M}}{{Sup/t|D}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2|v=Ruby|v2=Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+{{Availability/Entry1|v=Emerald|t=fff|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=fff|link=Pokémon XD: Gale of Darkness|area=[[Citadark Isle]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Route]]s {{rtn|227|Sinnoh}} and {{rtn|228|Sinnoh}}, [[Stark Mountain]]}}
+{{Availability/Entry1|v=Platinum|area=[[Route]]s {{rtn|227|Sinnoh}} and {{rtn|228|Sinnoh}}, {{si|Victory Road}}, [[Stark Mountain]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{safari|Johto}}}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1/None|v=Black}}
+{{Availability/Entry1|v=White|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Rock-type Safari|Rock]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area={{ka|Victory Road}}, [[Cerulean Cave]]}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area={{rt|10|Galar}}, [[Dusty Bowl]], [[Lake of Outrage]]<br>[[Bridge Field]], [[Giant's Seat]], [[Motostoke Riverbank]], [[Stony Wilderness]] ([[Wanderer]])<br>[[Rolling Fields/Dens|Rolling Fields]], [[Stony Wilderness/Dens|Stony Wilderness]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Fields of Honor/Dens|Fields of Honor]] ([[Max Raid Battle]])<br>[[Potbottom Desert]] ([[Wanderer]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Route]]s {{rtn|227|Sinnoh}} and {{rtn|228|Sinnoh}}, [[Stark Mountain]]<br>[[Grand Underground]] - [[Spacious Cave]], [[Rocky Cave]], [[Sandsear Cave]], [[Big Bluff Cavern]] (After obtaining the [[National Pokédex]])}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Crimson Mirelands]]:''' [[Bolderoll Slope]], massive [[mass outbreak]]s<br>'''[[Cobalt Coastlands]]:''' [[Space-time distortion]]s<br>'''[[Coronet Highlands]]:''' [[Celestica Trail]], [[Sacred Plaza]], massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 3.0.0+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Savanna Biome]]<br>[[Tera Raid Battle]]s ({{DL|List of 4★ Tera Raid Battles (Blueberry Academy)|Rhydon|4★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=ground|type2=rock}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Pinball: R&S|link=Pokémon Pinball: Ruby & Sapphire|color={{ruby color}}|t=fff|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 15, Forever Level 64, Pair Trozei, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Evolution|Evolve]] {{p|Rhyhorn}}}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Jungle Relic]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Sky Stairway]] (1F-10F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Sky Stairway]] (1F-10F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|color={{SoA color}}|link=Pokémon Ranger: Shadows of Almia|area=[[Volcano Cave]], [[Haruba Desert]], [[Altru Tower]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area={{OBP|Rocky Cave|Rumble}} <small>(Normal Mode B & S, Advanced Mode C & A)</small>}}
+<!--{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=}}-->
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Desert: [[Sunny Seashore]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Terrera]], [[Cragspur]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Variety Battle#It's Drill Time!|Variety Battle: It's Drill Time!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Infinite Ruins#Stage 2|Infinite Ruins: Stage 2]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Diamond Crater#Rock Chasm|Diamond Crater: Rock Chasm]] <small>(All Areas, Entrance Boss)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete Rhydon's [[Connection Orb]] mission}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Zapdos Sea]], [[Celebi Sea]], [[Garchomp Sea]], [[Bulbasaur Sea]], [[Arceus Sea]], [[Celebi Sea]]<sup>Final</sup>, [[Garchomp Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Magma Cavern]] (18F-22F), [[Wish Cave]] (71F-76F), [[Southern Cavern]] (40F-49F), [[Joyous Tower]] (71F-76F), [[Purity Forest]] (72F-74F)<br/>Fainted Pokémon: [[Mt. Faraway]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Violeta Palace|Violeta Palace: Stage 381]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Variety [[sync pair scout]]: {{sync|Giovanni|Rhydon}}<br>[[Evolution]]: {{sync/player|egg|Rhyhorn}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Ground|type2=Rock|lochide=yes}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|40|June 30 to July 31, 2020
+|link=Wild Area News/2020#June 30 to July 31, 2020}}
+|}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=ground|type2=Rock}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Silver Leaf|100|rows=2}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+{{HeldItems/Games2|Gold|Silver|Pokémon Gold and Silver}}
+{{HeldItems/Items1|Bitter Berry|100|availNote=[[In-game trade]], &#32;|image=None.png}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Black Tumblestone|35|Ball of Mud|15|Exp. Candy M|100|Seed of Mastery|20}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats with RBY
+|HP=105
+|Attack=130
+|Defense=120
+|SpAtk=45
+|SpDef=45
+|Special=45
+|Speed=40
+|type=Ground
+|type2=Rock}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Ground
+|type2=Rock
+|Speed=2
+|SpeedMax=2
+|Power=4
+|PowerMax=5
+|Technique=2
+|TechniqueMax=3
+|Stamina=4
+|StaminaMax=5
+|Jump=2
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=ground
+|type2=rock
+|Normal=50
+|Flying=50
+|Fighting=200
+|Ground=200
+|Rock=50
+|Bug=100
+|Poison=25
+|Ghost=100
+|Steel=200
+|Fire=50
+|Water=400
+|Grass=400
+|Electric=0
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|ground=lightningrod
+|newelectric=1}}
+
+===Learnset===
+Rhydon is available in {{pkmn|Scarlet and Violet}} Version 3.0.0+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Rhydon|Ground|Rock|1}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Tail Whip|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Smack Down|Rock|Physical|50|100|15||'''}}
+{{learnlist/level9|1|Bulldoze|Ground|Physical|60|100|20||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Hammer Arm|Fighting|Physical|100|90|10}}
+{{learnlist/level9|15|Horn Attack|Normal|Physical|65|100|25}}
+{{learnlist/level9|20|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/level9|25|Stomp|Normal|Physical|65|100|20}}
+{{learnlist/level9|30|Rock Blast|Rock|Physical|25|90|10||'''}}
+{{learnlist/level9|35|Drill Run|Ground|Physical|80|95|10||'''}}
+{{learnlist/level9|40|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/level9|47|Earthquake|Ground|Physical|100|100|10||'''}}
+{{learnlist/level9|54|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/level9|61|Megahorn|Bug|Physical|120|85|10}}
+{{learnlist/level9|68|Horn Drill|Normal|Physical|—|30|5}}
+{{learnlist/levelf/9|Rhydon|Ground|Rock|1}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Rhydon|Ground|Rock|1}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10||'''}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15}}
+{{learnlist/tm9|TM009|Thunder Fang|Electric|Physical|65|95|15}}
+{{learnlist/tm9|TM010|Ice Fang|Ice|Physical|65|95|15}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15||'''}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15||'''}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM046|Avalanche|Ice|Physical|60|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM051|Sandstorm|Rock|Status|—|—|10}}
+{{learnlist/tm9|TM053|Smart Strike|Steel|Physical|70|—|10}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10||'''}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm9|TM061|Shadow Claw|Ghost|Physical|70|100|15}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM076|Rock Blast|Rock|Physical|25|90|10||'''}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM089|Body Press|Fighting|Physical|80|100|10}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/tm9|TM106|Drill Run|Ground|Physical|80|95|10||'''}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM115|Dragon Pulse|Dragon|Special|85|100|10}}
+{{learnlist/tm9|TM116|Stealth Rock|Rock|Status|—|—|20}}
+{{learnlist/tm9|TM121|Heavy Slam|Steel|Physical|—|100|10}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10||'''}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10}}
+{{learnlist/tm9|TM141|Fire Blast|Fire|Special|110|85|5}}
+{{learnlist/tm9|TM142|Hydro Pump|Water|Special|110|80|5}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||'''}}
+{{learnlist/tm9|TM150|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM156|Outrage|Dragon|Physical|120|100|10}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM172|Roar|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM179|Smack Down|Rock|Physical|50|100|15||'''}}
+{{learnlist/tm9|TM186|High Horsepower|Ground|Physical|95|95|10||'''}}
+{{learnlist/tm9|TM189|Heat Crash|Fire|Physical|—|100|10}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM210|Supercell Slam|Electric|Physical|100|95|15}}
+{{learnlist/tm9|TM215|Scorching Sands|Ground|Special|70|100|10||'''}}
+{{learnlist/tm9|TM220|Meteor Beam|Rock|Special|120|90|10||'''}}
+{{learnlist/tm9|TM222|Breaking Swipe|Dragon|Physical|60|100|15}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Rhydon|Ground|Rock|1}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Rhydon|Ground|Rock|2}}
+{{learnlist/breed9|{{MSP/H|0287|Slakoth}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0289|Slaking}}{{MSP/H|0335|Zangoose}}{{MSP/H|0448|Lucario}}{{MSP/H|0745|Lycanroc|form=-Midnight}}{{MSP/H|0745|Lycanroc|form=-Dusk}}{{MSP/H|0749|Mudbray}}{{MSP/H|0750|Mudsdale}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}{{MSP/H|0819|Skwovet}}{{MSP/H|0820|Greedent}}{{MSP/H|0833|Chewtle}}{{MSP/H|0834|Drednaw}}{{MSP/H|0979|Annihilape}}|Counter|Fighting|Physical|—|100|20}}
+{{learnlist/breed9|{{MSP/H|0079|Slowpoke}}{{MSP/H|0079-Galar|Slowpoke}}{{MSP/H|0080|Slowbro}}{{MSP/H|0080-Galar|Slowbro}}{{MSP/H|0199|Slowking}}{{MSP/H|0199-Galar|Slowking}}{{MSP/H|0322|Numel}}{{MSP/H|0323|Camerupt}}{{MSP/H|0324|Torkoal}}{{MSP/H|0335|Zangoose}}{{MSP/H|0387|Turtwig}}{{MSP/H|0388|Grotle}}{{MSP/H|0389|Torterra}}{{MSP/H|0570|Zorua|form=-Hisui}}{{MSP/H|0571|Zoroark|form=-Hisui}}{{MSP/H|0712|Bergmite}}{{MSP/H|0713|Avalugg}}{{MSP/H|0713-Hisui|Avalugg}}|Curse|Ghost|Status|—|—|10}}
+{{learnlist/breed9|{{MSP/H|0206|Dunsparce}}{{MSP/H|0982|Dudunsparce}}{{MSP/H|0443|Gible}}{{MSP/H|0444|Gabite}}{{MSP/H|0445|Garchomp}}{{MSP/H|0967|Cyclizar}}|Dragon Rush|Dragon|Physical|100|75|10}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Guard Split|Psychic|Status|—|—|10}}
+{{learnlist/breed9|{{MSP/H|0028-Alola|Sandslash}}{{MSP/H|0410|Shieldon}}{{MSP/H|0411|Bastiodon}}{{MSP/H|0863|Perrserker}}|Metal Burst|Steel|Physical|—|100|10}}
+{{learnlist/breed9|{{MSP/H|0834|Drednaw}}|Rock Polish|Rock|Status|—|—|20}}
+{{learnlist/breedf/9|Rhydon|Ground|Rock|2}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Rhydon|Ground|Rock|1}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Rhydon|Ground|Rock|1}}
+
+===Side game data===
+{{Spindata/Head|type=Ground|type2=Rock}}
+{{Spindata/Pinball|col=2|type=Ground|ndex=112|acquisition=Evolve|evolved=yes}}
+{{Spindata/PinballRS|col=2|type=Ground|ndex=112|acquisition=Evolve|evolved=yes}}
+{{Spindata/Trozei|col=2|type=Ground|ndex=112|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Ground|ndex=112
+|body=1
+|rate=Evolve
+|area=Safari
+|P1=There's nothing I can't punch my horn through!
+|P2=This is tough going. Already, my HP's gone to half.
+|P3=I'm about done... I have no energy left...
+|PL=Yes! I finally leveled! My horn's hardness went up, too!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Ground|ndex=112
+|body=1
+|rate=-10
+|IQ=E
+}}
+|-
+{{Spindata/PSMD|col=6|type=Ground|ndex=112
+|coset=3
+|conto={{p|Metagross}}
+|recruitment=Battle
+|P1=I'll drill holes with my horn!
+|P2=I'm getting exhausted...
+}}
+|-
+{{Spindata/Ranger|col=6|type=Ground
+|group=Ground
+|assist=Ground
+|fieldpower=3
+|field=Crush
+|loop=8
+|MinEXP=45
+|MaxEXP=65
+|num=063
+|browser=Rhydon hurls big boulders that can shatter Rock Walls.
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Ground
+|group=Ground
+|assist=Ground
+|field=Tackle
+|fieldpower=3
+|num=150
+|browser=It throws around its body in a rampage. It rams to attack.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Ground
+|att=4
+|def=3
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Ground
+|att=4
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Ground|ndex=112 f
+|walk=1.5
+|hp=60
+|attack=80
+|defense=56
+|speed=60
+}}
+|-
+{{Spindata/Conquest|col=6|type=Ground|ndex=112
+|HP=4
+|atk=4
+|def=3
+|spd=2
+|range=2
+|move=Drill Run
+|ability1=Lightningrod
+|ability2=Bodyguard
+|ability3=Jagged Edge
+|evo=Evolves from {{p|Rhyhorn}} when its Attack is 108 or higher<br>Evolves into {{p|Rhyperior}} after knocking out a [[Warrior]]'s Pokémon in a manner that allows recruitment, while its own Warrior is equipped with a [[Protector]]
+|link=[[Masatoyo]] and [[Shizuka]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Ground|ndex=112
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Ground|ndex=112|num=535
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Power of 4
+|skilldesc=Increases damage when you make a match of four.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Ground|ndex=112
+|hatch=N/A
+|buddy=3
+|candy=Rhyhorn
+|evocandy=100 + {{bag/GO|Sinnoh Stone}}1
+|stamina=233
+|attack=222
+|defense=171
+|fast={{m|Mud-Slap}}, {{m|Rock Smash}}
+|special={{m|Surf}}{{tt|*|From December 8, 2017 onward}}, {{m|Earthquake}}, {{m|Stone Edge}}, {{m|Breaking Swipe}}{{tt|*|From September 1, 2023 onward}}, {{m|Megahorn}}{{tt|†|Prior to December 8, 2017}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+Rhydon [[Evolution|evolves]] from {{p|Rhyhorn}} starting at [[level]] 42 and evolves into {{p|Rhyperior}} when [[Trade Evolution|traded]] while holding a [[Protector]]. Rhydon cannot evolve into Rhyperior in {{LGPE}}, as Rhyperior is not present in those games. In {{g|Legends: Arceus}}, Rhydon evolves into Rhyperior when exposed to a Protector.
+{{Evobox-3
+|type1=Ground
+|type2=Rock
+|pictype=art
+|no1=0111
+|name1=Rhyhorn
+|type1-1=Ground
+|type2-1=Rock
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 42}}
+|no2=0112
+|name2=Rhydon
+|type1-2=Ground
+|type2-2=Rock
+|evo2=[[File:Link Trade icon SV.png|40px|link=Trade]] + {{Bag/s|Protector|SV}}<br>{{color2|000|Trade}}<br>holding {{color2|000|Protector}}
+|no3=0464
+|name3=Rhyperior
+|type1-3=Ground
+|type2-3=Rock}}
+
+===Sprites===
+{{Spritebox/Header|type=Ground|type2=Rock}}
+{{Spritebox/1|ndex=112}}
+{{Spritebox/2|ndex=112}}
+{{Spritebox/3|ndex=112}}
+{{Spritebox/4/Gender|ndex=112}}
+{{Spritebox/5/Gender|ndex=112|no_v2=y}}
+{{Spritebox/6/Gender|ndex=112|crop=108}}
+{{Spritebox/7/Gender/PE|ndex=112|crop=92|PEcrop=200}}
+{{Spritebox/8/GenderLA|ndex=112|LAcrop=169}}
+<!--{{Spritebox/9|ndex=0112}}-->
+{{Spritebox/HOME/Gender|ndex=0112}}
+{{Spritebox/Footer|112|Rhydon}}
+
+==In animation==
+===Main series===
+[[File:Zirc_Rhydon.png|thumb|250px|Rhydon in {{aniseries|HZ}}]]
+====Major appearances====
+In ''[[EP058|Riddle Me This]]'', [[Blaine]] used a Rhydon during his [[Gym]] {{pkmn|battle}} against {{Ash}}. It briefly battled {{AP|Charizard}}, who then refused to battle. While normally tough against {{t|Electric}} attacks, Rhydon was defeated when {{AP|Pikachu}} struck Rhydon's horn, which acted like a lightning rod. It reappeared in a flashback in ''[[EP059|Volcanic Panic]]''.
+
+In ''[[EP063|The Battle of the Badge]]'', {{an|Giovanni}} loaned his Rhydon to [[Jessie]], [[James]], and {{MTR}} while putting them in charge of the [[Viridian Gym]]. It was subsequently used in their battle against {{Ash}}, where it was defeated by {{AP|Pidgeotto}} and then Pikachu.
+
+In ''[[EP104|Bound For Trouble]]'', a {{pkmn2|giant}} Rhydon was living on [[Fairchild Island]]. Its size was due to the excessive amount of available food on the island.
+
+In ''[[EP204|Right On, Rhydon!]]'', a Rhydon unique for its strength and its ability to know {{m|Surf}} was sought by [[Pietra]], but she needed a surfing Pokémon to accomplish this task. Pietra eventually caught Rhydon after rescuing it from {{TRT}}.
+
+In ''[[DP050|Tag! We're It...!]]'', a {{tc|Scientist}} used a Rhydon during the [[Hearthome City Tag Battle Competition]]. Pikachu and {{TP|Paul|Chimchar}} battled it and a {{p|Magmar}} belonging to an {{tc|Ace Trainer}}. Rhydon had {{a|Lightning Rod}}, which left Pikachu's Electric attacks useless, but Pikachu was able to defeat Rhydon with {{m|Iron Tail}}. It reappeared in a recap in ''[[DP051|Glory Blaze!]]''.
+
+In ''[[DP057|Bibarel Gnaws Best!]]'', the [[head engineer]] used a Rhydon to drill out rocks for a bridge under construction, but it was attacked by a {{p|Bibarel}}. When Bibarel was cornered, Ash's Pikachu used Iron Tail to defeat Rhydon.
+
+In ''[[BW096|Meloetta and the Undersea Temple!]]'', a {{tc|Team Rocket Grunt}} used a Rhydon and a {{p|Golem}} to capture {{an|Meloetta}}, but they were stopped by [[Ridley]] and his {{p|Golurk}}. Though the full battle wasn't shown onscreen, Rhydon was apparently defeated by Golurk.
+
+In ''[[JN040|A Crackling Raid Battle!]]'', [[Jessie]] pulled a {{DL|Rocket Prize Master|Rhydon}} from the [[Rocket Prize Master]] and used it in a [[Raid Battle (GO)#In animation|Raid Battle]] against {{p|Zapdos}}.
+
+In ''[[HZ001|The Pendant That Starts It All (Part One)]]'', a Rhydon appeared under the ownership of [[Zirc]]. It has since made several reappearances throughout {{aniseries|HZ}}.
+
+====Minor appearances====
+Rhydon debuted in the [[Banned episodes|banned episode]] [[EP035]], where one was in the {{safari|Kanto}}.
+
+Rhydon made its English [[dub]] debut in ''[[EP042|Showdown at Dark City]]'' as one of the {{DL|Gym|Kaz Gym}}'s Pokémon.
+
+In ''[[EP065|Showdown at the Po-ké Corral]]'', a Rhydon was living at [[Professor Oak's Laboratory]].
+
+In ''[[EP080|Friends to the End]]'', [[Assunta]] used a Rhydon to battle [[Ritchie]]'s {{p|Charmander}}, [[Zippo]], during the [[Indigo Plateau Conference]].
+
+In ''[[EP088|In the Pink]]'', multiple {{DL|List of alternately colored Pokémon in animation|Pink Pokémon|pink}} Rhydon appeared were living at [[Pinkan Island]].
+
+In ''[[EP089|Shell Shock!]]'', an expedition crew led by [[Nurse Joy]] looking for {{p|Kabuto}} Fossils used two Rhydon.
+
+In ''[[EP103|Misty Meets Her Match]]'', a Rhydon was exercising at the [[Trovita Gym]].
+
+In ''[[M02|The Power of One]]'', a Rhydon sensed the disturbance caused by [[Lawrence III]].
+
+A Rhydon appeared in the Japanese credits of ''[[PK04|Pikachu's Rescue Adventure]]''.
+
+In ''[[EP116|The Rivalry Revival]]'', multiple Rhydon were living at [[Professor Oak's Laboratory]].
+
+In ''[[EP194|Ring Masters]]'', a Rhydon competed in [[Rikishii Town]] [[Sumo Conference]].
+
+A Rhydon appeared in ''[[M04|Celebi: The Voice of the Forest]]''.
+
+A Rhydon appeared in ''[[EP228|Extreme Pokémon!]]'', under the ownership of a participant in the [[Extreme Pokémon Race]].
+
+A Rhydon appeared in a flashback in ''[[EP265|Pop Goes The Sneasel]]''.
+
+In ''[[EP272|Johto Photo Finish]]'', [[Jon Dickson]]'s {{p|Rapidash}} defeated a Trainer's Rhydon to win the [[Silver Conference]].
+
+In ''[[HS13|Celebi and Joy!]]'', a [[demolition crew]] used a Rhydon for a construction project.
+
+In ''[[AG106|Beg, Burrow and Steal]]'', a Rhydon lived in [[Trapinch underground labyrinth|an underground paradise]].
+
+A {{pkmn|Coordinator}}'s Rhydon appeared in ''[[AG115|Mean With Envy]]''.
+
+In ''[[AG129|A Judgment Brawl]]'' and ''[[AG130|Choose It or Lose It!]]'', {{ho|Tyson}} defeated two Rhydon belonging to trainers during the Ever Grande Conference.
+
+In ''[[AG135|Numero Uno Articuno]]'', a Rhydon was living at the {{gdis|Battle Factory|III}}.
+
+In ''[[M08|Lucario and the Mystery of Mew]]'', multiple Rhydon were part of the feuding armies that were eventually placated by [[Sir Aaron]] in the past.
+
+In ''[[AG160|Harley Rides Again]]'', a Coordinator's Rhydon competed in the [[Wisteria Town]] [[Pokémon Contest]].
+
+A Trainer's Rhydon appeared in ''[[AG176|The Ole' Berate and Switch!]]''.
+
+In ''[[DP012|Arrival of a Rival!]]'', a Coordinator's Rhydon competed in the [[Jubilife City]] Contest.
+
+In ''[[M10|The Rise of Darkrai]]'', a Rhydon was hit by {{OBP|Darkrai|M10}}'s {{m|Dark Void}}.
+
+In ''[[M20|I Choose You!]]'', a Rhydon fell under the control of {{OBP|Marshadow|M20}}.
+
+A Rhydon attacked {{an|Dawn}} and [[Chloe]] in ''[[JN074|Nightfall? Nightmares!]]''.
+
+A Trainer's Rhydon appeared in ''[[JN090|Showdown at the Gates of Warp!]]''.
+
+A Rhydon appeared in ''[[JN136|This Could be the Start of Something Big!]]''.
+
+Multiple Rhydon appeared in [[HZ137]].
+
+====Pokédex entries====
+{{Animedexheader|Kanto}}
+{{Animedexbody|EP058|Rhydon|Ash's Pokédex|Rhydon, the evolved form of {{p|Rhyhorn}}. It is known as the Drill Pokémon. Its large horn gives it formidable attack power.}}
+{{Animedexfooter/Pokémon|Kanto}}
+
+===Pokémon Origins===
+[[File:Giovanni Rhydon PO.png|thumb|250px|Rhydon in [[Pokémon Origins]]]]
+In ''[[PO03|File 3: Giovanni]]'', [[Giovanni]] used a Rhydon to battle against [[Red's Charizard]] and lost.
+
+In ''[[PO04|File 4: Charizard]]'', {{OBP|Blue|Origins}}'s Rhydon battled {{OBP|Red|Origins}}'s {{p|Lapras}} and lost.
+
+===Pokémon Generations===
+[[File:Blue Rhydon PG.png|thumb|left|250px|Rhydon in [[Pokémon Generations]]]]
+In ''[[PG03|The Challenger]]'', {{ga|Blue}} used a Rhydon during his [[Indigo League]] battle against [[Agatha]], where it went up against her {{p|Arbok}} and {{TP|Agatha|Gengar}}. It managed to defeat Arbok, but it is unclear if it won against Gengar as well, for the outcome of that battle was never shown onscreen. Whatever the case, Blue eventually managed to defeat Agatha, allowing him to progress to [[Lance]]'s room.
+
+Two soldiers' Rhydon appeared in ''[[PG18|The Redemption]]'', during a fantasy of a story from the past. They were seen petrified after the [[ultimate weapon]] was used by [[AZ]] to end the great war of [[Kalos]] 3,000 years previously.
+
+===Pokémon: Twilight Wings===
+[[File:Rhydon TW.png|thumb|250px|Rhydon in [[Pokémon: Twilight Wings]]]]
+In ''[[TW01|Letter]]'', a Rhydon was with [[Bea]].
+
+In ''[[TW02|Training]]'', a Rhydon was in the [[Wild Area]].
+
+===GOTCHA!===
+A Rhydon briefly appeared in [[GOTCHA!]], under the ownership of {{ga|Blue}}.
+{{-}}
+
+==In the manga==
+===Ash & Pikachu===
+Similar to her {{pkmn|animated series}} counterpart, [[Pietra]] recently {{pkmn2|caught}} a Rhydon. It appeared in ''[[SP10|The Grand Rhydon Plan]]''.
+
+===The Electric Tale of Pikachu===
+Gary has a Rhydon, which was sent out with his other Pokémon to battle the giant Slowpoke in ''[[ET19|Ash vs. Gary]]''.
+
+===Pokémon Adventures===
+{{Main|Blue's Rhydon}}
+[[File:Koga Rhydon Adventures.png|thumb|200px|Rhydon in [[Pokémon Adventures]]]]
+Rhydon debuted in ''[[PS007|Raging Rhydon]]'' under the ownership of [[Koga]]. It was forced to evolve by its Trainer with a mysterious injection, being the first [[Evolution]] shown in the {{pkmn|manga}} due to {{adv|Red}}'s [[Poli]]whirl and [[Blue's Charmander]] evolving off-panel at the time.
+
+Later in ''[[PS016|Tauros the Tyrant]]'', a Team Rocket Grunt used a Rhydon in an attempt to catch {{adv|Green}}.
+
+In ''[[PS018|A Tale of Ninetales]]'', a {{pkmn2|wild}} Rhydon attacked two of {{adv|Blue}}'s fan girls.
+
+A Rhydon appeared in ''[[PS038|Long Live the Nidoqueen!?]]'', under the ownership of {{adv|Giovanni}}. He used its {{m|Fissure}} to trap Red.
+
+In ''[[PS106|How Do You Do, Sudowoodo?]]'', {{adv|Gold}} encounters a wild Rhydon during his race with [[Whitney]]. It was hunting down a {{p|Sudowoodo}}, and kidnapped Whitney when she interfered with her {{p|Miltank}}, breaking her arm in the process. Gold tells Sudowoodo to stand up for itself and, with assistance from his billiard cue, helps Sudowoodo defeat the Rhydon with a strong punch to the gut.
+
+In ''[[PS116|Rock, Paper...Scizor]]'', {{adv|Blue}} {{pkmn2|caught|catches}} a Rhydon outside the [[Viridian Gym]]. He uses him to defeat [[Chuck]] in ''[[PS162|Heckled by Hitmontop]]'', as well as [[Orm]] in ''[[PS279|Don't Doubt Deoxys]]''. Near the end of the FireRed and LeafGreen saga, Blue remarks on a footnote Giovanni included in his handbook: Rhydon possibly possessed a stronger form. This is a reference to Rhydon's new evolved form, {{p|Rhyperior}}, an Evolution that succeeded in occurring thanks to {{adv|Silver}}'s knowledge of Pokémon trading, resulting in the same Rhydon, as Rhyperior, being on hand with him until being returned to Blue later on.
+
+A Rhydon appeared in ''[[PS418|Deprogramming Porygon-Z]]'', under the ownership of an {{tc|Ace Trainer}}.
+
+A Trainer's Rhydon appeared in ''[[PS421|Clobbering Claydol]]''.
+
+===Pokémon Gold & Silver: The Golden Boys===
+A Rhydon appeared in ''[[GB04|Let's Aim For The Goal!]]''.
+
+A Trainer's Rhydon appeared in ''[[GB23|Let's Fight For The Future!!]]''.
+
+===Pokémon Pocket Monsters===
+{{PPM|Giovanni}} has a Rhydon, which he used in his Gym battle against {{PPM|Red}} in ''[[PM031|Get The Last Badge!!]]''.
+
+A Rhydon appeared in ''[[PM056|The Ancient Pokémon Discovery!]]''.
+
+===Pokémon Zensho===
+Giovanni's Rhydon was {{Zensho|Satoshi}}'s opponent for his final Gym battle in [[PZ09]]. It went up against [[Satoshi's Charizard (Zensho)|his Charizard]] and was defeated.
+
+==In the TCG==
+{{main|Rhydon (TCG)}}
+
+==Trivia==
+* Rhydon and its [[Rhyperior|Evolution]] share their {{pkmn|category}} name with {{p|Nidoqueen}} and {{p|Nidoking}}. They are all known as the Drill Pokémon. 
+** Additionally, all four are part {{type|Ground}}.
+* Rhydon and its evolutionary relatives are the only dual-[[type]] {{t|Rock}}/{{t|Ground}} Pokémon to have Ground as their primary type instead of their secondary type.
+* Rhydon's [[list of Pokémon by index number in Generation I|index number]] is 001 in [[Generation I]].
+** Since Rhydon's [[index number]] is 001 in Generation I, a [[glitch Pokémon]] with an index number of 000 or that is greater than 152 will [[Rhydon glitch|revert to Rhydon]] when its Pokédex entry is viewed.
+* In {{g|Legends: Arceus}}, {{p|Rhyhorn}} and Rhydon cannot learn {{m|Thunderbolt}}, even though they were able to in all other games in which Thunderbolt could be learned outside of leveling up.
+* [[Ash's Pikachu]] fought [[Blaine]]'s Rhydon in ''[[Pokémon the Series]]'' and [[Animation physics|defeated it]] by aiming an electric attack at its horn, despite it being a {{type|Ground}} immune to {{t|Electric}} attacks. This particular scene spawned a popular, albeit misquoted, internet meme where "aim for the horn!" is commonly attributed to this episode. Rhydon's horn serving as a {{a|Lightning Rod|lightning rod}} for electric attacks would also become an [[Ability]] in [[Generation III]].
+
+===Concept and development===
+Rhydon was designed by [[Ken Sugimori]].<ref name=1990CapsuleMonstersSpriteSheet>https://web.archive.org/web/20230426182306/https://twitter.com/Lewchube/status/1651287332916428811</ref>
+
+[[File:Early Rhydon.jpg|thumb|220px|[[Capsule Monsters|Early sketches]] of Rhydon]]
+According to interviews with [[Ken Sugimori]], Rhydon was one of the first {{OBP|Pokémon|species}} ever created;<ref name=Shmuplations>(2001). ゲーム・マエストロ〈VOL.4〉デザイナー/イラストレーター編 ([https://shmuplations.com/pokemon/ English translation by Shmuplations])</ref><ref name=NOMJuly2000>(July 2000). [http://www.nintendo.co.jp/nom/0007/gfreak/page02.html 『ポケットモンスター』開発スタッフインタビュー (ページｂ)]。 ''Nintendo Online Magazine'' (N.O.M). No.23. (Translations: [https://web.archive.org/web/20220211232338/https://www.glitterberri.com/pokemon-red-blue/game-freak-staff-interview/creating-the-pokemon/ GlitterBerri], [http://lavacutcontent.com/sugimori-masuda-developer-interview/ Dr. Lava] (includes supplemental art))</ref> this is evidenced by early sketches of the [[Capsule Monsters]] game concept featuring Rhydon, {{p|Lapras}}, and others.
+
+===Origin===
+<!--THE INTERVIEW ONLY STATES THAT RHYDON IS BASED OFF KAIJUS IN GENERAL, NOT A SPECIFIC ONE. SO DO NOT CHANGE IT.-->
+Rhydon's name and appearance suggest it is based on a {{wp|rhinoceros}}, and it was also stated to have been created with a {{wp|Kaiju}} motif.<ref name=Shmuplations/><ref name=NOMJuly2000/> Its design also appears to draw from some aspects of various {{wp|dinosaur}}s, such as {{wp|Ceratopsidae|ceratopsids}}. Its horn may be based on {{wp|drill}}s.
+
+====Name origin====
+Rhydon may be a combination of ''{{wp|rhinoceros}}'', ''{{wp|rhyolite}}'' (a type of rock, referring to its {{t|Rock}} type), and ''don'' (Spanish for "lord") or ''{{wp|wiktionary:-don|-don}}'' (common suffix in taxonomic names of prehistoric animals derived from the Ancient Greek word for "tooth").
+
+Sidon may be a combination of 犀 ''sai'' (rhinoceros) and ''don'' (Spanish for "lord") or ''{{wp|wiktionary:-don|-don}}'' (common suffix in taxonomic names of prehistoric animals derived from the Ancient Greek word for "tooth").
+
+==In other languages==
+{{Other languages|type=ground|type2=rock
+|ja=サイドン ''Sidon''|jameaning=From 犀 ''sai'' (rhinoceros) and ''don'' (Spanish for "lord") or ''{{wp|wiktionary:-don|-don}}'' (common suffix in taxonomic names of prehistoric animals derived from the Ancient Greek word for "tooth")
+|fr=Rhinoféros|frmeaning=From ''rhinocéros'' (rhinoceros) and ''féroce'' (ferocious)
+|es=Rhydon|esmeaning=Same as English name
+|ca=Rhydon|cameaning=Same as English name
+|de=Rizeros|demeaning=From ''Rhinozeros'' (rhinoceros)
+|it=Rhydon|itmeaning=Same as English name
+|ko=코뿌리 ''Koppuri''|komeaning=From 코뿔소 ''koppulso'' (rhinoceros)
+|zh_cmn=鑽角犀獸 / 钻角犀兽 ''Zuànjiǎoxīshòu''{{tt|*|Games}}<br>鐵甲暴龍 / 铁甲暴龙 ''Tiějiǎbàolóng''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 鑽 / 钻 ''zuàn'' (drill), 角 ''jiǎo'' (horn), 犀 ''xī'' (rhinoceros), and 獸 / 兽 ''shòu'' (beast)<br>From 鐵甲 / 铁甲 ''tiějiǎ'' (armor) and 暴龍 / 暴龙 ''bàolóng'' (Tyrannosaurus rex)
+|zh_yue=鑽角犀獸 ''Jyungoksāisau''{{tt|*|Games}}<br>鐵甲暴龍 ''Titgaapbouhlùhng''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 鑽 ''jyun'' (drill), 角 ''gok'' (horn), 犀 ''sāi'' (rhinoceros), and 獸 ''sau'' (beast)<br>From 鐵甲 ''titgaap'' (armor) and 暴龍 ''bouhlùhng'' (Tyrannosaurus rex)
+|pt_br=Rhydon|pt_brmeaning=Same as English name
+|he=ריידון ''Rhydon''|hemeaning=Transcription of English name
+|hi=राइडॉन ''Rhydon''|himeaning=Transcription of English name
+|ru=Райдон ''Raydon''|rumeaning=Transcription of English name
+|th=ไซดอน ''Saidon''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Blue's Rhydon|Blue/Silver's Rhydon]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/1|ndex=0112|name=Rhydon|url=rhydon|overstrat=rhydon}}
+
+{{PokémonPrevNext/Head|type=Ground|type2=Rock}}
+{{PokémonPrevNext/Pokémon|type=Ground|prevnum=0111|prev=Rhyhorn|nextnum=0113|next=Chansey}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Shadow Pokémon in Pokémon XD]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Pokémon that evolve through trading]]
+[[Category:Pokémon that evolve through held items]]
+[[Category:Pokémon that evolve by trading with a held item]]
+[[Category:Pokémon that evolve by trading holding Protector]]
+
+[[de:Rizeros]]
+[[es:Rhydon]]
+[[fr:Rhinoféros]]
+[[it:Rhydon]]
+[[ja:サイドン]]
+[[zh:钻角犀兽]]

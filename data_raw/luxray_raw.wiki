@@ -1,0 +1,651 @@
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/GO|species=Luxray}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0404|prev=Luxio|nextnum=0406|next=Budew|round=none}}
+{{PokémonPrevNext/Disambig|species=Luxray}}
+|}
+{{Pokémon Infobox
+|name=Luxray
+|jname=レントラー
+|jtranslit=Rentorā
+|tmname=Rentorar
+|ndex=0405
+|typebox=1
+|type1=Electric
+|category=Gleam Eyes
+|height-ftin=4'07"
+|height-m=1.4
+|weight-lbs=92.6
+|weight-kg=42.0
+|abilityn=d
+|ability1=Rivalry
+|ability2=Intimidate
+|abilityd=Guts
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|evtotal=3
+|evat=3
+|expyield=235
+|oldexp=194
+|lv100exp=1,059,860
+|gendercode=127
+|color=Blue
+|catchrate=45
+|body=08
+|generation=4
+|friendship=70
+}}
+'''Luxray''' ([[List of Japanese Pokémon names|Japanese]]: '''レントラー''' ''Rentorar'') is an {{type|Electric}} {{OBP|Pokémon|species}} introduced in [[Generation IV]].
+
+It [[Evolution|evolves]] from {{p|Luxio}} starting at [[level]] 30. It is the final form of {{p|Shinx}}.
+
+==Biology==
+Luxray is a quadrupedal {{OBP|Pokémon|species}} resembling a fully-grown lion. While its face, hind legs, torso, and the back of its front legs are blue, much of its body is covered with shaggy, black fur. The fur is longer around the shoulders and the base of the tail, and forms a mane on its head. The mane is larger on the male than on the female. It has yellow eyes with red sclerae, a blunt muzzle, and rounded ears with yellow insides. The eyes change to the color gold when using its ability. There are three yellow half-rings on the back of each foreleg. Its long, thin tail is tipped with a yellow four-pointed star.
+
+Luxray has powerful eyesight that is capable of seeing through most objects, like X-ray vision. It uses this ability for hunting and keeping track of its offspring. However, this ability requires a lot of electricity to use. As a result, Luxray needs to sleep for long periods of time, sometimes into a deep sleep (as mentioned in [[Pokémon Sleep]]), in order to recover and store up more energy. Luxray live in packs, each having one male to lead them. As seen in [[Pokémon Concierge]], like its pre-Evolution {{p|Shinx}}, Luxray can make parts of its fur glow.
+<gallery widths="200px">
+Luxray X-ray vision anime.png|Luxray's X-ray vision from its point of view
+Pokémon Concierge Luxray glowing.png|Luxray's fur glowing
+</gallery>
+
+===Evolution===
+Luxray evolves from {{p|Luxio}} and is the final form of {{p|Shinx}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Electric
+|pictype=art
+|no1=0403
+|name1=Shinx
+|type1-1=Electric
+|evo1=
+|no2=0404
+|name2=Luxio
+|type1-2=Electric
+|evo2=
+|no3=0405
+|name3=Luxray
+|type1-3=Electric}}
+</div>
+
+==Game data==
+===NPC appearances===
+* [[Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness]]: [[Amp Plains tribes|Luxray and the Luxio Tribe]] are the bosses of [[Amp Plains]]. In [[Pokémon Mystery Dungeon: Explorers of Sky]], they are replaced by {{p|Manectric}} and the {{p|Electrike}} tribe.
+* [[Detective Pikachu Returns]]: {{OBP|Luxray|Detective Pikachu}} is one of the Pokémon that {{OBP|Detective Pikachu|character}} can ride during the game to help him out during a case. He can use his ability to see through walls to help Pikachu out during stealth sections and in locating hidden things.
+
+===Pokédex entries===
+{{Dex/Header|type=Electric}}
+{{Dex/NA|gen=IV}}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=019|reg2=Johto}}
+{{Dex/Entry1|v=Diamond|entry=It has eyes that can see through anything. It spots and captures prey hiding behind objects.}}
+{{Dex/Entry1|v=Pearl|entry=When its eyes gleam gold, it can spot hiding prey--even those taking shelter behind a wall.}}
+{{Dex/Entry1|v=Platinum|entry=It can see clearly through walls to track down its prey and seek its lost young.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=<sc>Luxray</sc>'s ability to see through objects comes in handy when it's scouting for danger.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It can see clearly through walls to track down its prey and seek its lost young.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It can see clearly through walls to track down its prey and seek its lost young.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=When its eyes gleam gold, it can spot hiding prey--even those taking shelter behind a wall.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Luxray's ability to see through objects comes in handy when it's scouting for danger.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=When its eyes gleam gold, it can spot hiding prey—even those taking shelter behind a wall.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Luxray's ability to see through objects comes in handy when it's scouting for danger.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=027|reg3=Crown Tundra|reg4=Sinnoh|num4=019|reg5=Hisui|num5=017}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Luxray can see through solid objects. It will instantly spot prey trying to hide behind walls, even if the walls are thick.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Seeing through solid objects uses up a lot of Luxray's electricity, so the Pokémon sleeps for long periods of time to store up energy.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=It has eyes that can see through anything. It spots and captures prey hiding behind objects.}}
+{{Dex/Entry1|v=Shining Pearl|entry=When its eyes gleam gold, it can spot hiding prey—even those taking shelter behind a wall.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=They form packs, each having one male as leader. Legends say that when Luxray's two eyes shimmer with gold, the Pokémon can see through anything.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=96|reg2=Kitakami|num2=111|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=It can see clearly through walls to track down its prey and seek its lost young.}}
+{{Dex/Entry1|v=Violet|t=fff|entry=Luxray's ability to see through objects comes in handy when it's scouting for danger.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{electric color dark}}; background:#{{electric color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{electric color dark}}; background:#{{electric color light}}; {{roundy|5px}};" | [[File:Pokédex Image Luxray SV.png|x200px]]
+| style="border:2px solid #{{electric color dark}}; background:#{{electric color light}}; {{roundy|5px}};" | [[File:Pokédex Image Luxray SV Kitakami.png|x200px]]
+|-
+| Luxray in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Luxray in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Electric}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Luxio}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Luxio}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Luxio}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1/None|v=Black}}
+{{Availability/Entry1|v=White|area=[[Evolution|Evolve]] {{p|Luxio}}}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Luxio}}}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Luxio}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Luxio}}}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Soothing Wetlands]], [[Forest of Focus]], [[Loop Lagoon]], [[Training Lowlands]] ([[Wanderer]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Luxio}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' [[Sandgem Flats]], [[Lake Verity]], massive [[mass outbreak]]s<br>'''[[Crimson Mirelands]]:''' [[Space-time distortion]]s<br>'''[[Coronet Highlands]]:''' [[Heavenward Lookout]], [[Sonorous Path]], [[Sacred Plaza]] (additional&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]), [[Cloudcap Pass]], massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area Five)|Area Five]]<br>North Province: [[North Province (Area Two)|Area Two]]<br>[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Paldea)|Luxray|5★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Fellhorn Gorge]], [[Kitakami Wilds]], [[Timeless Woods]]}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Electric}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Amp Plains|Far Amp Plains]] (5F-9F){{tt|*|Chapter 17 onwards}}}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Amp Plains|Far Amp Plains]] (5F-9F){{tt|*|After graduation}}}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Oil Field Hideout]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Fiery Furnace]]}}
+{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=[[Evolution|Evolve]] {{p|Luxio}}}}
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Haunted Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Layuda Island]], [[Thunder Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Factory: [[Sunny Seashore]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Evolution|Evolve]] {{p|Luxio}}}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Jungle Area#Dangerous Rockets|Jungle Area: Dangerous Rockets]] <small>(Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Friday Stage 3|Safari Jungle: Stage 3]]{{dotw|Fr}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Distortion Land#Electromagnetic Plant|Distortion Land: Electromagnetic Plant]] <small>(Center Boss, Back)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 27|Area 27: Stage 04]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Garchomp Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Arceus Sea]], [[Garchomp Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Fireflow Volcano]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Old Gold Power Plant]] (from Master 1)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Expert Stages|Expert Stage: Stage EX31]]<br>Event: ''[[Special Challenge|Luxray Appears]]''}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Volkner|Luxray}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Electric}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Cheri Berry|35|Spoiled Apricorn|15|Exp. Candy M|100|Seed of Mastery|20}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Electric
+|HP=     80
+|Attack=120
+|Defense=79
+|SpAtk=  95
+|SpDef=  79
+|Speed=  70}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Electric
+|Speed=3
+|SpeedMax=3
+|Power=4
+|PowerMax=5
+|Technique=4
+|TechniqueMax=4
+|Stamina=4
+|StaminaMax=4
+|Jump=3
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Electric
+|Normal=  100
+|Fighting=100
+|Flying=   50
+|Poison=  100
+|Ground=  200
+|Rock=    100
+|Bug=     100
+|Ghost=   100
+|Steel=    50
+|Fire=    100
+|Water=   100
+|Grass=   100
+|Electric= 50
+|Psychic= 100
+|Ice=     100
+|Dragon=  100
+|Dark=    100
+|Fairy=   100}}
+
+===Learnset===
+Luxray is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Luxray|Electric|Electric|4}}
+{{learnlist/level9|1|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Thunder Shock|Electric|Special|40|100|30||'''}}
+{{learnlist/level9|1|Charge|Electric|Status|—|—|20}}
+{{learnlist/level9|12|Bite|Dark|Physical|60|100|25}}
+{{learnlist/level9|18|Spark|Electric|Physical|65|100|20||'''}}
+{{learnlist/level9|24|Roar|Normal|Status|—|—|20}}
+{{learnlist/level9|33|Volt Switch|Electric|Special|70|100|20||'''}}
+{{learnlist/level9|40|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/level9|48|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/level9|56|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/level9|64|Discharge|Electric|Special|80|100|15||'''}}
+{{learnlist/level9|72|Swagger|Normal|Status|—|85|15}}
+{{learnlist/level9|80|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/levelf/9|Luxray|Electric|Electric|4}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Luxray|Electric|Electric|4}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM003|Fake Tears|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15}}
+{{learnlist/tm9|TM009|Thunder Fang|Electric|Physical|65|95|15||'''}}
+{{learnlist/tm9|TM010|Ice Fang|Ice|Physical|65|95|15}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM030|Snarl|Dark|Special|55|95|15}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM048|Volt Switch|Electric|Special|70|100|20||'''}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM063|Psychic Fangs|Psychic|Physical|85|100|10}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM072|Electro Ball|Electric|Special|—|100|10||'''}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM096|Eerie Impulse|Electric|Status|—|100|15}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||'''}}
+{{learnlist/tm9|TM127|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM136|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/tm9|TM147|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM172|Roar|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM173|Charge|Electric|Status|—|—|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM210|Supercell Slam|Electric|Physical|100|95|15||'''}}
+{{learnlist/tm9|TM211|Electroweb|Electric|Special|55|95|15||'''}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tmf/9|Luxray|Electric|Electric|4}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Luxray|Electric|Electric|4}}
+{{learnlist/breed9|{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0216|Teddiursa}}{{MSP/H|0572|Minccino}}{{MSP/H|0573|Cinccino}}{{MSP/H|0728|Popplio}}{{MSP/H|0729|Brionne}}{{MSP/H|0730|Primarina}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}|Baby-Doll Eyes|Fairy|Status|—|100|30}}
+{{learnlist/breed9|{{MSP/H|0128|Tauros|form=-Paldea Combat}}{{MSP/H|0128|Tauros|form=-Paldea Blaze}}{{MSP/H|0128|Tauros|form=-Paldea Aqua}}{{MSP/H|0135|Jolteon}}{{MSP/H|0335|Zangoose}}{{MSP/H|0585|Deerling}}{{MSP/H|0586|Sawsbuck}}{{MSP/H|0725|Litten}}{{MSP/H|0726|Torracat}}{{MSP/H|0727|Incineroar}}{{MSP/H|0749|Mudbray}}{{MSP/H|0750|Mudsdale}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}|Double Kick|Fighting|Physical|30|100|30}}
+{{learnlist/breed9|{{MSP/H|0058|Growlithe}}{{MSP/H|0058-Hisui|Growlithe}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059-Hisui|Arcanine}}{{MSP/H|0228|Houndour}}{{MSP/H|0229|Houndoom}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0653|Fennekin}}{{MSP/H|0654|Braixen}}{{MSP/H|0655|Delphox}}{{MSP/H|0744|Rockruff}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}|Howl|Normal|Status|—|—|40}}
+{{learnlist/breed9|{{MSP/H|0025|Pikachu}}{{MSP/H|0026|Raichu}}{{MSP/H|0026|Raichu|form=-Alola}}{{MSP/H|0037|Vulpix}}{{MSP/H|0038|Ninetales}}{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0155|Cyndaquil}}{{MSP/H|0156|Quilava}}{{MSP/H|0157|Typhlosion}}{{MSP/H|0157|Typhlosion|form=-Hisui}}{{MSP/H|0161|Sentret}}{{MSP/H|0162|Furret}}{{MSP/H|0215|Sneasel}}{{MSP/H|0215|Sneasel|form=-Hisui}}{{MSP/H|0461|Weavile}}{{MSP/H|0903|Sneasler}}{{MSP/H|0255|Torchic}}{{MSP/H|0256|Combusken}}{{MSP/H|0257|Blaziken}}{{MSP/H|0335|Zangoose}}{{MSP/H|0417|Pachirisu}}{{MSP/H|0418|Buizel}}{{MSP/H|0419|Floatzel}}{{MSP/H|0522|Blitzle}}{{MSP/H|0523|Zebstrika}}{{MSP/H|0448|Lucario}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745|Lycanroc|form=-Dusk}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}{{MSP/H|0877|Morpeko}}{{MSP/H|0906|Sprigatito}}{{MSP/H|0907|Floragato}}{{MSP/H|0908|Meowscarada}}{{MSP/H|0921|Pawmi}}{{MSP/H|0922|Pawmo}}{{MSP/H|0923|Pawmot}}{{MSP/H|0967|Cyclizar}}|Quick Attack|Normal|Physical|40|100|30}}
+{{learnlist/breed9|{{MSP/H|0522|Blitzle}}{{MSP/H|0523|Zebstrika}}|Shock Wave|Electric|Special|60|—|20||'''}}
+{{learnlist/breed9|{{MSP/H|0058|Growlithe}}{{MSP/H|0058|Growlithe|form=-Hisui}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059|Arcanine|form=-Hisui}}{{MSP/H|0086|Seel}}{{MSP/H|0087|Dewgong}}{{MSP/H|0111|Rhyhorn}}{{MSP/H|0112|Rhydon}}{{MSP/H|0464|Rhyperior}}{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0179|Mareep}}{{MSP/H|0180|Flaaffy}}{{MSP/H|0181|Ampharos}}{{MSP/H|0220|Swinub}}{{MSP/H|0221|Piloswine}}{{MSP/H|0473|Mamoswine}}{{MSP/H|0231|Phanpy}}{{MSP/H|0234|Stantler}}{{MSP/H|0899|Wyrdeer}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0322|Numel}}{{MSP/H|0323|Camerupt}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}{{MSP/H|0498|Tepig}}{{MSP/H|0499|Pignite}}{{MSP/H|0500|Emboar}}{{MSP/H|0585|Deerling}}{{MSP/H|0586|Sawsbuck}}{{MSP/H|0650|Chespin}}{{MSP/H|0651|Quilladin}}{{MSP/H|0652|Chesnaught}}{{MSP/H|0667|Litleo}}{{MSP/H|0668|Pyroar}}{{MSP/H|0672|Skiddo}}{{MSP/H|0673|Gogoat}}{{MSP/H|0734|Yungoos}}{{MSP/H|0735|Gumshoos}}{{MSP/H|0766|Passimian}}{{MSP/H|0915|Lechonk}}{{MSP/H|0916|Oinkologne}}{{MSP/H|0968|Orthworm}}{{MSP/H|0974|Cetoddle}}{{MSP/H|0975|Cetitan}}|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/breedf/9|Luxray|Electric|Electric|4}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Luxray|Electric|Electric|4}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Luxray|Electric|Electric|4}}
+
+===Side game data===
+{{Spindata/Head|type=Electric}}
+{{Spindata/MDTDS|col=6|type=Electric|ndex=405
+|body=1
+|rate=-12
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Electric|ndex=405
+|coset=28
+|conto={{p|Luxio}}, {{p|Ferrothorn}}
+|recruitment=Rescue {{p|Luxio}}
+|P1=Hiding behind things? There's no use! I can see through anything. But I wouldn't stare at something I'm not supposed to.
+|P2=My vision's getting blurry…
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Electric
+|group=Electric
+|assist=Electric
+|field=Electrify
+|fieldpower=3
+|num=051
+|browser=It {{m|discharge}}s electric bolts from its body. It also makes {{m|thunderbolt}}s fall.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Electric
+|group=Electric
+|assist=Electric
+|field=Electrify
+|fieldpower=3
+|num=125
+|pastnum=045
+|browser=It causes {{m|thunderbolt}}s to strike that make Pokémon Paused.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Electric
+|att=4
+|def=3
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Electric
+|att=4
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Electric|ndex=405 f
+|walk=1.19
+|hp=55
+|attack=81
+|defense=55
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Electric|ndex=405
+|Pad=Luxray came to investigate the [[Haunted Zone]]. He's a real fan of {{DL|Attraction (PokéPark)|Rayquaza's Balloon Panic}}!
+}}
+|-
+{{Spindata/Conquest|col=6|type=Electric|ndex=405
+|HP=3
+|atk=3
+|def=3
+|spd=3
+|range=3
+|move=Thunder
+|ability1=Intimidate
+|ability2=Sequence
+|ability3=Sprint
+|evo=Evolves from {{p|Luxio}} when its Attack is 95 or higher
+|link=[[Dōsetsu]], '''[[Ginchiyo]]''', and [[Takatane]]
+}}
+|-
+{{Spindata/Picross|col=6|type=Electric|pokemon=Luxray
+|skill=Slow Time
+|maxsize=20
+|rank=Hyper
+|activation=Automatic
+|recovery=01:30
+|effect=It makes the time slow down.
+|intensity=Medium (0.70×)
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Electric|ndex=405
+|power=3
+}}
+{{Spindata/Shuffle|col=3|type=Electric|ndex=405|num=348
+|min=70
+|max=125
+|raisemaxlevel=10
+|skill=Cloud Clear+
+|skilldesc=Sometimes clears away three black-cloud disruptions.
+|swapper={{sk|Cross Attack+}}
+|amelia=2
+|psb=[[Special Challenge#Week 16|Special Challenge (Week 16)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Electric|ndex=405
+|hatch=N/A
+|buddy=5
+|candy=Shinx
+|evolution=N/A
+|stamina=190
+|attack=232
+|defense=156
+|fast={{m|Spark}}, {{m|Snarl}}, {{m|Hidden Power}}{{tt|*|From February 1, 2019 onward}}
+|special={{m|Hyper Beam}}, {{m|Wild Charge}}, {{m|Crunch}}, {{m|Psychic Fangs}}{{tt|†|Event-exclusive from Shinx Community Day}} {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Electric|ndex=405|pdex=140
+|dex=Luxray is a Pokémon that behaves with great discipline. When it lost sight of {{p|Shinx}}, it used its ability to see through objects to quickly find it so they could be reunited.}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0405
+|pokemon=Shinx
+|sleeptype=Snoozing
+|type=Electric
+|dexentry=It's able to see through walls, even if the walls are thick. If a Luxray is slumbering deeply, it may have used up a lot of energy seeing through things and is now resting to recover.
+|sleepstyle1=Curled-Up Sleep
+|sleepstyle2=Sturdy Sleep
+|sleepstyle3=Spark Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=20
+|specialty=Ingredients
+|candyNum=
+|evolution=
+|berry=Grepa
+|ingredient1=Snoozy Tomato
+|ingredient2=Pure Oil
+|ingredient3=Rousing Coffee
+|carrylimit=21
+|skillname=Cooking Power-Up S
+|skilldesc=Gives your pot room for 7 more ingredients the next time you cook.
+}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Electric
+|pictype=art
+|no1=0403
+|name1=Shinx
+|type1-1=Electric
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 15}}
+|no2=0404
+|name2=Luxio
+|type1-2=Electric
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 30}}
+|no3=0405
+|name3=Luxray
+|type1-3=Electric}}
+
+===Sprites===
+{{Spritebox/Header|type=Electric}}
+{{Spritebox/NA|gen=IV}}
+{{Spritebox/4/Gender|ndex=405}}
+{{Spritebox/5/Gender|ndex=405|no_v2=y}}
+{{Spritebox/6/Gender|ndex=405|crop=98}}
+{{Spritebox/7/Gender|ndex=405|crop=97}}
+{{Spritebox/8/GenderLA|ndex=405|LAcrop=171}}
+<!--{{Spritebox/9/Gender|ndex=0405}}-->
+{{Spritebox/HOME/Gender|ndex=0405}}
+{{Spritebox/Footer|405|Luxray}}
+
+==In animation==
+[[File:Archeologist Luxray.png|thumb|250px|Luxray in {{aniseries|HZ}}]]
+===Main series===
+====Major appearances====
+=====[[Clemont's Luxray]]=====
+In ''[[XY062|The Future Is Now, Thanks to Determination!]]'', {{an|Clemont}}'s Luxio evolved into a Luxray after its {{pkmn|Trainer}} had freed it from {{TRT}}'s mind control at the [[Kalos Power Plant]].
+
+=====Other=====
+Luxray made its animated series debut in ''[[DP059|Luxray Vision!]]'', under the ownership of {{OBP|Marble|DP059}}. Having recently evolved from Luxio, it was unable to use {{type|Electric}} moves and had a serious attitude problem for most of the episode.
+
+In the original timeline of ''[[M12|Arceus and the Jewel of Life]]'', a {{m|Hypnosis|hypnotized}} [[Damos]] commanded three Luxray to attack {{OBP|Arceus|M12}} with {{m|Shock Wave}}. When Ash and {{ashfr}} traveled to the past to prevent this, [[Marcus]], the one responsible for hypnotizing Damos, managed to use the Luxray again to attack Arceus.
+
+In ''[[DP166|The Fleeing Tower of Sunyshore!]]'', [[Volkner]] used a Luxray in a [[Gym]] {{pkmn|battle}} against Ash. He went up against [[Ash's Grotle]] before the match was called off when the lights went out. In ''[[DP179|The Eighth Wonder of the Sinnoh World!]]'', he was used during Ash's [[rematch]] against Volkner. He battled and defeated {{AP|Pikachu}} before losing to {{AP|Infernape}}'s {{a|Blaze}}-fueled {{m|Flame Wheel}}. In ''[[JN077|Ultra Exciting from the Shocking Start!]]'', Volkner used Luxray during his battle against Ash in the [[World Coronation Series]].
+
+In ''[[M20|I Choose You!]]'', [[Sorrel]] was revealed to have befriended a Luxray during his childhood. He was frozen to death while trying to protect Sorrel after he got lost in a blizzard.
+
+====Minor appearances====
+Luxray debuted in [[Alice]]'s flashback in ''[[M10|The Rise of Darkrai]]''. In the flashback, [[Alicia]] saw Luxray fire a {{m|Hyper Beam}} upon {{OBP|Darkrai|M10}}, but Darkrai retaliated with a {{m|Dark Void}}, trapping Luxray in a nightmare. However, Alice played [[Oración]], allowing it and the other affected Pokémon to sleep peacefully.
+
+In ''[[DP091|One Team, Two Team, Red Team, Blue Team!]]'', the [[Pokémon Summer Academy]] lent a Luxray to one of the students for the first leg of the [[Pokémon Triathlon]].
+
+A Luxray appeared in a flashback in ''[[DP093|Playing The Leveling Field!]]''.
+
+In ''[[DP135|Beating the Bustle and Hustle!]]'', a Trainer's Luxray competed in the fake ''[[Sinnoh Pokémon Hustle]]'' that {{TRT}} had set up.
+
+A Luxray appeared in ''[[DP182|An Old Family Blend!]]'', under the ownership of [[Jeffrey]].
+
+A Luxray appeared in the ending credits of ''[[M13|Zoroark: Master of Illusions]]'', under the ownership of a [[Pokémon Baccer World Cup]] participant.
+
+A Luxray appeared in a fantasy in ''[[XY009|Clemont's Got a Secret!]]''.
+
+In ''[[SM102|Alola, Alola!]]'', a Luxray was treated by [[Nurse Joy]] at the [[Pokémon Center]].
+
+A Luxray appeared in ''[[HZ037|Fuecoco…Becomes a Crook?!]]'', under the ownership of a group of {{OBP|archeologists|HZ037}}.
+
+A Luxray appeared in ''[[HZ075|The Wonders of the World!]]'', during a flashback.
+
+A Luxray appeared in ''[[HZ105|Riding the Waves]]'', under the ownership of a member of the [[Explorers]].
+
+A Trainer's Luxray appeared in ''[[HZ134|One Step Closer]]''.
+
+====Pokédex entries====
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP059|Luxray|Dawn's Pokédex|Luxray, the Gleam Eyes Pokémon. Its eyes can see through anything. It can even spot its prey hiding in the shadows.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY062|Luxray|Serena's Pokédex|Luxray, the Gleam Eyes Pokémon, and the evolved form of {{p|Luxio}}. Using the power to see through walls, Luxray can track down hidden opponents and even locate lost children.}}
+{{Animedexfooter/Pokémon|Kalos}}
+{{Animedexheader|Galar}}
+{{Animedexbody|JN077|Luxray|Goh's Rotom Phone|Luxray, the Gleam Eyes Pokémon. An {{t|Electric}} type. With its power to see through objects, Luxray can even find opponents on the other side of thick walls.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===GOTCHA!===
+[[File:Pokémon Concierge Shinx and Luxray.png|thumb|250px|Luxray in [[Pokémon Concierge]]]]
+A Luxray briefly appeared in [[GOTCHA!]], under the ownership of [[Volkner]].
+
+===Pokémon Concierge===
+A Luxray and a {{p|Shinx}} appeared in ''[[PC05|A Pokémon to Help Me!]]''. They arrived to the [[Pokémon Resort]] as guests, though later they helped out [[Haru]] with various jobs at the Resort. They also made recurring appearances in the following episodes.
+{{-}}
+
+==In the manga==
+[[File:Rayler.png|thumb|200px|Luxray in [[Pokémon Adventures]]]]
+===Movie adaptations===
+In the ''{{ma|Arceus and the Jewel of Life}}'' manga, [[Damos]] owns a Luxray.
+
+===Phantom Thief Pokémon 7===
+A Luxray appeared in [[P7-13]] and [[P7-14]], under the ownership of {{OBP|Leon|Pokémon 7}}.
+
+===Pocket Monsters Diamond & Pearl===
+A Luxray appeared in [[PDP17]].
+
+===Pokémon Adventures===
+{{main|Rayler}}
+In ''[[PS349|Passing by Probopass and Maneuvering around Magnezone]]'', when the trio is traveling through [[Mt. Coronet]], a Luxray that evolved from a {{p|Luxio}} they had helped earlier in their journey saved {{adv|Pearl}} and {{adv|Platinum}} after they were trapped by a rock slide. This same Luxray later appeared to Pearl in ''[[PS385|Showdown with Houndoom]]'' as he was traveling to [[Lake Valor]], and, after defeating the {{p|Houndoom}} that was trying to burn them alive, joined him as his third Pokémon, now named Rayler.
+
+In the original magazine release of the manga, [[Mars]] of [[Team Galactic]] had a Luxray. However, it was replaced with an {{p|Electivire}} in the graphic novel release.
+
+A Luxray appeared in a flashback as one of the Pokémon trained by the [[International Police]] in ''[[PS528|Innocent Scientist]]''.
+
+===Pokémon Diamond and Pearl Adventure!===
+{{main|Hareta's Luxray}}
+[[Hareta]]'s {{p|Luxio}} evolved into Luxray during his {{si|Pokémon League}} battle with [[Koya]] in ''[[DPA25|Clash! Hareta vs. Koya]]''.
+
+==In the TCG==
+{{main|Luxray (TCG)}}
+
+==Trivia==
+* Luxray is the only {{OBP|Pokémon|species}} with a base stat total of 523.
+
+===Origin===
+Luxray resembles the {{wp|sphinx}}, which has a {{wp|lion|lion}}'s body and a humanoid head, and an adult male lion. The star on the end of its tail maybe a reference to the constellations, {{wp|Leo (constellation)|Leo}} and/or {{wp|Leo Minor}}. It may also be a reference to an {{wp|electric spark}}. Luxray may also allude to the {{wp|Orion correlation theory}}, which proposes that the {{wp|Great Sphinx of Giza|Great Sphinx}} was not only modeled after Leo but also constructed during the "Age of Leo". Luxray may also be based on a {{wp|lynx}}, also seeming to take elements from the {{wp|Lynx (constellation)|constellation Lynx}}, as well as depictions of the {{wp|lynx (mythology)|lynx in mythology}}, which medieval bestiaries sometimes depicted as a lion-like creature.
+
+====Name origin====
+Luxray may be a combination of ''lux'' (Latin for "light") and ''{{wp|X-ray}}'', referencing the mythological lynx's ability to see through solid objects.
+
+Rentorar may be derived from レントゲン ''Röntgen'' (alternate name for the X-ray, named after its discoverer {{wp|Wilhelm Röntgen}}) and 虎 ''tora'' (tiger), perhaps referencing the name "Tigris" (Latin for "tiger") that {{wp|Johannes Hevelius}} used for the constellation Lynx in his atlas.
+
+==In other languages==
+{{Other languages|type=Electric|type2=Electric
+|ja=レントラー ''Rentorar''|jameaning=From レントゲン ''rentogen'' (X-ray; Wilhelm Röntgen) and 虎 ''tora'' (tiger)
+|fr=Luxray|frmeaning=Same as English name
+|es=Luxray|esmeaning=Same as English name
+|de=Luxtra|demeaning=From ''lux'' (Latin for "light"), ''Luchs'' (German for "lynx"), and ''Strahl'' (ray)
+|it=Luxray|itmeaning=Same as English name
+|ko=렌트라 ''Renteura''|komeaning=Similar to Japanese name
+|zh_cmn=倫琴貓 / 伧琴猫 ''Lúnqínmāo''|zh_cmnmeaning=From 倫琴 / 伧琴 ''Lúnqín'' (Röntgen) and 貓 / 猫 ''māo'' (cat) or 山貓 / 山猫 ''shānmāo'' (lynx; mountain cat)
+|zh_yue=倫琴貓 ''Lèuhnkàhmmāau''|zh_yuemeaning=From 倫琴 ''Lèuhnkàhm'' (Röntgen) and 貓 ''māau'' (cat) or 山貓 / 山猫 ''sāanmāau'' (lynx; mountain cat)
+|pt_br=Luxray|pt_brmeaning=Same as English name
+|hi=एक्सरेशर ''Exrayshar''|himeaning=From ''X-ray'' and शेर ''sher'' (lion)
+|ru=Люксрей ''Lyuksrey''|rumeaning=Transcription of English name
+|th=เร็นโทรา ''Renthora''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Clemont's Luxray]]
+* [[Rayler]]
+* [[Hareta's Luxray]]
+* [[Amp Plains tribes]]
+* [[Luxray (Detective Pikachu)]]
+
+==External links==
+{{Links/4|ndex=0405|name=Luxray|url=luxray}}
+
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0404|prev=Luxio|nextnum=0406|next=Budew}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Luxtra]]
+[[es:Luxray]]
+[[fr:Luxray]]
+[[it:Luxray]]
+[[ja:レントラー]]
+[[zh:伦琴猫]]

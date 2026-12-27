@@ -1,0 +1,628 @@
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/GO|species=Porygon-Z}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0473|prev=Mamoswine|nextnum=0475|next=Gallade|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Porygon-Z
+|jname=ポリゴンZ
+|jtranslit=PorigonZ
+|tmname=Porygon-Z
+|category=Virtual
+|ndex=0474
+|type1=Normal
+|height-ftin=2'11"
+|height-m=0.9
+|weight-lbs=75.0
+|weight-kg=34.0
+|abilitylayout=2
+|ability1=Adaptability
+|ability2=Download
+|abilityd=Analytic
+|egggroupn=1
+|egggroup1=Mineral
+|eggcycles=20
+|evtotal=3
+|evsa=3
+|expyield=241
+|oldexp=185
+|lv100exp=1,000,000
+|gendercode=255
+|color=Red
+|catchrate=30
+|body=04
+|generation=4
+|friendship=70
+}}
+'''Porygon-Z''' ([[List of Japanese Pokémon names|Japanese]]: '''ポリゴンZ''' ''Porygon-Z'') is a {{type|Normal}} {{OBP|Pokémon|species}} introduced in [[Generation IV]].
+
+It [[Evolution|evolves]] from {{p|Porygon2}} when [[Trade Evolution|traded]] while holding a [[Dubious Disc]]. It is the final form of {{p|Porygon}}.
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for more details.)
+
+==Biology==
+Although technically a virtual, [[artificial Pokémon]], Porygon-Z does have a physical body. Its head is fuchsia and ovoid in shape with a short, blunt antenna protruding upwards and a blue bill similar to that of a duck. Its eyes are yellow and have black rings, similar to a bulls-eye. The head is completely detached from the body and floats slightly above it. Its smooth, ovoid body is fuchsia with a blue ring connecting its arms. Two arms are loosely connected to their upper body and, other than their blue color, have no features. The tail is also blue and featureless but slightly resembles a paddle.
+
+Porygon-Z was given additional software in order to increase its abilities further, and its offensive power has greatly increased. The initial idea was to give {{p|Porygon2}} the ability to travel through alien dimensions, but it did not work as planned. Instead, the resulting Pokémon began showing highly erratic, unstable behavior and twitchy movements, making it difficult to work with for research. As a result, it is believed the experiment to create Porygon-Z was a failure. This has been attributed to the incompetence of the engineer improperly updating its programming. Academics can't seem to agree on whether Porygon-Z should be considered a true [[Evolution]] of Porygon2. In ancient [[Hisui]], people were confused about Porygon-Z and its evolutionary relatives due to them arriving through [[space-time distortion]]s and being the product of far more advanced technology than what was available at the time.
+
+Prior to [[Generation IX]], Porygon-Z and its pre-evolved forms were the [[Signature move|only known Pokémon]] capable of learning the moves {{m|Conversion}} and {{m|Conversion 2}}. Additionally, prior to [[Generation V]] and in Generation IX, Porygon-Z and its pre-evolved forms are the [[Signature Ability|only known Pokémon]] that can have {{a|Download}} as an [[Ability]].
+
+===Evolution===
+Porygon-Z evolves from {{p|Porygon2}} and is the final form of {{p|Porygon}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Normal
+|pictype=art
+|no1=0137
+|name1=Porygon
+|type1-1=Normal
+|evo1=
+|no2=0233
+|name2=Porygon2
+|type1-2=Normal
+|evo2=
+|no3=0474
+|name3=Porygon-Z
+|type1-3=Normal}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Normal}}
+{{Dex/NA|gen=IV}}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=194|label1={{gameIcon|Pt}}:|reg2=Johto}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=Additional software was installed to make it a better Pokémon. It began acting oddly, however.}}
+{{Dex/Entry1|v=Platinum|entry=Its programming was modified to enable work in alien dimensions. It did not work as planned.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=Its programming was modified to enable it to travel through alien dimensions. Seems there might have been an error...}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=Its programming was modified to enable work in alien dimensions. It did not work as planned.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Its programming was modified to enable work in alien dimensions. It did not work as planned.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Additional software was installed to make it a better Pokémon. It began acting oddly, however.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Its programming was modified to enable it to travel through alien dimensions. Seems there might have been an error...}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Additional software was installed to make it a better Pokémon. It began acting oddly, however.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Its programming was modified to enable it to travel through alien dimensions. Seems there might have been an error...}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=219|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=283|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|{{pkmn|Let's Go, Pikachu! and Let's Go, Eevee!}}}}
+{{Dex/Entry1|v=Sun|entry=In order to create a more advanced Pokémon, an additional program was installed, but apparently it contained a defect that makes it move oddly.}}
+{{Dex/Entry1|v=Moon|entry=Its program was modified to facilitate extra-dimensional activities, but that led to noticeably strange behavior.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Its behavior is noticeably unstable, which is apparently due to the incompetence of the engineer who updated its programming.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=A faulty update was added to its programming. Its behavior is noticeably strange, so the experiment may have been a failure.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=210|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=135}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Porygon-Z had a program installed to allow it to move between dimensions, but the program also caused instability in Porygon-Z's behavior.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Some say an additional program made this Pokémon evolve, but even academics can't agree on whether Porygon-Z is really an evolution.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=Additional software was installed to make it an even better Pokémon. It began acting oddly, however.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=A curious item induced this evolution. The Pokémon's offensive capabilities have greatly increased, but the strangeness of its behavior has magnified in equal measure. This worries me.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=131|reg4=Lumiose|reg5=Hyperspace|num5=013}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=An additional program was installed to create a more advanced Pokémon, but it was apparently flawed. Porygon-Z moves oddly as a result.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Its programming was modified to enable it to operate in other dimensions. This did not work as planned.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Porygon-Z's programming was updated so that the Pokémon might operate in other dimensions. Its behavior has been strikingly odd ever since.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=220}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=An additional program was installed to create a more advanced Pokémon, but it was apparently flawed. Porygon-Z moves oddly as a result.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{normal color dark}}; background:#{{normal color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{normal color dark}}; background:#{{normal color light}}| [[File:Pokédex Image Porygon-Z SM.png|x200px]]
+|style="border:2px solid #{{normal color light}}; background:#{{normal color light}} | [[File:Pokédex Image Porygon-Z SV Blueberry.png|x200px]]
+|-
+|Porygon-Z in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|Porygon-Z in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1/None|v=Black}}
+{{Availability/Entry1|v=White|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2/None|v=X|v2=Y}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Crimson Mirelands]]:''' [[Space-time distortion]]s}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 3.0.0+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Blueberry Academy)|Porygon-Z|5★}}, {{DL|List of 6★ Tera Raid Battles (Blueberry Academy)|Porygon-Z|6★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (5★ [[List of Normal-type hyperspace wild zones|Normal-type wild zones]]) <small>(requires [[Mega Dimension#Special scans|special scan]])</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Evolution|Evolve]] {{p|Porygon2}}}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Oil Field Hideout]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Eternal Tower]]}}
+<!--{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=}}-->
+{{Availability/Entry2/None|v=MD Stormy|v2=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{water color}}|t={{water color dark}}|color2={{electric color}}|t2={{electric color dark}}|area=[[Evolution|Evolve]] {{p|Porygon2}}{{tt|*|Evolve from Wonder Mail unlocked Porygon}}}}
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Granite Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Sky Fortress]], [[Thunder Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Factory: [[Sunny Seashore]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Conductor Room#Rumbling Magnetic Motors|Conductor Room: Rumbling Magnetic Motors]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Mysterious Fountain#Stage 6|Mysterious Fountain: Stage 6]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Gold Plateau#Tricky Factory|Gold Plateau: Tricky Factory]] <small>(Back Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Gengar Sea]], [[Aegislash Sea]], [[Arceus Sea]], [[Garchomp Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=Fainted Pokémon: [[Northern Range]], [[Murky Cave]]<br/>Mystery House: [[Silver Trench]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Expert Stages|Expert Stage: Stage EX35]]<br>Event: ''[[Special Challenge|Porygon-Z Appears]]''}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Costume [[sync pair scout]]: {{sync|Gladion|Porygon-Z|Academy}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Language/Region|type=normal}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Jeong Sang-yoon's Porygon-Z|All|Online|50|August 21 to 22, 2021|link=List of event Pokémon distributions in Pokémon Sword and Shield#Jeong Sang-yoon's Porygon-Z}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Normal}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Sky Tumblestone|35|Ball of Mud|15|Exp. Candy L|100|Seed of Mastery|40}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Normal
+|HP=     85
+|Attack= 80
+|Defense=70
+|SpAtk= 135
+|SpDef=  75
+|Speed=  90}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Normal
+|Speed=4
+|SpeedMax=4
+|Power=4
+|PowerMax=5
+|Technique=2
+|TechniqueMax=5
+|Stamina=1
+|StaminaMax=1
+|Jump=4
+|JumpMax=4
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Normal
+|Normal=  100
+|Flying=  100
+|Fighting=200
+|Ground=  100
+|Rock=    100
+|Bug=     100
+|Poison=  100
+|Ghost=     0
+|Steel=   100
+|Fire=    100
+|Water=   100
+|Grass=   100
+|Electric=100
+|Psychic= 100
+|Ice=     100
+|Dragon=  100
+|Dark=    100
+|Fairy=   100
+|notes=yes
+|normal=yes
+|newghost=1}}
+
+===Learnset===
+Porygon-Z is available in {{pkmn|Scarlet and Violet}} Version 3.0.0+ and {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Porygon-Z|Normal|Normal|4}}
+{{learnlist/level9|1|Trick Room|Psychic|Status|—|—|5}}
+{{learnlist/level9|1|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/level9|1|Defense Curl|Normal|Status|—|—|40}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35||'''}}
+{{learnlist/level9|1|Conversion|Normal|Status|—|—|30}}
+{{learnlist/level9|1|Recycle|Normal|Status|—|—|10}}
+{{learnlist/level9|1|Magnet Rise|Electric|Status|—|—|10}}
+{{learnlist/level9|15|Thunder Shock|Electric|Special|40|100|30}}
+{{learnlist/level9|20|Psybeam|Psychic|Special|65|100|20}}
+{{learnlist/level9|25|Conversion 2|Normal|Status|—|—|30}}
+{{learnlist/level9|30|Agility|Psychic|Status|—|—|30}}
+{{learnlist/level9|35|Recover|Normal|Status|—|—|5}}
+{{learnlist/level9|40|Discharge|Electric|Special|80|100|15}}
+{{learnlist/level9|45|Tri Attack|Normal|Special|80|100|10||'''}}
+{{learnlist/level9|50|Double-Edge|Normal|Physical|120|100|15||'''}}
+{{learnlist/level9|55|Lock-On|Normal|Status|—|—|5}}
+{{learnlist/level9|60|Zap Cannon|Electric|Special|120|50|5}}
+{{learnlist/level9|65|Hyper Beam|Normal|Special|150|90|5||'''}}
+{{learnlist/levelf/9|Porygon-Z|Normal|Normal|4}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Porygon-Z|Normal|Normal|4}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4||'''}}
+{{learnlist/levelZA|1|10|Confuse Ray|Ghost|Status|—|6}}
+{{learnlist/levelZA|1|10|Conversion|Normal|Status|—|15}}
+{{learnlist/levelZA|1|10|Charge|Electric|Status|—|10}}
+{{learnlist/levelZA|10|13|Eerie Impulse|Electric|Status|—|10}}
+{{learnlist/levelZA|15|18|Thunder Shock|Electric|Special|40|6}}
+{{learnlist/levelZA|20|23|Psybeam|Psychic|Special|65|6}}
+{{learnlist/levelZA|25|28|Conversion 2|Normal|Status|—|15}}
+{{learnlist/levelZA|30|33|Agility|Psychic|Status|—|12}}
+{{learnlist/levelZA|35|38|Recover|Normal|Status|—|15}}
+{{learnlist/levelZA|40|43|Discharge|Electric|Special|80|8}}
+{{learnlist/levelZA|45|48|Metal Sound|Steel|Status|—|10}}
+{{learnlist/levelZA|50|53|Self-Destruct|Normal|Physical|200|15||'''}}
+{{learnlist/levelZA|55|58|Zap Cannon|Electric|Special|120|15}}
+{{learnlist/levelZA|60|63|Hyper Beam|Normal|Special|150|20||'''}}
+{{learnlist/levelf/9|Porygon-Z|Normal|Normal|4}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Porygon-Z|Normal|Normal|4}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||'''}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM016|Psybeam|Psychic|Special|65|100|20}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||'''}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||'''}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM054|Psyshock|Psychic|Special|80|100|10}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM062|Foul Play|Dark|Physical|95|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM094|Dark Pulse|Dark|Special|80|100|15}}
+{{learnlist/tm9|TM096|Eerie Impulse|Electric|Status|—|100|15}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM109|Trick|Psychic|Status|—|100|10}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10}}
+{{learnlist/tm9|TM140|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5||'''}}
+{{learnlist/tm9|TM161|Trick Room|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5||'''}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||'''}}
+{{learnlist/tm9|TM173|Charge|Electric|Status|—|—|20}}
+{{learnlist/tm9|TM178|Gravity|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM211|Electroweb|Electric|Special|55|95|15}}
+{{learnlist/tmf/9|Porygon-Z|Normal|Normal|4}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Porygon-Z|Normal|Normal|4}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7||'''}}
+{{learnlist/tmZA|TM003|Psyshock|Psychic|Special|80|8}}
+{{learnlist/tmZA|TM008|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/tmZA|TM013|Ice Beam|Ice|Special|90|8}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5||'''}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM039|Discharge|Electric|Special|80|8}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20||'''}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM048|Self-Destruct|Normal|Physical|200|15||'''}}
+{{learnlist/tmZA|TM049|Icy Wind|Ice|Special|55|7}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20||'''}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10||'''}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM066|Volt Switch|Electric|Special|70|12}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM084|Flash Cannon|Steel|Special|80|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM087|Iron Tail|Steel|Physical|100|10}}
+{{learnlist/tmZA|TM090|Dark Pulse|Dark|Special|80|8}}
+{{learnlist/tmZA|TM097|Heal Block|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM101|Electroweb|Electric|Special|55|7}}
+{{learnlist/tmZA|TM105|Blizzard|Ice|Special|110|12}}
+{{learnlist/tmZA|TM106|Thunder|Electric|Special|110|10}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7||'''}}
+{{learnlist/tmZA|TM119|Ominous Wind|Ghost|Special|60|6}}
+{{learnlist/tmZA|TM126|Magnet Bomb|Steel|Physical|95|8}}
+{{learnlist/tmZA|TM130|Charge Beam|Electric|Special|50|6}}
+{{learnlist/tmZA|TM146|Skull Bash|Normal|Physical|150|12||'''}}
+{{learnlist/tmZA|TM147|Tri Attack|Normal|Special|40|7||'''}}
+{{learnlist/tmf/9|Porygon-Z|Normal|Normal|4}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Porygon-Z|Normal|Normal|4}}
+{{learnlist/breed9null}}
+{{learnlist/breedf/9|Porygon-Z|Normal|Normal|4}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Porygon-Z|Normal|Normal|4}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Porygon-Z|Normal|Normal|4}}
+
+===Side game data===
+{{Spindata/Head|type=Normal}}
+{{Spindata/MDTDS|col=6|type=Normal|ndex=474
+|body=1
+|rate=-4.5
+|IQ=E
+}}
+|-
+{{Spindata/PSMD|col=6|type=Normal|ndex=474
+|coset=7
+|conto={{p|Tropius}}
+|recruitment=Rescue
+|P1=It seems a program added to me has some problems... Can someone fix it for me?
+|P2=No one fixed my program, and now look at me!
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Normal
+|group=Normal
+|assist=Normal
+|field=Crush
+|fieldpower=3
+|num=262
+|browser=It protects itself with a strange barrier. It attacks by discharging electric bolts.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Normal
+|group=Normal
+|assist=Normal
+|field=Crush
+|fieldpower=3
+|num=119
+|pastnum=182
+|browser=It lets loose shock waves to attack.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Normal
+|att=5
+|def=3
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Normal
+|att=5
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Normal|ndex=474
+|walk=2.08
+|hp=56
+|attack=82
+|defense=54
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Normal|ndex=474
+|Pad=Porygon-Z gave you a Secret Word in the [[Granite Zone]]. He's a star at {{DL|Attraction (PokéPark)|Rotom's Spooky Shoot-'em-Up}}.
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Normal|ndex=474
+|power=3
+}}
+{{Spindata/Shuffle|col=3|type=Normal|ndex=474|num=400
+|min=70
+|max=130
+|raisemaxlevel=15
+|skill=Shock Attack
+|skilldesc=Leaves the foe paralyzed for a longer period of time.
+|swapper={{sk|Hitting Streak+}}
+|amelia=2
+|psb=[[Special Challenge#Week 20|Special Challenge (Week 20)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Normal|ndex=474
+|hatch=N/A
+|buddy=3
+|evolution=N/A
+|stamina=198
+|attack=264
+|defense=150
+|fast={{m|Hidden Power}}, {{m|Charge Beam}}, {{m|Lock-On}}{{tt|*|From December 11, 2019 onward}}
+|special={{m|Solar Beam}}, {{m|Hyper Beam}}, {{m|Zap Cannon}}, {{m|Blizzard}}{{tt|*|From February 1, 2019 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]], {{m|Tri Attack}}{{tt|†|Event-exclusive from Porygon Community Day}}
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Normal
+|ndex=0474
+|dex=Default
+|pokodex=220
+|specialty1=Rarify
+|habitatdex=Default
+|habitat1=164
+|habitat1name=Game Corner battle zone
+|idealhabitat=Bright
+|flavor=Dry
+|favorite1=Soft stuff
+|favorite2=Strange stuff
+|favorite3=Fabric
+|favorite4=Watching stuff
+|favorite5=Colorful stuff
+}}
+|}
+
+===Evolution data===
+Porygon-Z [[Evolution|evolves]] from {{p|Porygon2}} when [[Trade Evolution|traded]] while holding a [[Dubious Disc]]. In {{g|Legends: Arceus}}, Porygon-Z evolves from Porygon2 when exposed to a Dubious Disc.
+{{Evobox-3
+|type1=Normal
+|pictype=art
+|no1=0137
+|name1=Porygon
+|type1-1=Normal
+|evo1=[[File:Link Trade icon SV.png|40px|link=Trade]] + {{Bag/s|Upgrade|SV}}<br>{{color2|000|Trade}}<br>holding {{color2|000|Upgrade}}
+|no2=0233
+|name2=Porygon2
+|type1-2=Normal
+|evo2=[[File:Link Trade icon SV.png|40px|link=Trade]] + {{Bag/s|Dubious Disc|SV}}<br>{{color2|000|Trade}}<br>holding {{color2|000|Dubious Disc}}
+|no3=0474
+|name3=Porygon-Z
+|type1-3=Normal}}
+
+===Sprites===
+{{Spritebox/Header|type=Normal}}
+{{Spritebox/NA|gen=IV}}
+{{Spritebox/4|ndex=474}}
+{{Spritebox/5|ndex=474|no_v2=y}}
+{{Spritebox/6|ndex=474|crop=74}}
+{{Spritebox/7|ndex=474|crop=73}}
+{{Spritebox/8/SwShLA|ndex=474|LAcrop=155}}
+<!--{{Spritebox/9|ndex=0474}}-->
+{{Spritebox/HOME|ndex=0474}}
+{{Spritebox/Footer|474|Porygon-Z}}
+
+==In animation==
+[[File:PorygonZ anime.png|thumb|250px|Porygon-Z in the "World of Pokémon" opening of ''[[M15|Kyurem VS. The Sword of Justice]]'']]
+Porygon-Z's only appearance in the {{pkmn|animated series}} was a cameo in the "World of Pokémon" opening of ''[[M15|Kyurem VS. The Sword of Justice]]'', in which every Pokémon from the first five [[generation]]s (apart from {{p|Genesect}}) appeared.
+
+Likely as a result of [[EP038|the EP038 incident]], it is the only {{cat|Generation IV Pokémon}} not to appear in the animated series. Along with its pre-evolved form, {{p|Porygon2}}, it is also the only Pokémon prior to [[Generation VIII]] that is neither {{pkmn2|Legendary}} nor {{pkmn2|Mythical}} to not appear in the animated series.
+{{-}}
+
+==In the manga==
+[[File:Soro Porygon-Z.png|thumb|200px|Porygon-Z in [[Pokémon Try Adventure]]]]
+===Phantom Thief Pokémon 7===
+[[Io]] has a Porygon-Z, which is her main battler and only known Pokémon. She first used it to attack the Galactic Number 2 in ''[[P7-11|Into The Hands Of Evil?!]]''.
+
+===Pokémon Adventures===
+===={{MangaArc|Platinum}}====
+In ''[[PS418|Deprogramming Porygon-Z]]'', a {{pkmn|Trainer}}'s Porygon-Z battled [[Platinum's Empoleon]] at the [[Battle Castle]].
+
+===Pokémon Try Adventure===
+[[Soro]] has a Porygon-Z in [[TA22]].
+{{-}}
+
+==In the TCG==
+{{main|Porygon-Z (TCG)}}
+==Other appearances==
+===[[Super Smash Bros. for Nintendo 3DS/Wii U|Super Smash Bros. for Nintendo 3DS]]===
+[[File:Porygon-Z_3DS_trophy_SSB4.png|thumb|150px|Porygon-Z trophy in ''Super Smash Bros. for 3DS'']]
+Porygon-Z appears as a trophy exclusive to the 3DS version of the game.
+
+====Trophy information====
+'''NA:''' ''Porygon is an artificial Pokémon created by humans. Given an Up-Grade, it becomes Porygon2. Then another mod turns it into Porygon-Z. You'd think two upgrades would make Porygon-Z the perfect Pokémon, but actually, the Dubious Disc used to make Porygon2 evolve seems to have introduced some bugs. Maybe a patch is in the works?''
+
+'''PAL:''' ''Porygon is an artificial Pokémon created by humans. Given an Up-Grade, it becomes Porygon2. Then another mod turns it into Porygon-Z. You'd think two upgrades would make Porygon-Z the perfect Pokémon, but actually, the Dubious Disc used to make Porygon2 evolve makes it a bit glitchy. Maybe there's a patch in the works...''
+{{-}}
+==Trivia==
+* Porygon-Z is the only Pokémon whose Japanese name is spelled with a character from a foreign alphabet.
+* Porygon-Z is the only {{type|Normal}} Pokémon to {{DL|List of Pokémon by shape|Pokémon consisting of a head and arms|consist of a head and arms}}.
+* Porygon's [[evolution]]ary line has several unique attributes:
+** They are the only {{type|Normal}} {{OBP|Pokémon|species}} in the {{egg3|Mineral}}.
+** They are the only three-stage evolutionary line whose members were all considered fully evolved during their respective debut generations. For this reason, they are the only Pokémon that are part of a three-stage Evolution line to be capable of learning both {{m|Hyper Beam}} and {{m|Giga Impact}}.
+** They are the only three-stages evolutionary line whose evolution methods never require levelling up. Therefore, Porygon-Z is the only twice-evolved Pokémon that can be legitimately obtained at level 1.
+*** {{p|Roserade}} can also be obtained at level 1, but only if its [[Baby Pokémon|Baby stage]], {{p|Budew}}, is skipped.
+* Porygon-Z is the only Pokémon to evolve from a Pokémon that evolves when [[trade]]d.
+* The [[Dubious Disc]]'s name implies that Porygon-Z, unlike its {{p|Porygon2|pre-Evolution}}, was not authorized by [[Silph Co.]]
+* In [[PokéPark Wii: Pikachu's Adventure]], Porygon-Z is referred to as a "he", even though the Porygon line is gender unknown.
+** In addition, despite never having appeared in the {{pkmn|animated series}} outside of a brief cameo, it did receive an animated series-style [[Voice acting in the Pokémon games|voice]] in the aforementioned game, like every other Pokémon in it.
+
+===Origin===
+Porygon-Z seems to be based on a {{wp|bird}} or {{wp|Orizuru|paper crane}} that has been {{wp|rendering (computer graphics)|rendered}} using computer software. The head-tipping motion it displays in some games is reminiscent of a {{wp|drinking bird}} toy. It also bears resemblance to a {{wp|Balloon modelling|balloon animal}}. Because it resembles a deformed version of {{p|Porygon2}}, evolves using a [[Dubious Disc]], and displays unpredictable behavior, it may be based on a {{wp|computer virus}} or an unauthorized {{wp|software patch}} that causes {{wp|software bug|bugs}} in a program. Its Pokédex entries imply a connection to {{wp|artificial intelligence}} and {{wp|robotic spacecraft}}.
+
+====Name origin====
+Porygon-Z is a combination of ''{{p|Porygon}}'' and the letter ''Z''. The latter may refer to the {{wp|Z axis}} in a {{wp|three-dimensional space|3D}} coordinate system, or the fact that it is the final stage in its evolutionary line, with Z being the final letter of the Latin alphabet. Z could also be a corruption of the number ''2'', referring to its status as a glitched Evolution of {{p|Porygon2}}.
+
+==In other languages==
+{{Other languages|type=Normal|type2=Normal
+|ja=ポリゴンＺ ''Porygon-Z''|jameaning=From ''{{wp|polygon}}'' and Z
+|fr=Porygon-Z|frmeaning=Same as English/Japanese name
+|es=Porygon-Z|esmeaning=Same as English/Japanese name
+|de=Porygon-Z|demeaning=Same as English/Japanese name
+|it=Porygon-Z|itmeaning=Same as English/Japanese name
+|ko=폴리곤Ｚ ''PorygonZ''|komeaning=Transcription of Japanese name
+|zh_cmn=多邊獸Ｚ / 多边兽Ｚ ''Duōbiānshòu-Z''{{tt|*|Games: Traditional Chinese, Simplified Chinese (Prior to March 23, 2020)}}<br>多边兽乙型 ''Duōbiānshòu Yǐxíng''{{tt|*|Simplified Chinese (October 20, 2020 - present)}}<br>3D龍Z / 3D龙Z ''3D Lóng Z''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 多邊形 / 多边形 ''duōbiānxíng'' (polygon), 獸 / 兽 ''shòu'' (beast), and ''Z''<br>From 多边形 ''duōbiānxíng'' (polygon), 兽 ''shòu'' (beast), and 乙型 ''yǐxíng'' (beta) with the character 乙 resembling the letter ''Z''<br>From ''3D'', 龍 / 龙 ''lóng'' (dragon), and ''Z''
+|zh_yue=多邊獸Ｚ ''Dōbīnsau-Z''{{tt|*|Games}}<br>立方獸Z ''Laahpfōngsau Z''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 多邊形 ''dōbīnyìhng'' (polygon), 獸 ''sau'' (beast), and ''Z''<br>From 立方 ''laahpfōng'' (cube), 獸 ''sau'' (beast), and ''Z''
+|pt_br=Porygon-Z|pt_brmeaning=Same as English/Japanese name
+|hi=पोरिगॉन-Z ''Porygon-Z''|himeaning=Transcription of its English/Japanese name
+|th=โพรีกอน-แซด ''Phorikon-Saet''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Artificial Pokémon]]
+
+==External links==
+{{Links/4|ndex=0474|name=Porygon-Z|url=porygon-z}}
+
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0473|prev=Mamoswine|nextnum=0475|next=Gallade}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Artificial Pokémon]]
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Porygon-Z]]
+[[es:Porygon-Z]]
+[[fr:Porygon-Z]]
+[[it:Porygon-Z]]
+[[ja:ポリゴンZ]]
+[[zh:多边兽乙型]]

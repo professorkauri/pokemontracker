@@ -1,0 +1,980 @@
+{{PokémonPrevNext/Head|type=Dark|type2=Fire}}
+{{PokémonPrevNext/GO|species=Houndoom}}
+{{PokémonPrevNext/Pokémon|type=Dark|prevnum=0228|prev=Houndour|nextnum=0230|next=Kingdra|round=none}}
+{{PokémonPrevNext/Disambig|species=Houndoom}}
+|}
+{{Pokémon Infobox
+|name=Houndoom
+|jname=ヘルガー
+|jtranslit=Herugā
+|tmname=Hellgar
+|forme=2
+|form2=Mega Houndoom
+|image2=0229Houndoom-Mega.png
+|mega=Houndoominite
+|ndex=0229
+|type1=Dark
+|type2=Fire
+|category=Dark
+|height-ftin=4'07"
+|height-m=1.4
+|weight-lbs=77.2
+|weight-kg=35.0
+|height-ftin2=6'03"
+|height-m2=1.9
+|weight-lbs2=109.1
+|weight-kg2=49.5
+|abilityn=dm
+|abilitylayout=2+1
+|abilitycolm=2
+|ability1=Early Bird
+|ability2=Flash Fire
+|abilityd=Unnerve
+|abilitym=Solar Power
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|evtotal=2
+|evsa=2
+|expyield=175
+|oldexp=204
+|lv100exp=1,250,000
+|gendercode=127
+|color=Black
+|catchrate=45
+|body=08
+|generation=2
+|friendship=35
+}}
+'''Houndoom''' ([[List of Japanese Pokémon names|Japanese]]: '''ヘルガー''' ''Hellgar'') is a dual-type {{2t|Dark|Fire}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s from {{p|Houndour}} starting at [[level]] 24.
+
+Houndoom can [[Mega Evolution|Mega Evolve]] into '''Mega Houndoom''' using the [[Houndoominite]].
+
+==Biology==
+Houndoom is a quadrupedal, {{wp|dog|canine}}  {{OBP|Pokémon|species}} with black fur, a long orange snout, and an orange underbelly. It has small red eyes and a black nose. Around its neck is a white band with a small skull-shaped pendant on its throat. There are two white bands on each of its ankles, as well as three rib-like ridges on its back. Houndoom has a long, skinny tail with a triangular tip and three clawed toes on each paw. Atop its head is a pair of long, curved gray horns. These horns are smaller on the female than the male. Unlike its pre-Evolution, it does not have discernable ears. In the [[Pokémon animated series]] episode ''[[EP180|Houndoom's Special Delivery]]'', its tailed is depicted as highly prehensile, able to pick up and move smaller objects and Pokémon with ease.
+
+Houndoom live in packs. The one with its horns raked sharply towards the back serves a leadership role. Leadership is determined by fights within the pack. It is believed that Houndoom dreams about this leadership role while it sleeps. Its gut is full of toxins, which are used to create unique fire mixed with poison. This gives Houndoom's fire a foul odor and the burns it inflicts will never heal. After finishing off its prey, Houndoom divides it evenly among its pack. Houndoom appears near {{DL|List of Pokémon by habitat|Rough-terrain Pokémon|rough terrain areas}}. Its howling induces shivering in other Pokémon, and often sends them scurrying back to their nests. In the past, people thought Houndoom's howl came from the grim reaper. Houndoom usually breathes fire when it is angry. As mentioned in {{g|Sleep}}, Houndoom is known to rarely breathe out flames while it sleeps.<ref>[[Sleep style|Sleep Style Dex]]</ref>
+
+===Forms===
+Houndoom can [[Mega Evolution|Mega Evolve]] into Mega Houndoom.
+
+As [[Mega Evolution|Mega]] Houndoom, the ridges on its back thicken, and it gains additional bone-like rings around the base of its tail. The rings on its tail have small spikes on top resembling vertebrae. The ridge at the base of Mega Houndoom's neck is longer and curves forward towards its shoulders. Instead of a band with a skull pendant, there is a large, toothed structure around its neck. This bone-like formation has two large spikes on either side and three pointed teeth on the bottom. Mega Houndoom's horns now point straight up with a small, outward curve in the middle. The two bands on its hind legs have vanished, and those on its forelegs are broken in the front. 
+
+Its claws are a dark red due to its ability to generate more heat, which causes pain to Mega Houndoom.<ref>http://www.pokemonxy.com/en-us/pokemon/mega_pokemon/#Houndoom</ref> Finally, the tip of its tail is now split down the middle. When it Mega Evolves, its entire body generates heat. Its fiery breath is now powerful enough to reduce foes to charcoal.
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{dark color}}; {{roundy|10px}} border: 3px solid #{{fire color dark}}"
+|-
+| {{color2|000|Mega Evolution|Mega}} Houndoom
+|-
+| style="{{roundy|96px}} border: 2px solid #{{fire color dark}}; background: #{{dark color light}}; width:96px; height:96px"| [[File:0229Houndoom-Mega.png|100px]]
+|}
+|}
+
+===Evolution===
+Houndoom evolves from {{p|Houndour}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Dark
+|type2=Fire
+|pictype=art
+|no1=0228
+|name1=Houndour
+|type1-1=Dark
+|type2-1=Fire
+|evo1=
+|no2=0229
+|name2=Houndoom
+|type1-2=Dark
+|type2-2=Fire}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Dark|type2=Fire}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=210}}
+{{Dex/Entry1|v=Gold|entry=If you are burned by the flames it shoots from its mouth, the pain will never go away.}}
+{{Dex/Entry1|v=Silver|entry=Upon hearing its eerie howls, other {{ScPkmn}} get the shivers and head straight back to their nests.}}
+{{Dex/Entry1|v=Crystal|entry=The pungent-smelling flame that shoots from its mouth results from toxins burning in its body.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=If you are burned by the flames it shoots from its mouth, the pain will never go away. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Upon hearing its eerie howls, other {{ScPkmn}} get the shivers and head straight back to their nests. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=In a <sc>Houndoom</sc> pack, the one with its horns raked sharply towards the back serves a leadership role. These {{ScPkmn}} choose their leader by fighting amongst themselves.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=In a <sc>Houndoom</sc> pack, the one with its horns raked sharply back serves a leadership role. They choose their leader by fighting among themselves.}}
+{{Dex/Entry1|v=FireRed|entry=Upon hearing its eerie howls, other {{ScPkmn}} get the shivers and head straight back to their nests.}}
+{{Dex/Entry1|v=LeafGreen|entry=If you are burned by the flames it shoots from its mouth, the pain will never go away.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=177|label1={{gameIcon|Pt}}:|reg2=Johto|num2=215}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=Long ago, people imagined its eerie howls to be the call of the grim reaper.}}
+{{Dex/Entry1|v=Platinum|entry=The flames it breathes when angry contain toxins. If they cause a burn, it will hurt forever.}}
+{{Dex/Entry1|v=HeartGold|entry=If you are burned by the flames it shoots from its mouth, the pain will never go away.}}
+{{Dex/Entry1|v=SoulSilver|entry=Upon hearing its eerie howls, other Pokémon get the shivers and head straight back to their nests.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=The flames it breathes when angry contain toxins. If they cause a burn, it will hurt forever.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=The flames it breathes when angry contain toxins. If they cause a burn, it will hurt forever.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=076|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Long ago, people imagined its eerie howls to be the call of the grim reaper.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=The flames it breathes when angry contain toxins. If they cause a burn, it will hurt forever.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=In a Houndoom pack, the one with its horns raked sharply toward the back serves a leadership role. These Pokémon choose their leader by fighting among themselves.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|num1=290|label1={{gameIcon|US}}{{gameIcon|UM}}:|reg2=Kanto}}
+{{Dex/NE|[[Pokémon Sun and Moon|Sun, Moon]], [[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=They spew flames mixed with poison to finish off their opponents. They divvy up their prey evenly among the members of their pack.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Identifiable by its eerie howls, people a long time ago thought it was the grim reaper and feared it.}}
+{{Dex/Form|Mega Houndoom}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Its red claws and the tips of its tail are melting from high internal temperatures that are painful to Houndoom itself.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Houndoom's entire body generates heat when it Mega Evolves. Its fearsome fiery breath turns its opponents to ash.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword, Shield]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=Long ago, people imagined its eerie howls to be the call of the grim reaper.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=26|reg2=Kitakami|num2=124|reg3=Blueberry|reg4=Lumiose|num4=092|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=If you are burned by the flames it shoots from its mouth, the pain will never go away.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Upon hearing its eerie howls, other Pokémon get the shivers and head straight back to their nests.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The flames it breathes when angry contain toxins. If they cause a burn, it will hurt forever.}}
+{{Dex/Form|Mega Houndoom}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Houndoom's entire body generates heat when it Mega Evolves. Its intense, fiery breath turns its opponents to charcoal.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{fire color dark}}; background:#{{dark color}}; font-size:80%; border-radius: 10px"
+|
+{| style="background: #{{dark color}}; {{roundy|10px}}; border: #{{dark color}}; margin-left:auto; margin-right:auto;"
+| style="{{roundy|20px}} border:2px solid #{{fire color dark}}; background:#{{dark color light}}" | [[File:Pokédex Image Houndoom USUM.png|x200px]]
+| style="{{roundy|20px}} border:2px solid #{{fire color dark}}; background:#{{dark color light}}" | [[File:Pokédex Image Houndoom-Female USUM.png|x200px]]
+| style="{{roundy|20px}} border:2px solid #{{fire color dark}}; background:#{{dark color light}}" | [[File:Pokédex Image Houndoom-Mega USUM.png|x200px]]
+|-
+| Male Houndoom in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+| Female Houndoom in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+| Mega Houndoom in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+|}
+|-
+|
+{| style="background: #{{dark color}}; {{roundy|10px}}; border: #{{dark color}}; margin-left:auto; margin-right:auto;"
+| style="border:2px solid #{{fire color dark}}; background:#{{dark color light}}; {{roundy|5px}};" | [[File:Pokédex Image Houndoom SV.png|x200px]]
+| style="border:2px solid #{{fire color dark}}; background:#{{dark color light}}; {{roundy|5px}};" | [[File:Pokédex Image Houndoom SV Kitakami.png|x200px]]
+|-
+| Houndoom in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Houndoom in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|}
+|}
+
+===Game locations===
+{{Availability/Header|type=Dark|type2=Fire}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Evolution|Evolve]] {{p|Houndour}}}}
+{{Availability/Entry1|v=Crystal|area=[[Evolution|Evolve]] {{p|Houndour}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1|v=Emerald|t=FFF|area=[[Evolution|Evolve]] {{p|Houndour}}}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen}}
+{{Availability/Entry1|v=Colosseum|area=[[Realgam Colosseum|Tower Colosseum]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Evolution|Evolve]] {{p|Houndour}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry1/None|v=Diamond}}
+{{Availability/Entry1|v=Pearl|area=[[Route]]s {{rtn|214|Sinnoh}} and {{rtn|215|Sinnoh}} ([[Poké Radar]])}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Houndour}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{safari|Johto}} (Plains with 10 Peak points)}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|v=Black|t=fff|area=[[Evolution|Evolve]] {{p|Houndour}}}}
+{{Availability/Entry1/None|v=White}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|v=X|t=fff|area=[[Evolution|Evolve]] {{p|Houndour}}}}
+{{Availability/Entry1/None|v=Y|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry1|v=Ultra Sun|t=FFF|area={{rt|12|Alola}}}}
+{{Availability/Entry1/None|v=Ultra Moon}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry1|v=Brilliant Diamond|area=[[Grand Underground]] - [[Spacious Cave]], [[Dazzling Cave]], [[Volcanic Cave]], [[Sandsear Cave]], [[Stargleam Cavern]], [[Typhlo Cavern]]}}
+{{Availability/Entry1|v=Shining Pearl|area=[[Route]]s {{rtn|214|Sinnoh}} and {{rtn|215|Sinnoh}} ([[Poké Radar]])<br>[[Grand Underground]] - [[Spacious Cave]], [[Dazzling Cave]], [[Volcanic Cave]], [[Sandsear Cave]], [[Stargleam Cavern]], [[Typhlo Cavern]]}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area Four)|Area Four]], [[South Province (Area Six)|Area Six]]<br>North Province: [[North Province (Area Two)|Area Two]]<br>[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Paldea)|Houndoom|5★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Fellhorn Gorge]], [[Oni Mountain]], [[Infernal Pass]], [[Crystal Pool]], [[Chilling Waterhead]], [[Paradise Barrens]], [[Kitakami Wilds]]}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=FFF|link=Pokémon Legends: Z-A|area='''[[Magenta District]]:''' [[Lysandre Labs]]<br>'''[[Jaune District]]:''' [[Wild Zone 6]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (3★ [[List of Dark-type hyperspace wild zones|Dark-type]] & [[List of Fire-type hyperspace wild zones|Fire-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Dark|type2=Fire}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 63, Forever Level 13, Pair Trozei, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Evolution|Evolve]] {{p|Houndour}}}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Jungle Relic]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Treeshroud Forest]] (1F-10F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Treeshroud Forest]] (1F-10F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Oil Field Hideout]]}}
+<!--{{Availability/Entry1|v=MD Stormy|link=Pokémon Mystery Dungeon (WiiWare)|color={{water color}}|area=}}-->
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Sky Fortress]], [[Dark Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Lake: [[Sunny Seashore]] (Post-ending)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Magical Lake#Protect Pichu in the Forest|Magical Lake: Protect Pichu in the Forest]], [[Chill Battle#The Three Little Tepig|Chill Battle: The Three Little Tepig]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Thursday Stage 3|Safari Jungle: Stage 3]]{{dotw|Th}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Legend Terrain#Tomb of Nightmares|Legend Terrain: Tomb of Nightmares]] <small>(Center Boss, Back, Special)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 14|Area 14: Stage 04]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Dragonite Sea]], [[Jirachi Sea]], [[Entei Sea]], [[Mewtwo Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Jirachi Sea]]<sup>Final</sup>, [[Entei Sea]]<sup>Final</sup>, [[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Great Canyon]] (10F-12F), [[Howling Forest]] (11F-15F), [[Joyous Tower]] (41F-46F)<br/>Mystery House: [[Howling Forest]], [[Fiery Field]]}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Ruins of Remembrance]], {{DL|Ruins of Remembrance|Aurus Island Illumina Spot}}<sup><span style="color:#067162;">Level 2</span></sup>}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Taupe Hollow]] (from Basic 4)<br>[[Greengrass Isle]]<sup>Expert</sup> (from Basic 5)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: [[Pokémon Safari/2015-Feb. 2018#Seventh release|''Pokémon Safari'']] <small>(Seventh release)</small>}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Karen|Houndoom}} <small>('''{{me|Houndoom}}''')</small><br>Variety [[sync pair scout]]: {{sync|Archer|Houndoom}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Region|type=Dark|type2=Fire}}
+{{eventAvail|{{gameabbrev6|Y}}|2014 Korean World Championship Series Houndoom|All|South Korea|50|July 6, 2014|link=List of local event Pokémon distributions in Generation VI#Houndoom}}
+|}
+
+===Held items===
+{{HeldItems
+|type=Dark
+|type2=Fire
+|event1=Houndoominite|event1type=None|event1rar=100
+}}
+
+===Stats===
+====Base stats====
+=====Houndoom=====
+{{BaseStats
+|type=Dark
+|type2=Fire
+|HP=75
+|Attack=90
+|Defense=50
+|SpAtk=110
+|SpDef=80
+|Speed=95}}
+
+=====Mega Houndoom=====
+{{Base Stats
+|type=Dark
+|type2=Fire
+|HP=75
+|Attack=90
+|Defense=90
+|SpAtk=140
+|SpDef=90
+|Speed=115}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Dark
+|type2=Fire
+|Speed=4
+|SpeedMax=4
+|Power=3
+|PowerMax=3
+|Technique=2
+|TechniqueMax=2
+|Stamina=3
+|StaminaMax=4
+|Jump=3
+|JumpMax=4
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Dark
+|type2=Fire
+|Normal=100
+|Flying=100
+|Fighting=200
+|Ground=200
+|Rock=200
+|Bug=100
+|Poison=100
+|Ghost=50
+|Steel=50
+|Fire=50
+|Water=200
+|Grass=50
+|Electric=100
+|Psychic=0
+|Ice=50
+|Dragon=100
+|Dark=50
+|Fairy=100
+|notes=yes
+|flashfire=maybe
+|dark=yes
+|newpsychic=1}}
+
+===Learnset===
+Houndoom is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Houndoom|Dark|Fire|2}}
+{{learnlist/level9|1|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/level9|1|Thunder Fang|Electric|Physical|65|95|15}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Ember|Fire|Special|40|100|25||'''}}
+{{learnlist/level9|1|Howl|Normal|Status|—|—|40}}
+{{learnlist/level9|1|Smog|Poison|Special|30|70|20}}
+{{learnlist/level9|13|Roar|Normal|Status|—|—|20}}
+{{learnlist/level9|16|Bite|Dark|Physical|60|100|25||'''}}
+{{learnlist/level9|20|Incinerate|Fire|Special|60|100|15||'''}}
+{{learnlist/level9|26|Beat Up|Dark|Physical|—|100|10||'''}}
+{{learnlist/level9|30|Fire Fang|Fire|Physical|65|95|15||'''}}
+{{learnlist/level9|35|Torment|Dark|Status|—|100|15}}
+{{learnlist/level9|41|Comeuppance|Dark|Physical|—|100|10}}
+{{learnlist/level9|45|Foul Play|Dark|Physical|95|100|15||'''}}
+{{learnlist/level9|50|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/level9|56|Crunch|Dark|Physical|80|100|15||'''}}
+{{learnlist/level9|62|Inferno|Fire|Special|100|50|5||'''}}
+{{learnlist/levelf/9|Houndoom|Dark|Fire|2}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Houndoom|Dark|Fire|2}}
+{{learnlist/levelZA|1|10|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Ember|Fire|Special|40|6||'''}}
+{{learnlist/levelZA|1|10|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/levelZA|6|9|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|13|16|Roar|Normal|Status|—|6}}
+{{learnlist/levelZA|16|19|Bite|Dark|Physical|60|6||'''}}
+{{learnlist/levelZA|21|24|Snarl|Dark|Special|55|9||'''}}
+{{learnlist/levelZA|24|27|Take Down|Normal|Physical|90|8}}
+{{learnlist/levelZA|28|31|Fire Fang|Fire|Physical|65|6||'''}}
+{{learnlist/levelZA|34|37|Dark Pulse|Dark|Special|80|8||'''}}
+{{learnlist/levelZA|44|47|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/levelZA|49|52|Crunch|Dark|Physical|80|8||'''}}
+{{learnlist/levelZA|55|58|Overheat|Fire|Special|130|10||'''}}
+{{learnlist/levelf/9|Houndoom|Dark|Fire|2}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Houndoom|Dark|Fire|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15||'''}}
+{{learnlist/tm9|TM009|Thunder Fang|Electric|Physical|65|95|15}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||'''}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20}}
+{{learnlist/tm9|TM024|Fire Spin|Fire|Special|35|85|15}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM030|Snarl|Dark|Special|55|95|15||'''}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm9|TM038|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM062|Foul Play|Dark|Physical|95|100|15||'''}}
+{{learnlist/tm9|TM063|Psychic Fangs|Psychic|Physical|85|100|10}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM094|Dark Pulse|Dark|Special|80|100|15||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM107|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tm9|TM117|Hyper Voice|Normal|Special|90|100|10}}
+{{learnlist/tm9|TM118|Heat Wave|Fire|Special|95|90|10||'''}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/tm9|TM140|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/tm9|TM141|Fire Blast|Fire|Special|110|85|5||'''}}
+{{learnlist/tm9|TM148|Sludge Bomb|Poison|Special|90|100|10}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM157|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM165|Flare Blitz|Fire|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM172|Roar|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM175|Toxic|Poison|Status|—|90|10}}
+{{learnlist/tm9|TM177|Spite|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM183|Super Fang|Normal|Physical|—|90|10}}
+{{learnlist/tm9|TM195|Burning Jealousy|Fire|Special|70|100|5||'''}}
+{{learnlist/tm9|TM199|Lash Out|Dark|Physical|75|100|5||'''}}
+{{learnlist/tm9|TM202|Pain Split|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM207|Temper Flare|Fire|Physical|75|100|10||'''}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15||'''}}
+{{learnlist/tmf/9|Houndoom|Dark|Fire|2}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Houndoom|Dark|Fire|2}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM005|Roar|Normal|Status|—|6}}
+{{learnlist/tmZA|TM007|Toxic|Poison|Status|—|10}}
+{{learnlist/tmZA|TM014|Fire Fang|Fire|Physical|65|6||'''}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM021|Thunder Fang|Electric|Physical|65|6}}
+{{learnlist/tmZA|TM025|Crunch|Dark|Physical|80|8||'''}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM038|Fire Blast|Fire|Special|110|10||'''}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6}}
+{{learnlist/tmZA|TM050|Overheat|Fire|Special|130|10||'''}}
+{{learnlist/tmZA|TM053|Sludge Bomb|Poison|Special|90|7}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM062|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM068|Heat Wave|Fire|Special|95|9||'''}}
+{{learnlist/tmZA|TM071|Hyper Voice|Normal|Special|90|8}}
+{{learnlist/tmZA|TM072|Fire Spin|Fire|Special|20|7||'''}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM090|Dark Pulse|Dark|Special|80|8||'''}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM104|Flare Blitz|Fire|Physical|120|8||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM114|Flame Charge|Fire|Physical|50|6||'''}}
+{{learnlist/tmZA|TM115|Trailblaze|Grass|Physical|40|6}}
+{{learnlist/tmZA|TM121|Torment|Dark|Status|—|12}}
+{{learnlist/tmZA|TM124|Psychic Fangs|Psychic|Physical|85|8}}
+{{learnlist/tmZA|TM127|Dream Eater|Psychic|Special|100|7}}
+{{learnlist/tmZA|TM139|Swagger|Normal|Status|—|10}}
+{{learnlist/tmf/9|Houndoom|Dark|Fire|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Houndoom|Dark|Fire|2}}
+{{learnlist/breed9|{{MSP/H|0287|Slakoth}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0289|Slaking}}{{MSP/H|0335|Zangoose}}{{MSP/H|0448|Lucario}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}{{MSP/H|0749|Mudbray}}{{MSP/H|0750|Mudsdale}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}{{MSP/H|0819|Skwovet}}{{MSP/H|0820|Greedent}}{{MSP/H|0979|Annihilape}}|Counter|Fighting|Physical|—|100|20}}
+{{learnlist/breed9|{{MSP/H|0229|Houndoom}}{{tt|*|A wild Terastallized Houndoom in Alfornada Cavern knows this move.}}|Destiny Bond|Ghost|Status|—|—|5}}
+{{learnlist/breed9|{{MSP/H|0025|Pikachu}}{{MSP/H|0026|Raichu}}{{MSP/H|0026|Raichu|form=-Alola}}{{MSP/H|0052|Meowth}}{{MSP/H|0052|Meowth|form=-Alola}}{{MSP/H|0053|Persian}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0335|Zangoose}}{{MSP/H|0336|Seviper}}{{MSP/H|0391|Monferno}}{{MSP/H|0392|Infernape}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0448|Lucario}}{{MSP/H|0652|Chesnaught}}{{MSP/H|0815|Cinderace}}|Feint|Normal|Physical|30|100|10}}
+{{learnlist/breed9|{{MSP/H|0037|Vulpix}}{{MSP/H|0038|Ninetales}}{{MSP/H|0136|Flareon}}{{MSP/H|0390|Chimchar}}{{MSP/H|0391|Monferno}}{{MSP/H|0392|Infernape}}{{MSP/H|0653|Fennekin}}{{MSP/H|0654|Braixen}}{{MSP/H|0655|Delphox}}|Fire Spin|Fire|Special|35|85|15||'''}}
+{{learnlist/breed9|{{MSP/H|0058|Growlithe}}{{MSP/H|0058-Hisui|Growlithe}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059-Hisui|Arcanine}}{{MSP/H|0255|Torchic}}{{MSP/H|0256|Combusken}}{{MSP/H|0257|Blaziken}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0448|Lucario}}{{MSP/H|0619|Mienfoo}}{{MSP/H|0620|Mienshao}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}{{MSP/H|0766|Passimian}}{{MSP/H|0942|Maschiff}}{{MSP/H|0943|Mabosstiff}}|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/breed9|{{MSP/H|0037|Vulpix}}{{MSP/H|0037-Alola|Vulpix}}{{MSP/H|0038|Ninetales}}{{MSP/H|0038-Alola|Ninetales}}{{MSP/H|0570|Zorua|form=-Hisui}}{{MSP/H|0571|Zoroark|form=-Hisui}}{{tt|*|Hisuian Zorua learned Spite via level-up prior to Version 2.0.1; it can still learn Spite via TM177}}|Spite|Ghost|Status|—|100|10}}
+{{learnlist/breed9|{{MSP/H|0050|Diglett}}{{MSP/H|0050-Alola|Diglett}}{{MSP/H|0051|Dugtrio}}{{MSP/H|0051-Alola|Dugtrio}}{{MSP/H|0161|Sentret}}{{MSP/H|0162|Furret}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0289|Slaking}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0503-Hisui|Samurott}}{{MSP/H|0678|Meowstic}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}{{MSP/H|0775|Komala}}{{MSP/H|0816|Sobble}}{{MSP/H|0817|Drizzile}}{{MSP/H|0818|Inteleon}}|Sucker Punch|Dark|Physical|70|100|5||'''}}
+{{learnlist/breed9|{{MSP/H|0024|Arbok}}{{MSP/H|0135|Jolteon}}{{MSP/H|0209|Snubbull}}{{MSP/H|0210|Granbull}}{{MSP/H|0229|Houndoom}}{{MSP/H|0232|Donphan}}{{MSP/H|0262|Mightyena}}{{MSP/H|0450|Hippowdon}}|Thunder Fang|Electric|Physical|65|95|15}}
+{{learnlist/breedf/9|Houndoom|Dark|Fire|2}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Houndoom|Dark|Fire|2}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Houndoom|Dark|Fire|2}}
+
+====Special moves====
+{{learnlist/eventh/9|Houndoom|Dark|Fire|2}}
+{{learnlist/event9|[[Alfornada Cavern|Wild Tera Pokémon]]|Destiny Bond|Ghost|Status|—|—|5}}
+{{learnlist/event9|[[Alfornada Cavern|Wild Tera Pokémon]]<sup>Lv.&nbsp;42</sup>|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/event9|[[Alfornada Cavern|Wild Tera Pokémon]]|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/event9|[[Alfornada Cavern|Wild Tera Pokémon]]|Sucker Punch|Dark|Physical|70|100|5||'''}}
+{{learnlist/eventf/9|Houndoom|Dark|Fire|2}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg fire color}}; border: 3px solid #{{tcg fire color dark}}"
+|-
+! style="background: #{{tcg fire color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg fire color light}}; {{roundytr|5px}}" | Card
+|- style="background:#fff"
+| {{m|Smokescreen}}
+| [[Houndoom (Aquapolis 14)]]
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Burn Up}}
+| style="background:#fff; {{roundybr|5px}}" | [[Houndoom (Aquapolis 14)]]
+|}
+
+===Side game data===
+====Houndoom====
+{{Spindata/Head|type=Dark|type2=Fire}}
+{{Spindata/Trozei|col=6|type=Dark|ndex=229|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Dark|ndex=229
+|body=1
+|rate=Evolve
+|area=Ravaged Field
+|P1=My {{m|Howl}} leaves foes shaking with fear!
+|P2=Darn... My remaining HP's down to half...
+|P3=It's all over for me... I don't have the energy to even bark...
+|PL=I've leveled up! I will howl with greater authority!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Dark|ndex=229
+|body=1
+|rate=-4.5
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Dark|ndex=229
+|coset=3
+|conto={{p|Machop}}, {{p|Pelipper}}, {{p|Slaking}}
+|recruitment=Visit Houndoom's secret base
+|P1=Don't make me mad! I breathe fire at anyone careless enough to anger me!
+|P2=Gaarrr… This is rough…
+}}
+|-
+{{Spindata/Ranger|col=6|type=Dark
+|group=Dark
+|assist=Dark
+|fieldpower=2
+|field=Burn
+|loop=6
+|MinEXP=60
+|MaxEXP=80
+|num=161
+|browser=Houndoom blows out a big ball of fire. It has no trouble torching a Fallen Log.
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Dark
+|group=Dark
+|assist=Dark
+|field=Burn
+|fieldpower=2
+|num=154
+|browser=It spits blobs of fire and lets loose dark pulses to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Dark
+|group=Dark
+|assist=Dark
+|field=Burn
+|fieldpower=2
+|num=267
+|pastnum=084
+|browser=It releases a dark pulse around itself that makes Pokémon Tired.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Dark
+|att=4
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Dark|ndex=229 f
+|walk=1.25
+|hp=54
+|attack=79
+|defense=52
+|speed=60
+}}
+|-
+{{Spindata/Picross|col=6|type=Dark|pokemon=Houndoom
+|skill=Scatter Reveal
+|maxsize=10
+|rank=Normal
+|activation=Anytime
+|recovery=01:00
+|effect=It reveals squares randomly.
+|uses=2
+|squares=10 squares
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Dark|ndex=229
+|power=2
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Fire|ndex=229|num=490
+|mega=1
+|stone=Houndoominite
+|min=70
+|max=110
+|raisemaxlevel=5
+|skill=Risk-Taker
+|skilldesc=Increases damage randomly.
+|megaspeedup=7
+|effectdesc=Removes barrier-covered Pokémon / disruptions (max 10) and damages the foe.
+|amelia=2
+}}
+|-
+{{Spindata/GO|col=6|type=Dark|ndex=0229
+|hatch=N/A
+|buddy=3
+|candy=Houndour
+|evolution={{Mega Energy|Houndoom}}{{tt|100|First time}}/{{tt|20|1st Mega Level}}/{{tt|10|2nd Mega Level}}/{{tt|5|3rd and 4th Mega Level}}
+|stamina=181
+|attack=224
+|defense=144
+|fast={{m|Snarl}}, {{m|Fire Fang}}, {{m|Incinerate}}{{tt|*|From September 8, 2026 onward}}
+|special={{m|Crunch}}, {{m|Fire Blast}}, {{m|Foul Play}}, {{m|Flamethrower}}{{tt|*|From February 1, 2019 onward}}, {{m|Trailblaze}}{{tt|*|From September 8, 2026 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Dark|ndex=229|pdex=201
+|dex=That pack of Houndoom seemed to be working together to protect [[Ruins of Remembrance|the ruins]]. Some people say their eerie howls sound like the grim reaper.}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0229
+|sleeptype=Dozing
+|type=Dark
+|dexentry=Houndoom breathes flames when it's angry and, on rare occasions, when it's asleep. Perhaps it's dreaming of fighting other Houndoom to choose the leader of the pack.
+|sleepstyle1=Tail-Waving Sleep
+|sleepstyle2=Sturdy Sleep
+|sleepstyle3=Flame-Blowing Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=12
+|specialty=Berries
+|evolution=
+|pokemon=Houndour
+|candyNum=
+|berry=Wiki
+|ingredient1=Fiery Herb
+|ingredient2=Warming Ginger
+|ingredient3=Large Leek
+|carrylimit=16
+|skillname=Charge Strength M
+|skilldesc=Increases Snorlax's Strength by 880.
+}}
+|}
+
+====Mega Houndoom====
+{{Spindata/Head|type=Dark|type2=Fire}}
+{{Spindata/PSMD|col=6|type=Dark|ndex=229M
+|coset=3
+|conto={{p|Machop}}, {{p|Pelipper}}, {{p|Slaking}}
+|recruitment=Visit Houndoom's secret base
+|P1=Don't make me mad! I breathe fire at anyone careless enough to anger me!
+|P2=Gaarrr… This is rough…
+}}
+|-
+{{Spindata/Picross|col=6|type=Dark|pokemon=Mega Houndoom
+|skill=Scatter Reveal
+|maxsize=15
+|rank=Expert
+|activation=At Start
+|recovery=02:00
+|effect=It reveals squares randomly.
+|uses=1
+|squares=60 squares
+}}
+|-
+{{Spindata/GO|col=6|type=Dark|ndex=0229M
+|hatch=N/A
+|buddy=3
+|candy=Houndoom
+|evolution=N/A
+|stamina=181
+|attack=289
+|defense=194
+|fast={{m|Snarl}}, {{m|Fire Fang}}, {{m|Incinerate}}{{tt|*|From September 8, 2026 onward}}
+|special={{m|Crunch}}, {{m|Fire Blast}}, {{m|Foul Play}}, {{m|Flamethrower}}{{tt|*|From February 1, 2019 onward}}, {{m|Trailblaze}}{{tt|*|From September 8, 2026 onward}}, {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]], {{m|Dark Pulse|Dark Pulse+}}[[File:GO Mega icon.png|24px|link=Mega Evolution (GO)|Mega Evolution Attack]]
+}}
+|}
+
+===Form data===
+====Mega Evolution====
+{{Evobox/Formes
+|sprite1=0229Houndoom
+|name1=Houndoom
+|type1-1=Dark
+|type2-1=Fire
+|forme1=Houndoom
+|loc1=Default
+|item1=Houndoominite
+|itemfile1=Bag Houndoominite Champs Sprite.png
+|itemsize1=40px
+|sprite2=0229Houndoom-Mega
+|forme2=Mega Houndoom
+|loc2={{color2|000|Held item|Held}} Houndoominite
+}}
+
+===Evolution data===
+{{Evobox-2
+|type1=Dark
+|type2=Fire
+|pictype=art
+|no1=0228
+|name1=Houndour
+|type1-1=Dark
+|type2-1=Fire
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 24}}
+|no2=0229
+|name2=Houndoom
+|type1-2=Dark
+|type2-2=Fire}}
+
+===Sprites===
+{{Spritebox/Header|type=Dark|type2=Fire}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=229}}
+{{Spritebox/3|ndex=229}}
+{{Spritebox/4/Gender|ndex=229}}
+{{Spritebox/5/Gender|ndex=229|no_v2=y}}
+{{Spritebox/6/2FormsGender|ndex=229|form1=M|crop=111}}
+{{Spritebox/7/2FormsGender|ndex=229|form1=M|crop=114}}
+<!--{{Spritebox/8/BDSP/Gender|ndex=229}}
+{{Spritebox/9|ndex=0229}}-->
+{{Spritebox/HOME/2FormsGender|ndex=0229|form1=M}}
+{{Spritebox/Footer|229|Houndoom}}
+
+==In animation==
+===Main series===
+[[File:Houndoom anime.png|thumb|250px|Houndoom in {{aniseries|HZ}}]]
+[[File:Malva Mega Houndoom.png|thumb|250px|[[Mega Evolution|Mega]] Houndoom in ''[[Pokémon: Mega Evolution Special]]'']]
+====Major appearances====
+=====[[Harrison's Houndoom]]=====
+{{jo|Harrison}} used a Houndoom during the [[Silver Conference]], where it helped in recovering the flame of Ho-Oh and defeated [[Ash's Snorlax]] in their {{pkmn|battle}}. However, it lost to [[Ash's Bayleef]] and was Harrison's final Pokémon in the semifinals, where it lost to a {{p|Rhyhorn}}. It was often seen [[Walking Pokémon|outside of its Poké Ball]].
+
+=====Other=====
+Houndoom debuted in ''[[EP180|Houndoom's Special Delivery]]'', under the ownership of [[Old Man Gon]]. In the English [[dub]], it had the [[nickname]] Doomy. When [[Misty's Togepi]] got separated from {{Ash}} and {{ashfr}}, it came across Doomy as it was delivering a package. Doomy then took Togepi to its home, where they were reunited with Ash's group.
+
+In the beginning of ''[[M04|Celebi: The Voice of the Forest]]'', a {{OBP|Pokémon poacher|M04}} used a Houndoom and a {{p|Scyther}} to chase a {{OBP|Celebi|M04}}.
+
+In ''[[AG002|A Ruin with a View]]'', {{tc|Team Magma Grunt}}s used multiple Houndoom during the takeover of the [[Oldale Town]] [[Pokémon Center]]. They reappeared in a flashback in ''[[AG027|A Three Team Scheme!]]''.
+
+In ''[[AG115|Mean With Envy]]'' and ''[[AG116|Pacifidlog Jam]]'', {{OBP|Joshua|Coordinator}} used a Houndoom in the [[Pacifidlog Town]] {{pkmn|Contest}}.
+
+In ''[[DP165|Flint Sparks the Fire!]]'' and ''[[DP166|The Fleeing Tower of Sunyshore!]]'', the [[Proprietor]] owns a Houndoom that is his loyal companion.
+
+In ''[[XYS04|Mega Evolution Special IV]]'', [[Malva]]'s Mega Houndoom was one of the ten Mega-Evolved Pokémon that [[Alain]] and his {{TP|Alain|Charizard}} had to defeat. It reappeared in ''[[XY134|The Right Hero for the Right Job!]]'', ''[[XY135|Rocking Kalos Defenses!]]'', and ''[[XY136|Forming a More Perfect Union!]]'', where it helped fight [[Lysandre]] and later the [[Giant Rock]].
+
+In ''[[XY094|From A to Z!]]'', [[Mable]]'s Houndoom pursued [[Z2]] in [[Terminus Cave]], but it was defeated by {{m|Land's Wrath}}.
+
+In ''[[XY100|A Festival of Decisions!]]'', the ninja army used a Houndoom during the attack on [[Ninja Village]].
+
+In ''[[M19|Volcanion and the Mechanical Marvel]]'', a Houndoom capable of [[Mega Evolution|Mega Evolving]] was under the control of [[Levi]] and [[Cherie]]'s Mega Wave. Houndoom was used to battle [[Ash's Pikachu]], [[Clemont's Chespin]], and {{OBP|Volcanion|M19}}. It was later freed from their control when [[Alva]]'s Mega Wave Crystal was destroyed, and it escaped.
+
+In ''[[XY134|The Right Hero for the Right Job!]]'', {{tc|Team Flare Grunt}}s used multiple Houndoom to battle {{Steven}} and {{an|Serena}} at [[Lysandre Labs]].
+
+In ''[[M21|The Power of Us]]'', a [[Pokémon hunter]]'s Houndoom and another hunter's {{p|Sneasel}} searched for {{OBP|Zeraora|M21}}, but targeted a {{p|Teddiursa}} and {{p|Ditto}} instead. This forced Zeraora and soon {{OBP|Ash Ketchum|M20|Ash}} and his friends to intervene, eventually leaving Sneasel defeated.
+
+In ''[[JN053|Healing the Healer!]]'', the boss of a group of {{OBP|Pokémon hunters|JN053}} used a Houndoom to battle [[Goh]], after the latter's newly caught {{DL|List of Goh's Pokémon|Drowzee}} began causing trouble. After defeating Drowzee, Houndoom battled {{TP|Goh|Suicune}}, only to be defeated.
+
+====Minor appearances====
+In ''[[EP203|The Screen Actor's Guilt]]'', [[Vitzo]]'s fantasy featured a Houndoom.
+
+In ''[[EP259|Entei at Your Own Risk]]'', two Houndoom were resting in some hot springs.
+
+In ''[[AG015|Gonna Rule The School!]]'', the [[Pokémon Trainers' School]] lent a Houndoom to the school's underage students for use in lessons.
+
+In ''[[The Mastermind of Mirage Pokémon]]'', [[Dr. Yung]] created a {{pkmn2|Mirage}} Houndoom.
+
+A Houndoom appeared in a visualization in ''[[AG121|Hi Ho Silver Wind!]]''.
+
+In ''[[M08|Lucario and the Mystery of Mew]]'', multiple Houndoom were part of the feuding armies that were eventually placated by [[Sir Aaron]] in the past. Three of them attacked {{OBP|Lucario|M08}} just before.
+
+A {{pkmn|Coordinator}}'s Houndoom appeared in ''[[AG180|May, We Harley Drew'd Ya!]]''.
+
+A Trainer's Houndoom appeared in a flashback in ''[[AG185|Duels of the Jungle!]]''.
+
+In ''[[DP162|Playing the Performance Encore!]]'', a Coordinator's Houndoom was used alongside a {{p|Mightyena}} in the [[Contest Battle|Battle Stage]] of the {{to|Daybreak}} {{pkmn|Contest}}.
+
+In ''[[M16|Genesect and the Legend Awakened]]'', a Houndoom living in [[Pokémon Hills]] participated in the battle against the [[Genesect Army]].
+
+A Houndoom capable of Mega Evolving appeared in the opening of ''[[XYS01|Mega Evolution Special I]]''.
+
+In ''[[SM034|A Crowning Moment of Truth!]]'', two Trainers' Houndoom attended the [[Wela Fire Festival]].
+
+In a flashback in ''[[SM100|Battling the Beast Within!]]'', the [[Ultra Rangers]]' Houndoom attempted to stop the {{DL|Ultra Beasts (anime)|Ultra Ruin Guzzlord|Guzzlord}} that was wreaking havoc at the [[Ultra Ruin]].
+
+A group of Houndoom appeared in ''[[HZ072|The Search for Kleavor!]]'' along with several {{p|Houndour}}. The Pokémon attacked [[Liko]] and the others for invading their territory as the group searched for [[Lucius's Kleavor]]. [[Friede]] battled the Dark/Fire-type Pokémon to allow Liko, [[Dot]], [[Perrin]], & their Pokémon to escape. Eventually the Houndoom and Houndour were scared off thanks to [[Friede's Charizard]] and [[Captain Pikachu]]'s combined efforts.
+
+====Pokédex entries====
+{{Animedexheader|Johto}}
+{{Animedexbody|EP180|Houndoom|Ash's Pokédex|Houndoom, the Dark Pokémon. The evolved form of {{p|Houndour}}. Houndoom's eerie howl is said to cause those who hear it to shudder in fear.}}
+{{Animedexfooter/Pokémon|Johto}}
+
+===Pokémon Generations===
+[[File:Team Rocket Houndoom PG.png|thumb|250px|Houndoom in [[Pokémon Generations]]]]
+A Houndoom appeared in ''[[PG04|The Lake of Rage]]'', under the ownership of a {{tc|Team Rocket Grunt}}. Along with {{p|Grimer}}, {{p|Magnemite}}, {{p|Raticate}}, and {{p|Golbat}}, it was defeated by [[Lance's Dragonite]] during [[Lance]] and {{ga|Ethan}}'s infiltration of the [[Team Rocket HQ]].
+
+===GOTCHA!===
+A Houndoom briefly appeared in [[GOTCHA!]], under the ownership of [[Karen]].
+{{-}}
+
+==In the manga==
+[[File:Maxie Houndoom Adventures.png|thumb|250px|Houndoom in [[Pokémon Adventures]]]]
+[[File:Gurkinn student Mega Houndoom Adventures.png|thumb|200px|Mega Houndoom in [[Pokémon Adventures]]]]
+===Ash & Pikachu===
+A Houndoom appeared in ''[[SP06|After The Missing Rucksack!!]]''.
+
+===Movie adaptations===
+A Pokémon hunter owned a Houndoom in {{ma|Celebi: a Timeless Encounter}}.
+
+A {{OBP|Pokémon hunters|M21|Pokémon hunter}} owned a Houndoom in [[Pokémon the Movie: The Power of Us: Zeraora's Story]].
+
+===Phantom Thief Pokémon 7===
+Multiple Houndoom appeared in ''[[P7-10|Breaking Into The Enemy's Lair!]]'', under the ownership of {{tc|Team Galactic Grunt}}s.
+
+===Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon===
+A Houndoom appeared in [[Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon]].
+
+===Pocket Monsters HGSS Jō's Big Adventure===
+A Houndoom appeared in [[JBA4]], under the ownership of [[Archer]].
+
+===Pokémon Adventures===
+In ''[[PS164|Slick Slowking]]'', multiple Houndoom were used by [[Carl]] to prevent {{adv|Gold}} and {{adv|Crystal}} from attacking with their {{m|Roar}} attack.
+
+[[Maxie]] has five Houndoom in his arsenal, one of which he used to kill [[Norman]] to prevent him from using {{p|Rayquaza}} to interrupt {{p|Kyogre}} and {{p|Groudon}}'s fight again. They first appeared in ''[[PS264|It All Ends Now V]]''.
+
+In ''[[PS385|Showdown with Houndoom]]'', {{adv|Pearl}} came across a Houndoom that attacked him and [[Rayler]]. It was one of the Pokémon that [[Team Galactic]] had left behind to guard the [[Fuego Ironworks]].
+
+[[Darach]] has a Houndoom, which was used in his battle against {{adv|Platinum}} in ''[[PS420|Getting the Drop on Gallade II]]''.
+
+A Houndoom appeared in ''[[PS442|Out-Odding Oddish]]'', under the ownership of a [[Pokéathlon]] participant.
+
+[[Karen]]'s Houndoom was seen in ''[[PS443|Attaway, Aipom!]]'', prior to her [[Elite Four]] colleagues challenging {{adv|Gold}} in the [[Pokéathlon]].
+
+[[Archer]]'s Houndoom appeared in a flashback and was used to threaten [[Petrel]] in ''[[PS454|All About Arceus III]]''.
+
+[[Team Plasma]] liberated a Houndoom from a Trainer. It was left behind at [[N's Castle]] in ''[[PS524|A Difficult Parting]]''.
+
+In ''[[PS550|X-actly What They Wanted]]'', [[Team Flare]] Scientist [[Mable]] owns a Houndoom.
+
+A Houndoom capable of [[Mega Evolution]] appeared in ''[[PS595|Magearna Moves]]'', under the ownership of one of [[Gurkinn's students]].
+
+A Houndoom belonging to an {{tc|Aether Foundation Employee}} first appeared in ''[[PASM24|Play the Melody That Echoes in the Altar]]''.
+
+[[Clavell]]'s Houndoom appeared in ''[[PASV14|Abduction! The Target is Miraidon!!]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+A Houndoom appeared in [[GDZ47]], under the ownership of a {{OBP|thief|GDZ47}}.
+
+[[Asuka and Maya|Asuka]] is revealed to have a Houndoom, which first appeared in [[GDZ59]].
+
+===Pokémon Ranger the Comic: Double Mission===
+A Houndoom appeared in ''[[PR2|Pokémon Ranger the Comic: Double Mission Episode Two]]'' as one of the Pokémon that [[Solana]] captured with her [[Capture Styler]]. It reappeared in ''[[PR4|Pokémon Ranger the Comic: Double Mission Episode Four]]'' and was released in ''[[PR5|Pokémon Ranger the Comic: Double Mission Episode Five]]''.
+
+==In the TCG==
+{{main|Houndoom (TCG)}}
+
+==Other appearances==
+===[[Super Smash Bros. Ultimate]]===
+Houndoom appears as a {{sbw|Spirit}}. The Spirit Battle takes place on the [[Blazing Chamber]] of the {{OBP|Kalos Pokémon League|stage}} and the player must defeat {{sbw|Wolf O'Donnell|Wolf}}, who has the {{sbw|Superspicy Curry}} equipped.
+
+==Music==
+This is a list of music associated with Houndoom in the Pokémon games.
+{| class="roundtable" style="margin:auto; text-align: center; background: #{{dark color}}; border: 3px solid #{{fire color dark}}"
+|- style="background:#{{dark color}}"
+! Games
+! Location
+! Song name
+! Composition
+! Arrangement
+|- style="background:#FFF"
+|-
+| {{GameIcon|Sc}}{{GameIcon|Vi}}
+| When battling the Houndoom leading a pack of [[Houndour]] in [[Inlet Grotto]]
+| Battle in the Cave
+| Hiromitsu Maeba
+| Hiromitsu Maeba
+|-
+| class="roundybottom" style="background: #{{dark color}}" colspan="5" | <small>'''Song names marked with an asterisk are unofficial, as they have not received a soundtrack release.'''</small>
+|}
+
+==Trivia==
+* Houndoom has three different sprites in each [[Generation II]] game. It also shares this same trait in [[Generation IV]] games. This makes it one of the few {{OBP|Pokémon|species}} with this distinction.
+* Houndoom is the only Pokémon that is neither a [[Legendary Pokémon]], a [[Mythical Pokémon]], nor an [[Ultra Beast]] in the [[core series]] games to have a unique battle track associated with it that is shared with no other encounter.
+* Houndoom's Mega Stone has the [[List of items by index number in Generation VI|index number]] 666 in the game's internal item order, which may allude to the {{wp|number of the beast}}, referencing Houndoom's infernal design.
+
+===Concept and development===
+[[File:Spr 2d 236.png|thumb|Early design of {{nowrap|Houndoom}}]]
+Houndoom appeared with a slightly different design in the {{game|Gold and Silver|s}} {{pkmn|Gold and Silver Spaceworld '97 demo|Spaceworld '97 demo}}. In the demo, it was a pure {{type|Fire}} Pokémon and [[Evolution|evolved]] from {{p|Houndour}} starting at [[level]] 35.
+
+===Origin===
+Houndoom seems to be based on the legends of {{wp|hellhound}}s, {{wp|black dog (folklore)|black dogs}}, and possibly {{wp|Cerberus}} of {{wp|Greek mythology}}. Its horns and pointed tail resemble common depictions of the {{wp|devil}}. Its skeletal adornments may be a reference to the hellhounds' and black dogs' associations with death and allude to the association of dogs with bones as their food, especially in cartoons. They may also be inspired by the {{wp|grim reaper}}, and the bands around its ankles resemble {{wp|shackle}}s. Its build and coloration are similar to a {{wp|Dobermann}}, and it also somewhat resembles the extinct {{wp|Thylacine|Tasmanian wolf}} due to the stripe-like bony ridges on its back. Its pack-hunting behavior and eerie howling are reminiscent of {{wp|Wolf|wolves}}.
+
+====Name origin====
+Houndoom may be a combination of ''{{wp|hound}}'' and ''doom'' (death or a terrible fate).
+
+Hellgar may be a combination of ''{{wp|hell}}'' and ''gar'' (Old English for spear; referring to its tail). It could also refer to {{wp|Garmr}}, a hellhound in {{wp|Norse mythology}}. Gar could also refer to the  Japanese onomatopoeia for growling/snarling, particularly with canines.
+
+==In other languages==
+{{Other languages|type=Dark|type2=Fire
+|ja=ヘルガー ''Hellgar''|jameaning=From ''hell'' and ''gar'' (Old English for spear) or {{wp|Garmr}}
+|fr=Démolosse|frmeaning=From ''démon'' (demon) and ''molosse'' ({{wp|Molossus (dog)|Molossian hound}}, also a generic term for several big dog breeds)
+|es=Houndoom|esmeaning=Same as English name
+|de=Hundemon|demeaning=From ''Hund'' (dog) and ''Dämon'' (demon)
+|it=Houndoom|itmeaning=Same as English name
+|ko=헬가 ''Helga''|komeaning=Transcription of Japanese name
+|zh_cmn=黑魯加 / 黑鲁加 ''Hēilǔjiā''|zh_cmnmeaning=From 黑 ''hēi'' (black) and the transcription of Japanese name
+|zh_yue=黑魯加 ''Hāklóuhgā''|zh_yuemeaning=From 黑 ''hāk'' (black) and the partial transcription of Japanese name
+|pt_br=Houndoom|pt_brmeaning=Same as English name
+|he=האונדום ''Hawndum''|hemeaning=Transcription of English name
+|hi=डीश्वान ''Dishwaan''|himeaning=From श्वान ''shwaan'' (dog)
+|ru=Хандум ''Khandum''|rumeaning=Transcription of English name
+|th=เฮลการ์ ''Henka''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Harrison's Houndoom]]
+* [[Mega Evolution]]
+
+==References==
+<references />
+
+==External links==
+{{Links/2|ndex=0229|name=Houndoom|url=houndoom}}
+{{Mega Evolution}}{{PokémonPrevNext/Head|type=Dark|type2=Fire}}
+{{PokémonPrevNext/Pokémon|type=Dark|prevnum=0228|prev=Houndour|nextnum=0230|next=Kingdra}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Pokémon in the Mega Evolution Pokédex]]
+[[Category:Shadow Pokémon in Pokémon Colosseum]]
+[[Category:Super Smash Bros. spirits]]
+
+[[de:Hundemon]]
+[[es:Houndoom]]
+[[fr:Démolosse]]
+[[it:Houndoom]]
+[[ja:ヘルガー]]
+[[zh:黑鲁加]]

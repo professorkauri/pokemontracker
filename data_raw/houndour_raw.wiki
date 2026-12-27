@@ -1,0 +1,744 @@
+{{PokémonPrevNext/Head|type=Dark|type2=Fire}}
+{{PokémonPrevNext/GO|species=Houndour}}
+{{PokémonPrevNext/Pokémon|type=Dark|prevnum=0227|prev=Skarmory|nextnum=0229|next=Houndoom|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Houndour
+|jname=デルビル
+|jtranslit=Derubiru
+|tmname=Delvil
+|ndex=0228
+|typebox=1
+|type1=Dark
+|type2=Fire
+|category=Dark
+|height-ftin=2'00″
+|height-m=0.6
+|weight-lbs=23.8
+|weight-kg=10.8
+|abilityn=d
+|ability1=Early Bird
+|ability2=Flash Fire
+|abilityd=Unnerve
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|evtotal=1
+|evsa=1
+|expyield=66
+|oldexp=114
+|lv100exp=1,250,000
+|gendercode=127
+|color=Black
+|catchrate=120
+|body=08
+|generation=2
+|friendship=35
+}}
+'''Houndour''' ([[List of Japanese Pokémon names|Japanese]]: '''デルビル''' ''Delvil'') is a dual-type {{2t|Dark|Fire}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s into {{p|Houndoom}} starting at [[level]] 24.
+
+==Biology==
+Houndour is a quadrupedal, {{wp|dog|canine}} {{OBP|Pokémon|species}} with short, black fur and a red underbelly and muzzle. Its ears and tail are both short and pointed. Two fangs protrude from its upper jaw, and its triangular nose is black. There are white bands on its ankles and rib-like ridges on its back. Houndour appears to have a simplistic, stylized skull on its forehead with the eye orbits creating eyebrow patterning above its actual eyes. It also has circular, red paw pads on each of its three-toed paws.
+
+Houndour is an intelligent Pokémon that forms packs to hunt for prey and shows unparalleled teamwork. As seen in the ''[[Pokémon the Series]]'' episode ''[[EP150|Hour of the Houndour]]'', it will not abandon a pack member who is sick. It communicates using various barks and howls. Barks are used to determine the location of a pack member during a hunt, which only they can understand, while howls are used as a declaration of ownership over territory. They are known to be loyal and obedient to their {{pkmn|Trainer}}s. Houndour can typically be found around {{DL|List of Pokémon by habitat|Rough-terrain Pokémon|rough terrain}}. As mentioned in {{g|Sleep}}, Houndour is known to howl while it sleeps.<ref>[[Sleep style|Sleep Style Dex]]</ref> It is believed that Houndour is dreaming of hunting alongside the rest of its pack.
+
+===Evolution===
+Houndour evolves into {{p|Houndoom}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Dark
+|type2=Fire
+|pictype=art
+|no1=0228
+|name1=Houndour
+|type1-1=Dark
+|type2-1=Fire
+|evo1=
+|no2=0229
+|name2=Houndoom
+|type1-2=Dark
+|type2-2=Fire}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Dark|type2=Fire}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=209}}
+{{Dex/Entry1|v=Gold|entry=It uses different kinds of cries for communicating with others of its kind and for pursuing its prey.}}
+{{Dex/Entry1|v=Silver|entry=To corner prey, they check each other's location using barks that only they can understand.}}
+{{Dex/Entry1|v=Crystal|entry=Around dawn, its ominous howl echoes through the area to announce that this is its territory.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=It uses different kinds of cries for communicating with others of its kind and for pursuing its prey. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>To corner prey, they check each other's location using barks that only they can understand. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Houndour</sc> hunt as a coordinated pack. They communicate with each other using a variety of cries to corner their prey. This {{ScPkmn}}'s remarkable teamwork is unparalleled.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=<sc>Houndour</sc> communicate with each other using a variety of cries to corner their prey. This {{ScPkmn}}'s remarkable teamwork is simply unparalleled.}}
+{{Dex/Entry1|v=FireRed|entry=To corner prey, they check each other's location using barks that only they can understand.}}
+{{Dex/Entry1|v=LeafGreen|entry=It uses different kinds of cries for communicating with others of its kind and for pursuing prey.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=176|label1={{gameIcon|Pt}}:|reg2=Johto|num2=214}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=It conveys its feelings using different cries. It works in a pack to cleverly take down prey.}}
+{{Dex/Entry1|v=Platinum|entry=It is smart enough to hunt in packs. It uses a variety of cries for communicating with others.}}
+{{Dex/Entry1|v=HeartGold|entry=It uses different kinds of cries for communicating with others of its kind and for pursuing its prey.}}
+{{Dex/Entry1|v=SoulSilver|entry=To corner prey, they check each other's location using barks that only they can understand.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It is smart enough to hunt in packs. It uses a variety of cries for communicating with others.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It is smart enough to hunt in packs. It uses a variety of cries for communicating with others.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=075|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Around dawn, its ominous howl echoes through the area to announce that this is its territory.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=To corner prey, they check each other's location using barks that only they can understand.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Houndour hunt as a coordinated pack. They communicate with each other using a variety of cries to corner their prey. This Pokémon's remarkable teamwork is unparalleled.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|num1=289|label1={{gameIcon|US}}{{gameIcon|UM}}:|reg2=Kanto}}
+{{Dex/NE|[[Pokémon Sun and Moon|Sun, Moon]], [[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It cooperates with others skillfully. When it becomes your partner, it's very loyal to you as its Trainer and will obey your orders.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=They make repeated eerie howls before dawn to call attention to their pack.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword, Shield]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It conveys its feelings using different cries. It works in a pack to cleverly take down prey.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=25|reg2=Kitakami|num2=123|reg3=Blueberry|reg4=Lumiose|num4=091|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It is smart enough to hunt in packs. It uses a variety of cries for communicating with others.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It uses different kinds of cries for communicating with others of its kind and for pursuing its prey.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Around dawn, their ominous howls echo through the area to announce their territory.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{fire color dark}}; background:#{{dark color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="{{roundy|20px}} border:2px solid #{{fire color dark}}; background:#{{dark color light}};" | [[File:Pokédex Image Houndour USUM.png|x200px]]
+| style="border:2px solid #{{fire color dark}}; background:#{{dark color light}}; {{roundy|5px}};" | [[File:Pokédex Image Houndour SV.png|x200px]]
+| style="border:2px solid #{{fire color dark}}; background:#{{dark color light}}; {{roundy|5px}};" | [[File:Pokédex Image Houndour SV Kitakami.png|x200px]]
+|-
+| Houndour in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+| Houndour in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Houndour in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Dark|type2=Fire}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area={{rt|7|Kanto}}{{Sup/t|N}}}}
+{{Availability/Entry1|v=Crystal|area={{rt|7|Kanto}}{{Sup/t|N}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|v=Emerald|t=FFF|area={{safari|Hoenn}} extension}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Cipher Lab]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry1/None|v=Diamond}}
+{{Availability/Entry1|v=Pearl|area={{pkmn|breeding|Breed}} {{p|Houndoom}}}}
+{{Availability/Entry1|v=Platinum|area={{rt|214|Sinnoh}}, [[Valor Lakefront]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{rt|7|Kanto}}{{sup/t|N}}<br>{{safari|Johto}} (Savannah with 4 Forest points)}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+{{Availability/Entry1|v=Pokéwalker|color=FF3333|link=Pokéwalker|area={{pw|Volcano Path}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|v=Black|t=fff|area={{rt|9|Unova}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry1/None|v=White}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Spooky Manor}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|v=X|t=fff|area={{rt|10|Kalos}}}}
+{{Availability/Entry1/None|v=Y}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry1|v=Ultra Sun|t=FFF|area=[[Poké Pelago]]{{tt|*|Only begin appearing after the player reaches Poni Island}}}}
+{{Availability/Entry1/None|v=Ultra Moon}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area={{pkmn|breeding|Breed}} {{p|Houndoom}}}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area Four)|Area Four]], [[Inlet Grotto]]<br>[[Tera Raid Battle]]s ({{DL|List of 2★ Tera Raid Battles (Paldea)|Houndour|2★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Fellhorn Gorge]], [[Oni Mountain]], [[Infernal Pass]], [[Crystal Pool]], [[Chilling Waterhead]], [[Wistful Fields]], [[Paradise Barrens]], [[Kitakami Wilds]]}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Magenta District]]:''' [[Lysandre Labs]]<br>'''[[Jaune District]]:''' [[Wild Zone 6]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★ & 3★ [[List of Dark-type hyperspace wild zones|Dark-type wild zones]], 2★ & 3★ [[List of Fire-type hyperspace wild zones|Fire-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Dark|type2=Fire}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Phobos Secret Fort: Phobosphere]], Endless Level 19, Forever Level 19, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Silent Chasm]] (5F-7F), [[Howling Forest]] (1F-8F), [[Joyous Tower]] (25F-27F)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Shimmer Hill]] (1F-17F), [[Final Maze]] (B1F-B48F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Shimmer Hill]] (1F-17F), [[Final Maze]] (B1F-B48F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Cargo Ship]], [[Oil Field Hideout]]}}
+<!--{{Availability/Entry1|v=MD Stormy|link=Pokémon Mystery Dungeon (WiiWare)|color={{water color}}|area=}}-->
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Oblivia Ruins]], [[Fire Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Lava: [[Sunny Seashore]] (Post-ending)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Flower Garden#Festival on Mount Moon|Flower Garden: Festival on Mount Moon]], [[Magical Lake#Protect Pichu in the Forest|Magical Lake: Protect Pichu in the Forest]],<br>[[Chill Battle#The Three Little Tepig|Chill Battle: The Three Little Tepig]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Thursday Stage 1|Safari Jungle: Stage 1]]{{dotw|Th}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dark Land#Chilling Graveyard|Dark Land: Chilling Graveyard]] <small>(All Areas)</small>,<br>[[Legend Terrain#Tomb of Nightmares|Legend Terrain: Tomb of Nightmares]] <small>(Center Boss, Back, Special)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Dragonite Sea]], [[Jirachi Sea]], [[Entei Sea]], [[Mewtwo Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Jirachi Sea]]<sup>Final</sup>, [[Entei Sea]]<sup>Final</sup>, [[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Silent Chasm]] (5F-9F), [[Howling Forest]] (2F-10F), [[Joyous Tower]] (25F-27F)<br/>Fainted Pokémon: [[Silver Trench]], [[Oddity Cave]]<br/>Mystery House: [[Howling Forest]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Basic 2)<br>[[Taupe Hollow]], [[Greengrass Isle]]<sup>Expert</sup> (from Basic 1)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: [[Pokémon Safari/2015-Feb. 2018#Seventh release|''Pokémon Safari'']] <small>(Seventh release)</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Dark|type2=Fire}}
+{{eventAvail|{{gameabbrev3|RS}}|Pokémon Center New York Campaign 1 Houndour|English|United States|5|May 15 to 22, 2004|link=List of PCNY event Pokémon distributions in Generation III#Houndour}}
+{{eventAvail|{{gameabbrev3|RSEFRLG}}|Gather More Pokémon! Sixth Campaign Houndour|Japanese|Japan|10|April 22 to May 8, 2006|link=List of Gather More Pokémon! Campaign event Pokémon#Houndour}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Dark
+|type2=Fire
+|HP=     45
+|Attack= 60
+|Defense=30
+|SpAtk=  80
+|SpDef=  50
+|Speed=  65}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Dark
+|type2=Fire
+|Speed=4
+|SpeedMax=4
+|Power=2
+|PowerMax=3
+|Technique=4
+|TechniqueMax=4
+|Stamina=3
+|StaminaMax=3
+|Jump=3
+|JumpMax=4
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Dark
+|type2=Fire
+|Normal=  100
+|Flying=  100
+|Fighting=200
+|Ground=  200
+|Rock=    200
+|Bug=     100
+|Poison=  100
+|Ghost=    50
+|Steel=    50
+|Fire=     50
+|Water=   200
+|Grass=    50
+|Electric=100
+|Psychic=   0
+|Ice=      50
+|Dragon=  100
+|Dark=     50
+|Fairy=100
+|notes=yes
+|flashfire=maybe
+|dark=yes
+|newpsychic=1}}
+
+===Learnset===
+Houndour is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Houndour|Dark|Fire|2}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Ember|Fire|Special|40|100|25||'''}}
+{{learnlist/level9|4|Howl|Normal|Status|—|—|40}}
+{{learnlist/level9|8|Smog|Poison|Special|30|70|20}}
+{{learnlist/level9|13|Roar|Normal|Status|—|—|20}}
+{{learnlist/level9|16|Bite|Dark|Physical|60|100|25||'''}}
+{{learnlist/level9|20|Incinerate|Fire|Special|60|100|15||'''}}
+{{learnlist/level9|25|Beat Up|Dark|Physical|—|100|10||'''}}
+{{learnlist/level9|28|Fire Fang|Fire|Physical|65|95|15||'''}}
+{{learnlist/level9|32|Torment|Dark|Status|—|100|15}}
+{{learnlist/level9|37|Comeuppance|Dark|Physical|—|100|10}}
+{{learnlist/level9|40|Foul Play|Dark|Physical|95|100|15||'''}}
+{{learnlist/level9|44|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/level9|49|Crunch|Dark|Physical|80|100|15||'''}}
+{{learnlist/level9|52|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/level9|56|Inferno|Fire|Special|100|50|5||'''}}
+{{learnlist/levelf/9|Houndour|Dark|Fire|2}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Houndour|Dark|Fire|2}}
+{{learnlist/levelZA|1|10|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Ember|Fire|Special|40|6||'''}}
+{{learnlist/levelZA|6|9|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|13|16|Roar|Normal|Status|—|6}}
+{{learnlist/levelZA|16|19|Bite|Dark|Physical|60|6||'''}}
+{{learnlist/levelZA|24|27|Take Down|Normal|Physical|90|8}}
+{{learnlist/levelZA|28|31|Fire Fang|Fire|Physical|65|6||'''}}
+{{learnlist/levelZA|44|47|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/levelZA|49|52|Crunch|Dark|Physical|80|8||'''}}
+{{learnlist/levelZA|52|55|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/levelf/9|Houndour|Dark|Fire|2}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Houndour|Dark|Fire|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15||'''}}
+{{learnlist/tm9|TM009|Thunder Fang|Electric|Physical|65|95|15}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||'''}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20}}
+{{learnlist/tm9|TM024|Fire Spin|Fire|Special|35|85|15||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM030|Snarl|Dark|Special|55|95|15||'''}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm9|TM038|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM062|Foul Play|Dark|Physical|95|100|15||'''}}
+{{learnlist/tm9|TM063|Psychic Fangs|Psychic|Physical|85|100|10}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM094|Dark Pulse|Dark|Special|80|100|15||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM107|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tm9|TM117|Hyper Voice|Normal|Special|90|100|10}}
+{{learnlist/tm9|TM118|Heat Wave|Fire|Special|95|90|10||'''}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/tm9|TM140|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/tm9|TM141|Fire Blast|Fire|Special|110|85|5||'''}}
+{{learnlist/tm9|TM148|Sludge Bomb|Poison|Special|90|100|10}}
+{{learnlist/tm9|TM157|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/tm9|TM165|Flare Blitz|Fire|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM172|Roar|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM175|Toxic|Poison|Status|—|90|10}}
+{{learnlist/tm9|TM177|Spite|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM183|Super Fang|Normal|Physical|—|90|10}}
+{{learnlist/tm9|TM195|Burning Jealousy|Fire|Special|70|100|5||'''}}
+{{learnlist/tm9|TM199|Lash Out|Dark|Physical|75|100|5||'''}}
+{{learnlist/tm9|TM202|Pain Split|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM207|Temper Flare|Fire|Physical|75|100|10||'''}}
+{{learnlist/tmf/9|Houndour|Dark|Fire|2}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Houndour|Dark|Fire|2}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM005|Roar|Normal|Status|—|6}}
+{{learnlist/tmZA|TM014|Fire Fang|Fire|Physical|65|6||'''}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM025|Crunch|Dark|Physical|80|8||'''}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM038|Fire Blast|Fire|Special|110|10||'''}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6}}
+{{learnlist/tmZA|TM050|Overheat|Fire|Special|130|10||'''}}
+{{learnlist/tmZA|TM053|Sludge Bomb|Poison|Special|90|7}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM062|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM068|Heat Wave|Fire|Special|95|9||'''}}
+{{learnlist/tmZA|TM071|Hyper Voice|Normal|Special|90|8}}
+{{learnlist/tmZA|TM072|Fire Spin|Fire|Special|20|7||'''}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM090|Dark Pulse|Dark|Special|80|8||'''}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM104|Flare Blitz|Fire|Physical|120|8||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM114|Flame Charge|Fire|Physical|50|6||'''}}
+{{learnlist/tmZA|TM115|Trailblaze|Grass|Physical|40|6}}
+{{learnlist/tmZA|TM121|Torment|Dark|Status|—|12}}
+{{learnlist/tmZA|TM124|Psychic Fangs|Psychic|Physical|85|8}}
+{{learnlist/tmf/9|Houndour|Dark|Fire|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Houndour|Dark|Fire|2}}
+{{learnlist/breed9|{{MSP/H|0287|Slakoth}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0289|Slaking}}{{MSP/H|0335|Zangoose}}{{MSP/H|0448|Lucario}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}{{MSP/H|0749|Mudbray}}{{MSP/H|0750|Mudsdale}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}{{MSP/H|0819|Skwovet}}{{MSP/H|0820|Greedent}}{{MSP/H|0979|Annihilape}}|Counter|Fighting|Physical|—|100|20}}
+{{learnlist/breed9|{{MSP/H|0229|Houndoom}}{{tt|*|A wild Terastallized Houndoom in Alfornada Cavern knows this move.}}|Destiny Bond|Ghost|Status|—|—|5}}
+{{learnlist/breed9|{{MSP/H|0025|Pikachu}}{{MSP/H|0026|Raichu}}{{MSP/H|0026|Raichu|form=-Alola}}{{MSP/H|0052|Meowth}}{{MSP/H|0052|Meowth|form=-Alola}}{{MSP/H|0053|Persian}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0335|Zangoose}}{{MSP/H|0336|Seviper}}{{MSP/H|0391|Monferno}}{{MSP/H|0392|Infernape}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0448|Lucario}}{{MSP/H|0652|Chesnaught}}{{MSP/H|0815|Cinderace}}|Feint|Normal|Physical|30|100|10}}
+{{learnlist/breed9|{{MSP/H|0037|Vulpix}}{{MSP/H|0038|Ninetales}}{{MSP/H|0136|Flareon}}{{MSP/H|0390|Chimchar}}{{MSP/H|0391|Monferno}}{{MSP/H|0392|Infernape}}{{MSP/H|0653|Fennekin}}{{MSP/H|0654|Braixen}}{{MSP/H|0655|Delphox}}|Fire Spin|Fire|Special|35|85|15||'''}}
+{{learnlist/breed9|{{MSP/H|0058|Growlithe}}{{MSP/H|0058-Hisui|Growlithe}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059-Hisui|Arcanine}}{{MSP/H|0255|Torchic}}{{MSP/H|0256|Combusken}}{{MSP/H|0257|Blaziken}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0448|Lucario}}{{MSP/H|0619|Mienfoo}}{{MSP/H|0620|Mienshao}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}{{MSP/H|0766|Passimian}}{{MSP/H|0942|Maschiff}}{{MSP/H|0943|Mabosstiff}}|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/breed9|{{MSP/H|0037|Vulpix}}{{MSP/H|0037-Alola|Vulpix}}{{MSP/H|0038|Ninetales}}{{MSP/H|0038-Alola|Ninetales}}{{MSP/H|0570|Zorua|form=-Hisui}}{{MSP/H|0571|Zoroark|form=-Hisui}}{{tt|*|Hisuian Zorua learned Spite via level-up prior to Version 2.0.1; it can still learn Spite via TM177}}|Spite|Ghost|Status|—|100|10}}
+{{learnlist/breed9|{{MSP/H|0050|Diglett}}{{MSP/H|0050-Alola|Diglett}}{{MSP/H|0051|Dugtrio}}{{MSP/H|0051-Alola|Dugtrio}}{{MSP/H|0161|Sentret}}{{MSP/H|0162|Furret}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0289|Slaking}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0503-Hisui|Samurott}}{{MSP/H|0678|Meowstic}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}{{MSP/H|0775|Komala}}{{MSP/H|0816|Sobble}}{{MSP/H|0817|Drizzile}}{{MSP/H|0818|Inteleon}}|Sucker Punch|Dark|Physical|70|100|5||'''}}
+{{learnlist/breed9|{{MSP/H|0024|Arbok}}{{MSP/H|0135|Jolteon}}{{MSP/H|0209|Snubbull}}{{MSP/H|0210|Granbull}}{{MSP/H|0229|Houndoom}}{{MSP/H|0232|Donphan}}{{MSP/H|0262|Mightyena}}{{MSP/H|0450|Hippowdon}}|Thunder Fang|Electric|Physical|65|95|15}}
+{{learnlist/breedf/9|Houndour|Dark|Fire|2}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg fire color}}; border: 3px solid #{{tcg fire color dark}}"
+|-
+! style="background: #{{tcg fire color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg fire color light}}; {{roundytr|5px}}" | Card
+|- style="background:#fff;"
+| {{m|Lunge}}
+| [[Houndour (Neo Destiny 43)]]
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Smokescreen}}
+| style="background:#fff; {{roundybr|5px}}" | [[Houndour (EX Team Rocket Returns 59)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Dark|type2=Fire}}
+{{Spindata/Trozei|col=6|type=Dark|ndex=228|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Dark|ndex=228
+|body=1
+|rate=11.4
+|area=Ravaged Field
+|P1=I'm good at running down prey using teamwork.
+|P2=My HP's been cut in half.
+|P3=I can't go on... I'm about to drop...
+|PL=Yes! I got my level up! I'll work harder!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Dark|ndex=228
+|body=1
+|rate=8.2
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Dark|ndex=228
+|coset=25
+|conto={{p|Mismagius}}, {{p|Meowstic|Meowstic (♀)}}
+|recruitment=Battle
+|P1=Grrrrrooarr! I'm hungry!
+|P2=This is too much…
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Dark
+|group=Dark
+|assist=Dark
+|field=Tackle
+|fieldpower=1
+|num=153
+|browser=It spits blobs of fire and lets loose dark pulses to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Dark
+|group=Dark
+|assist=Dark
+|field=Tackle
+|fieldpower=2
+|num=266
+|pastnum=083
+|browser=It releases a dark pulse around itself that makes Pokémon Tired.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Dark
+|att=2
+|def=1
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Dark|ndex=228
+|walk=1.73
+|hp=46
+|attack=71
+|defense=45
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Dark|ndex=228
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Fire|ndex=228|num=489
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Mega Boost
+|skilldesc=Fills the Mega Gauge of a Pokémon of the same type.
+}}
+|-
+{{Spindata/GO|col=6|type=Dark|ndex=228
+|hatch=N/A
+|buddy=3
+|candy=Houndour
+|evocandy=50
+|stamina=128|attack=152|defense=83
+|fast={{m|Feint Attack}}, {{m|Ember}}
+|special={{m|Crunch}}, {{m|Flamethrower}}, {{m|Dark Pulse}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0228
+|sleeptype=Dozing
+|type=Dark
+|dexentry=Houndour communicates with its fellows using a variety of cries. It has also been found howling in its sleep, as if perhaps dreaming that it is out hunting with the rest of the pack.
+|sleepstyle1=Howling Sleep
+|sleepstyle2=Stretching Sleep
+|sleepstyle3=Belly-Up Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=5
+|specialty=Berries
+|evolution=Lv. 18
+|pokemon=Houndour
+|candyNum=40
+|berry=Wiki
+|ingredient1=Fiery Herb
+|ingredient2=Warming Ginger
+|ingredient3=Large Leek
+|carrylimit=10
+|skillname=Charge Strength M
+|skilldesc=Increases Snorlax's Strength by 880.
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Dark
+|type2=Fire
+|pictype=art
+|no1=0228
+|name1=Houndour
+|type1-1=Dark
+|type2-1=Fire
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 24}}
+|no2=0229
+|name2=Houndoom
+|type1-2=Dark
+|type2-2=Fire}}
+
+===Sprites===
+{{Spritebox/Header|type=Dark|type2=Fire}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=228}}
+{{Spritebox/3|ndex=228}}
+{{Spritebox/4|ndex=228}}
+{{Spritebox/5|ndex=228}}
+{{Spritebox/6|ndex=228|crop=59}}
+{{Spritebox/7|ndex=228|crop=60}}
+<!--{{Spritebox/8/BDSP|ndex=228}}
+{{Spritebox/9|ndex=0228}}-->
+{{Spritebox/HOME|ndex=0228}}
+{{Spritebox/Footer|228|Houndour}}
+
+==In animation==
+===Main series===
+[[File:Houndour anime.png|thumb|250px|Houndour in {{aniseries|HZ}}]]
+====Major appearances====
+Multiple Houndour debuted in ''[[EP150|Hour of the Houndour]]''. One of them got sick, prompting the rest of its pack to steal food in order to aid it. Ultimately, {{Ash}} helped the ailing Houndour to a [[Pokémon Center]].
+
+In ''[[PK07|Pikachu & Pichu]]'', a Houndour was an enemy of the [[Pichu Brothers]]. It reappeared in ''[[Trouble in Big Town]]'', ''[[HS06|Of Meowth]] [[HS07|and Pokémon]]'', ''[[Pichu Bros. in Party Panic]]'', and ''[[M11|Giratina and the Sky Warrior]]''. It is normally seen chasing them, or anyone else that angers it, around [[Big Town]].
+
+In ''[[EP220|The Mystery is History]]'', [[Cassidy]] used a Houndour and equipped it with power-amplifying headgear. It made further appearances in [[Pokémon Chronicles]].
+
+{{tc|Team Flare Grunt}}s used multiple Houndour in ''[[XY094|From A to Z!]]'', ''[[XY102|Meeting at Terminus Cave!]]'', and ''[[XY132|A Towering Takeover!]]''.
+
+In ''[[SM065|Turning Heads and Training Hard!]]'', a {{tc|Team Skull Grunt}}'s Houndour was quickly defeated by [[Ilima]] and his {{p|Eevee}}. In ''[[SM128|League Offenders and Defenders!]]'', it was defeated by {{an|Gladion}}'s {{p|Lycanroc}}.
+
+In ''[[JN054|Sobble Spies a Stealthy Strategy!]]'', [[James]] pulled a {{DL|Rocket Prize Master|Houndour}} from the [[Rocket Prize Master]] to battle Ash and [[Goh]]. However, it was defeated by [[Jacqueline]]'s {{p|Inteleon}}. It reappeared in a flashback in ''[[JN062|Not Too Close for Comfort!]]''.
+
+====Minor appearances====
+In ''[[EP176|Ariados, Amigos]]'', {{OBP|Ralph|EP176}} brought a Houndour to the [[Pokémon Jujitsu Academy]]. It defeated [[Mickey]]'s {{p|Hypno}}.
+
+In ''[[EP259|Entei at Your Own Risk]]'', two Houndour were resting in some hot springs.
+
+In ''[[EP272|Johto Photo Finish]]'', {{Tracey}} fed a Houndour at [[Professor Oak's Laboratory]].
+
+A {{pkmn|Coordinator}}'s Houndour appeared in ''[[AG122|Deceit and Assist]]''.
+
+In ''[[M10|The Rise of Darkrai]]'', {{OBP|Darkrai|M10}} hit a Houndour with {{m|Dark Void}}.
+
+In ''[[M16|Genesect and the Legend Awakened]]'', a Houndour were living in [[Pokémon Hills]].
+
+During the Mega Audino journal in ''[[XY053|A Race for Home!]]'', a Houndour was fighting with a {{p|Scraggy}}.
+
+Three Trainers' Houndour attended the [[Wela Fire Festival]].
+
+In ''[[SM034|A Crowning Moment of Truth!]]'', two Trainers' Houndour appeared in ''[[M21|The Power of Us]]''.
+
+In the [[Where Are You Going, Eevee?]] segment for ''[[SM093|Lillier and the Staff!]]'', a Trainer's Houndour became annoyed by a {{pkmn2|wild}} [[Sandy|Eevee]] eating its food and chased him away. Houndour reappeared in a flashback in ''[[SM099|We Know Where You're Going, Eevee!]]''.
+
+A Houndour appeared in ''[[SM146|Thank You, Alola! The Journey Continues!]]'', under the ownership of a {{tc|Team Skull Grunt}}.
+
+A Trainer's Houndour appeared in ''[[JN024|A Little Rocket R & R!]]''.
+
+A Trainer's Houndour appeared in ''[[HZ070|Tinkatink's Hammer Wasn't Made in a Day]]''.
+
+A group of Houndour appeared in ''[[HZ072|The Search for Kleavor!]]'' along with several {{p|Houndoom}}. The Pokémon attacked [[Liko]] and the others for invading their territory as the group searched for [[Lucius's Kleavor]]. [[Friede]] battled the Dark/Fire-type Pokémon to allow Liko, [[Dot]], [[Perrin]], & their Pokémon to escape. Eventually the Houndour and Houndoom were scared off thanks to [[Friede's Charizard]] and [[Captain Pikachu]]'s combined efforts.
+
+A Trainer's Houndour appeared in ''[[HZ075|The Wonders of the World!]]'', during a flashback.
+
+A Security Guard's Houndour appeared in ''[[HZ095|The Strong Sphere]]''.
+
+A Student's Houndour appeared in ''[[HZ126|Strong Bonds, Can't Lose!]]''.
+
+====Pokédex entries====
+{{Animedexheader|Johto}}
+{{Animedexbody|EP150|Houndour|Ash's Pokédex|Houndour, the Dark Pokémon. Houndour travel in packs and communicate through barks in order to surround their {{pkmn|food|prey}}.}}
+{{Animedexfooter/Pokémon|Johto}}
+
+===Pokémon Evolutions===
+In ''[[PE07|The Show]]'', a Houndour briefly appeared under the ownership of a {{pkmn|Trainer}} in [[Ecruteak City]].
+
+===POKÉTOON===
+A Houndour appeared in ''[[PT10|Diary of an Angry Primeape]]'', under the ownership of a {{pkmn|Trainer}}.
+
+Multiple Houndour appeared in ''[[PT20|Sing! Dance! Altaria!]]'', both as a [[wild Pokémon]] and under the ownership of different {{pkmn|Trainer}}s.
+
+==In the manga==
+[[File:Masked Man Houndour.png|thumb|200px|Houndour in [[Pokémon Adventures]]]]
+===Ash & Pikachu===
+A Houndour appeared in ''[[SP06|After The Missing Rucksack!!]]''.
+
+===Pokémon Adventures===
+In ''[[PS103|You Ain't Nothin' but a Houndour]]'' and ''[[PS104|The Ariados up There]]'', {{adv|Gold}} was attacked and defeated by four Pokémon, including a Houndour, when he entered the [[Ilex Forest]], and was then warned to stay out by the [[Masked Man]]. This same Houndour was later used against [[Lt. Surge]] during his battle against the Masked Man, where its howls summoned a herd of {{pkmn2|wild}} Houndour to aid it in battle. Although their constant howling prevented Lt. Surge from moving, he was able to have multiple {{p|Electrode}} use {{m|Self-Destruct}} to knock them down, allowing Surge to flee during the confusion.
+
+One of [[Carl]]'s Houndoom was seen as a Houndour in ''[[PS268|The Escape]]'', the chapter in which {{adv|Green}} and {{adv|Silver}} escaped from [[Pryce]].
+
+A Houndour appeared in ''[[PASV15|Charge! The Second Base!!]]'', under the ownership of a {{tc|Team Star Grunt}}. Another appeared in ''[[PASV18|Obtain! Salty Herba Mystica!!]]''.
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS139]]|It communicates with fellow Houndours via a unique howl, informing them of its location. The herd will then move in together on their prey.{{tt|*|Chuang Yi's translation}}}}
+{{Mangadexfooter}}
+
+===Pokémon Gold & Silver: The Golden Boys===
+Houndour is {{GnB|Grey}}'s only known Pokémon in [[Pokémon Gold & Silver: The Golden Boys]].
+
+A Trainer's Houndour appeared in ''[[GB23|Let's Fight For The Future!!]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+A Houndour appeared in [[GDZ47]], under the ownership of a {{OBP|thief|GDZ47}}.
+
+A Houndour appeared in [[GDZ61]].
+
+[[Shu]] {{pkmn2|caught}} a Houndour, as seen in [[GDZ72]].
+
+===Pokémon Pocket Monsters===
+Giovanni used a Houndour in ''[[PM081|Showdown at the Radio Tower!!]]''.
+
+==In the TCG==
+{{main|Houndour (TCG)}}
+
+==Trivia==
+* Houndour was the only Dark-type Pokémon capable of evolving in Generation II.
+* Houndour has the lowest base {{stat|Defense}} stat of all {{type|Fire}} Pokémon.
+* Houndour can be seen as a parallel of {{p|Poochyena}}. Both are {{type|Dark}}, canine-like Pokémon. Poochyena is exclusive to {{game|Diamond and Pearl|s|Pokémon Diamond}} and {{game|Black and White|s|Pokémon White}}, while Houndour is exclusive to {{game|Diamond and Pearl|s|Pokémon Pearl}} and {{game|Black and White|s|Pokémon Black}}. Additionally, both Pokémon can be found during a [[Mass outbreak|swarm]] in White and Black, respectively.
+* Houndour is one of fourteen Pokémon that one can collect [[foreign Pokédex entries]] for in {{game|Diamond and Pearl|s}}.
+* Despite being a [[Generation II]] {{OBP|Pokémon|species}}, Houndour was actually native to [[Kanto]] in {{game2|Gold|Silver|Crystal}}. The same is true for {{p|Murkrow}} and {{p|Slugma}}. All three can be obtained in [[Johto]] via the {{safari|Johto}} in {{game|HeartGold and SoulSilver|s}}.
+
+===Concept and development===
+[[File:Spr 2d 235.png|thumb|Early design of {{nowrap|Houndour}}]]
+Houndour appeared with a slightly different design in the {{game|Gold and Silver|s}} {{pkmn|Gold and Silver Spaceworld '97 demo|Spaceworld '97 demo}}. In the demo, it was a pure {{type|Fire}} Pokémon named デビル ''Debiru'', literally meaning "devil", and it [[Evolution|evolved]] into {{p|Houndoom}} starting at [[level]] 35.
+
+===Origin===
+Houndour seems to be based on the legends of {{wp|hellhound}}s, {{wp|black dog (ghost)|black dogs}}, and possibly {{wp|Cerberus}} of Greek mythology. Its skeletal adornments may be a reference to the hellhounds' and black dogs' associations with death and allude to the association of dogs with bones as their food, especially in cartoons. They may also be inspired by the {{wp|grim reaper}}, and the bands around its ankles resemble {{wp|shackle}}s. Its build and coloration are similar to a {{wp|Dobermann}}, and it also somewhat resembles the extinct {{wp|Thylacine|Tasmanian wolf}} due to the stripe-like bony ridges on its back. Its pack-hunting behavior and eerie howling are reminiscent of {{wp|Wolf|wolves}}.
+
+====Name origin====
+Houndour may be a combination of ''{{wp|hound}}'' and ''dour'' (grim, dreary, severe).
+
+Delvil may be a corruption of ''{{wp|devil}}''.
+
+==In other languages==
+{{Other languages|type=Dark|type2=Fire
+|ja=デルビル ''Delvil''|jameaning=From ''devil''
+|fr=Malosse|frmeaning=From ''mal'' (evil) and ''molosse'' ({{wp|Molossus (dog)|Molossian hound}}, also a generic term for several big dog breeds)
+|es=Houndour|esmeaning=Same as English name
+|de=Hunduster|demeaning=From ''Hund'' (dog) and ''düster'' (grim, bleak)
+|it=Houndour|itmeaning=Same as English name
+|ko=델빌 ''Delvil''|komeaning=Transcription of Japanese name
+|zh_cmn=戴魯比 / 戴鲁比 ''Dàilǔbǐ''|zh_cmnmeaning=Transcription of Japanese name
+|zh_yue=戴魯比 ''Daailóuhbéi''|zh_yuemeaning=Transcription of Japanese name
+|pt_br=Houndour|pt_brmeaning=Same as English name
+|hi=डैवान ''Daivaan''|himeaning=
+|ru=Хандор ''Khandor''|rumeaning=Transcription of English name
+|th=เดลวิล ''Denwin''|thmeaning=Transcription of Japanese name
+}}
+<br clear="left">
+
+==References==
+<references/>
+
+==External links==
+{{Links/2|ndex=0228|name=Houndour|url=houndour}}
+
+{{PokémonPrevNext/Head|type=Dark|type2=Fire}}
+{{PokémonPrevNext/Pokémon|type=Dark|prevnum=0227|prev=Skarmory|nextnum=0229|next=Houndoom}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Shadow Pokémon in Pokémon XD]]
+
+[[de:Hunduster]]
+[[es:Houndour]]
+[[fr:Malosse]]
+[[it:Houndour]]
+[[ja:デルビル]]
+[[zh:戴鲁比]]

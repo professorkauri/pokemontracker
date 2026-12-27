@@ -1,0 +1,897 @@
+{{PokémonPrevNext/Head|type=Rock|type2=Ground}}
+{{PokémonPrevNext/GO|species=Onix}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0094|prev=Gengar|nextnum=0096|next=Drowzee|round=none}}
+{{PokémonPrevNext/Disambig|species=Onix}}
+|}
+{{Pokémon Infobox
+|name=Onix
+|jname=イワーク
+|jtranslit=Iwāku
+|tmname=Iwark
+|ndex=0095
+|typebox=1
+|type1=Rock
+|type2=Ground
+|category=Rock Snake
+|height-ftin=28'10"
+|height-m=8.8
+|weight-lbs=463.0
+|weight-kg=210.0
+|abilityn=d
+|ability1=Rock Head
+|ability2=Sturdy
+|abilityd=Weak Armor
+|egggroupn=1
+|egggroup1=Mineral
+|eggcycles=25
+|evtotal=1
+|evde=1
+|expyield=77
+|oldexp=108
+|lv100exp=1,000,000
+|gendercode=127
+|color=Gray
+|catchrate=45
+|body=02
+|generation=1
+|friendship=70
+}}
+'''Onix''' ([[List of Japanese Pokémon names|Japanese]]: '''イワーク''' ''Iwark'') is a dual-type {{2t|Rock|Ground}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+It [[Evolution|evolves]] into {{p|Steelix}} when [[Trade Evolution|traded]] while holding a [[Metal Coat]].
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for more details).
+
+==Biology==
+Onix is a {{OBP|Pokémon|species}} composed of a giant chain of gray boulders that become smaller towards the tail. Its length makes it the [[List of Pokémon by height|tallest]] {{type|Rock}} Pokémon. It has black eyes and a rounded snout. On top of its head is a rocky spine. As it grows older, it becomes more rounded and smoother, eventually becoming similar to black diamonds. Inside its brain is a magnet that serves as an internal compass, guiding Onix wherever they need to go and prevents them from getting lost while digging.
+
+Onix tunnels under the ground at over 50 miles (80 kilometers) per hour, which causes tremors and a terrifying roar that echoes a long way. Hard objects encountered while tunneling are absorbed into its body, which makes it very sturdy. It also consumes the boulders for food. The massive, winding tunnels it leaves behind are used as homes by {{p|Diglett}}. As seen in the [[Pokémon Stadium series]], Onix is capable of rotating its head, or any part of its body, in a full 360 degrees. It is a very aggressive Pokémon that will constantly attack humans and other Pokémon when in pain, as seen in the ''[[Pokémon the Series]]'' episode ''[[EP071|To Master the Onixpected!]]''. As seen in the [[Pokémon Adventures]] manga, Onix can be separated from its body segments in battle and be fine later on, either regenerating or reattaching to its body segments.<ref>Seen in the chapters [[PS005]], [[PS033]], and [[PS041]].</ref> It is said that an Onix that lives for about 100 years will evolve into a {{p|Steelix}} after its composition becomes more diamond-like. It can be found in mountains and {{DL|List of Pokémon by habitat|caves}}. As mentioned in {{g|Sleep}}, Onix is known on occasion to sleep while in the middle of digging through tunnels.<ref>[[Sleep style|Sleep Style Dex]]</ref> Onix is believed to be a deep sleeper due to the protection offered by its sturdy body. 
+
+===Evolution===
+Onix evolves into {{p|Steelix}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Rock
+|type2=Ground
+|pictype=art
+|no1=0095
+|name1=Onix
+|type1-1=Rock
+|type2-1=Ground
+|evo1=
+|no2=0208
+|name2=Steelix
+|type1-2=Steel
+|type2-2=Ground}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Rock|type2=Ground}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=095}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=As it grows, the stone portions of its body harden to become similar to a diamond, but colored black.}}
+{{Dex/Entry1|v=Yellow|entry=Burrows at high speed in search of food. The tunnels it leaves are used as homes by <sc>Diglett</sc>s.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=Its large body is over {{tt|26 feet|8 meters}} long. Despite its size, it can squirm its way through the ground at {{tt|50 mph|80 km/h}}.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=062}}
+{{Dex/Entry1|v=Gold|entry=It twists and squirms through the ground. The thunderous roar of its tunneling echoes a long way.}}
+{{Dex/Entry1|v=Silver|entry=It rapidly bores through the ground at {{tt|50 mph|80 km/h}} by squirming and twisting its massive, rugged body.}}
+{{Dex/Entry1|v=Crystal|entry=As it digs through the ground, it absorbs many hard objects. This is what makes its body so solid.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=It twists and squirms through the ground. The thunderous roar of its tunneling echoes a long way. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>It rapidly bores through the ground at 50 mph by squirming and twisting its massive, rugged body. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto|num2=095}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Onix</sc> has a magnet in its brain. It acts as a compass so that this {{ScPkmn}} does not lose direction while it is tunneling. As it grows older, its body becomes increasingly rounder and smoother.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=There is a magnet in its brain that prevents an <sc>Onix</sc> from losing direction while tunneling. As it grows older, its body becomes steadily rounder and smoother.}}
+{{Dex/Entry1|v=FireRed|entry=It usually lives underground. It searches for food while boring its way through the ground at {{tt|50 miles per hour|80 kilometers per hour}}.}}
+{{Dex/Entry1|v=LeafGreen|entry=As it grows, the stone portions of its body harden to become similar to black-colored diamonds.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=034|reg2=Johto|num2=062}}
+{{Dex/Entry1|v=Diamond|entry=When it travels underground, it causes rumbling and tremors. It can move at {{tt|50 mph|80 km/h}}.}}
+{{Dex/Entry1|v=Pearl|entry=It squirms through the ground using its long and rugged body. It always eats while burrowing.}}
+{{Dex/Entry1|v=Platinum|entry=It burrows through the ground at a speed of {{tt|50 mph|80 km/h}} while feeding on large boulders.}}
+{{Dex/Entry1|v=HeartGold|entry=It twists and squirms through the ground. The thunderous roar of its tunneling echoes a long way.}}
+{{Dex/Entry1|v=SoulSilver|entry=It rapidly bores through the ground at {{tt|50 mph|80 km/h}} by squirming and twisting its massive, rugged body.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=071|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It burrows through the ground at a speed of {{tt|50 mph|80 km/h}} while feeding on large boulders.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Opening its large mouth, it ingests massive amounts of soil and creates long tunnels.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=053|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Burrows at high speed in search of food. The tunnels it leaves are used as homes by Diglett.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It usually lives underground. It searches for food while boring its way through the ground at {{tt|50 miles per hour|80 kilometers per hour}}.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|entry=Onix has a magnet in its brain. It acts as a compass so that this Pokémon does not lose direction while it is tunneling. As it grows older, its body becomes increasingly rounder and smoother.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto|num2=095}}
+{{Dex/NE|[[Pokémon Sun and Moon|Sun, Moon]], [[Pokémon Ultra Sun and Ultra Moon|Ultra Sun, and Ultra Moon]]}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=Burrows at high speed in search of food. The tunnels it leaves are used as homes by Diglett.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=178|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|num4=034|reg5=Hisui|num5=118}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=As it digs through the ground, it absorbs many hard objects. This is what makes its body so solid.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It rapidly bores through the ground at {{tt|50 mph|80 km/h}} by squirming and twisting its massive, rugged body.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=When it travels underground, it causes rumbling and tremors. It can move at {{tt|50 mph|80 km/h}}.}}
+{{Dex/Entry1|v=Shining Pearl|entry=It squirms through the ground using its long and rugged body. It always eats while burrowing.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=This chain of immense stones resembles a giant serpent. Tremors shake the earth above as it burrows deep beneath the ground, feeding on boulders as it goes.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=197|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It usually lives underground. It searches for food while boring its way through the ground at 50 mph.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=030}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=It rapidly bores through the ground at {{tt|50 mph|80 km/h}} by squirming and twisting its massive, rugged body.}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=rock|type2=ground}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry2|v=Red|v2=Blue|t2=fff|area=[[Rock Tunnel]], {{ka|Victory Road}}}}
+{{Availability/Entry1|v=Blue|ex=(Japan)|t=fff|link=Pokémon Blue Version (Japanese)|area=[[Rock Tunnel]], {{ka|Victory Road}}}}
+{{Availability/Entry1|v=Yellow|area=[[Rock Tunnel]], {{ka|Victory Road}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Rock Tunnel]], [[Mt. Silver Cave]], {{ka|Victory Road}}, [[Union Cave]]<br/>[[In-game trade#Gold and Silver|Trade]] {{p|Bellsprout}} in [[Violet City]]}}
+{{Availability/Entry1|v=Crystal|area=[[Rock Tunnel]], [[Mt. Silver Cave]], {{ka|Victory Road}}, [[Union Cave]]<br/>[[In-game trade#Crystal|Trade]] {{p|Bellsprout}} in [[Violet City]]}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1/None|v=Emerald}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Rock Tunnel]], {{ka|Victory Road}}, [[Sevault Canyon]]}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Iron Island]], [[Snowpoint Temple]], [[Oreburgh Mine]], {{si|Victory Road}}, [[Stark Mountain]]}}
+{{Availability/Entry1|v=Platinum|area=[[Iron Island]], [[Oreburgh Mine]], {{si|Victory Road}}, [[Wayward Cave]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Union Cave]], [[Mt. Silver Cave]], [[Cliff Cave]], {{ka|Victory Road}}, [[Rock Tunnel]]<br/>{{safari|Johto}} (Wasteland, default)<br/>[[In-game trade#HeartGold and SoulSilver|Trade]] {{p|Bellsprout}} in [[Violet City]]}}
+{{Availability/Entry1|v=Pal Park|color=D4B5A7|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+{{Availability/Entry1|v=Pokéwalker|color=FF3333|link=Pokéwalker|area={{pw|Rugged Road}}, {{pw|Dim Cave}}, and {{pw|Night Sky's Edge}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area=[[Relic Castle]]}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Relic Passage]], [[Twist Mountain]], [[Clay Tunnel]], [[Underground Ruins]], {{OBP|Victory Road|Black 2 and White 2}}}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Icy Cave}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|v=X|t=fff|area=[[Cyllage City]] ({{m|Rock Smash}})<br/>[[Glittering Cave]]<br/>[[Friend Safari]] ([[Friend Safari#Rock-type Safari|Rock]])}}
+{{Availability/Entry1|v=Y|t=FFF|area=[[Glittering Cave]]<br/>[[Friend Safari]] ([[Friend Safari#Rock-type Safari|Rock]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Granite Cave]] ({{DL|DexNav|hidden Pokémon}}{{tt|*|After capturing or defeating Groudon/Kyogre}})<br/>[[Mirage Caves]] (north of [[Fortree City]] and southeast of {{rt|129|Hoenn}})}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Ten Carat Hill]] ({{DL|QR Scanner|Island Scan}}){{dotw|Tu}}}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area=[[Mt. Moon]], [[Rock Tunnel]], {{ka|Victory Road}}}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[East Lake Axewell]], [[Giant's Seat]], [[Motostoke Riverbank]]<br>[[Rolling Fields]] ([[Wanderer]])<br>[[Bridge Field/Dens|Bridge Field]], [[Dusty Bowl/Dens|Dusty Bowl]], [[Giant's Seat/Dens|Giant's Seat]], [[Hammerlocke Hills/Dens|Hammerlocke Hills]], [[Rolling Fields/Dens|Rolling Fields]], [[Stony Wilderness/Dens|Stony Wilderness]] ([[Max Raid Battle]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Iron Island]], [[Snowpoint Temple]], [[Oreburgh Mine]], {{si|Victory Road}}, [[Stark Mountain]]<br>[[Grand Underground]] - [[Rocky Cave]], [[Volcanic Cave]], [[Sandsear Cave]], [[Big Bluff Cavern]], [[Typhlo Cavern]]}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' [[Space-time distortion]]s<br>'''[[Crimson Mirelands]]:''' near [[Scarlet Bog]], near [[Diamond Settlement]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]], near [[Lake Valor]], massive [[mass outbreak]]s<br>'''[[Cobalt Coastlands]]:''' massive mass outbreaks<br>'''[[Coronet Highlands]]:''' [[Celestica Trail]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Magenta District]]:''' [[Wild Zone 14]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (3★ [[List of Rock-type hyperspace wild zones|Rock-type wild zones]], 1★ & 3★ [[List of Ground-type hyperspace wild zones|Ground-type wild zones]], 4★ [[List of Steel-type hyperspace wild zones|Steel-type wild zones]], 5★ unknown hyperspace wild zones via [[Mega Dimension#Special scans|special scan]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=rock|type2=ground}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Red Field|Red]] and [[Blue Field]]: [[Rock Tunnel|Rock Mountain]], [[Indigo Plateau]]}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area={{PM|3|Phobos Drill}}, Endless Level 46, Forever Level 23, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Magma Cavern]] (B21F-B23F, Magma Cavern Pit B1F), [[Southern Cavern]] (B40F-B50F)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area={{OBP|Mt. Travail|Explorers of Time, Darkness, and Sky}} (8F-14F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area={{OBP|Mt. Travail|Explorers of Time, Darkness, and Sky}} (8F-14F)}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area={{OBP|Rocky Cave|Rumble}} <small>(Normal Mode B & S, Advanced Mode C & B)</small>}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Canyon: [[Rugged Flats]], [[Sunny Seashore]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Terrera]], [[Cragspur]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Vehicle Gallery#Slithering Trains|Vehicle Gallery: Slithering Trains]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Thursday Stage 3|Safari Jungle: Stage 3]]{{dotw|Th}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Fairy Land#Guardian's Peak|Fairy Land: Guardian's Peak]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Automatically added when [[Connection Orb|connected]] with {{p|Lairon}} in [[Baram Town]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}<!--
+{{Availability/Entry1|1|v=Quest|color={{orange color}}|area=}}-->
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Pinsir Sea]], [[Castform Sea]], [[Lugia Sea]], [[Bulbasaur Sea]], [[Arceus Sea]], [[Charizard Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD red color}}|area=[[Magma Cavern]] (23F-25F), [[Southern Cavern]] (40F-49F), [[Oddity Cave]] (5F-8F)<br/>Mystery House: [[Magma Cavern]], [[Uproar Forest]], [[Northern Range]], [[Desert Region]], [[Southern Cavern]], [[Wyvern Hill]], [[Remains Island]]}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Sweltering Sands]]<sup><span style="color:#F05D31;">Day</span> <span style="color:#067162;">Level 2</span>+, <span style="color:#3A546B;">Night</span></sup>, [[Barren Badlands]]<sup><span style="color:#F05D31;">Day</span></sup>}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Taupe Hollow]] (from Great 2)<br>[[Greengrass Isle]]<sup>Expert</sup> (from Great 2)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Wacky Workshop|Wacky Workshop: Stage 153]]<br>[[Marron Trail|Marron Trail: Stage 655]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Starting [[sync pair]]: {{sync|Brock|Onix}}<br>Variety [[sync pair scout]]: {{sync|Bruno|Onix}}<br>{{sync/player|egg|Onix}}<br>[[Arc suit|Arc Suit]] Fair sync pair scout: {{sync|Brock|Onix|arc=y}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=rock|type2=ground}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Sharpen Onix|English|United States|5|November 8 to 14, 2002;<br/>December 13 to 19, 2002|link=List of PCNY event Pokémon distributions in Generation II#Sharpen Onix}}
+|}
+
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Rock|type2=Ground|lochide=yes}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|17, 30, 40, 50, 60|June 30 to July 31, 2020|link=Wild Area News/2020#June 30 to July 31, 2020}}
+|}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=Rock|type2=Ground}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Bitter Berry|100|rows=2|image=None.png}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+{{HeldItems/Games2|Gold|Silver|Pokémon Gold and Silver Versions}}
+{{HeldItems/Items1|Bitter Berry|100|rows=2|image=None.png|availNote=[[In-game trade]],&#32;}}
+{{HeldItems/Games1|Crystal|Pokémon Crystal Version}}
+{{HeldItems/Games2|FireRed|LeafGreen|Pokémon FireRed and LeafGreen Versions}}
+{{HeldItems/Items1|Hard Stone|5}}
+{{HeldItems/Games2|HeartGold|SoulSilver|Pokémon HeartGold and SoulSilver Versions}}
+{{HeldItems/Items1|Persim Berry|100|availNote=[[In-game trade]],&#32;}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Black Tumblestone|35|Ball of Mud|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Rock
+|type2=Ground
+|HP=35
+|Attack=45
+|Defense=160
+|SpAtk=30
+|SpDef=45
+|Speed=70
+|Special=30
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Rock
+|type2=Ground
+|Speed=3
+|SpeedMax=4
+|Power=2
+|PowerMax=2
+|Technique=1
+|TechniqueMax=2
+|Stamina=4
+|StaminaMax=4
+|Jump=2
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=rock
+|type2=ground
+|Normal=50
+|Flying=50
+|Fighting=200
+|Ground=200
+|Rock=50
+|Bug=100
+|Poison=25
+|Ghost=100
+|Steel=200
+|Fire=50
+|Water=400
+|Grass=400
+|Electric=0
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|ground=yes
+|newelectric=1}}
+
+===Learnset===
+Onix is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Onix|Rock|Ground|1}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}{{tt|*|Version 2.0.0 onwards}}|10|Rock Blast|Rock|Physical|15|6||'''}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Rock Throw|Rock|Physical|50|6||'''}}
+{{learnlist/levelZA|1|10|Harden|Normal|Status|—|6}}
+{{learnlist/levelZA|12|15|Dragon Breath|Dragon|Special|60|6}}
+{{learnlist/levelZA|16|19|Curse|Ghost|Status|—|15}}
+{{learnlist/levelZA|20|23|Rock Slide|Rock|Physical|75|7||'''}}
+{{learnlist/levelZA|22|25|Breaking Swipe|Dragon|Physical|60|9}}
+{{learnlist/levelZA|24|27|Screech|Normal|Status|—|10}}
+{{learnlist/levelZA|28|31|Sand Tomb|Ground|Physical|20|7||'''}}
+{{learnlist/levelZA|32|35|Stealth Rock|Rock|Status|—|10}}
+{{learnlist/levelZA|44|47|Dig|Ground|Physical|80|12||'''}}
+{{learnlist/levelZA|48|51|Iron Tail|Steel|Physical|100|10||''}}
+{{learnlist/levelZA|52|55|Stone Edge|Rock|Physical|100|10||'''}}
+{{learnlist/levelZA|56|59|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/levelZA|62|65|Head Smash|Rock|Physical|150|10||'''}}
+{{learnlist/levelf/9|Onix|Rock|Ground|1}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Onix|Rock|Ground|1}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7||'''}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12||'''}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM036|Rock Tomb|Rock|Physical|60|10||'''}}
+{{learnlist/tmZA|TM037|Stealth Rock|Rock|Status|—|10}}
+{{learnlist/tmZA|TM048|Self-Destruct|Normal|Physical|200|15}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/tmZA|TM058|Iron Head|Steel|Physical|80|8||''}}
+{{learnlist/tmZA|TM065|Stone Edge|Rock|Physical|100|10||'''}}
+{{learnlist/tmZA|TM069|Earthquake|Ground|Physical|100|10||'''}}
+{{learnlist/tmZA|TM075|Dragon Pulse|Dragon|Special|85|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM087|Iron Tail|Steel|Physical|100|10||''}}
+{{learnlist/tmZA|TM091|Curse|Ghost|Status|—|15}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM136|Scorching Sands|Ground|Special|70|7||'''}}
+{{learnlist/tmZA|TM156|Meteor Beam|Rock|Special|120|12||'''}}
+{{learnlist/tmf/9|Onix|Rock|Ground|1}}
+
+====[[Animated series move errors|Animated series-only moves]]====
+{| class="roundy" style="margin:auto; background: #{{rock color}}; border: 3px solid #{{ground color dark}}"
+|-
+! style="background: #{{rock color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{rock color light}}" | Type
+! style="background: #{{rock color light}}; {{roundytr|5px}}" | Episode
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Wrap}}
+| style="background:#{{normal color}}" | {{typecolor|Normal}}
+| style="background:#fff; {{roundybr|5px}}" | ''[[EP208|Fight for the Light!]]''
+|}
+
+===Side game data===
+{{Spindata/Head|type=Rock|type2=Ground}}
+{{Spindata/Pinball|col=3|type=Rock|ndex=095|acquisition=Catch}}
+{{Spindata/Trozei|col=3|type=Rock|ndex=095|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Rock|ndex=095
+|body=4
+|rate=9.6
+|area=Boulder Cave
+|P1=I tell you, I'm better under the ground!
+|P2=My health is down to half. Better take it easy.
+|P3=It's looking bad... My body's cracking up...
+|PL=Heheheh... Leveled up.
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Rock|ndex=095
+|body=4
+|rate=1
+|IQ=E
+}}
+|-
+{{Spindata/PSMD|col=6|type=Rock|ndex=095
+|coset=3
+|conto={{p|Sandshrew}}, {{p|Sandslash}}, {{p|Lairon}}, {{p|Rhyperior}}
+|recruitment=Introduced by {{p|Lairon}}
+|gigantic=1
+|P1=I like digging! Let's make tunnels for fun!
+|P2=I can't summon up power...
+}}
+|-
+{{Spindata/Rumble|col=3|type=Rock
+|att=1
+|def=4
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Rock
+|att=1
+|def=4
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Rock|ndex=095
+|walk=1.63
+|hp=43
+|attack=72
+|defense=60
+|speed=60
+}}
+|-
+{{Spindata/Conquest|col=6|type=Rock|ndex=095
+|HP=1
+|atk=1
+|def=4
+|spd=3
+|range=2
+|move=Rock Tomb
+|ability1=Sturdy
+|ability2=Jagged Edge
+|ability3=Frighten
+|evo=Evolves into {{p|Steelix}} after knocking out a [[Warrior]]'s Pokémon in a manner that allows recruitment, while its own Warrior is equipped with a [[Metal Coat]]
+|link=[[Gen'an]] and [[Nobufusa]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Rock|ndex=095
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Rock|ndex=095|num=180
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Eject
+|skilldesc=Removes one non-Support Pokémon icon without fail.
+|swapper={{sk|Power of 5+}}, {{sk|Rockify+}}
+|psb=[[Marron Trail|Main stage 655]]
+}}
+|-
+{{Spindata/GO|col=6|type=Rock|ndex=095
+|hatch=N/A{{tt|*|10&nbsp;km prior to February 8, 2017}}
+|buddy=5
+|candy=Onix
+|evocandy=50 + {{bag/GO|Metal Coat}}1
+|stamina=111
+|attack=85
+|defense=232
+|fast={{m|Rock Throw}}, {{m|Tackle}}
+|special={{m|Sand Tomb}}{{tt|*|From February 16, 2017 onward}}, {{m|Stone Edge}}, {{m|Heavy Slam}}{{tt|*|From February 16, 2017 onward}}, {{m|Breaking Swipe}}{{tt|*|From September 1, 2023 onward}}, {{m|Iron Head}}{{tt|†|Prior to February 16, 2017}}, {{m|Rock Slide}}{{tt|†|Prior to February 16, 2017}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Rock|ndex=095|pdex=137
+|dex=Onix can burrow as effortlessly through rock walls as it can through a sea of sand. Other Pokémon make their dens in the tunnels it leaves in its wake.}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0095
+|sleeptype=Slumbering
+|type=Rock
+|dexentry=Onix is thought to be a very deep sleeper since its sturdy body gives it a sense of security. Apparently, it sometimes wears itself out tunneling through the earth and falls asleep mid-dig.
+|sleepstyle1=Spiral Sleep
+|sleepstyle2=Lurching Sleep
+|sleepstyle3=Tunneling Sleep
+|friendpoints=16
+|specialty=Berries
+|evolution=[[File:Sleep Metal Coat.png|30px]]{{color2|000|Metal Coat}} ×1, [[File:Sleep Linking Cord.png|30px]]{{color2|000|Linking Cord}} ×1
+|pokemon=Onix
+|candyNum=80
+|berry=Sitrus
+|ingredient1=Snoozy Tomato
+|ingredient2=Bean Sausage
+|ingredient3=Soft Potato
+|carrylimit=22
+|skillname=Ingredient Magnet S
+|skilldesc=Gets you 6 ingredients chosen at random.
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Rock
+|type2=Ground
+|ndex=0095
+|dex=Default
+|pokodex=030
+|specialty1=Crush
+|specialty2=Bulldoze
+|habitatdex=Default
+|habitat1=037
+|habitat1name=Smooth tall grass
+|idealhabitat=Dry
+|flavor=Dry
+|favorite1=Stone stuff
+|favorite2=Lots of dirt
+|favorite3=Blocky stuff
+|favorite4=Slender objects
+|favorite5=Exercise
+}}
+|}
+
+===Evolution data===
+Onix [[Evolution|evolves]] into {{p|Steelix}} when [[Trade Evolution|traded]] while holding a [[Metal Coat]]. Onix cannot evolve into Steelix in {{game|FireRed and LeafGreen|s}} before the player obtains the [[National Pokédex]], as its Evolution will be interrupted. Onix also cannot evolve into Steelix in {{LGPE}}, as Steelix is not present in those games. In {{g|Legends: Arceus}}, Onix evolves into Steelix when exposed to a Metal Coat. 
+{{Evobox-2
+|type1=Rock
+|type2=Ground
+|pictype=art
+|no1=0095
+|name1=Onix
+|type1-1=Rock
+|type2-1=Ground
+|evo1={{bag/s|Metal Coat|SV}}<br>{{color2|000|Trade}}<br>holding {{color2|000|Metal Coat}}
+|no2=0208
+|name2=Steelix
+|type1-2=Steel
+|type2-2=Ground}}
+
+===Sprites===
+{{Spritebox/Header|type=Rock|type2=Ground}}
+{{Spritebox/1|ndex=095}}
+{{Spritebox/2|ndex=095}}
+{{Spritebox/3|ndex=095}}
+{{Spritebox/4|ndex=095}}
+{{Spritebox/5|ndex=095|no_v2=y}}
+{{Spritebox/6|ndex=095|crop=114}}
+{{Spritebox/7/PE|ndex=095|crop=107|PEcrop=226}}
+{{Spritebox/8/SwShLA|ndex=095|LAcrop=172}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0095}}
+{{Spritebox/Footer|0095|Onix}}
+
+====Other sprites====
+{| style="background: #{{rock color}}; margin:auto; text-align:center; font-size: 80%; {{roundy|20px}}; border: 2px solid #{{rock color dark}}"
+|-
+| style="{{roundy|80px}} border: 2px solid #{{ground color dark}}; background: #{{ground color light}}; width:180px"| [[File:Spr 4d 095Flex.png]]
+| style="{{roundy|80px}} border: 2px solid #{{ground color dark}}; background: #{{ground color light}}; width:180px"| [[File:Spr 4d 095Gem.png]]
+|-
+| Flex in {{color2|000|Pokémon Super Contests}}
+| Gem in {{color2|000|Pokémon Super Contests}}
+|}
+
+==In animation==
+[[File:Wild Area Onix.png|250px|thumb|Onix in {{aniseries|HZ}}]]
+[[File:Shiny Onix.png|250px|thumb|{{Shiny}} Onix in {{aniseries|BW}}]]
+===Main series===
+====Major appearances====
+=====[[Brock's Onix]]=====
+Starting in ''[[EP005|Showdown in Pewter City]]'', {{an|Brock}} used an Onix in his {{pkmn|journey}}s in [[Kanto]] and [[Johto]] before giving it to his little brother, [[Forrest]], for him to {{pkmn|training|train}} in ''[[HS01|A Family That Battles Together Stays Together!]]''. At some point before ''[[AG177|Grating Spaces!]]'', it evolved into a {{p|Steelix}}.
+
+=====[[Bruno's Onix]]=====
+In ''[[EP071|To Master the Onixpected]]'', {{Ash}} and {{ashfr}} encountered a {{pkmn2|giant}} Onix. It was on a rampage until [[Bruno]] managed to pull a {{p|Sandslash}} out from two of its boulders. Bruno captured the Onix afterwards.
+
+=====[[Crystal Onix]]=====
+''[[EP087|The Crystal Onix]]'' featured a special Onix whose body is made out of glass crystal. Ash and his friends helped a glass sculptor named {{OBP|Mateo|EP087}} search for it because Mateo believed it would help inspire him to be better at his craft.
+
+=====Other=====
+Onix debuted in ''[[EP001|Pokémon - I Choose You!]]'', where it was used as the next Pokémon that a {{pkmn|Trainer}} chose after his opponent's {{p|Gengar}} put their {{p|Nidorino}} to {{status|sleep}} with {{m|Hypnosis}}.
+
+In ''[[EP111|Hello, Pummelo!]]'', {{OBP|Drake|Orange League}} used an Onix in the second round in the [[Orange League]] championship match against {{Ash}}. It battled {{AP|Squirtle}} and was defeated.
+
+In ''[[EP149|Tunnel Vision]]'', multiple Onix were living in [[Onix Tunnel]]. They attacked anyone who attempted to pass through it. They were temporarily put to sleep by {{an|Jigglypuff}}'s {{m|sing}}ing, but were eventually awakened by {{TRT}}.
+
+In ''[[EP208|Fight for the Light]]'', [[Janina]] coated her Onix in wax for protection against {{t|Water}} attacks.
+
+An Onix, dubbed "King Onix", appeared in ''[[AG137|Hooked on Onix]]''. Team Rocket tricked King Onix into thinking Ash and {{ashfr}} were going to destroy his kingdom. When Ash managed to convince King Onix that he and his friends weren't bad by defeating it in a battle, Team Rocket tried to steal the royal Rock Snake Pokémon, but their plan was foiled, as usual.
+
+In ''[[DP015|Shapes of Things to Come]]'', [[Roark]] used an Onix during his [[Gym]] {{pkmn|battle}} against [[Paul]]. It went up against his {{TP|Paul|Elekid}} before being defeated by {{TP|Paul|Chimchar}}. In ''[[DP016|A Gruff Act to Follow!]]'', it battled {{Ash}} and defeated his {{AP|Turtwig}} and {{AP|Pikachu}}. In ''[[DP018|O'er the Rampardos we Watched!]]'', during Ash's [[rematch]] with Roark, Pikachu was able to defeat Onix.
+
+In ''[[DP046|A Maze-ing Race!]]'', an Onix rampaged around until it was forced to retreat.
+
+In ''[[BW087|Expedition to Onix Island!]]'', multiple Onix, including a {{Shiny}} one, lived on a {{OBP|Deserted Island|BW087|deserted island}}. Ash and his friends went there to see the Shiny Onix.
+
+In ''[[XY020|Breaking Titles at the Chateau!]]'', [[Grant]] used an Onix at the [[Battle Chateau]] in a battle against [[Viola]]'s {{p|Surskit}}, which Onix won. In ''[[XY025|Climbing the Walls!]]'', Onix battled {{AP|Froakie}} during a Gym battle against Ash and was defeated.
+
+In ''[[JN021|Caring for a Mystery!]]'', an Onix battled a wild {{AP|Riolu}} after it accidentally climbed up on it. Ash later showed up with his {{AP|Pikachu}} and helped save Riolu from Onix. After that, Ash and Riolu battled Onix until it fled. It reappeared in a flashback in ''[[JN084|An Adventure of Mega Proportions!]]''.
+
+====Minor appearances====
+An Onix appeared in a fantasy in ''[[EP031|Dig Those Diglett!]]''.
+
+In ''[[M01|Mewtwo Strikes Back]]'' and ''[[M22|Mewtwo Strikes Back—Evolution]]'', a Trainer's Onix was defeated by {{OBP|Mewtwo|M01}} while it was serving {{an|Giovanni}} at the [[Viridian Gym]].
+
+In ''[[EP065|Showdown at the Po-ké Corral]]'', multiple Onix were living at [[Professor Oak's Laboratory]].
+
+In ''[[EP092|The Joy of Pokémon]]'', a Trainer's Onix was treated by the [[Nurse Joy]] of an {{OBP|unnamed island|EP092}}.
+
+In ''[[EP096|Meowth Rules!]]'', the [[Golden Island]] villagers had an Onix.
+
+In ''[[M02|The Power of One]]'', multiple Onix sensed the disturbance caused by [[Lawrence III]].
+
+An Onix appeared in a fantasy in ''[[EP116|The Rivalry Revival]]''.
+
+In ''[[EP157|The Fortune Hunters]]'', an Onix was depicted in the Fortune Teller book.
+
+An Onix appeared in a fantasy in ''[[EP162|Type Casting]]''.
+
+In ''[[EP169|Beauty and the Breeder]]'', a {{tc|Pokémon Breeder}}'s Onix participated in the [[Pokémon Beauty Contest]].
+
+Two Onix appeared in ''[[M04|Celebi: The Voice of the Forest]]''. One was under the ownership of a Trainer, while the other appeared during the movie's intro, which was reused for ''[[M05|Pokémon Heroes: Latios & Latias]]''.
+
+In a flashback in ''[[EP223|Throwing in the Noctowl]]'', an Onix was defeated by [[Wings Alexander]]'s then-{{p|Hoothoot}}.
+
+An Onix appeared in the opening sequence of ''[[M07|Destiny Deoxys]]''.
+
+In ''[[M08|Lucario and the Mystery of Mew]]'', multiple Onix were part of the feuding armies that were eventually placated by [[Sir Aaron]] in the past.
+
+In ''[[AG173|All That Glitters is Not Golden!]]'', an Onix evolved into a {{p|Steelix}} in a fantasy.
+
+An Onix appeared in ''[[Pokémon Mystery Dungeon: Explorers of Sky - Beyond Time & Darkness]]''.
+
+In ''[[DP091|One Team, Two Team, Red Team, Blue Team!]]'', Brock used an Onix provided by the [[Pokémon Summer Academy]] for the first leg of the [[Pokémon Triathlon]].
+
+An Onix appeared in ''[[DP110|Steeling Peace of Mind!]]''.
+
+An Onix appeared in ''[[DP134|Promoting Healthy Tangrowth!]]''.
+
+In ''[[DP145|A Rivalry to Gible On!]]'', an Onix lived on [[Mt. Shady]].
+
+In ''[[DP181|Bucking the Treasure Trend!]]'', an Onix attacked {{TRT}}.
+
+An Onix appeared in the opening sequence of ''[[M13|Zoroark: Master of Illusions]]''.
+
+An Onix appeared in ''[[XY021|A Pokévision of Things to Come!]]''.
+
+An Onix appeared in ''[[XY039|Summer of Discovery!]]'' on a [[Pokévision]] video icon.
+
+An Onix appeared in ''[[M19|Volcanion and the Mechanical Marvel]]''.
+
+An Onix appeared in ''[[M20|I Choose You!]]''.
+
+In ''[[SM042|Alola, Kanto!]]'', an Onix chased {{Ash}}, {{an|Brock}}, {{an|Sophocles}}, and {{an|Kiawe}} at [[Professor Oak's Laboratory]] after being disturbed by [[Kiawe's Marowak]].
+
+In ''[[JN014|Raid Battle in The Ruins!]]'', a Shiny Onix was part of [[Shane Seeker]]'s Shiny Pokémon collection, as shown in his Pokédex.
+
+An Onix appeared in a fantasy in ''[[JN016|A Chilling Curse!]]''. However, this fantasy was removed in the [[dub]], as it was used as part of an untranslatable Japanese wordplay.
+
+In ''[[JN068|Advice to Goh!]]'', [[Goh]] attempted to catch an Onix, but failed. The Onix was then quickly driven away by [[Gary's Blastoise]], before it could attack Goh.
+
+An Onix appeared in ''[[JN136|This Could be the Start of Something Big!]]''.
+
+An Onix appeared in ''[[JNS05|Distant Blue Sky!]]''.
+
+Three Onix appeared in ''[[HZ001|The Pendant That Starts It All (Part One)]]''.
+
+An Onix appeared in ''[[HZ027|As Long as I'm with My Friends]]''.
+
+A Onix appeared in ''[[HZ134|One Step Closer]]'', under the ownership of the [[Explorers]].
+
+====Pokédex entries====
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP015|Onix|Dawn's Pokédex|Onix, the Rock Snake Pokémon. It tunnels through the ground, which shakes when it raises its thunderous roar. It can move the ground at {{tt|50 miles|80 km}} per hour.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+{{Animedexheader|Unova}}
+{{Animedexbody|BW087|Onix|Ash's Pokédex|Onix, the Rock Snake Pokémon. By twisting its large and powerful body, Onix can quickly bore through the ground at {{tt|50 miles|80 km}} per hour.}}
+{{Animedexfooter/Pokémon|Unova}}
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY020|Onix|Serena's Pokédex|Onix, the Rock Snake Pokémon. Onix takes in enormous amounts of soil through its mouth, creating long tunnels.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===Pokémon Origins===
+[[File:Brock Onix PO.png|thumb|250px|Onix in [[Pokémon Origins]]]]
+====[[Brock's Onix]]====
+In ''[[PO01|File 1: Red]]'', {{OBP|Red|Origins}} challenged Brock's Onix after defeating his {{TP|Brock|Geodude}}. It took out most of Red's team but lost to his {{TP|Red|Charmander}}.
+
+====[[Bruno's Onix]]====
+In ''[[PO04|File 4: Charizard]]'', Red challenged another Onix belonging to [[Bruno]] at the [[Indigo Plateau|Pokémon League]]. He battled it with {{p|Scyther}} and won.
+
+===Pokémon Masters Animated Trailer===
+[[File:Brock Onix Masters Trailer.png|thumb|left|250px|Onix in the [[Pokémon Masters Animated Trailer]]]]
+====[[Brock's Onix]]====
+In the [[Pokémon Masters Animated Trailer]], {{mas|Brock}}'s Onix accompanied him, [[Scottie]], and {{mas|Rosa}} on a {{pkmn|journey}} across [[Pasio]].
+
+===GOTCHA!===
+====[[Brock's Onix]]====
+An Onix briefly appeared in [[GOTCHA!]], under the ownership of [[Brock]].
+
+===Pokémon Evolutions===
+In ''[[PE07|The Show]]'', an Onix briefly appeared under the ownership of a {{pkmn|Trainer}} in [[Ecruteak City]].
+{{-}}
+
+==In the manga==
+[[File:Onix EToP.png|thumb|200px|Onix in [[The Electric Tale of Pikachu]]]]
+===Ash & Pikachu===
+{{main|Brock's Onix}}
+Brock has an Onix in [[Ash & Pikachu]].
+
+===The Electric Tale of Pikachu===
+{{main|Brock's Onix}}
+Brock has an Onix in [[The Electric Tale of Pikachu]].
+
+===Magical Pokémon Journey===
+An Onix appeared in ''[[PPP07|Adventuring the Stone]]''. It returned in ''[[PPPB08|The Unbearable Suspense of Hide-and-Seek!]]'' as the rumored "monster" of the caves.
+
+===Pokémon Journeys===
+An Onix appeared in ''[[JNM08|Caring for a Mystery!]]''.
+
+===Pocket Monsters Diamond & Pearl===
+An Onix appeared in [[PDP12]].
+
+===Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon===
+[[Takashi]] owns an Onix in [[Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon]].
+
+===Pocket Monsters HGSS Jō's Big Adventure===
+{{main|Brock's Onix}}
+Brock's Onix only appeared as a silhouette in [[JBA5]] along with its Trainer and the other Kanto Gym Leaders.
+
+===Pocket Monsters Platinum: Aim to Be Battle King!!===
+An Onix appeared in [[PBK1]].
+
+An Onix appeared in [[PBK2]].
+
+===Pokémon Adventures===
+[[File:Brock Onix Adventures.png|thumb|200px|Onix in [[Pokémon Adventures]]]]
+{{main|Brock's Onix}}
+{{main|Bruno's Onix}}
+Onix debuted in ''[[PS005|Onix is On!]]'' as [[Brock]]'s main Pokémon, but a picture of it was shown on a leaflet in ''[[PS004|Wanted: Pikachu!]]''. Onix later continued to make appearances with Brock in various volumes onward.
+
+An Onix appeared as a silhouette when {{adv|Green}} talks about {{p|Mew}} in ''[[PS017|The Jynx Jinx]]''.
+
+[[Bruno]] battled a {{pkmn2|wild}} Onix in ''[[PS041|Ponyta Tale]]'' with his Hitmonlee.
+
+Bruno owns an Onix, which first appeared in ''[[PS066|Punching Poliwrath]]''. He battled [[Bill]], [[Lt. Surge]], and {{adv|Red}} with it on [[Cerise Island]]. Onix later managed to carry Bruno and [[Koga]] off the collapsing island.
+
+An Onix appeared in ''[[PS067|Can You Diglett?]]'' in a fantasy when [[Agatha]] and [[Lorelei]] explained to Red about how Pokémon and people cannot coexist with each other.
+
+A {{pkmn2|wild}} Onix was seen on Cerise Island in ''[[PS074|Make Way for Magikarp]]''.
+
+An Onix appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+[[Roark]] has an Onix, which he used during {{adv|Platinum}}'s [[Gym]] {{pkmn|battle}} in ''[[PS342|A Conk on Cranidos's Cranium]]''.
+
+A {{pkmn|Trainer}}'s Onix appeared in ''[[PS421|Clobbering Claydol]]''.
+
+An Onix appeared in ''[[PS446|Weavile Wobbles But It Won't Fall Down]]'', under the ownership of a {{tc|Hiker}} at the {{safari|Johto}}.
+
+A wild Onix appeared in the [[Wild Area]] in ''[[PASS04|Zap!! A Rising Beam of Light]]''.
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS067]]|Digs through the earth at up to 50 miles/hour in search of food. The tunnels left behind become a favorite habitat of {{p|Diglett}}.}}
+{{Mangadexfooter}}
+
+===Pokémon Diamond and Pearl Adventure!===
+An Onix appeared in ''[[DPA01|In Search of the Legendary Pokémon Dialga!!]]'', where it started rampaging and had to be battled by [[Hareta's Piplup]] and [[Mitsumi]]'s {{p|Starly}}. Onix reappeared in a flashback in ''[[DPA02|Hareta's Very First Pokémon Battle!!]]''.
+
+[[Hareta]] {{pkmn2|caught}} an Onix on [[Iron Island]] in ''[[DPA10|Serious Training on Iron Island!!]]''.
+
+[[Byron]] has an Onix, which was used as an obstacle in a challenge in ''[[DPA09|Challenge! The Fortress Of Steel!!]]''.
+
+An Onix was one of the Pokémon [[Charon]] conditioned into a fighting machine in ''[[DPA32|Charon Must Be Stopped!]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+An Onix appeared in ''[[GDZ06|The Challenge at Celadon University!]]''.
+
+An Onix appeared in [[GDZ46]], under the ownership of [[Shu]]'s mother.
+
+An Onix appeared in [[GDZ51]].
+
+===Pokémon Pocket Monsters===
+{{main|Brock's Onix}}
+{{main|Bruno's Onix}}
+[[Brock]] owns an Onix, which debuted in ''[[PM003|Bring Down the Powerful Opponent Onix!!]]''.
+
+An Onix appeared in ''[[PM013|The Legendary Pokémon Appears!!]]''.
+
+An Onix appeared in ''[[PM019|Aim to be the No. 1 Pokémon!]]''.
+
+An Onix appeared in ''[[PM020|Good Luck at the Big Pokémon Athletic Meet!]]''.
+
+An Onix appeared in ''[[PM021|Fierce Competition at the Pokémon Baseball Tournament!]]'', where it was one of the Pokémon that took part in a baseball match.
+
+{{PPM|Giovanni}} sent out his Onix to prevent {{PPM|Red}} from interfering with his plans on creating {{p|Mewtwo}} in ''[[PM025|Bring Down the Strongest Pokémon!!]]''. It reappeared in ''[[PM059|Good-Bye, Pikachu?!]]''.
+
+An Onix appeared in ''[[PM027|Curry Showdown! Which is the Most Delicious?]]'' as one of the participants of a curry cooking competition.
+
+An Onix appeared in ''[[PM028|Seize the Dream of One Million Yen!!]]''.
+
+{{PPM|Green}}'s Onix first appeared in ''[[PM042|Red VS Green?!]]''.
+
+[[Bruno]] owns two Onix, both of whom debuted in ''[[PM034|Clefairy's Under Training!!]]''.
+
+An Onix appeared in ''[[PM060|I Want to Become Popular!!]]'', under the ownership of a boy.
+
+{{PPM|Professor Oak}} owns an Onix, which debuted in ''[[PM040|Save the Pokémon Zoo!!]]''.
+
+===Pokémon Zensho===
+{{main|Brock's Onix}}
+An Onix appeared in [[PZ02]], under the ownership of [[Brock]].
+
+==In the TCG==
+{{main|Onix (TCG)}}
+
+==Other appearances==
+===[[Super Smash Bros.]]===
+Onix can be summoned via {{i|Poké Ball}}. Once thrown, it flies up into the sky and uses {{m|Rock Throw}} on the player's opponents. This will hit everyone on the field except {{wk|Kirby}} if he uses his down special move.
+
+===[[Super Smash Bros. Melee]]===
+In the [[Poké Floats]] stage, Onix is the second Poké Float to appear. It provides a horizontally flat area all the time it is on-screen, though it becomes diagonal as it leaves the screen.
+
+==Merchandise==
+Onix was featured as:
+* a [[Pokémon Trading Card Game|TCG]] card in the [[1998 KFC promotional Pokémon toys]].
+* a TCG card in the [[2019 McDonald's promotional Pokémon toys]].
+
+==Trivia==
+* Onix is the [[List of Pokémon by height|tallest]] {{type|Rock}} {{OBP|Pokémon|species}}, and the tallest Pokémon capable of [[Evolution]].
+* Onix is the only [[gigantic Pokémon]] that can evolve.
+* The Onix line is the only multi-stage evolutionary line which can be completely acquired with [[in-game trade]]s. However, this is only possible in {{game|HeartGold and SoulSilver|s}}, in which the player can trade {{p|Bellsprout}} for Onix in [[Violet City]], and any Pokémon for Steelix in [[Olivine City]].
+* Onix has the highest base {{stat|Defense}} stat of all Pokémon that can still evolve.
+* Onix is the only unevolved Pokémon that is used in the [[Pokémon World Tournament]] by {{pkmn|Trainer}}s beyond the right attendant, being used in all of [[Brock]]'s teams.
+* The [[Lagging Tail]] [[held item]] resembles the end of Onix's tail.
+* Onix and [[Staryu]], from the [[Unnumbered Promotional cards (TCG)|Unnumbered Promotional cards]], were the first [[Owner's Pokémon (TCG)|Trainer's Pokémon]] to be [[Brock's Onix (Gym Heroes 69)|featured in]] the [[Pokémon Trading Card Game]].
+
+===Origin===
+Onix's design may be a visual pun on a {{wp|rock python}} or an {{wp|earthworm}}. Its great size could have been inspired by the {{wp|Mongolian death worm}}, an earthworm-like creature noted for its colossal length (compared to regular worms) of up to 7 feet (2 meters). It may also play on {{wp|serpentinite}}, which may be further supported by its green-hued Shiny. Its ability to learn {{m|Dragon Breath}} naturally implies its origin as some kind of limbless dragon, like the {{wp|Lindworm}}. The Onix lifestyle, living underground and ingesting massive amounts of soil while tunneling, is much closer to that of an earthworm than a snake.
+
+====Name origin====
+Onix may be derived from ''{{wp|onyx}}'' (a mineral).
+
+Iwark may be a combination of 岩 ''iwa'' (rock) and either ブルワーク ''bulwark'' or スネーク ''snake''.
+
+==In other languages==
+{{Other languages|type=rock|type2=ground
+|ja=イワーク ''Iwark''|jameaning=From 岩 ''iwa'' (rock) and ''snake''
+|fr=Onix|frmeaning=Same as English name
+|es=Onix|esmeaning=Same as English name
+|de=Onix|demeaning=Same as English name
+|it=Onix|itmeaning=Same as English name
+|ko=롱스톤 ''Rongston''|komeaning=From ''long'' and ''stone''
+|zh_cmn=大岩蛇 ''Dàyánshé''|zh_cmnmeaning=From 大 ''dà'' (big), 岩 ''yán'' (rock), and 蛇 ''shé'' (snake)
+|zh_yue=大岩蛇 ''Daaihngàahmsèh''|zh_yuemeaning=From 大 ''daaih'' (big), 岩 ''ngàahm'' (rock), and 蛇 ''sèh'' (snake)
+|pt_br=Onix|pt_brmeaning=Same as English name
+|he=אוניקס ''Oniks''|hemeaning=Transcription of English name
+|hi=ऑनिक्स ''Onix''|himeaning=Transcription of English name
+|ru=Оникс ''Oniks''|rumeaning=Transcription of English name
+|th=อิวาร์ค ''Iwak''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+
+==See also==
+* [[Brock's Onix]]
+* [[Bruno's Onix]]
+* [[Crystal Onix]]
+* [[Jasmine's Onix]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/1|ndex=0095|name=Onix|url=onix}}
+
+{{Smash Bros.}}
+{{PokémonPrevNext/Head|type=Rock|type2=Ground}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0094|prev=Gengar|nextnum=0096|next=Drowzee}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Pokémon that evolve through trading]]
+[[Category:Pokémon that evolve through held items]]
+[[Category:Pokémon that evolve by trading with a held item]]
+[[Category:Pokémon that evolve by trading holding Metal Coat]]
+[[Category:Pokémon that lose a type upon evolving]]
+[[Category:Pokémon that are included in the Japan-only Pokémon Stadium]]
+
+[[de:Onix]]
+[[es:Onix]]
+[[fr:Onix]]
+[[it:Onix]]
+[[ja:イワーク]]
+[[zh:大岩蛇]]

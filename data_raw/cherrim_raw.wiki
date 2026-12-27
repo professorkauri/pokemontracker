@@ -1,0 +1,760 @@
+{{PokémonPrevNext/Head|type=Grass}}
+{{PokémonPrevNext/GO|species=Cherrim}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0420|prev=Cherubi|nextnum=0422|next=Shellos|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Cherrim
+|jname=チェリム
+|jtranslit=Cherimu
+|tmname=Cherrim
+|forme=2
+|form1=Overcast Form
+|form2=Sunshine Form
+|image=0421Cherrim-Overcast.png
+|image2=0421Cherrim-Sunny.png
+|ndex=0421
+|type1=Grass
+|category=Blossom
+|height-ftin=1'08"
+|height-m=0.5
+|weight-lbs=20.5
+|weight-kg=9.3
+|abilitylayout=1
+|ability1=Flower Gift
+|egggroupn=2
+|egggroup1=Fairy
+|egggroup2=Grass
+|eggcycles=20
+|evtotal=2
+|evsa=2
+|expyield=158
+|oldexp=133
+|lv100exp=1,000,000
+|gendercode=127
+|color=Purple
+|formcolors=yes
+|catchrate=75
+|body=07
+|generation=4
+|friendship=70
+}}
+'''Cherrim''' ([[List of Japanese Pokémon names|Japanese]]: '''チェリム''' ''Cherrim'') is a {{type|Grass}} {{OBP|Pokémon|species}} introduced in [[Generation IV]].
+
+It [[Evolution|evolves]] from {{p|Cherubi}} starting at [[level]] 25.
+
+In [[Harsh sunlight|sunny weather]], Cherrim [[#Form data|changes appearance]] from its '''Overcast Form''' into its '''Sunshine Form'''.
+
+==Biology==
+Cherrim is a small {{OBP|Pokémon|species}} with two different forms, both of which are dependent on the [[weather]]. During normal weather conditions, Cherrim is in its Overcast Form. Two purple petals enclose its deep pink body. A short purple stem and a green leafy sepal sprout from the top of the petals. Its eyes appear to be near its short legs in this form.
+
+Cherrim waits quietly as a bud for a ray of sunlight. When it is hit with strong sunlight, it blooms and absorbs the rays with its entire body. It quickly changes from quiet to excitable and active. It will attempt to make up for everything it was forced to endure as a bud while the sunlight lasts. Once the light is gone, Cherrim folds back into a bud. Bug Pokémon are often seen gathering around Cherrim due to being drawn in by the scent released from its petals.
+
+Cherrim is the [[Signature Ability|only known Pokémon]] that can have {{a|Flower Gift}} as an [[Ability]].
+
+===Forms===
+Cherrim has two forms: Overcast Form and Sunshine Form.
+
+When there is strong sunlight, Cherrim changes into its Sunshine Form. Pink petals similar to cherry blossoms surround its head and cover its chest. Several of the petals radiate outward from a yellow sphere on the back of its head. There is a small, triangular patch of green on its neck. Additionally, two berry-like orbs, resembling cherry-shaped hair ornaments, adorn its head. It has stubby limbs, with the arms being pink and the legs being yellow.
+<div class="scrollbox">
+{| style="margin:auto; text-align:center; font-size:80%; background: #{{grass color}}; {{roundy|10px}} border: 3px solid #{{grass color dark}}"
+|-
+| {{color|000|Overcast Form}}
+| {{color|000|Sunshine Form}}
+|-
+| style="{{roundy|96px}} border: 2px solid #{{grass color dark}}; background: #{{grass color light}}; width:96px; height:96px"| [[File:0421Cherrim-Overcast.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{grass color dark}}; background: #{{grass color light}}; width:96px; height:96px"| [[File:0421Cherrim-Sunshine.png|100px]]
+|}
+</div>
+
+===Evolution===
+Cherrim evolves from {{p|Cherubi}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Grass
+|pictype=art
+|no1=0420
+|name1=Cherubi
+|type1-1=Grass
+|evo1=
+|no2=0421
+|name2=Cherrim
+|type1-2=Grass}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Grass}}
+{{Dex/NA|gen=IV}}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=059|reg2=Johto}}
+{{Dex/Entry1|v=Diamond|entry=It blooms during times of strong sunlight. It tries to make up for everything it endured as a bud.}}
+{{Dex/Entry1|v=Pearl|entry=It is docile as a bud, but turns cheerful when it blooms. It folds back into a bud if sunlight wanes.}}
+{{Dex/Entry1|v=Platinum|entry=If it senses strong sunlight, it opens its folded petals to absorb the sun's rays with its whole body.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=During times of strong sunlight, its bud blooms, its petals open fully, and it becomes very active.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=If it senses strong sunlight, it opens its folded petals to absorb the sun's rays with its whole body.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=If it senses strong sunlight, it opens its folded petals to absorb the sun's rays with its whole body.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=During times of strong sunlight, its bud blooms, its petals open fully, and it becomes very active.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=If it senses strong sunlight, it opens its folded petals to absorb the sun's rays with its whole body.}}
+{{Dex/Entry1|v=Omega Ruby|t=fff|entry=During times of strong sunlight, its bud blooms, its petals open fully, and it becomes very active.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=fff|entry=If it senses strong sunlight, it opens its folded petals to absorb the sun's rays with its whole body.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=129|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|num4=059|reg5=Hisui|num5=067}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=It blooms during times of strong sunlight. The Pokémon tries to make up for everything it endured as a bud.}}
+{{Dex/Entry1|v=Shining Pearl|entry=It is docile as a bud and turns cheerful when it blooms. It folds back into a bud if sunlight wanes.}}
+{{Dex/Form|Overcast Form}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=As a bud, it barely moves. It sits still, placidly waiting for sunlight to appear.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Its folded petals are pretty tough. Bird Pokémon can peck at them all they want, and Cherrim won't be bothered at all.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Motionless, save for the occasional quiver. A rich array of Pokémon can be found gathered around it, drawn by the scent exuded from Cherrim's folded petals.}}
+{{Dex/Form|Sunshine Form}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=After absorbing plenty of sunlight, Cherrim takes this form. It's full of energy while it's like this, and its liveliness will go on until sundown.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=The faint scent that emanates from its full blossom entices bug Pokémon to it.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Cheerfully active on sunny days. Immediately closes its petals and becomes immobile once the sun becomes hidden, however.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Grass}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Cherubi}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Cherubi}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Cherubi}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area={{rt|12|Unova}}}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2/None|v=X|v2=Y}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Mirage Forests|Mirage Forest]] (north of [[Lilycove City]])}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Bridge Field/Dens|Bridge Field]], [[Dappled Grove/Dens|Dappled Grove]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Stony Wilderness/Dens|Stony Wilderness]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Cherubi}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' [[The Heartwood]]<sup>Shaking trees</sup><br>'''[[Crimson Mirelands]]:''' [[Gapejaw Bog]]<sup>Shaking trees</sup><br>'''[[Coronet Highlands]]:''' [[Lonely Spring]], near [[Primeval Grotto]], [[Bolderoll Ravine]]<sup>Shaking trees</sup>}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Grass}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Treeshroud Forest]] (1F-9F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Treeshroud Forest]] (1F-9F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Peril Cliffs]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Windy Prairie]]}}
+{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=[[Evolution|Evolve]] {{p|Cherubi}}}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Latolato Trail]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Forest: [[Everspring Valley]] <small>('''Overcast Form''')</small>, [[Shimmering Lake]] <small>('''Sunshine Form''')</small>}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Adventure Area#Grab and Go!|Adventure Area: Grab and Go!]] <small>('''Overcast Form''')</small><br>[[Flower Garden#The Garden at the End of Time|Flower Garden: The Garden at the End of Time]], [[Verdant Plaza#Four Seasons in the Forest|Verdant Plaza: Four Seasons in the Forest]] <small>('''Sunshine Form''')</small>}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Saturday Stage 3|Safari Jungle: Stage 3]]{{dotw|Sa}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Fairy Land#Flowery Wooded Dell|Fairy Land: Flowery Wooded Dell]] <small>(All Areas)</small>, [[Distortion Land#Breezy Grasslands|Distortion Land: Breezy Grasslands]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Snorlax Sea]], [[Arceus Sea]], [[Garchomp Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Zaffiro Coast|Zaffiro Coast: Stage 617]]<br>Event: [[Pokémon Safari/2015-Feb. 2018#First release|''Pokémon Safari'']] <small>(First release)</small><br>Event: [[Pokémon Safari/2015-Feb. 2018#25th release|''Pokémon Safari'']] <small>(25th release; Winking)</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Grass}}
+{{HeldItems/Games2|Black|White|tcolor1=FFF|Pokémon Black and White Versions}}
+{{HeldItems/Items1|Miracle Seed|5|rows=3}}
+{{HeldItems/Games2|Omega Ruby|Alpha Sapphire|tcolor1=FFF|tcolor2=FFF|Pokémon Omega Ruby and Alpha Sapphire}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Lum Berry|65|King's Leaf|30|Exp. Candy M|100|Seed of Mastery|20}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Grass
+|HP=70
+|Attack=60
+|Defense=70
+|SpAtk=87
+|SpDef=78
+|Speed=85}}
+=====Sunshine Form=====
+======Legends: Arceus======
+In [[Pokémon Legends: Arceus]] only, Sunshine Form has different base stats from Overcast Form (to account for the lack of {{a|Flower Gift}} due to the game not featuring {{Abilities}}). In all other games, Overcast Form and Sunshine Form have the same base stats.
+{{BaseStats
+|type=Grass
+|HP=70
+|Attack=90
+|Defense=70
+|SpAtk=87
+|SpDef=117
+|Speed=85}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Grass
+|Speed=3
+|SpeedMax=4
+|Power=2
+|PowerMax=3
+|Technique=4
+|TechniqueMax=5
+|Stamina=2
+|StaminaMax=4
+|Jump=3
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Grass
+|Normal=  100
+|Fighting=100
+|Flying=  200
+|Poison=  200
+|Ground=   50
+|Rock=    100
+|Bug=     200
+|Ghost=   100
+|Steel=   100
+|Fire=    200
+|Water=    50
+|Grass=    50
+|Electric= 50
+|Psychic= 100
+|Ice=     200
+|Dragon=  100
+|Dark=    100
+|Fairy=   100}}
+
+===Learnset===
+Cherrim is available in {{pkmn|Sword and Shield}}, {{pkmn|Brilliant Diamond and Shining Pearl}}, and [[Pokémon Legends: Arceus]].
+
+====By [[Level|leveling up]]====
+{{gameabbrev8|SwSh}}{{gameabbrev8|BDSP}}
+{{learnlist/levelh/8|Cherrim|Grass|Grass|4}}
+{{learnlist/level8|1|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/level8|1|Flower Shield|Fairy|Status|—|—|10}}
+{{learnlist/level8|1|Morning Sun|Normal|Status|—|—|5}}
+{{learnlist/level8|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level8|1|Leafage|Grass|Physical|40|100|40||'''}}
+{{learnlist/level8|1|Growth|Normal|Status|—|—|20}}
+{{learnlist/level8|{{tt|Evo.|Learned upon evolving}}|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/level8|15|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/level8|20|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/level8|28|Leech Seed|Grass|Status|—|90|10}}
+{{learnlist/level8|34|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/level8|41|Petal Blizzard|Grass|Physical|90|100|15||'''}}
+{{learnlist/level8|48|Worry Seed|Grass|Status|—|100|10}}
+{{learnlist/level8|55|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/level8|62|Petal Dance|Grass|Special|120|100|10||'''}}
+{{learnlist/levelf/8|Cherrim|Grass|Grass|4}}
+
+{{gameabbrev8|LA}}
+{{learnlist/levelh/LA|Cherrim|Grass|Grass|4}}
+{{learnlist/levelLA|1|9|Absorb|Grass|Special|30|40|20|100|100|20||'''}}
+{{learnlist/levelLA|5|14|Tackle|Normal|Physical|40|50|30|100|100|30||}}
+{{learnlist/levelLA|9|18|Stun Spore|Grass|Status|—|—|—|80|100|20||}}
+{{learnlist/levelLA|15|25|Draining Kiss|Fairy|Special|50|60|40|100|100|15||}}
+{{learnlist/levelLA|21|31|Energy Ball|Grass|Special|80|100|60|100|100|10||'''}}
+{{learnlist/levelLA|29|40|Sleep Powder|Grass|Status|—|—|—|80|100|20||}}
+{{learnlist/levelLA|37|48|Double-Edge|Normal|Physical|100|120|80|100|100|5||}}
+{{learnlist/levelLA|47|59|Petal Dance|Grass|Special|90|120|60|85|95|10||'''}}
+{{learnlist/levelf/8|Cherrim|Grass|Grass|4}}
+
+====By [[TM]]/[[TR]]====
+{{gameabbrev8|SwSh}}
+{{learnlist/tmh/8|Cherrim|Grass|Grass|4}}
+{{learnlist/tm8|TM08|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm8|TM09|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm8|TM10|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/tm8|TM11|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm8|TM12|Solar Blade|Grass|Physical|125|100|10||'''}}
+{{learnlist/tm8|TM19|Safeguard|Normal|Status|—|—|25}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM28|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM34|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM41|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm8|TM46|Weather Ball|Normal|Special|50|100|10}}
+{{learnlist/tm8|TM50|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tm8|TM87|Draining Kiss|Fairy|Special|50|100|10}}
+{{learnlist/tm8|TM88|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tr|TR00|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR59|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tr|TR65|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tr|TR77|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tr|TR90|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/tr|TR92|Dazzling Gleam|Fairy|Special|80|100|10}}
+{{learnlist/tr|TR96|Pollen Puff|Bug|Special|90|100|15}}
+{{learnlist/tmf/8|Cherrim|Grass|Grass|4}}
+
+{{gameabbrev8|BDSP}}
+{{learnlist/tmh/8|Cherrim|Grass|Grass|4}}
+{{learnlist/tm8|TM09|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm8|TM11|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm8|TM15|Hyper Beam|Normal|Special|150|90|5||}}
+{{learnlist/tm8|TM17|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM19|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm8|TM20|Safeguard|Normal|Status|—|—|25||}}
+{{learnlist/tm8|TM21|Dazzling Gleam|Fairy|Special|80|100|10||}}
+{{learnlist/tm8|TM22|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm8|TM32|Double Team|Normal|Status|—|—|15||}}
+{{learnlist/tm8|TM42|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm8|TM44|Rest|Psychic|Status|—|—|10||}}
+{{learnlist/tm8|TM45|Attract|Normal|Status|—|100|15||}}
+{{learnlist/tm8|TM53|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm8|TM58|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM68|Giga Impact|Normal|Physical|150|90|5||}}
+{{learnlist/tm8|TM70|Flash|Normal|Status|—|100|20||}}
+{{learnlist/tm8|TM75|Swords Dance|Normal|Status|—|—|20||}}
+{{learnlist/tm8|TM82|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM86|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tm8|TM87|Swagger|Normal|Status|—|85|15||}}
+{{learnlist/tm8|TM90|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tmf/8|Cherrim|Grass|Grass|4}}
+
+====By {{pkmn|breeding}}====
+{{gameabbrev8|SwSh}}
+{{learnlist/breedh/8|Cherrim|Grass|Grass|4}}
+{{learnlist/breed8|{{MSP/8c|045|Vileplume}}{{MSP/8c|315|Roselia}}{{MSP/8c|407|Roserade}}{{MSP/8c|682|Spritzee}}{{MSP/8c|683|Aromatisse}}{{MSP/8c|684|Swirlix}}{{MSP/8c|685|Slurpuff}}{{MSP/8c|742|Cutiefly}}{{MSP/8c|743|Ribombee}}{{MSP/8c|764|Comfey}}{{MSP/8c|829|Gossifleur}}{{MSP/8c|830|Eldegoss}}{{MSP/8c|876|Indeedee}}|Aromatherapy|Grass|Status|—|—|5}}
+{{learnlist/breed8|{{MSP/8c|035|Clefairy}}{{MSP/8c|036|Clefable}}{{MSP/8c|039|Jigglypuff}}{{MSP/8c|040|Wigglytuff}}{{MSP/8c|183|Marill}}{{MSP/8c|184|Azumarill}}{{MSP/8c|777|Togedemaru}}|Defense Curl|Normal|Status|—|—|40}}
+{{learnlist/breed8|{{MSP/8c|421|Cherrim}}{{MSP/8c|764|Comfey}}|Flower Shield|Fairy|Status|—|—|10}}
+{{learnlist/breed8|{{MSP/8c|531|Audino}}{{MSP/8c|683|Aromatisse}}|Heal Pulse|Psychic|Status|—|—|10}}
+{{learnlist/breed8|{{MSP/8c|035|Clefairy}}{{MSP/8c|036|Clefable}}|Healing Wish|Psychic|Status|—|—|10}}
+{{learnlist/breed8|{{MSP/8c|270|Lotad}}{{MSP/8c|271|Lombre}}{{MSP/8c|272|Ludicolo}}{{MSP/8c|273|Seedot}}{{MSP/8c|274|Nuzleaf}}{{MSP/8c|275|Shiftry}}|Nature Power|Normal|Status|—|—|20}}
+{{learnlist/breed8|{{MSP/8c|001|Bulbasaur}}{{MSP/8c|002|Ivysaur}}{{MSP/8c|003|Venusaur}}{{MSP/8c|274|Nuzleaf}}{{MSP/8c|275|Shiftry}}{{MSP/8c|459|Snover}}{{MSP/8c|460|Abomasnow}}{{MSP/8c|546|Cottonee}}{{MSP/8c|547|Whimsicott}}{{MSP/8c|753|Fomantis}}{{MSP/8c|754|Lurantis}}{{MSP/8c|810|Grookey}}{{MSP/8c|811|Thwackey}}{{MSP/8c|812|Rillaboom}}{{MSP/8c|829|Gossifleur}}{{MSP/8c|830|Eldegoss}}|Razor Leaf|Grass|Physical|55|95|25||'''}}
+{{learnlist/breed8|{{MSP/8c|183|Marill}}{{MSP/8c|184|Azumarill}}{{MSP/8c|273|Seedot}}{{MSP/8c|274|Nuzleaf}}{{MSP/8c|275|Shiftry}}|Rollout|Rock|Physical|30|90|20}}
+{{learnlist/breed8|{{MSP/8c|001|Bulbasaur}}{{MSP/8c|002|Ivysaur}}{{MSP/8c|003|Venusaur}}{{MSP/8c|043|Oddish}}{{MSP/8c|044|Gloom}}{{MSP/8c|045|Vileplume}}{{MSP/8c|182|Bellossom}}{{MSP/8c|303|Mawile}}{{MSP/8c|315|Roselia}}{{MSP/8c|407|Roserade}}{{MSP/8c|556|Maractus}}{{MSP/8c|590|Foongus}}{{MSP/8c|591|Amoonguss}}{{MSP/8c|682|Spritzee}}{{MSP/8c|683|Aromatisse}}{{MSP/8c|684|Swirlix}}{{MSP/8c|685|Slurpuff}}{{MSP/8c|742|Cutiefly}}{{MSP/8c|743|Ribombee}}{{MSP/8c|753|Fomantis}}{{MSP/8c|754|Lurantis}}{{MSP/8c|764|Comfey}}{{MSP/8c|829|Gossifleur}}{{MSP/8c|830|Eldegoss}}{{MSP/8c|842|Appletun}}|Sweet Scent|Normal|Status|—|100|20}}
+{{learnlist/breed8|{{MSP/8c|114|Tangela}}{{MSP/8c|465|Tangrowth}}|Tickle|Normal|Status|—|100|20}}
+{{learnlist/breedf/8|Cherrim|Grass|Grass|4}}
+
+{{gameabbrev8|BDSP}}
+{{learnlist/breedh/8|Cherrim|Grass|Grass|4}}
+{{learnlist/breed8|{{MSP/H|0045|Vileplume}}{{MSP/H|0046|Paras}}{{MSP/H|0047|Parasect}}{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}{{MSP/H|0315|Roselia}}{{MSP/H|0407|Roserade}}|Aromatherapy|Grass|Status|—|—|5||}}
+{{learnlist/breed8|{{MSP/H|0035|Clefairy}}{{MSP/H|0036|Clefable}}{{MSP/H|0039|Jigglypuff}}{{MSP/H|0040|Wigglytuff}}{{MSP/H|0183|Marill}}{{MSP/H|0184|Azumarill}}|Defense Curl|Normal|Status|—|—|40||}}
+{{learnlist/breed8|{{MSP/H|0192|Sunflora}}{{MSP/H|0421|Cherrim}}|Flower Shield|Fairy|Status|—|—|10||}}
+{{learnlist/breed8|{{MSP/H|0043|Oddish}}{{MSP/H|0044|Gloom}}{{MSP/H|0045|Vileplume}}{{MSP/H|0182|Bellossom}}{{MSP/H|0114|Tangela}}{{MSP/H|0465|Tangrowth}}{{MSP/H|0407|Roserade}}|Grassy Terrain|Grass|Status|—|—|10||}}
+{{learnlist/breed8|{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}|Heal Pulse|Psychic|Status|—|—|10|*|}}
+{{learnlist/breed8|{{MSP/H|0035|Clefairy}}{{MSP/H|0036|Clefable}}|Healing Wish|Psychic|Status|—|—|10||}}
+{{learnlist/breed8|{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}{{MSP/H|0270|Lotad}}{{MSP/H|0271|Lombre}}{{MSP/H|0272|Ludicolo}}{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}|Nature Power|Normal|Status|—|—|20||}}
+{{learnlist/breed8|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0069|Bellsprout}}{{MSP/H|0070|Weepinbell}}{{MSP/H|0071|Victreebel}}{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}{{MSP/H|0191|Sunkern}}{{MSP/H|0192|Sunflora}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0357|Tropius}}{{MSP/H|0387|Turtwig}}{{MSP/H|0388|Grotle}}{{MSP/H|0389|Torterra}}{{MSP/H|0459|Snover}}{{MSP/H|0460|Abomasnow}}|Razor Leaf|Grass|Physical|55|95|25||'''}}
+{{learnlist/breed8|{{MSP/H|0183|Marill}}{{MSP/H|0184|Azumarill}}{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}|Rollout|Rock|Physical|30|90|20||}}
+{{learnlist/breed8|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0103|Exeggutor}}{{MSP/H|0191|Sunkern}}{{MSP/H|0192|Sunflora}}{{MSP/H|0285|Shroomish}}{{MSP/H|0286|Breloom}}{{MSP/H|0455|Carnivine}}|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/breed8|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0043|Oddish}}{{MSP/H|0044|Gloom}}{{MSP/H|0045|Vileplume}}{{MSP/H|0182|Bellossom}}{{MSP/H|0069|Bellsprout}}{{MSP/H|0070|Weepinbell}}{{MSP/H|0071|Victreebel}}{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}{{MSP/H|0315|Roselia}}{{MSP/H|0407|Roserade}}{{MSP/H|0357|Tropius}}{{MSP/H|0455|Carnivine}}|Sweet Scent|Normal|Status|—|100|20||}}
+{{learnlist/breed8|{{MSP/H|0114|Tangela}}{{MSP/H|0465|Tangrowth}}|Tickle|Normal|Status|—|100|20||}}
+{{learnlist/breed8|{{MSP/H|0351|Castform}}{{MSP/H|0407|Roserade}}|Weather Ball|Normal|Special|50|100|10||}}
+{{learnlist/breedf/8|Cherrim|Grass|Grass|4}}
+
+====By [[Move Tutor|tutoring]]====
+{{gameabbrev8|SwSh}}
+{{learnlist/tutorh/8|Cherrim|Grass|Grass|4}}
+{{learnlist/tutor8|Grassy Glide|Grass|Physical|70|100|20||'''|no|yes}}
+{{learnlist/tutorf/8|Cherrim|Grass|Grass|4}}
+
+{{gameabbrev8|LA}}
+{{learnlist/tutorh/PLA|Cherrim|Grass|Grass|4}}
+{{learnlist/tutorPLA|Dazzling Gleam|Fairy|Special|75|90|60|100|100|10||}}
+{{learnlist/tutorPLA|Energy Ball|Grass|Special|80|100|60|100|100|10||'''}}
+{{learnlist/tutorPLA|Giga Impact|Normal|Physical|120|150|100|90|95|5||}}
+{{learnlist/tutorPLA|Hyper Beam|Normal|Special|120|150|100|90|95|5||}}
+{{learnlist/tutorPLA|Magical Leaf|Grass|Special|60|75|45|—|—|20||'''}}
+{{learnlist/tutorPLA|Play Rough|Fairy|Physical|85|105|65|90|100|10||}}
+{{learnlist/tutorPLA|Rest|Psychic|Status|—|—|—|—|—|10||}}
+{{learnlist/tutorf/8|Cherrim|Grass|Grass|4}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/8|Cherrim|Grass|Grass|4}}
+{{learnlist/prevo8null}}
+{{learnlist/prevof/8|Cherrim|Grass|Grass|4}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Cherrim|Grass|Grass|4}}
+{{learnlist/prevgen8|Cherrim|4|Captivate|Normal|Status|—|100|20|IV=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cherrim|4|Confide|Normal|Status|—|—|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Cherrim|4|Double Team|Normal|Status|—|—|15|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Cherrim|4|Flash|Normal|Status|—|100|20|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cherrim|4|Frustration|Normal|Physical|—|100|20|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cherrim|4|Grass Whistle|Grass|Status|—|55|15|IV=yes<!--breed-->|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgen8|Cherrim|4|Hidden Power|Normal|Special|60|100|15|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cherrim|4|Laser Focus|Normal|Status|—|—|30|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cherrim|4|Lucky Chant|Normal|Status|—|—|30|IV=yes<!--level-->|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Cherrim|4|Natural Gift|Normal|Physical|—|100|15|IV=yes<!--TM-->|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgen8|Cherrim|4|Return|Normal|Physical|—|100|20|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cherrim|4|Secret Power|Normal|Physical|70|100|20|IV=yes<!--TM-->|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Cherrim|4|Swagger|Normal|Status|—|85|15|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Cherrim|4|Synthesis|Grass|Status|—|—|5|IV=yes<!--tutor-->|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Cherrim|4|Toxic|Poison|Status|—|90|10|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgenf/8|Cherrim|Grass|Grass|4}}
+
+===Side game data===
+====Overcast Form====
+{{Spindata/Head|type=Grass}}
+{{Spindata/MDTDS|col=6|type=Grass|ndex=421
+|body=2
+|rate=1.5
+|IQ=B
+}}
+|-
+{{Spindata/PSMD|col=6|type=Grass|ndex=421
+|coset=3
+|conto={{p|Bayleef}}, {{p|Flygon}}, {{p|Fletchinder}}
+|recruitment=Rescue
+|P1=PeekaBOO! That's what I like to do! ♪
+|P2=I'm not getting enough sunlight...
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Grass|ndex=421
+|walk=2.08
+|hp=53
+|attack=77
+|defense=54
+|speed=60
+}}
+|-
+{{Spindata/GO|col=6|type=Grass|ndex=421
+|hatch=N/A
+|buddy=1
+|evolution=N/A
+|stamina=172
+|attack=170
+|defense=153
+|fast={{m|Razor Leaf}}, {{m|Bullet Seed}}
+|special={{m|Dazzling Gleam}}, {{m|Hyper Beam}}, {{m|Solar Beam}}
+}}
+|}
+
+====Sunshine Form====
+{{Spindata/Head|type=Grass}}
+{{Spindata/MDTDS|col=6|type=Grass|ndex=421S
+|body=2
+|rate=1.5
+|IQ=B
+}}
+|-
+{{Spindata/PSMD|col=6|type=Grass|ndex=421S
+|coset=3
+|conto={{p|Bayleef}}, {{p|Flygon}}, {{p|Fletchinder}}
+|recruitment=Rescue
+|P1=PeekaBOO! That's what I like to do! ♪
+|P2=I'm not getting enough sunlight...
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Grass
+|group=Grass
+|assist=Grass
+|field=Tackle
+|fieldpower=2
+|num=048
+|browser=It scatters leaves and seeds to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Grass
+|group=Grass
+|assist=Grass
+|field=Cut
+|fieldpower=2
+|past=NA
+|num=132
+|browser=It launches leaf blades around itself.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Grass
+|att=3
+|def=3
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Grass
+|att=3
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Grass|ndex=421S
+|walk=2.08
+|hp=53
+|attack=77
+|defense=54
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Grass|ndex=421
+|power=2
+}}
+|-
+{{Spindata/Shuffle|col=3|type=Grass|ndex=421S|num=231
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Quirky+
+|skilldesc=Sometimes erases two extra matching Pokémon elsewhere.
+|amelia=1
+|psb=[[Zaffiro Coast|Main stage 617]]
+}}
+{{Spindata/Shuffle|col=3|type=Grass|ndex=421Winking|num=231
+|form=Winking
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Three Force
+|skilldesc=Increases damage when you make a match of three.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Grass|ndex=421S
+|hatch=N/A
+|buddy=1
+|evolution=N/A
+|stamina=172
+|attack=170
+|defense=153
+|fast={{m|Razor Leaf}}, {{m|Bullet Seed}}
+|special={{m|Dazzling Gleam}}, {{m|Hyper Beam}}, {{m|Solar Beam}}, {{m|Weather Ball}} ({{t|Fire}}){{tt|*|From April 2, 2020 onward}}
+}}
+|}
+In {{g|GO}}, Sunshine Form is only obtainable in a {{pkmn2|wild}} encounter in sunny/clear [[weather]].
+
+===Form data===
+Cherrim changes forms depending on the [[weather]] in battle and {{pkmn|Contest}}s. During [[harsh sunlight]] (and without an active [[Ability]] nullifying the weather), it changes into Sunshine Form; otherwise, it will be in its Overcast Form. Due to its Ability {{a|Flower Gift}}, its {{stat|Attack}} and {{stat|Special Defense}} increase in its Sunshine Form. Outside of battles and contests, it will always be in Overcast Form.
+
+In [[Generation IV]], Cherrim changes forms independently of its Ability. Starting in [[Generation V]], it is Cherrim's Ability that changes its form, except in {{g|Legends: Arceus}}, in which Cherrim's form and stats change without Flower Gift due to the game's lack of Abilities. In Pokémon Legends: Arceus, Cherrim changes to Sunshine Form in battle if the overworld weather is sunny or harsh sunlight and the in-game time is either morning, daytime, or evening (both conditions must be met).
+
+In Japanese, the names of Cherrim's forms use 「フォルム」 ''form'', the term otherwise primarily used in the names of forms localized as Forme in English.
+
+{{Evobox/Formes|
+|sprite1=0421Cherrim-Overcast
+|name1=Cherrim
+|forme1=Overcast Form
+|type1-1=Grass
+|loc1=[[File:Cloudy icon SwSh.png|24px|Normal weather|link=Weather]]{{color2|000|Weather|Other weather}}
+|item1=Flower Gift
+|itemfile1=None.png
+|sprite2=0421Cherrim-Sunny
+|forme2=Sunshine Form
+|type1-2=Grass
+|loc2=[[File:Harsh sunlight icon SwSh.png|24px|Harsh sunlight|link=Harsh sunlight]]{{color2|000|Harsh sunlight}}
+}}
+
+===Evolution data===
+{{Evobox-2
+|type1=Grass
+|pictype=art
+|no1=0420
+|name1=Cherubi
+|type1-1=Grass
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 25}}
+|no2=0421
+|name2=Cherrim
+|type1-2=Grass}}
+
+===Sprites===
+{{Spritebox/Header|type=Grass}}
+{{Spritebox/NA|gen=IV}}
+{{Spritebox/4/2Forms|ndex=421|form1=S}}
+{{Spritebox/5/2Forms|ndex=421|form1=S|no_v2=y}}
+{{Spritebox/6/2Forms|ndex=421|form1=S|crop=73}}
+{{Spritebox/7/2Forms|ndex=421|form1=S|crop=74}}
+{{Spritebox/8/2FormsLA|ndex=421|form1=S|LAcrop=127}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME/2Forms|ndex=0421|form1=S}}
+{{Spritebox/Footer|421|Cherrim}}
+
+==In animation==
+[[File:Verona Cherrim.png|thumb|left|250px|Overcast Form Cherrim in {{aniseries|DP}}]]
+[[File:Cherrim anime.png|thumb|250px|Sunshine Form Cherrim in {{aniseries|JN}}]]
+===Major appearances===
+Cherrim made its animated series debut in ''[[DP095|Battling the Generation Gap!]]'', under the ownership of [[Lila]], a famous [[Pokémon Stylist]]. It was used in the [[Appeal|Performance Stage]] of the {{to|Celestic}} {{pkmn|Contest}}, after Lila decided to enter a Contest again upon remembering her days as a {{pkmn|Coordinator}}.
+
+In ''[[DP134|Promoting Healthy Tangrowth!]]'', a Cherrim assisted a {{p|Tangrowth}} and other Pokémon during several attempts to restore a damaged 1,000-year-old tree back to health.
+
+===Minor appearances===
+Multiple Cherrim debuted in both forms in ''[[M10|The Rise of Darkrai]]'' as residents of a garden in [[Alamos Town]].
+
+Four {{pkmn2|wild}} Cherrim appeared in ''[[DP121|The Lonely Snover!]]''.
+
+Multiple Cherrim appeared in ''[[DP176|Coming Full-Festival Circle!]]''.
+
+A Cherrim appeared in its Sunshine Form in ''[[M23|Secrets of the Jungle]]''.
+
+Three Cherrim appeared in ''[[JN136|This Could be the Start of Something Big!]]'', where [[Chloe]] witnessed them turning into Sunshine Form.
+
+A Sunshine Form Cherrim appeared in ''[[JN137|The Road Most Traveled!]]''.
+
+A Trainer's Sunshine Form Cherrim appeared in [[HZ147]].
+
+===Pokédex entries===
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP095|Cherrim|Ash's Pokédex|Cherrim, the Blossom Pokémon. Cherrim stays quiet until its flowers bloom when it becomes quite excitable.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+
+==In the manga==
+[[File:Platinum Cherrim Sunny Adventures.png|thumb|170px|left|Sunshine Form Cherrim in [[Pokémon Adventures]]]]
+[[File:Platinum Cherrim.png|thumb|130px|Overcast Form Cherrim in [[Pokémon Adventures]]]]
+===Pocket Monsters Diamond & Pearl===
+A Cherrim appeared in [[PDP01]].
+
+Multiple Cherrim appeared in [[PDP05]].
+
+===Pocket Monsters HGSS===
+A Cherrim appeared in [[PMHGSS14]].
+
+===Pokémon Adventures===
+A {{pkmn|Trainer}}'s Cherrim appeared in ''[[PS361|Bombastic Bibarel & Heroic Hippopotas]]''.
+
+In ''[[PS413|Double Trouble with Dialga and Palkia III]]'', {{adv|Platinum}} received a Cherrim from [[Gardenia]]. While escaping the [[Distortion World]] in the {{MangaArc|Platinum}}, Platinum's Cherrim changed to her Sunshine Form.
+
+===Pokémon Diamond and Pearl Adventure!===
+Cherrim debuted as a silhouette in ''[[DPA03|The Mystery Boy, Jun!!]]''.
+
+Multiple Cherrim physically debuted in a flashback in ''[[DPAS1|Deoxys, The Phantom Pokémon! (Part 1)]]''.
+
+==In the TCG==
+{{main|Cherrim (TCG)}}
+
+==Trivia==
+* Cherrim and {{p|Castform}} are the only {{OBP|Pokémon|species}} whose alternate forms cannot be viewed in the [[Pokédex]] in {{3v2|Diamond|Pearl|Platinum}}. Only the Overcast Form and its {{DL|Gender|gender differences}} (though it has none) are available, but it is not labeled as such.
+* In Version 1.0.1 of {{pkmn|Legends: Arceus}}, a glitch made wild Cherrim in Sunshine Form uncatchable. This was later fixed in Version 1.0.2.
+* Cherrim is the only Pokémon to weigh 20.5&nbsp;lbs. (9.3&nbsp;kg).
+
+===Origin===
+Cherrim's reaction to light is apparently based on {{wp|Nastic movements|photonastic flowers}}. Cherrim in its Sunshine Form seems to be based on {{wp|cherry blossom}}s, flowers that are particularly {{wp|Prunus serrulata|symbolic of Japan}}.
+
+Its Overcast Form resembles the bud of a {{wp|fuchsia}} flower and other flowering plants such as the cherry blossoms and cherry fruits, that tend to grow a form of {{wp|Inflorescence|clustered flowers}} that hangs on its tree and later blossoms into multiple fruits.
+
+====Name origin====
+Cherrim may be a combination of ''cherry'' and ''cherubim'' or ''blossom''.
+
+==In other languages==
+{{Other languages|type=Grass|type2=Grass
+|ja=チェリム ''Cherrim''|jameaning=From ''cherry'' and ''cherubim''
+|fr=Ceriflor|frmeaning=From ''cerise'' (cherry) and ''flore'' (flora)
+|es=Cherrim|esmeaning=Same as English/Japanese name
+|de=Kinoso|demeaning=From ''Kirsche'' (cherry), ''Knospe'' (bud), and ''Sonne'' (sun)
+|it=Cherrim|itmeaning=Same as English/Japanese name
+|ko=체리꼬 ''Cheriko''|komeaning=From ''cherry'' and 꽃 ''kkot'' (flower)
+|zh_cmn=櫻花兒 / 樱花儿 ''Yīnghuā'ér''|zh_cmnmeaning=From 櫻花 / 樱花 ''yīnghuā'' (cherry blossom) and 兒 / 儿 ''ér'' (child)
+|zh_yue=櫻花兒 ''Yīngfāyìh''|zh_yuemeaning=From 櫻花 ''yīngfā'' (cherry blossom) and 兒 ''yìh'' (child)
+|pt_br=Cherrim|pt_brmeaning=Same as English/Japanese name
+|hi=चेरिलफ़ू ''Cherilfu''|himeaning=From ''cherry'' and फूल ''phul'' (flower)
+|ru=Черрим ''Cherrim''|rumeaning=Transcription of English name
+|th=เชอริม ''Choerim''|thmeaning=Transcription of Japanese name
+}}
+<br clear="left">
+<div style="display:inline-block">
+''Overcast Form''
+{{langtable|color={{grass color}}|bordercolor={{poison color dark}}
+|ja=ネガフォルム ''Nega-Forme''
+|zh_yue=陰天形態 ''{{tt|Yāmtīn Yìhngtaai|Overcast Forme}}'' {{tt|*|Games}}<br>陰天型態 ''{{tt|Yāmtīn Yìhngtaai|Overcast Forme}}'' {{tt|*|Pre-Gen VII Media}}
+|zh_cmn=陰天形態 / 阴天形态 ''{{tt|Yīntiān Xíngtài|Overcast Forme}}'' {{tt|*|Games}}<br>陰天型態 ''{{tt|Yīntiān Xíngtài|Overcast Forme}}'' {{tt|*|Pre-Gen VII Media (Taiwan)}}
+|de=Wolkenform
+|fr=Temps Couvert
+|hi=ओवरकास्ट फ़ॉर्म ''Overcast Form''
+|id=Bentuk Kuncup
+|it=Forma Nuvola
+|ko=네거폼 ''Nega-Forme''
+|ms=Bentuk Tertutup
+|pt_br=Forma Nublada
+|es=Forma Encapotado
+|th=ฟอร์มมืดมน
+|tr=Kapalı Hava Formu
+|vi=Dạng âm u
+}}
+</div>
+<div style="display:inline-block">
+''Sunshine Form''
+{{langtable|color={{grass color}}|bordercolor={{fairy color dark}}
+|ja=ポジフォルム ''Posi-Forme''
+|zh_yue=晴天形態 ''{{tt|Chìhngtīn Yìhngtaai|Sunny Forme}}'' {{tt|*|Games}}<br>晴天型態 ''{{tt|Chìhngtīn Yìhngtaai|Sunny Forme}}'' {{tt|*|Pre-Gen VII Media}}
+|zh_cmn=晴天形態 / 晴天形态 ''{{tt|Qíngtiān Xíngtài|Sunny Forme}}'' {{tt|*|Games}}<br>晴天型態 ''{{tt|Qíngtiān Xíngtài|Sunny Forme}}'' {{tt|*|Pre-Gen VII Media (Taiwan)}}
+|de=Sonnenform
+|fr=Temps Ensoleillé
+|hi=सनशाइन फ़ॉर्म ''Sunshine Form''
+|id=Bentuk Mekar
+|it=Forma Splendore
+|ko=포지폼 ''Posi-Forme''
+|ms=Bentuk Kembang
+|pt_br=Forma Solar
+|es=Forma Soleado
+|th=ฟอร์มแจ่มใส
+|tr=Günışığı Formu
+|vi=Dạng quang đãng
+}}
+</div>
+{{-}}
+
+==Related articles==
+* [[List of Pokémon with form differences]]
+
+==External links==
+{{Links/4|ndex=0421|name=Cherrim|url=cherrim}}
+
+{{PokémonPrevNext/Head|type=Grass}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0420|prev=Cherubi|nextnum=0422|next=Shellos}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pink-colored Pokémon]]<!--Sunshine Form-->
+
+[[de:Kinoso]]
+[[es:Cherrim]]
+[[fr:Ceriflor]]
+[[it:Cherrim]]
+[[ja:チェリム]]
+[[zh:樱花儿]]

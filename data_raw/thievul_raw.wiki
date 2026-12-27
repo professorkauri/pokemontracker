@@ -1,0 +1,314 @@
+{{PokémonPrevNext/Head|type=Dark}}
+{{PokémonPrevNext/GO|species=Thievul}}
+{{PokémonPrevNext/Pokémon|type=Dark|prevnum=0827|prev=Nickit|nextnum=0829|next=Gossifleur|round=none}}
+{{PokémonPrevNext/Disambig|species=Thievul}}
+|}
+{{Pokémon Infobox
+|name=Thievul
+|jname=フォクスライ
+|jtranslit=Fokusurai
+|tmname=Foxly
+|ndex=0828
+|type1=Dark
+|category=Fox
+|height-ftin=3'11"
+|height-m=1.2
+|weight-lbs=43.9
+|weight-kg=19.9
+|abilityn=d
+|ability1=Run Away
+|ability2=Unburden
+|abilityd=Stakeout
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=15
+|evtotal=2
+|evsd=2
+|expyield=159
+|lv100exp=800,000
+|gendercode=127
+|color=Brown
+|catchrate=127
+|body=08
+|generation=8
+|friendship=50
+}}
+'''Thievul''' ([[List of Japanese Pokémon names|Japanese]]: '''フォクスライ''' ''Foxly'') is a {{type|Dark}} {{OBP|Pokémon|species}} introduced in [[Generation VIII]].
+
+It [[Evolution|evolves]] from {{p|Nickit}} starting at [[level]] 18.
+
+==Biology==
+Thievul is a quadrupedal, orange-maroon vulpine {{OBP|Pokémon|species}} with a moderate build, slender limbs, and a long tail. It has white chest fur that puffs out from its body and vaguely resembles a cravat. There are two long black ears atop Thievul's head, as well as black fur around its eyes that resemble a {{wp|domino mask}}. The black whiskers on the end of its muzzle are in the form of a pointed mustache and the white markings above its eyes resemble eyebrows. Its paws, back, and the tip of its tail are all black, and it retains the flared tail-tip of its pre-Evolution {{p|Nickit}}.
+
+When Thievul finds a potential target, it will secretly mark a scent on them. Thievul then uses that scent to track and stalk its targets. By using its lithe body and claws, Thievul steals the target’s food and eggs from them when they least expect it. {{p|Boltund}} is an enemy of Thievul. It competes with {{p|Liepard}} for territory.
+
+===Evolution===
+Thievul evolves from {{p|Nickit}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Dark
+|pictype=art
+|no1=0827
+|name1=Nickit
+|type1-1=Dark
+|evo1=
+|no2=0828
+|name2=Thievul
+|type1-2=Dark}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Dark}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=030|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and {{pkmn|Legends: Arceus}}}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It secretly marks potential targets with a scent. By following the scent, it stalks its targets and steals from them when they least expect it.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=With a lithe body and sharp claws, it goes around stealing food and eggs. {{P|Boltund}} is its natural enemy.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=065}}
+{{Dex/NE|{{pkmn|Scarlet and Violet}}}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=This clever Pokémon marks potential targets with its scent, then follows its nose to locate their nests.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Dark}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Route]]s {{rtn|7|Galar}} and {{rtn|9|Galar}}, [[Bridge Field]], [[Hammerlocke Hills]], [[Stony Wilderness]]<br>[[South Lake Miloch]] ([[Wanderer]])<br>[[West Lake Axewell/Dens|West Lake Axewell]], [[Bridge Field/Dens|Bridge Field]], [[Stony Wilderness/Dens|Stony Wilderness]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Dusty Bowl/Dens|Dusty Bowl]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Frostpoint Field/Dens|Frostpoint Field]], [[Giant's Bed/Dens|Giant's Bed]], [[Snowslide Slope/Dens|Snowslide Slope]], [[Giant's Foot/Dens|Giant's Foot]], [[Frigid Sea/Dens|Frigid Sea]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (3★ [[List of Dark-type hyperspace wild zones|Dark-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Dark}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Costume [[sync pair scout]]: {{sync|Zinnia|Thievul|Special Costume}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Dark
+|HP=70
+|Attack=58
+|Defense=58
+|SpAtk=87
+|SpDef=92
+|Speed=90
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Dark
+|Normal=100
+|Fighting=200
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=200
+|Ghost=50
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=0
+|Ice=100
+|Dragon=100
+|Dark=50
+|Fairy=200
+|notes=yes
+|dark=yes
+|newpsychic=1
+}}
+
+===Learnset===
+Thievul is available in {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Thievul|Dark|Dark|8}}
+{{learnlist/levelZA|1|10|Tail Whip|Normal|Status|—|7}}
+{{learnlist/levelZA|1|10|Quick Attack|Normal|Physical|30|3}}
+{{learnlist/levelZA|10|13|Roar|Normal|Status|—|6}}
+{{learnlist/levelZA|12|15|Snarl|Dark|Special|55|9||'''}}
+{{learnlist/levelZA|15|18|Knock Off|Dark|Physical|65|10||'''}}
+{{learnlist/levelZA|17|20|Fake Tears|Dark|Status|—|10}}
+{{learnlist/levelZA|22|25|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/levelZA|26|29|Mimic|Normal|Status|—|6}}
+{{learnlist/levelZA|34|37|Night Slash|Dark|Physical|70|7||'''}}
+{{learnlist/levelZA|38|41|Dark Pulse|Dark|Special|80|8||'''}}
+{{learnlist/levelZA|44|47|Double Team|Normal|Status|—|15}}
+{{learnlist/levelZA|52|55|Parting Shot|Dark|Status|—|12}}
+{{learnlist/levelf/9|Thievul|Dark|Dark|8}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Thievul|Dark|Dark|8}}
+{{learnlist/tmZA|TM005|Roar|Normal|Status|—|6}}
+{{learnlist/tmZA|TM014|Fire Fang|Fire|Physical|65|6}}
+{{learnlist/tmZA|TM015|Ice Fang|Ice|Physical|65|6}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM020|Play Rough|Fairy|Physical|90|8}}
+{{learnlist/tmZA|TM021|Thunder Fang|Electric|Physical|65|6}}
+{{learnlist/tmZA|TM025|Crunch|Dark|Physical|80|8||'''}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM034|Night Slash|Dark|Physical|70|7||'''}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10||'''}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM049|Icy Wind|Ice|Special|55|7}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM061|Shadow Claw|Ghost|Physical|70|7}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM090|Dark Pulse|Dark|Special|80|8||'''}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM097|Heal Block|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM115|Trailblaze|Grass|Physical|40|6}}
+{{learnlist/tmZA|TM121|Torment|Dark|Status|—|12}}
+{{learnlist/tmZA|TM125|Mimic|Normal|Status|—|6}}
+{{learnlist/tmZA|TM141|Fake Out|Normal|Physical|40|3}}
+{{learnlist/tmZA|TM142|First Impression|Bug|Physical|90|6}}
+{{learnlist/tmZA|TM145|Razor Wind|Normal|Special|40|12}}
+{{learnlist/tmf/9|Thievul|Dark|Dark|8}}
+
+===Side game data===
+{{Spindata/Head|type=Dark}}
+{{Spindata/GO|col=6|type=Dark|ndex=0828
+|hatch=N/A
+|buddy=1
+|candy=Nickit
+|evolution=N/A
+|stamina=172
+|attack=172
+|defense=164
+|fast={{m|Snarl}}, {{m|Quick Attack}}, {{m|Sucker Punch}}{{tt|*|From April 1, 2025 onward}}
+|special={{m|Night Slash}}, {{m|Play Rough}}, {{m|Icy Wind}}{{tt|†|Event-exclusive from Nickit Community Day}}
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Dark
+|pictype=art
+|no1=0827
+|name1=Nickit
+|type1-1=Dark
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 18}}
+|no2=0828
+|name2=Thievul
+|type1-2=Dark}}
+
+===Sprites===
+{{Spritebox/Header|type=Dark}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8|ndex=828}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0828}}
+{{Spritebox/Footer|828|Thievul}}
+
+==In animation==
+===Main series===
+[[File:Thievul trio.png|thumb|250px|Thievul in {{aniseries|JN}}]]
+====Major appearances====
+=====[[Thievul trio]]=====
+Thievul made its animated series debut in ''[[JN127|Just a Scone's Throw From Here!]]'', where a trio of {{p|Nickit}} evolved while battling {{TRT}}.
+
+====Minor appearances====
+Thievul debuted in ''[[M23|Secrets of the Jungle]]''.
+
+A Thievul appeared in ''[[HZ133|The Final Battle Is Near]]'', under the ownership of the [[Explorers]]. It reappeared in ''[[HZ134|One Step Closer]]'' and ''[[HZ135|The Core Awakens]]''.
+
+====Pokédex entries====
+{{Animedexheader|Galar}}
+{{Animedexbody|JN127|Thievul|Goh's Rotom Phone|Thievul, the Fox Pokémon. A {{t|Dark}} type. Thievul use their flexible bodies and sharp claws to steal {{pkmn|food}}.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+==In the manga==
+[[File:Team Yell Thievul Adventures.png|thumb|200px|Thievul in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+A Thievul debuted in ''[[PASS04|Zap!! A Rising Beam of Light]]'', under the ownership of a {{tc|Team Yell Grunt}}.
+{{-}}
+
+==In the TCG==
+{{main|Thievul (TCG)}}
+==Trivia==
+* In English, the {{pkmn|category}} "Fox Pokémon" is shared by {{p|Vulpix}}, {{p|Fennekin}}, {{p|Nickit}}, and their [[Evolution]]s.
+** In Japanese, the hiragana category "きつねポケモン" (''Fox Pokémon'') is shared by the evolutionary lines of Vulpix and Nickit, while the katakana version "キツネポケモン" (''Fox Pokémon'') is shared by Fennekin and its Evolutions.
+
+===Origin===
+Thievul appears to be based on the {{wp|red fox}}, possibly borrowing patterns from the {{wp|cross fox}}, a variation of the red fox. Its gray shiny coloration resembles that of {{wp|silver fox (animal)|silver foxes}}, another variation of the red fox. Its facial features and moustache-like whiskers also bear a resemblance to stereotypical depictions of thieves and burglars, as well as the fictional {{wp|gentleman thief}} trope and {{wp|highwaymen}} such as {{wp|Dick Turpin}}. They may also be a reference to the famous English criminal {{wp|Guy Fawkes}} and the {{wp|Guy Fawkes mask}}, with フォークス ''Fawkes'' and フォクス ''fox'' being near-homophones. Its front legs resemble gloves, which thieves and burglars would wear. Thievul's relationship with {{p|Boltund}} may also be a reference to {{wp|fox hunting}}, where red foxes were hunted by English foxhounds, which Boltund appears to be based on.
+
+====Name origin====
+Thievul may be a combination of ''thieve/thief'', ''evil'', and ''vulpine'' (of or pertaining to foxes; foxlike).
+
+Foxly may be a combination of ''fox'' and ''sly''. It may also involve ''Guy Fawkes''.
+
+==In other languages==
+{{Other languages|type=Dark|type2=Dark
+|ja=フォクスライ ''Foxly''|jameaning=From ''fox'' and ''sly''
+|fr=Roublenard|frmeaning=From ''roublard'' (wily) and ''renard'' (fox)
+|es=Thievul|esmeaning=Same as English name
+|de=Gaunux|demeaning=From ''Gauner'' (crook, sly person) and ''Fuchs'' (fox)
+|it=Thievul|itmeaning=Same as English name
+|ko=폭슬라이 ''Foxly''|komeaning=Transcription of Japanese name
+|zh_cmn=狐大盜 / 狐大盗 ''Húdàdào''{{tt|*|Traditional Chinese, Simplified Chinese (Prior to October 20, 2020)}}<br>猾大狐 ''Huádàhú''{{tt|*|Simplified Chinese (October 20, 2020 - present)}}|zh_cmnmeaning=From 狐 ''hú'' (fox), 大 ''dà'' (great), and 大盜 ''dàdào'' (thief)<br>From 狡猾 ''jiǎohuá'' (crafty), 大 ''dà'' (great), and 狐 ''hú'' (fox)
+|zh_yue=狐大盜 ''Wùhdaaihdouh''|zh_yuemeaning=From 狐 ''wùh'' (fox), 大 ''daaih'' (great), and 大盜 ''daaihdouh'' (thief)
+|pt_br=Thievul|pt_brmeaning=Same as English name
+|hi=चालूफ़ॉक्स ''Chalufox''|himeaning=From चालू ''cālū'' (slang for smartass/cunning) and ''fox''
+|th=ฟ็อกสไล ''Foksalai''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Thievul trio]]
+<!--
+==References==
+<references/>-->
+
+==External links==
+{{Links/8|ndex=0828|name=Thievul|url=thievul}}
+{{PokémonPrevNext/Head|type=Dark}}
+{{PokémonPrevNext/Pokémon|type=Dark|prevnum=0827|prev=Nickit|nextnum=0829|next=Gossifleur}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Gaunux]]
+[[es:Thievul]]
+[[fr:Roublenard]]
+[[it:Thievul]]
+[[ja:フォクスライ]]
+[[zh:猾大狐]]

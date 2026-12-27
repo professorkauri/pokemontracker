@@ -1,0 +1,1192 @@
+{{PokémonPrevNext/Head|type=Bug|type2=Flying}}
+{{PokémonPrevNext/GO|species=Vivillon}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0665|prev=Spewpa|nextnum=0667|next=Litleo|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Vivillon
+|jname=ビビヨン
+|jtranslit=Bibiyon
+|tmname=Viviyon
+|category=Scale
+|forme=0
+|form1=Meadow Pattern
+|typebox=1
+|type1=Bug
+|type2=Flying
+|abilityn=d
+|ability1=Shield Dust
+|ability2=Compound Eyes
+|abilityd=Friend Guard
+|ndex=0666
+|height-ftin=3'11"
+|height-m=1.2
+|weight-lbs=37.5
+|weight-kg=17.0
+|egggroupn=1
+|egggroup1=Bug
+|gendercode=127
+|eggcycles=15
+|expyield=185
+|lv100exp=1,000,000
+|evtotal=3
+|evhp=1
+|evsa=1
+|evsp=1
+|color=Pink
+|formcolors=yes
+|catchrate=45
+|body=13
+|generation=6
+|friendship=70
+}}
+'''Vivillon''' ([[List of Japanese Pokémon names|Japanese]]: '''ビビヨン''' ''Viviyon'') is a dual-type {{2t|Bug|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] from {{p|Spewpa}} starting at [[level]] 12. It is the final form of {{p|Scatterbug}}.
+
+There are a total of 20 different [[#Form data|patterns]] Vivillon can have on its wings, one of which is {{pkmn2|event}}-exclusive. 18 of the patterns correspond to real-world geographical areas. The form that a particular Spewpa will evolve into is fixed and cannot be changed.
+
+In [[Generation]]s {{gen|VI}} and {{gen|VII}}, Vivillon's pattern depends on the real-world geographic location set on the game it was generated in.
+
+By default, Vivillon caught in {{g|Scarlet and Violet}} always have the Fancy Pattern. If a [[Gift#Postcards|Postcard]] has been received from {{g|GO}}, the pattern corresponding to the postcard's location will appear instead.
+
+In [[Pokémon Legends: Z-A]], Vivillon caught in [[Lumiose City]] will always have the Meadow Pattern, while Vivillon caught in [[Hyperspace Lumiose]] will always have the Garden Pattern.
+
+(Refer to [[#Form data|Game data&rarr;Form data]] for more details.)
+
+==Biology==
+[[File:Pokémon HOME Wallpaper Vivillon.png|thumb|150px|left|The Vivillon wallpaper in Pokémon HOME]]
+Vivillon is a butterfly-like {{OBP|Pokémon|species}} with wings that come in a large variety of patterns. It has a round, grayish head with large, black, pixelated eyes and a pair of skinny antennae. The tips of the antennae each have an ovoid scale that is dark gray on the upper half and beige on the lower half. Vivillon's thorax is an ovoid and divided into three segments; each segment is a different shade of gray. Its legs are also ovoid and are dark gray on the lower half, beige on the upper half, and have a black band in the middle. It has two black, circular hands and no visible arms. While Vivillon's wings come in a wide variety of colors and patterns, they always have black edges and pixelated markings. It can spread its scales to poison its opponents during battle or, as seen in the {{aniseries|XY}} episode ''[[XY012|To Catch a Pokémon Smuggler!]]'', to calm an opponent's fighting spirit. It is highly capable of finding sources of water, such as springs.
+
+Vivillon is the [[Signature move|only known Pokémon]] capable of learning the move {{m|Powder}} by leveling up.
+{{left clear}}
+
+===Forms===
+Vivillon has 20 separate forms; the pattern of Vivillon's wings is affected by the climate and topography of the environment it lives and is born in.
+
+{| style="margin:auto; text-align:center; font-size:80%; background: #{{bug color}}; {{roundy|10px}} border: 3px solid #{{flying color dark}}"
+|-
+| Icy Snow Pattern
+| Polar Pattern
+| Tundra Pattern
+| Continental Pattern
+| Garden Pattern
+|-
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Icy Snow.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Polar.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Tundra.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Continental.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Garden.png|96px]]
+|-
+| Elegant Pattern
+| Meadow Pattern
+| Modern Pattern
+| Marine Pattern
+| Archipelago Pattern
+|-
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Elegant.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Meadow.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Modern.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Marine.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Archipelago.png|96px]]
+|-
+| High Plains Pattern
+| Sandstorm Pattern
+| River Pattern
+| Monsoon Pattern
+| Savanna Pattern
+|-
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-High Plains.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Sandstorm.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-River.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Monsoon.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Savanna.png|96px]]
+|-
+| Sun Pattern
+| Ocean Pattern
+| Jungle Pattern
+| Fancy Pattern
+| Poké Ball Pattern
+|-
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Sun.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Ocean.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Jungle.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Fancy.png|96px]]
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}};"| [[File:0666Vivillon-Poké Ball.png|96px]]
+|}
+
+===Evolution===
+Vivillon evolves from {{p|Spewpa}} and is the final form of {{p|Scatterbug}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=bug
+|type2=flying
+|pictype=sprite
+|no1=0664Scatterbug
+|name1=Scatterbug
+|type1-1=Bug
+|evo1=
+|no2=0665Spewpa
+|name2=Spewpa
+|type1-2=Bug
+|evo2=
+|no3=0666Vivillon
+|name3=Vivillon
+|type1-3=Bug
+|type2-3=Flying}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Bug|type2=Flying}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=022|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Vivillon with many different patterns are found all over the world. These patterns are affected by the climate of their habitat.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=The patterns on this Pokémon's wings depend on the climate and topography of its habitat. It scatters colorful scales.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Vivillon with many different patterns are found all over the world. These patterns are affected by the climate of their habitat.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=The patterns on this Pokémon's wings depend on the climate and topography of its habitat. It scatters colorful scales.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Generation VIII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=37|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=017|reg5=Hyperspace}}
+{{Dex/Form|Icy Snow Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from frigid lands.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in frigid lands. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from frigid lands.}}
+{{Dex/Form|Polar Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from snowy lands.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a snowy land. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from snowy lands.}}
+{{Dex/Form|Tundra Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands of severe cold.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land of severe cold. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands of severe cold.}}
+{{Dex/Form|Continental Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands of vast space.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land of vast space. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands of vast space.}}
+{{Dex/Form|Garden Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from verdant lands.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a verdant land. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from verdant lands.}}
+{{Dex/Form|Elegant Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands with distinct seasons.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land with distinct seasons. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands with distinct seasons.}}
+{{Dex/Form|Meadow Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands where flowers bloom.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land where flowers bloom. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands where flowers bloom.}}
+{{Dex/Form|Modern Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from sun-drenched lands.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a sun-drenched land. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from sun-drenched lands.}}
+{{Dex/Form|Marine Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands with ocean breezes.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land with ocean breezes. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands with ocean breezes.}}
+{{Dex/Form|Archipelago Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from places with many islands.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a place with many islands. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from places with many islands.}}
+{{Dex/Form|High Plains Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands with little rain.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land with little rain. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands with little rain.}}
+{{Dex/Form|Sandstorm Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from parched lands.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a parched land. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from parched lands.}}
+{{Dex/Form|River Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands where large rivers flow.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land where large rivers flow. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands where large rivers flow.}}
+{{Dex/Form|Monsoon Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands with intense rainfall.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land with intense rainfall. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands with intense rainfall.}}
+{{Dex/Form|Savanna Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands with a tropical climate.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land with a tropical climate. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands with a tropical climate.}}
+{{Dex/Form|Sun Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands bathed in light.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land bathed in light. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands bathed in light.}}
+{{Dex/Form|Ocean Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands of perpetual summer.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land of perpetual summer. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands of perpetual summer.}}
+{{Dex/Form|Jungle Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands of tropical rain forests.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a land of tropical rain forests. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from lands of tropical rain forests.}}
+{{Dex/Form|Fancy Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from a mysterious land.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a mysterious land. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from a mysterious land.}}
+{{Dex/Form|Poké Ball Pattern}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from a special land.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon was born in a special land. It scatters colorful, toxic scales from its wings during battle.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from a special land.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{flying color dark}}; background:#{{bug color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{bug color light}}; background:#{{bug color light}} | [[File:Pokédex Image Vivillon SV.png|x200px]]
+|-
+| Vivillon in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=bug|type2=flying}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Bug-type Safari|Bug]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]], [[#In events|Event]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Spewpa}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=[[Evolve]] {{p|Spewpa}} [[breeding|hatched]] in [[Paldea]], [[Kitakami]], or at the [[Blueberry Academy]] <small>('''Fancy Pattern''')</small><br>East Province: [[East Paldean Sea]] <small>('''Fancy Pattern'''){{tt|*|Sending a postcard from Pokémon GO will result in all wild spawn Vivillon in Scarlet and Violet to be overwritten with the pattern determined from the postcard's location for 24 hours.}}</small><br>North Province: [[North Province (Area One)|Area One]], [[North Province (Area Two)|Area Two]], [[North Province (Area Three)|Area Three]] <small>('''Fancy Pattern'''){{tt|*|Sending a postcard from Pokémon GO will result in all wild spawn Vivillon in Scarlet and Violet being overwritten with the pattern determined from the postcard's location for 24 hours.}}</small><br>Send a postcard from [[Pokémon GO]] <small>('''All Other Patterns'''){{tt|*|Sending a postcard from Pokémon GO will result in all wild spawn Vivillon in Scarlet and Violet being overwritten with the pattern determined from the postcard's location for 24 hours.}}</small><br>{{g|HOME}} <small>('''Poké Ball Pattern''')</small>}}
+{{Availability/Entry1|v=Legends: Z-A|t=fff|area='''[[Bleu District]]:''' [[Bleu Sector 4]] <small>('''Meadow Pattern''')</small><br>'''[[Magenta District]]:''' [[Magenta Sector 6]] <small>('''Meadow Pattern''')</small><br>'''[[Rouge District]]:''' [[Rouge Sector 1]]‚ [[Rouge Sector 8]]‚ [[Wild Zone 13]]{{Sup/t|D}} <small>('''Meadow Pattern''')</small><br>'''[[Jaune District]]:''' [[Jaune Sector 5]]‚ [[Jaune Sector 11]]‚ [[Jaune Sector 12]] <small>('''Meadow Pattern''')</small><br>'''[[Centrico Plaza]]:''' [[Wild Zone 20]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]] <small>('''Meadow Pattern''')</small><br>[[Evolution|Evolve]] {{p|Spewpa}} received from [[Mission (Legends: Z-A)#Side missions|Side Mission 021]] <small>('''Marine Pattern''')</small><br>[[Trade]] <small>('''Garden Pattern''')</small><br>[[#In events|Event]] <small>('''Poké Ball Pattern''')</small><br>[[Evolution|Evolve]] [[Spewpa (Pokémon)#In events|event]] {{p|Spewpa}} <small>('''All Other Patterns''')</small>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★ [[List of Bug-type hyperspace wild zones|Bug-type]] & [[List of Flying-type hyperspace wild zones|Flying-type wild zones]]) <small>('''Garden Pattern''')</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Bug|type2=Flying}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Renegade Meadow#Stage 4|Renegade Meadow: Stage 4]] <small>('''Meadow Pattern''')</small>}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Pearl Marsh#Fluffy Meadow|Pearl Marsh: Fluffy Meadow]] <small>(All Areas; '''Available Patterns depends on location of player and users on the 3DS friends list''')</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 29|Area 29: Stage 08]] <small>('''Meadow Pattern''')</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Celebi Sea]], [[Greninja Sea]], [[Jirachi Sea]]<sup>Final</sup>, [[Celebi Sea]]<sup>Final</sup>, [[Mimikyu Sea]]<sup>Final</sup>, [[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Florio Nature Park]]<sup><span style="color:#F05D31;">Day</span></sup> <small>('''Meadow Pattern''')</small>, <sup><span style="color:#53349C;">Level 3</span></sup> <small>('''Garden Pattern''')</small>, <sup><span style="color:#3A546B;">Night</span> with Secret Side Path</sup> <small>('''Garden Pattern''')</small>, [[Secret Side Path]]<sup><span style="color:#F05D31;">Day</span></sup> <small>('''Meadow/Garden Patterns''')</small>, <sup><span style="color:#3A546B;">Night</span></sup> <small>('''Garden Pattern''')</small><br/>[[Laboratory of Ecology and Natural Sciences|Research Camp]] <small>('''Poké Ball/Fancy Patterns''')</small><br/>[[Founja Jungle]]<sup><span style="color:#F05D31;">Day</span> <span style="color:#067162;">Level 2</span>+</sup> <small>('''Monsoon Pattern''')</small>, <sup><span style="color:#53349C;">Level 3</span></sup> <small>('''Jungle Pattern''')</small>, <sup><span style="color:#3A546B;">Night</span> <span style="color:#067162;">Level 2</span></sup> <small>('''Jungle/River Patterns''')</small><br/>[[Mightywide River]]<sup><span style="color:#F05D31;">Day</span></sup> <small>('''Jungle Pattern''')</small>, <sup><span style="color:#067162;">Level 2</span>+</sup> <small>('''River Pattern''')</small>, <sup><span style="color:#3A546B;">Night</span></sup> <small>('''Jungle/River Patterns''')</small>, <sup><span style="color:#067162;">Level 2</span></sup> <small>('''Monsoon Pattern''')</small><br/>[[Elsewhere Forest]]<sup><span style="color:#53349C;">Level 3</span></sup> <small>('''Modern/Elegant Patterns''')</small><br/>[[Blushing Beach]]<sup><span style="color:#F05D31;">Day</span>, <span style="color:#3A546B;">Night</span></sup> <small>('''Marine Pattern''')</small><br/>[[Maricopia Reef]] <sup><span style="color:#A51F5A;">Evening</span></sup> <small>('''Ocean Pattern''')</small><br/>[[Sweltering Sands]]<sup><span style="color:#F05D31;">Day</span></sup> <small>('''Sandstorm Pattern''')</small>,<sup><span style="color:#3A546B;">Night</span> <span style="color:#067162;">Level 2</span></sup> <small>('''Sun/Savanna Patterns''')</small><br/>[[Barren Badlands]]<sup><span style="color:#3A546B;">Night</span></sup> <small>('''Sandstorm/Savanna/Sun Patterns''')</small>, <sup><span style="color:#067162;">Level 2</span></sup> <small>('''Jungle/Marine/Modern/Ocean/Polar/Tundra Patterns''')</small><br/>[[Fireflow Volcano]]<sup><span style="color:#53349C;">Level 3</span></sup> <small>('''High Plains Pattern''')</small><br/>[[Shiver Snowfields]]<sup><span style="color:#F05D31;">Day</span> <span style="color:#067162;">Level 2</span>+</sup> <small>('''Tundra Pattern''')</small>, <sup><span style="color:#53349C;">Level 3</span></sup> <small>('''Polar Pattern''')</small>, <sup><span style="color:#3A546B;">Night</span> <span style="color:#067162;">Level 2</span></sup><small>('''Icy Snow Pattern''')</small><br/>[[Outaway Cave]]<sup><span style="color:#067162;">Level 2</span>+</sup> <small>('''Jungle Pattern''')</small>, <sup><span style="color:#53349C;">Level 3</span></sup> <small>('''Archipelago Pattern''')</small><br/>[[Ruins of Remembrance]]<sup><span style="color:#53349C;">Level 3</span></sup> <small>('''Continental Pattern''')</small>}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Albens Town|Albens Town: Stage 220]] <small>('''Meadow Pattern''')</small><br>Event: [[Pokémon Safari/2015-Feb. 2018#Eighth release|''Pokémon Safari'']] <small>(Eighth release; '''Poké Ball Pattern''')</small>}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Seasonal [[sync pair scout]]: {{sync|Viola|Vivillon|Holiday 2023}} <small>('''Icy Snow Pattern''')</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====Fancy Pattern=====
+{{eventAvail/h|Region|type=bug|type2=flying}}
+{{eventAvail|{{gameabbrev6|XY}}|GTS Fancy Pattern Vivillon|Japanese region|Nintendo Network|12|July 7 to 31, 2014|link=List of Japanese region Nintendo Network event Pokémon distributions in Generation VI#GTS Fancy Pattern Vivillon}}
+{{eventAvail|{{gameabbrev6|XY}}|GTS Fancy Pattern Vivillon|American region|Nintendo Network|12|July 7 to 31, 2014|link=List of American region Nintendo Network event Pokémon distributions in Generation VI#GTS Fancy Pattern Vivillon}}
+{{eventAvail|{{gameabbrev6|XY}}|GTS Fancy Pattern Vivillon|PAL region|Nintendo Network|12|July 7 to 31, 2014|link=List of PAL region Nintendo Network event Pokémon distributions in Generation VI#GTS Fancy Pattern Vivillon}}
+{{eventAvail|{{gameabbrev6|XY}}|GTS Fancy Pattern Vivillon|Korean region|Nintendo Network|12|July 7 to 31, 2014|link=List of Korean region Nintendo Network event Pokémon distributions in Generation VI#GTS Fancy Pattern Vivillon}}
+{{eventAvail|{{gameabbrev6|XY}}|GTS Fancy Pattern Vivillon|Taiwanese region|Nintendo Network|12|July 7 to 31, 2014|link=List of Taiwanese region Nintendo Network event Pokémon distributions in Generation VI#GTS Fancy Pattern Vivillon}}
+|}
+
+
+=====Poké Ball Pattern=====
+{{eventAvail/h|Region|type=bug|type2=flying}}
+{{eventAvail|{{gameabbrev6|XY}}|Paris Poké Ball Pattern Vivillon|All|France|12|June 4 to 21, 2014|link=List of local event Pokémon distributions in Generation VI#Paris Poké Ball Pattern Vivillon}}
+{{eventAvail|{{gameabbrev6|XY}}|Pokémon Center Poké Ball Pattern Vivillon|All|Japan|12|August 1 to 31, 2014|link=List of local event Pokémon distributions in Generation VI#Pokémon Center Poké Ball Pattern Vivillon}}
+{{eventAvail|{{gameabbrev6|XY}}|Summer 2014 Poké Ball Pattern Vivillon|American region|Nintendo Network|12|August 6 to 12, 2014|link=List of American region Nintendo Network event Pokémon distributions in Generation VI#Summer 2014 Poké Ball Pattern Vivillon}}
+{{eventAvail|{{gameabbrev6|XY}}|Summer 2014 Poké Ball Pattern Vivillon|PAL region|Germany|12|August 14 to September 30, 2014|link=List of PAL region serial code event Pokémon distributions in Generation VI#Summer 2014 Poké Ball Pattern Vivillon}}
+{{eventAvail|{{gameabbrev6|XY}}|Summer 2014 Poké Ball Pattern Vivillon|PAL region|Nintendo Network|12|August 29 to September 8, 2014|link=List of PAL region Nintendo Network event Pokémon distributions in Generation VI#Summer 2014 Poké Ball Pattern Vivillon}}
+{{eventAvail|{{gameabbrev6|ORAS}}|Pokémon Center Hiroshima Poké Ball Pattern Vivillon|All|Japan|12|May 1 to 31, 2016|link=List of local event Pokémon distributions in Generation VI#Vivillon}}
+{{eventAvail|{{gameabbrev9|ZA}}|Kalos Vivillon|All|Internet|66|November 6, 2026 to February 26, 2027|link=List of event Pokémon distributions in Pokémon Legends: Z-A#Kalos Vivillon}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Bug
+|type2=Flying
+|HP=80
+|Attack=52
+|Defense=50
+|SpAtk=90
+|SpDef=50
+|Speed=89}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Bug
+|type2=Flying
+|Normal=100
+|Fighting=25
+|Flying=200
+|Poison=100
+|Ground=0
+|Rock=400
+|Bug=50
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=100
+|Grass=25
+|Electric=200
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|flying=yes
+|newground=½}}
+
+===Learnset===
+Vivillon is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Vivillon|Bug|Flying|6}}
+{{learnlist/level9|1|Sleep Powder|Grass|Status|—|75|15}}
+{{learnlist/level9|1|Poison Powder|Poison|Status|—|75|35}}
+{{learnlist/level9|1|Stun Spore|Grass|Status|—|75|30}}
+{{learnlist/level9|1|Struggle Bug|Bug|Special|50|100|20||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Gust|Flying|Special|40|100|35||'''}}
+{{learnlist/level9|12|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/level9|17|Psybeam|Psychic|Special|65|100|20}}
+{{learnlist/level9|21|Supersonic|Normal|Status|—|55|20}}
+{{learnlist/level9|25|Draining Kiss|Fairy|Special|50|100|10}}
+{{learnlist/level9|31|Safeguard|Normal|Status|—|—|25}}
+{{learnlist/level9|35|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/level9|45|Quiver Dance|Bug|Status|—|—|20}}
+{{learnlist/level9|50|Hurricane|Flying|Special|110|70|10||'''}}
+{{learnlist/levelf/9|Vivillon|Bug|Flying|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Vivillon|Bug|Flying|6}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|15|Gust|Flying|Special|40|6||'''}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}|10|String Shot|Bug|Status|—|9}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}|10|Harden|Normal|Status|—|6}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}|10|Protect|Normal|Status|—|15}}
+{{learnlist/levelZA|1|10|Poison Powder|Poison|Status|—|10}}
+{{learnlist/levelZA|1|10|Stun Spore|Grass|Status|—|10}}
+{{learnlist/levelZA|1|10|Sleep Powder|Grass|Status|—|10}}
+{{learnlist/levelZA|10|13|Infestation|Bug|Special|20|6||'''}}
+{{learnlist/levelZA|12|15|Light Screen|Psychic|Status|—|12}}
+{{learnlist/levelZA|15|18|Draining Kiss|Fairy|Special|50|7}}
+{{learnlist/levelZA|17|20|Supersonic|Normal|Status|—|6}}
+{{learnlist/levelZA|21|24|Psybeam|Psychic|Special|65|6}}
+{{learnlist/levelZA|25|28|U-turn|Bug|Physical|70|12||'''}}
+{{learnlist/levelZA|28|31|Air Slash|Flying|Special|75|7||'''}}
+{{learnlist/levelZA|35|38|Bug Buzz|Bug|Special|90|8||'''}}
+{{learnlist/levelZA|40|43|Safeguard|Normal|Status|—|12}}
+{{learnlist/levelZA|40|43|Hurricane|Flying|Special|110|10||'''}}
+{{learnlist/levelZA|45|48|Whirlwind|Normal|Status|—|7}}
+{{learnlist/levelf/9|Vivillon|Bug|Flying|6}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Vivillon|Bug|Flying|6}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM014|Acrobatics|Flying|Physical|55|100|15||'''}}
+{{learnlist/tm9|TM015|Struggle Bug|Bug|Special|50|100|20||'''}}
+{{learnlist/tm9|TM016|Psybeam|Psychic|Special|65|100|20}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM021|Pounce|Bug|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM037|Draining Kiss|Fairy|Special|50|100|10}}
+{{learnlist/tm9|TM040|Air Cutter|Flying|Special|60|95|25||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM060|U-turn|Bug|Physical|70|100|20||'''}}
+{{learnlist/tm9|TM065|Air Slash|Flying|Special|75|95|15||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10}}
+{{learnlist/tm9|TM113|Tailwind|Flying|Status|—|—|15}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10}}
+{{learnlist/tm9|TM131|Pollen Puff|Bug|Special|90|100|15||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM160|Hurricane|Flying|Special|110|70|10||'''}}
+{{learnlist/tm9|TM162|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM182|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM193|Weather Ball|Normal|Special|50|100|10}}
+{{learnlist/tm9|TM219|Skitter Smack|Bug|Physical|70|90|10||'''}}
+{{learnlist/tmf/9|Vivillon|Bug|Flying|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Vivillon|Bug|Flying|6}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM042|Giga Drain|Grass|Special|75|9}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM079|Hurricane|Flying|Special|110|10||'''}}
+{{learnlist/tmZA|TM080|Iron Defense|Steel|Status|—|9}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12||'''}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8}}
+{{learnlist/tmZA|TM094|Whirlwind|Normal|Status|—|7}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM117|Silver Wind|Bug|Special|60|6||'''}}
+{{learnlist/tmZA|TM119|Ominous Wind|Ghost|Special|60|6}}
+{{learnlist/tmZA|TM134|Dual Wingbeat|Flying|Physical|45|6||'''}}
+{{learnlist/tmZA|TM151|Petal Dance|Grass|Special|40|10}}
+{{learnlist/tmf/9|Vivillon|Bug|Flying|6}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Vivillon|Bug|Flying|6}}
+{{learnlist/breed9|{{MSP/H|0048|Venonat}}{{MSP/H|0049|Venomoth}}{{MSP/H|0666-Fancy|Vivillon}}|Poison Powder|Poison|Status|—|75|35|grid=3}}
+{{learnlist/breed9|{{MSP/H|0637|Volcarona}}|Rage Powder|Bug|Status|—|—|20|grid=3}}
+{{learnlist/breedf/9|Vivillon|Bug|Flying|6}}
+
+====By a prior [[Evolution]]====
+{{gameabbrev9|SV}}
+{{learnlist/prevoh/9|Vivillon|Bug|Flying|6}}
+{{learnlist/prevo9|0664|Scatterbug|||||Tackle|Normal|Physical|40|100|35}}
+{{learnlist/prevo9|0664|Scatterbug|||||String Shot|Bug|Status|—|95|40}}
+{{learnlist/prevo9|0665|Spewpa|||||Harden|Normal|Status|—|—|30}}
+{{learnlist/prevof/9|Vivillon|Bug|Flying|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/prevoh/9|Vivillon|Bug|Flying|6}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Vivillon|Bug|Flying|6}}
+
+===Side game data===
+{{Spindata/Head|type=Bug|type2=Flying}}
+{{Spindata/PSMD|col=6|type=Bug|ndex=666Ele
+|coset=10
+|conto={{p|Bellossom}}
+|recruitment=Introduced by {{p|Ludicolo}}
+|P1=Try to surpass my beauty.
+|P2=I need to scatter more powder...
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Bug|ndex=666{{#switch: {{#expr: {{#time: U}} mod 20}}|0=Icy|1=Pol|2=Tun|3=Con|4=Gar|5=Ele|6=|7=Mod|8=Mar|9=Arc|10=Hig|11=San|12=Riv|13=Mon|14=Sav|15=Sun|16=Oce|17=Jun|18=Fan|19=Pok}}
+|walk=1.67
+|hp=55
+|attack=75
+|defense=48
+|speed=60
+}}
+|-
+{{Spindata/Picross|col=6|type=Bug|pokemon=Vivillon Meadow
+|formname=Meadow Pattern
+|skill=Hyper Scan
+|maxsize=15
+|rank=Expert
+|activation=Anytime
+|recovery=01:00
+|effect=It scans the grid and fixes incorrect squares.
+|uses=1
+|squares=15
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Bug|ndex=666
+|power=2
+|skill=Power of Five
+|skilldesc=Increases the damage dealt by matching five Pokémon.
+}}
+|-
+{{Spindata/Shuffle|col=3|type=Bug|ndex=666|num=284
+|form=Meadow Pattern
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Astonish
+|skilldesc=Delays your opponent's disruptions.
+|amelia=1
+}}
+{{Spindata/Shuffle|col=3|type=Bug|ndex=666Pok|num=284
+|form=Poké Ball Pattern
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Flash Mob
+|skilldesc=Increases damage when there are more Pokémon with the same type in the puzzle area.
+|amelia=1
+}}
+|-
+{{Spindata/GO
+| col = 6
+| type = Bug
+| ndex = 0666{{#switch: {{#expr: {{#time: U}} mod 20}}|0=Icy|1=Pol|2=Tun|3=Con|4=Gar|5=Ele|6=|7=Mod|8=Mar|9=Arc|10=Hig|11=San|12=Riv|13=Mon|14=Sav|15=Sun|16=Oce|17=Jun|18=Fan|19=Pok}}
+| hatch = N/A
+| buddy = 1
+| evolution = N/A
+| stamina = 190
+| attack = 176
+| defense = 103
+| fast = {{m|Gust}}, {{m|Struggle Bug}}
+| special = {{m|Bug Buzz}}, {{m|Aerial Ace}}, {{m|Energy Ball}}, {{m|Hurricane}}
+| candy = 
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Bug|ndex=666{{#switch: {{#expr: {{#time: U}} mod 20}}|0=Icy|1=Pol|2=Tun|3=Con|4=Gar|5=Ele|6=|7=Mod|8=Mar|9=Arc|10=Hig|11=San|12=Riv|13=Mon|14=Sav|15=Sun|16=Oce|17=Jun|18=Fan|19=Pok}}|pdex=001
+|dex=The patterns on a Vivillon's wings adapt to the environment. Even on the same island, you can find different Vivillon in areas with different climates.}}
+|}
+
+===Form data===
+{{Incomplete|section|needs=Update "Poké Ball" Pattern section for Pokemon Legends: Z-A}}
+[[File:Vivillon locations 3DS.png|thumb|Map of Vivillon locations in Generations VI and VII]]
+[[File:Vivillon locations 1.png|thumb|Official maps describing Vivillon locations in Generations VI and VII]]
+[[File:Vivillon locations 2.png|thumb|Official maps describing Vivillon locations in Generations VI and VII]]
+[[File:Vivillon locations GO.png|thumb|Official map describing Vivillon locations via Postcards in Generation IX]]
+Vivillon has 20 distinct forms, each having different patterns on its wings. Its form cannot be changed. {{p|Scatterbug}} and {{p|Spewpa}} have the pattern of Vivillon that they will evolve into already set when the Pokémon is generated; for {{pkmn|Egg}}s, this means the game in which the Egg was created, regardless of parents.
+
+In [[Generation VI]] and [[Generation VII]], its pattern depends on which geographic location the user specified on the [[Nintendo 3DS]] at the time the save file was created. This affects all Vivillon encountered within the game and can only be changed later by deleting the save file and creating a new one. Due to {{DL|Software region|Nintendo 3DS|region locking}}, a Nintendo 3DS system can only pick from a certain subset of geographic locations, depending on which region the system is from. For a comprehensive list, see [[List of Nintendo 3DS country and region settings]].
+
+In {{g|Scarlet and Violet}}, all wild Vivillon have the Fancy Pattern by default (though other patterns are used by some [[Non-player character|NPCs]]). However, transferring a [[Gift#Postcards|Postcard]] from {{g|GO}} using the [[Mystery Gift]] feature in Pokémon Scarlet and Violet will change the pattern of all wild Vivillon to match the location the Postcard came from. Wild Scatterbug and Spewpa caught after receiving the Postcard will also evolve into Vivillon matching the Postcard's pattern. Scatterbug and Spewpa caught prior to receiving the Postcard will not evolve with the Postcard's pattern. After 24 hours, the wild Pokémon will revert back to Fancy Pattern unless another Postcard has been used. Changing the time and date of the [[Nintendo Switch]] system may end the effect prematurely. An account cannot send more than one Postcard per day, but multiple accounts can be linked each day and can each send a Postcard. A Pokémon Scarlet and Violet save file may not receive the same Postcard more than once. All [[Pokémon breeding|hatched]] Scatterbug will evolve into the Fancy Pattern regardless of Postcard effects. Using the [[Union Circle]] feature, players can see and catch wild Vivillon from other players' games, allowing them to catch various patterns of Vivillon regardless of whether they own a matching Postcard.
+
+In {{g|Legends: Z-A}}, all wild Vivillon in [[Lumiose City]] have the Meadow Pattern. In the [[Mega Dimension]] DLC, all wild Vivillon in [[Hyperspace Lumiose]] have the Garden Pattern. Likewise, wild Scatterbug and Spewpa will evolve into Meadow Pattern (if obtained in Lumiose) or Garden Pattern (if obtained in Hyperspace). However, the Spewpa received after completing [[Mission (Legends: Z-A)#Side missions|Side Mission 021: "Spewpa in the Museum"]] will instead evolve into Marine Pattern. The other 17 patterns are obtainable only via events or by [[transfer]]ring them from [[Pokémon HOME]].
+
+In {{g|Champions}}, all recruited Vivillon at [[Roster Ranch]] have the High Plains Pattern. The other 19 patterns are obtainable only by [[transfer]]ring them from [[Pokémon HOME]].
+
+18 of the patterns correspond to certain regions, while the other two do not. The regions corresponding to each pattern differ somewhat between the Nintendo 3DS and Pokémon GO.
+
+{| class="roundtable" style="background:#{{bug color}}; border:3px solid #{{flying color}}; max-width:90%; width:650px; margin-bottom:2em; margin:auto"
+|- style="background:#{{bug color light}}"
+! colspan="2" | Regional patterns<ref>[https://docs.google.com/spreadsheets/d/e/2PACX-1vTVVOEZbXLVQvjIdzGACpZ_IrOWgVDBr_Wa-xULK3191BP9lf1tep-z-PsmcAfaH_aE56j3GHDX_9UO/pubhtml Vivillon location list and worldmap]</ref>
+|-
+! style="background-color:#{{white color light}}" | [[File:0666Vivillon-Icy Snow 2.png|100px]]<br>Icy Snow 
+| Far northern regions of Norway and Russia, all of Finland except Åland, Canada's northern Territories, and Antarctica.<ref>[https://www.reddit.com/r/pokemongo/s/LyOGwirDlD r/pokemongo - I play Pokémon Go in Antarctica AMA!]</ref>
+|- style="background:#fff"
+! style="background-color:#{{dragon color light}}" | [[File:0666Vivillon-Polar 2.png|100px]]<br>Polar 
+| Alaska, the region of Magallanes in Chile, the provinces of Tierra del Fuego and Santa Cruz in Argentina, the northeastern United States, large sections of Canada, and areas of Sweden.
+|- style="background:#fff"
+! style="background-color:#{{ice color}}" | [[File:0666Vivillon-Tundra 2.png|100px]]<br>Tundra 
+| Norway, Iceland, and the Hokkaido region of Japan.
+|- style="background:#fff"
+! style="background-color:#{{yellow color light}}" | [[File:0666Vivillon-Continental 2.png|100px]]<br>Continental 
+| Central China, South Korea, Germany, Poland, the Low Countries, Denmark, and some provinces of Argentina.
+|- style="background:#fff"
+! style="background-color:#{{grass color light}}" | [[File:0666Vivillon-Garden 2.png|100px]]<br>Garden 
+| United Kingdom, Ireland, New Zealand, and Tasmania in Australia.<br>
+All wild Vivillon in [[Hyperspace Lumiose]] in {{g|Legends: Z-A}} have the Garden Pattern, regardless of the set geographic location of the Nintendo Switch system.
+|- style="background:#fff"
+! style="background-color:#{{poison color light}}" | [[File:0666Vivillon-Elegant 2.png|100px]]<br>Elegant 
+| Most areas of Japan.
+|- style="background:#fff"
+! style="background-color:#{{psychic color light}}" | [[File:0666Vivillon-Meadow 2.png|100px]]<br>Meadow 
+| Large sections of France, the Catalonia region of Spain, most of the northern part of Italy, and the island of Sardinia.<br>
+All wild Vivillon in [[Lumiose City]] in {{g|Legends: Z-A}} have the Meadow Pattern, regardless of the set geographic location of the [[Nintendo Switch]] system.
+|- style="background:#fff"
+! style="background-color:#{{red color light}}" | [[File:0666Vivillon-Modern 2.png|100px]]<br>Modern 
+| Central and southeastern United States, and the Manitoba province of Canada.
+|- style="background:#fff"
+! style="background-color:#{{water color light}}" | [[File:0666Vivillon-Marine 2.png|100px]]<br>Marine 
+| All of Chile except the Magallanes region, all of Spain except the Catalonia region, Portugal, and Italy.<br>
+In {{g|Legends: Z-A}}, the {{p|Spewpa}} earned as a reward for completing [[Mission (Legends: Z-A)#Side missions|Side Mission 021: "Spewpa in the Museum"]] evolves to have the Marine Pattern, regardless of the set geographic location of the [[Nintendo Switch]] system.
+|- style="background:#fff"
+! style="background-color:#{{Orange color light}}" | [[File:0666Vivillon-Archipelago 2.png|100px]]<br>Archipelago 
+| Puerto Rico, Anguilla, the Dominican Republic, Haiti, northern Venezuela, the Atlántico, La Guajira, and Magdalena Departments of Colombia, the state of Yucatán in Mexico, and the tip of South Africa.
+|- style="background:#fff"
+! style="background-color:#{{ground color light}}" | [[File:0666Vivillon-High Plains 2.png|100px]]<br>High Plains 
+| Western United States, the British Columbia province of Canada, northern Mexico, southwestern Russia, northeastern Turkey, northwestern China, and Azerbaijan.<br>
+In {{g|Champions}}, all Vivillon recruitable from [[Roster Ranch]] have the High Plains pattern.
+|- style="background:#fff"
+! style="background-color:#{{ground color}}" | [[File:0666Vivillon-Sandstorm 2.png|100px]]<br>Sandstorm 
+| Saudi Arabia, the UAE, Libya, Eritrea, Somalia, and parts of Turkey.
+|- style="background:#fff"
+! style="background-color:#{{rock color}}" | [[File:0666Vivillon-River 2.png|100px]]<br>River 
+| Most regions of Australia, the Canary Islands of Spain, Maritania, Mali, Niger, Chad, Namibia, Botswana, and most of South Africa.
+|- style="background:#fff"
+! style="background-color:#{{steel color light}}" | [[File:0666Vivillon-Monsoon 2.png|100px]]<br>Monsoon 
+| India, Hong Kong, Okinawa, Tibet, and Taiwan.
+|- style="background:#fff"
+! style="background-color:#{{flying color light}}" | [[File:0666Vivillon-Savanna 2.png|100px]]<br>Savanna 
+| Various provinces of Argentina, all of Brazil except some northern states, southern Peru, Paraguay, Uruguay, and Bolivia.
+|- style="background:#fff"
+! style="background-color:#{{electric color light}}" | [[File:0666Vivillon-Sun 2.png|100px]]<br>Sun 
+| Throughout southern Mexico, Guatemala, Honduras, Nicaragua, El Salvador, Belize, Zambia, Zimbabwe, Mozambique, Eswatini, Lesotho, the Mpumalanga and KwaZulu-Natal provinces of South Africa, and the Northern Territory of Australia.
+|- style="background:#fff"
+! style="background-color:#{{steel color}}" | [[File:0666Vivillon-Ocean 2.png|100px]]<br>Ocean 
+| Hawaii and Réunion.
+|- style="background:#fff"
+! style="background-color:#{{bug color light}}" | [[File:0666Vivillon-Jungle 2.png|100px]]<br>Jungle 
+| Malaysia, all of Colombia except the Atlántico, La Guajira, and Magdalena Departments, central and southern Venezuela, northern Peru, Panama, Costa Rica, Singapore, some states in northern Brazil (namely Acre, Amapá, Amazonas, Rondônia, and Roraima), French Guiana, and the state of Kerala in southwest India.
+|-
+! colspan="2" style="background-color:#{{bug color light}}"| Other patterns
+|- style="background:#fff"
+! style="background-color:#{{bulba color}}" | [[File:0666Vivillon-Fancy 2.png|100px]]<br>Fancy
+| The Fancy Pattern was originally an {{pkmn2|event}}-exclusive Pokémon and was [[GTS Fancy Pattern Vivillon|distributed]] in [[Pokémon X and Y]] via the [[Nintendo Network]] from July 8 to 31, 2014 to celebrate the [[Global Trade System|GTS]]'s 100 millionth [[trade]].<br>
+By default, all Vivillon in {{g|Scarlet and Violet}} have the Fancy Pattern, regardless of the set geographic location of the [[Nintendo Switch]] system; however, receiving a Postcard changes the pattern of wild Vivillon for 24 hours.
+|- style="background:#fff"
+! style="background-color:#{{Poké Balls color}}" | [[File:0666Vivillon-Poké Ball 2.png|100px]]<br>Poké Ball
+| This event-exclusive pattern resembles a standard {{i|Poké Ball}}. It was first [[List of local event Pokémon distributions in Generation VI#Paris Poké Ball Pattern Vivillon|distributed]] in Paris, France to promote the temporary {{OBP|Pokémon Center|store}} store.
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=bug
+|type2=flying
+|pictype=sprite
+|no1=0664Scatterbug
+|name1=Scatterbug
+|type1-1=Bug
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 9}}
+|no2=0665Spewpa
+|name2=Spewpa
+|type1-2=Bug
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 12}}
+|no3=0666Vivillon
+|name3=Vivillon
+|type1-3=Bug
+|type2-3=Flying}}
+
+===Sprites===
+:''For sprites of other forms, see [[Vivillon (Pokémon)/Sprites]]''
+{{Spritebox/Header|type=bug|type2=flying}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6|ndex=666|crop=104}}
+{{Spritebox/7|ndex=666|crop=106}}
+{{Spritebox/NA|gen=VIII|is=yes}}
+<!--{{Spritebox/9|ndex=0666}}-->
+{{Spritebox/HOME|ndex=0666}}
+{{Spritebox/Footer|666|Vivillon}}
+
+==In animation==
+===Main series===
+[[File:Vivillon anime.png|thumb|250px|A variety of Vivillon in {{aniseries|XY}}]]
+====Major appearances====
+Vivillon debuted in its Meadow Pattern form in ''[[XY005|A Blustery Santalune Gym Battle!]]'', under the ownership of [[Viola]]. Viola used it in the [[Gym]] {{pkmn|battle}} against {{Ash}} and in the [[rematch]] that took place in the [[XY006|following episode]]; particularly, it defeated [[Ash's Fletchling]] in both instances. It reappered in a flashback in ''[[XY012|To Catch a Pokémon Smuggler!]]'' and physically in ''[[XY135|Rocking Kalos Defenses!]]'' and ''[[XY136|Forming a More Perfect Union!]]'', during which it partook in the fight against the [[Giant Rock]].
+
+Multiple Vivillon appeared in ''[[XY012|To Catch a Pokémon Smuggler!]]''. They debuted in their Continental, Elegant, Garden, Icy Snow, Savanna, and Sun Pattern forms in this episode, having evolved from a group of {{p|Spewpa}} that had been targeted by [[Dolan]].
+
+Multiple Meadow Pattern Vivillon appeared in ''[[PK27|Pikachu and the Pokémon Music Squad]]''. They were among the Pokémon residing in a forest.
+
+A Meadow Pattern Vivillon appeared in ''[[XY113|Performing a Pathway to the Future!]]'', under the ownership of {{an|Aria}}. It was used in the final round of the [[Gloire City]] Master Class [[Pokémon Showcase]].
+
+A Meadow Pattern Vivillon appeared in ''[[XY137|Battling With a Clean Slate!]]'', under the ownership of [[Alvin]]. He used it his Gym battle against [[Clembot]], where it defeated {{TP|Clemont|Magnemite}}, but then lost against {{TP|Clemont|Magneton}}.
+
+====Minor appearances====
+Multiple Meadow Pattern Vivillon appeared in ''[[M17|Diancie and the Cocoon of Destruction]]'' as residents of [[Allearth Forest]].
+
+Three Meadow Pattern Vivillon appeared in ''[[XY089|A Frolicking Find in the Flowers!]]''.
+
+Two Meadow Pattern Vivillon appeared in ''[[XY119|A Full-Strength Battle Surprise!]]'', in which they were fleeing from [[Team Flare]] as they conducted an experiment.
+
+Six Meadow Pattern Vivillon appeared in ''[[XY121|Seeing the Forest for the Trees!]]'', having all evolved from a group of Spewpa.
+
+Multiple Meadow Pattern Vivillon appeared in ''[[M19|Volcanion and the Mechanical Marvel]]''.
+
+Vivillon debuted in its Jungle Pattern form in ''[[JN133|The Mew from Here!]]''.
+
+Vivillon debuted in its Fancy Pattern form in ''[[HZ044|The Plan to Capture Rayquaza]]'', as part of the [[wild Pokémon]] dislocated by the [[Explorers]]'s newly-built tower.
+
+Four Fancy Pattern Vivillon appeared in ''[[HZ047|Put Your Heart Into It!]]''.
+
+Two Sun Pattern Vivillon appeared in ''[[HZ085|The Pokémon Paradise of Laqua!]]'', among the Pokémon living in [[Laqua]]. They reappeared in ''[[HZ134|One Step Closer]]''.
+
+A Trainer's Vivillon appeared in ''[[HZ112|Mega Evolution - Roy]]''.
+
+<gallery>
+Elegant Vivillon anime.png|Elegant Pattern Vivillon in {{aniseries|XY}}
+Alvin Vivillon.png|Meadow Pattern Vivillon in ''Pokémon the Series: XY''
+Faraway Island Yanma Slakoth Vivillon.png|Jungle Pattern Vivillon in {{aniseries|JN}}
+Fancy Pattern Vivillon anime.png|Fancy Pattern Vivillon in {{aniseries|HZ}}
+Laqua Butterfree Vivillon.png|Sun Pattern Vivillon in ''Pokémon Horizons: The Series''
+</gallery>
+
+====Pokédex entries====
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY005|Vivillon|Ash's Pokédex|Vivillon, the Scale Pokémon. Vivillon are skillfully able to find a source of water. It has been said that you'll find a spring if you follow a Vivillon.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===Pokémon Generations===
+[[File:Vivillon PG.png|thumb|250px|Meadow Pattern Vivillon in [[Pokémon Generations]]]]
+A Meadow Pattern Vivillon appeared in ''[[PG16|The Beauty Eternal]]'', where it briefly flew past [[Café Soleil]].
+
+===POKÉTOON===
+Icy Snow, Tundra, Sun, and Meadow Pattern Vivillon appeared in ''[[PT12|My Gogoat Journey]]'', under the ownership of a Trainer.
+
+Multiple Fancy Pattern Vivillon appeared in ''[[PT15|The Legend of Capsakid]]''.
+
+A Monsoon Pattern Vivillon appeared during a flashback in ''[[PT19|Another Day with Gardevoir]]''.
+{{-}}
+
+==In the manga==
+[[File:Viola Vivillon Adventures.png|thumb|130px|Meadow Pattern Vivillon in [[Pokémon Adventures]]]]
+===Movie adaptations===
+A Vivillon appeared in the {{ma|Diancie and the Cocoon of Destruction|manga adaptation}} of ''[[M17|Diancie and the Cocoon of Destruction]]'' as a resident of [[Allearth Forest]].
+
+===Pokémon Adventures===
+[[Viola]] owns a Meadow Pattern Vivillon that she uses in her Gym. It first appeared in ''[[PS554|Kangaskhan...Kangascan't]]''.
+
+In ''[[PS570|Dancing Vivillon]]'' and ''[[PS571|Burning Fletchinder]]'', fifteen {{tc|Sky Trainer}}s were hypnotized by [[Malva]] and used fifteen Vivillon, each with a different Pattern. The Vivillon Patterns which debuted were the Archipelago, Continental, Elegant, Garden, High Plains, Icy Snow, Jungle, Modern, Monsoon, Polar, River, Sandstorm, Savanna, Sun, and Tundra Patterns. The leader of these Sky Trainers, [[Yvette]], has mentioned that she has 18 of the Vivillon Patterns, including the Poké Ball and Fancy Patterns. After their defeat and no longer being hypnotized the Vivillon safely land the Sky Trainers down in ''[[PS572|Shooting Frogadier]]''. Yvette later uses a Marine Pattern Vivillon with her other Vivillon and in conjunction with Viola's Meadow Pattern Vivillon.
+<gallery>
+Yvette Vivillon Hurricane Adventures.png|Archipelago, Continental, Elegant, Polar and Icy Snow Pattern Vivillon in [[Pokémon Adventures]]
+Yvette Fancy Poké Ball Vivillon Adventures.png|Poké Ball and Fancy Pattern Vivillon in [[Pokémon Adventures]]
+Yvette Vivillon Hold Hands Adventures.png|Sun and Savanna Pattern Vivillon in [[Pokémon Adventures]]
+Yvette Vivillon Safeguard Adventures.png|Archipelago, Sun, Savanna, Monsoon, Modern, High Plains, Icy Snow, River, Tundra, Polar, Sandstorm, Modern, Marine, Garden and Elegant Pattern Vivillon in [[Pokémon Adventures]]
+</gallery>
+
+==In the TCG==
+{{main|Vivillon (TCG)}}
+
+==Trivia==
+<!--Do not add anything about Vivillon's Pokédex number here.-->
+* Vivillon was included in a challenge featuring commonly mispronounced Pokémon names in the 2026 Latin America International Championships, where the pronunciation of its name was given as "VIH-vee-yon".<ref>[https://www.instagram.com/p/DRVDd_XkgsW/?img_index=6 Instagram post by Pokémon]</ref> The pronunciation was also given as "Vi-vi-yon" on the official {{g|GO}} website.<ref>[https://pokemongolive.com/post/vivillon-launch-postcard-feature/ Vivillon soars into Pokémon GO!]</ref>
+* Despite the Icy Snow Pattern being the first Vivillon form listed in the Pokédex, the Meadow Pattern is usually treated as Vivillon's primary form, being the form depicted in its key art and seen most often in official artwork, websites, and other material outside the [[core series]] games (such as the {{pkmn|animated series}}, the [[Pokémon Trading Card Game|TCG]], the {{pkmn|manga}}, and the [[Spin-off Pokémon games|spin-off games]]), as well as being the form of all wild Vivillon in [[Lumiose City]] in [[Pokémon Legends: Z-A]]. This may be due to the Meadow Pattern being found in France, which [[Kalos]] (the region Vivillon debuted in) is based on.
+* Vivillon and its pre-evolved forms are the only:
+** {{type|Bug}} Pokémon introduced in [[Generation VI]].
+** {{cat|Generation VI Pokémon}} in the {{egg|Bug}} [[Egg Group]].
+* Vivillon's [[Effort values|effort value]] [[List of Pokémon by effort value yield|yield]] of 1 HP, 1 Special Attack, and 1 Speed is unique.
+* Vivillon's [[List of Pokémon by color|Pokédex color]] has changed between generations:
+** In Generation VI, Vivillon's Pokédex color is black.
+** In [[Generation VII]], Vivillon's Pokédex color is white.
+** In Pokémon HOME, each of Vivillon's forms are listed under distinct color groupings based on the color of their wings.
+*** Since the release of Pokémon HOME, Vivillon has forms representing nine of the ten Pokédex colors, more than any other Pokémon species, with {{DL|List of Pokémon by color|black}} being the only exception.
+*** Its evolutionary family is the only one to collectively represent all ten colors, as [[Scatterbug]] and [[Spewpa]] are categorized as black.
+*** Meadow Pattern and Fancy Pattern Vivillon are the only {{DL|List of Pokémon by color|pink}} {{type|Bug}} Pokémon.
+* Vivillon shares several similarities with {{p|Butterfree}} and {{p|Beautifly}}.
+** They are all based on {{wp|butterflies}}.
+** They are all {{t|Bug}}/{{type|Flying}} Pokémon.
+** Their middle-stage forms evolve into them after gaining only three levels.
+** They have the same [[File:Body13.png|32px]] [[shape]].
+** They learn many of the same moves, albeit at different levels.
+* Up until [[Generation IX]], Vivillon could not learn {{m|Iron Defense}} directly, even though its pre-evolved form, Spewpa, was able to learn this move from a Move Tutor.
+* As of Generation IX, Vivillon has the most [[Pokédex entry|Pokédex entries]] for a single Pokémon, with 20 per game (one for each form). 
+** In Pokémon Scarlet and Violet prior to [[Pokémon Scarlet and Violet#Version history|Version 1.2.0]], only some <!-- how many? -->of these 20 entries were accessible, as Spewpa could only evolve into Fancy Pattern Vivillon, and only a few <!-- which ones? -->other entries could be gained from NPC encounters.
+* It has never been possible to obtain Scatterbug and Spewpa that evolve into Vivillon's Poké Ball Pattern. Despite this, the [[Pokédex (HOME)|Pokédex]] in the mobile version of [[Pokémon HOME]] shows the same evolutionary line for Poké Ball Pattern as the other forms. This was also true of the Fancy Pattern prior to the release of [[Pokémon Scarlet and Violet]].
+* While the Ocean Pattern Vivillon has not made any proper animated appearance, [[Harper and Sarah|Harper]] was seen flying with its wings as part of an illusion created by a {{p|Mismagius}} in ''[[SM094|A Haunted House for Everyone!]]''.
+
+===Origin===
+Considering the many different varieties of Vivillon that differ depending on the player's geographic location, Vivillon may have been based on ''{{wp|Papilio dardanus}}'', which is known for {{wp|Polymorphism (biology)|having over 14 known morphs}}, each of which mimics a different distasteful species of butterfly. Its block-like wing patterns may be based on {{wp|pixel art}}. Modern Pattern Vivillon in particular may be based on modern art, specifically the {{wp|De Stijl}} movement.
+
+====Name origin====
+Vivillon and Viviyon may be a combination of ''vivid'' and ''papillon'' (French for "butterfly"). It may also involve 美 ''bi'' (Japanese for beauty) or ''brillant'' (French for "brilliant").
+
+==In other languages==
+{{Other languages|type=bug|type2=flying
+|ja=ビビヨン ''Viviyon''|jameaning=From 美 ''bi'' (beauty), ''vivid'', and ''papillon'' (French for "butterfly")
+|fr=Prismillon |frmeaning=From ''prisme'' (prism) and ''papillon'' (butterfly)
+|es=Vivillon |esmeaning=Same as English name
+|de=Vivillon |demeaning=Same as English name
+|it=Vivillon |itmeaning=Same as English name
+|ko=비비용 ''Vivillon''|komeaning=Transcription of English/Japanese name
+|zh_cmn=彩粉蝶 ''Cǎifěndié''{{tt|*|Games}}<br>碧粉蝶 ''Bìfěndié''{{tt|*|Pre-Gen VII Media}}|zh_cmnmeaning=From 彩 ''cǎi'' (variety of color), 鱗粉 ''línfěn'' (scale), and 蝶 ''dié'' (butterfly)<br>From 碧 ''bì'' (jade), 鱗粉 ''línfěn'' (scale), and 蝶 ''dié'' (butterfly)
+|zh_yue=彩粉蝶 ''Chóifándihp''{{tt|*|Games}}<br>碧粉蝶 ''Bīkfándihp''{{tt|*|Pre-Gen VII Media}}|zh_yuemeaning=From 彩 ''chói'' (variety of color), 鱗粉 ''lèuhnfán'' (scale), and 蝶 ''dihp'' (butterfly)<br>From 碧 ''bīk'' (jade), 鱗粉 ''lèuhnfán'' (scale), and 蝶 ''dihp'' (butterfly)
+|pt_br=Vivillon |pt_brmeaning=Same as English name
+|hi=विवलीयॉन ''Vivillion''|himeaning=Similar to English name
+|ru=Вивийон ''Viviyon''|rumeaning=Transcription of English name
+|he=ויוולון ''Vivilon''|hemeaning=Transcription of English name
+|th=วิวิญอง ''Wiwiyong''|thmeaning=Transcription of Japanese name
+}}
+{{-}}
+<div style="display:inline-block">
+''Icy Snow Pattern''
+{{langtable|color={{bug color}}|bordercolor={{white color light}}
+|ja=ひょうせつのもよう <small>Icy Snow Pattern</small>
+|fr=Motif Blizzard
+|de=Frostmuster
+|it=Motivo Nevi Perenni
+|es=Motivo Polar
+|ko=빙설의 모양 <small>{{tt|Bingseor ui Moyang|Ice Pattern}}</small>
+|zh_cmn=冰雪花紋 <small>{{tt|Bīngxuě Huāwén|Icy Snow Pattern}}</small>
+|zh_yue=冰雪花纹 <small>{{tt|Bīngsyut Fāmàhn|Icy Snow Pattern}}</small>
+|pt_br=Padrão Neve Congelada
+|hi=आइसी स्नो पैटर्न <small>Icy Snow Pattern</small><hr>बर्फीली स्नो <small>{{tt|Barfili Snow|Icy Snow}}</small>
+|th=ลายทุ่งน้ำแข็ง
+|tr=Buzlu Kar Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Polar Pattern''
+{{langtable|color={{bug color}}|bordercolor={{dragon color light}}
+|ja=ゆきぐにのもよう <small>Snow Country Pattern</small>
+|fr=Motif Banquise
+|de=Schneefeldmuster
+|it=Motivo Nordico
+|es=Motivo Taiga
+|ko=설국의 모양 <small>{{tt|Seolgug ui Moyang|Snow Country Pattern}}</small>
+|zh_cmn=雪國花紋 <small>{{tt|Xuěguó Huāwén|Snow Country Pattern}}</small>
+|zh_yue=雪国花纹 <small>{{tt|Syutgwok Fāmàhn|Snow Country Pattern}}</small>
+|pt_br=Padrão Polar
+|hi=पोलर पैटर्न <small>Polar Pattern</small>
+|th=ลายขั้วโลก
+|tr=Kutup Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Tundra Pattern''
+{{langtable|color={{bug color}}|bordercolor={{ice color}}
+|ja=せつげんのもよう <small>Snow Field Pattern</small>
+|fr=Motif Glace
+|de=Flockenmuster
+|it=Motivo Manto di Neve
+|es=Motivo Tundra
+|ko=설원의 모양 <small>{{tt|Seorwon ui Moyang|Snow Field Pattern}}</small>
+|zh_cmn=雪原花紋 <small>{{tt|Xuěyuán Huāwén|Snow Field Pattern}}</small>
+|zh_yue=雪原花纹 <small>{{tt|Syutyùhn Fāmàhn|Snow Field Pattern}}</small>
+|pt_br=Padrão Tundra
+|hi=टंड्रा पैटर्न <small>Tundra Pattern</small>
+|th=ลายทุ่งหิมะ
+|tr=Tundra Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Continental Pattern''
+{{langtable|color={{bug color}}|bordercolor={{yellow color light}}
+|ja=たいりくのもよう <small>Continent Pattern</small>
+|fr=Motif Continent
+|de=Kontinentalmuster
+|it=Motivo Continentale
+|es=Motivo Continental
+|ko=대륙의 모양 <small>{{tt|Daeryog ui Moyang|Continental Pattern}}</small>
+|zh_cmn=大陸花紋 <small>{{tt|Dàlù Huāwén|Continental Pattern}}</small>
+|zh_yue=大陆花纹 <small>{{tt|Daaihluhk Fāmàhn|Continental Pattern}}</small>
+|pt_br=Padrão Continental
+|hi=कॉन्टिनेंटल पैटर्न <small>Continental Pattern</small>
+|th=ลายแผ่นดินใหญ่
+|tr=Kıta Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Garden Pattern''
+{{langtable|color={{bug color}}|bordercolor={{grass color light}}
+|ja=ていえんのもよう <small>Garden Pattern</small>
+|fr=Motif Verdure
+|de=Ziergartenmuster
+|it=Motivo Prato
+|es=Motivo Vergel
+|ko=정원의 모양 <small>{{tt|Jeongwon ui Moyang|Garden Pattern}}</small>
+|zh_cmn=庭園花紋 <small>{{tt|Tíngyuán Huāwén|Garden Pattern}}</small>
+|zh_yue=庭园花纹 <small>{{tt|Tìhngyùhn Fāmàhn|Garden Pattern}}</small>
+|pt_br=Padrão Jardim
+|hi=गार्डन पैटर्न <small>Garden Pattern</small>
+|th=ลายสวนหย่อม
+|tr=Bahçe Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Elegant Pattern''
+{{langtable|color={{bug color}}|bordercolor={{poison color light}}
+|ja=みやびなもよう <small>Elegant Pattern</small>
+|fr=Motif Monarchie
+|de=Prunkmuster
+|it=Motivo Eleganza
+|es=Motivo Oriental
+|ko=우아한 모양 <small>{{tt|Ua-han Moyang|Elegant Pattern}}</small>
+|zh_cmn=高雅花紋 <small>{{tt|Gāoyǎ Huāwén|Elegant Pattern}}</small>
+|zh_yue=高雅花纹 <small>{{tt|Gōungáh Fāmàhn|Elegant Pattern}}</small>
+|pt_br=Padrão Elegante
+|hi=एलिगेंट पैटर्न <small>Elegant Pattern</small><hr>सुंदर <small>{{tt|Sundar|Beautiful}}</small>
+|th=ลายภูมิฐาน
+|tr=Şık Desen
+}}
+</div>
+<div style="display:inline-block">
+''Meadow Pattern''
+{{langtable|color={{bug color}}|bordercolor={{psychic color light}}
+|ja=はなぞののもよう <small>Flower Garden Pattern</small>
+|fr=Motif Floraison
+|de=Blumenmeermuster
+|it=Motivo Giardinfiore
+|es=Motivo Floral
+|ko=화원의 모양 <small>{{tt|Hwawon ui Moyang|Flower Garden Pattern}}</small>
+|zh_cmn=花園花紋 <small>{{tt|Huāyuán Huāwén|Flower Garden Pattern}}</small>
+|zh_yue=花园花纹 <small>{{tt|Fāyún Fāmàhn|Flower Garden Pattern}}</small>
+|pt_br=Padrão Prado
+|hi=मेडो पैटर्न <small>Meadow Pattern</small><hr>घास का मैदान <small>{{tt|Ghaas ka Maidan|Field of Grass}}</small>
+|th=ลายสวนบุปผา
+|tr=Çayır Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Modern Pattern''
+{{langtable|color={{bug color}}|bordercolor={{red color light}}
+|ja=モダンなもよう <small>Modern Pattern</small>
+|fr=Motif Métropole
+|de=Innovationsmuster
+|it=Motivo Trendy
+|es=Motivo Moderno
+|ko=모던한 모양 <small>{{tt|Modern-han Moyang|Modern Pattern}}</small>
+|zh_cmn=摩登花紋 <small>{{tt|Módēng Huāwén|Modern Pattern}}</small>
+|zh_yue=摩登花纹 <small>{{tt|Mōdāng Fāmàhn|Modern Pattern}}</small>
+|pt_br=Padrão Moderno
+|hi=मॉडर्न पैटर्न <small>Modern Pattern</small>
+|th=ลายร่วมสมัย
+|tr=Modern Desen
+}}
+</div>
+<div style="display:inline-block">
+''Marine Pattern''
+{{langtable|color={{bug color}}|bordercolor={{water color light}}
+|ja=マリンのもよう <small>Marine Pattern</small>
+|fr=Motif Rivage
+|de=Aquamarinmuster
+|it=Motivo Marino
+|es=Motivo Marino
+|ko=마린의 모양 <small>{{tt|Marine ui Moyang|Marine Pattern}}</small>
+|zh_cmn=大海花紋 <small>{{tt|Dàhǎi Huāwén|Marine Pattern}}</small>
+|zh_yue=大海花纹 <small>{{tt|Daaihhói Fāmàhn|Marine Pattern}}</small>
+|pt_br=Padrão Marinho
+|hi=मरीन पैटर्न <small>Marine Pattern</small><hr>समुद्र <small>{{tt|Samudra|Sea}}</small>
+|th=ลายทะเล
+|tr=Deniz Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Archipelago Pattern''
+{{langtable|color={{bug color}}|bordercolor={{red color light}}
+|ja=ぐんとうのもよう <small>Archipelago Pattern</small>
+|fr=Motif Archipel
+|de=Archipelmuster
+|it=Motivo Arcipelago
+|es=Motivo Isleño
+|ko=군도의 모양 <small>{{tt|Gundo ui Moyang|Archipelago Pattern}}</small>
+|zh_cmn=群島花紋 <small>{{tt|Qúndǎo Huāwén|Archipelago Pattern}}</small>
+|zh_yue=群岛花纹 <small>{{tt|Kwàhndóu Fāmàhn|Archipelago Pattern}}</small>
+|pt_br=Padrão Arquipélago
+|hi=आइलैंड पैटर्न <small>Island Pattern</small><hr>द्वीपसमूह <small>{{tt|Dweepsamuha|Archipelago}}</small>
+|th=ลายหมู่เกาะ
+|tr=Takımada Deseni
+}}
+</div>
+<div style="display:inline-block">
+''High Plains Pattern''
+{{langtable|color={{bug color}}|bordercolor={{ground color light}}
+|ja=こうやのもよう <small>Wilderness Pattern</small>
+|fr=Motif Sécheresse
+|de=Dürremuster
+|it=Motivo Deserto
+|es=Motivo Estepa
+|ko=황야의 모양 <small>{{tt|Hwangya ui Moyang|Wilderness Pattern}}</small>
+|zh_cmn=荒野花紋 <small>{{tt|Huāngyě Huāwén|Wilderness Pattern}}</small>
+|zh_yue=荒野花纹 <small>{{tt|Fōngyéh Fāmàhn|Wilderness Pattern}}</small>
+|pt_br=Padrão Planalto
+|hi=हाई-प्लेन पैटर्न <small>High Plain Pattern</small><hr>ऊंचे मैदान <small>{{tt|Oonche Maidan|High Fields}}</small>
+|th=ลายทุ่งโล่ง
+|tr=Yayla Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Sandstorm Pattern''
+{{langtable|color={{bug color}}|bordercolor={{ground color}}
+|ja=さじんのもよう <small>Duststorm Pattern</small>
+|fr=Motif Sable
+|de=Sandmuster
+|it=Motivo Sabbia
+|es=Motivo Desierto
+|ko=사진의 모양 <small>{{tt|Sajin ui Moyang|Duststorm Pattern}}</small>
+|zh_cmn=沙塵花紋 <small>{{tt|Shāchén Huāwén|Dustcloud Pattern}}</small>
+|zh_yue=沙尘花纹 <small>{{tt|Sāchàhn Fāmàhn|Dustcloud Pattern}}</small>
+|pt_br=Padrão Deserto
+|hi=सैंडस्टॉर्म पैटर्न <small>Sandstorm Pattern</small><hr>रेतीला तूफ़ान <small>{{tt|Raiteela Toofan|Sand storm}}</small>
+|th=ลายพายุทราย
+|tr=Kum Fırtınası Deseni
+}}
+</div>
+<div style="display:inline-block">
+''River Pattern''
+{{langtable|color={{bug color}}|bordercolor={{rock color}}
+|ja=たいがのもよう <small>Big River Pattern</small>
+|fr=Motif Delta
+|de=Flussdeltamuster
+|it=Motivo Fluviale
+|es=Motivo Oasis
+|ko=대하의 모양 <small>{{tt|Daeha ui Moyang|Big River Pattern}}</small>
+|zh_cmn=大河花紋 <small>{{tt|Dàhé Huāwén|Big River Pattern}}</small>
+|zh_yue=大河花纹 <small>{{tt|Daaihhòh Fāmàhn|Big River Pattern}}</small>
+|pt_br=Padrão Rio
+|hi=रिवर पैटर्न <small>River Pattern</small><hr>नदी <small>{{tt|Nadee|River}}</small>
+|th=ลายแม่น้ำใหญ่
+|tr=Nehir Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Monsoon Pattern''
+{{langtable|color={{bug color}}|bordercolor={{steel color light}}
+|ja=スコールのもよう <small>Squall Pattern</small>
+|fr=Motif Cyclone
+|de=Monsunmuster
+|it=Motivo Pluviale
+|es=Motivo Monzón
+|ko=스콜의 모양 <small>{{tt|Squall ui Moyang|Squall Pattern}}</small>
+|zh_cmn=驟雨花紋 <small>{{tt|Zhòuyǔ Huāwén|Rain Shower Pattern}}</small>
+|zh_yue=骤雨花纹 <small>{{tt|Jaauhyúh Fāmàhn|Rain Shower Pattern}}</small>
+|pt_br=Padrão Monção
+|hi=मॉनसून पैटर्न <small>Monsoon Pattern</small><hr>बरसात <small>{{tt|Barsaat|Rain}}</small>
+|th=ลายมรสุม
+|tr=Muson Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Savanna Pattern''
+{{langtable|color={{bug color}}|bordercolor={{flying color light}}
+|ja=サバンナのもよう <small>Savanna Pattern</small>
+|fr=Motif Mangrove
+|de=Savannenmuster
+|it=Motivo Savana
+|es=Motivo Pantano
+|ko=사바나의 모양 <small>{{tt|Savanna ui Moyang|Savanna Pattern}}</small>
+|zh_cmn=熱帶草原花紋 <small>{{tt|Rèdài-Cǎoyuán Huāwén|Savanna Pattern}}</small>
+|zh_yue=热带草原花纹 <small>{{tt|Yihtdaai-Chóuyùhn Fāmàhn|Savanna Pattern}}</small>
+|pt_br=Padrão Savana
+|hi=सवाना पैटर्न <small>Savanna Pattern</small>
+|th=ลายสะวันนา
+|tr=Savana Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Sun Pattern''
+{{langtable|color={{bug color}}|bordercolor={{electric color light}}
+|ja=たいようのもよう <small>Sun Pattern</small>
+|fr=Motif Zénith
+|de=Sonnenmuster
+|it=Motivo Solare
+|es=Motivo Solar
+|ko=태양의 모양 <small>{{tt|Taeyang ui Moyang|Solar Pattern}}</small>
+|zh_cmn=太陽花紋 <small>{{tt|Tàiyáng Huāwén|Solar Pattern}}</small>
+|zh_yue=太阳花纹 <small>{{tt|Taaiyèuhng Fāmàhn|Solar Pattern}}</small>
+|pt_br=Padrão Solar
+|hi=सन पैटर्न <small>Sun Pattern</small><hr>सूरज <small>{{tt|Sooraj|Sun}}</small>
+|th=ลายตะวัน
+|tr=Güneş Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Ocean Pattern''
+{{langtable|color={{bug color}}|bordercolor={{steel color}}
+|ja=オーシャンのもよう <small>Ocean Pattern</small>
+|fr=Motif Soleil Levant
+|de=Ozeanmuster
+|it=Motivo Oceanico
+|es=Motivo Océano
+|ko=오션의 모양 <small>{{tt|Ocean ui Moyang|Ocean Pattern}}</small>
+|zh_cmn=大洋花纹 <small>{{tt|Dàyáng Huāwén|Ocean Pattern}}</small>
+|zh_yue=大洋花紋 <small>{{tt|Daaihyèuhng Fāmàhn|Ocean Pattern}}</small>
+|pt_br=Padrão Oceano
+|hi=ओशन पैटर्न <small>Ocean Pattern</small><hr>महासागर <small>{{tt|Mahasaagar|Ocean}}</small>
+|th=ลายมหาสมุทร
+|tr=Okyanus Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Jungle Pattern''
+{{langtable|color={{bug color}}|bordercolor={{bug color light}}
+|ja=ジャングルのもよう <small>Jungle Pattern</small>
+|fr=Motif Jungle
+|de=Dschungelmuster
+|it=Motivo Giungla
+|es=Motivo Jungla
+|ko=정글의 모양 <small>{{tt|Jungle ui Moyang|Jungle Pattern}}</small>
+|zh_cmn=熱帶雨林花紋 <small>{{tt|Rèdài-Yǔlín Huāwén|Tropical Rainforest Pattern}}</small>
+|zh_yue=热带雨林花纹 <small>{{tt|Yihtdaai-Yúhlàhm Fāmàhn|Tropical Rainforest Pattern}}</small>
+|pt_br=Padrão Selva
+|hi=वाइल्ड पैटर्न <small>Wild Pattern</small><hr>जंगल <small>Jungle</small>
+|th=ลายป่าดงดิบ
+|tr=Orman Deseni
+}}
+</div>
+<div style="display:inline-block">
+''Fancy Pattern''
+{{langtable|color={{bug color}}|bordercolor={{bulba color}}
+|ja=ファンシーなもよう <small>Fancy Pattern</small>
+|fr=Motif Fantaisie
+|de=Fantasiemuster
+|it=Motivo Sbarazzino
+|es=Motivo Fantasía
+|ko=팬시한 모양 <small>{{tt|Fancy-han Moyang|Fancy Pattern}}</small>
+|zh_cmn=幻彩花紋 <small>{{tt|Huàncǎi Huāwén|Fancy Pattern}}</small>
+|zh_yue=幻彩花纹 <small>{{tt|Waahnchói Fāmàhn|Fancy Pattern}}</small>
+|pt_br=Padrão Chique
+|hi=फ़ैंसी पैटर्न <small>Fancy Pattern</small>
+|th=ลายแฟนซี
+|tr=Süslü Desen
+|vi = Hoa văn sặc sỡ
+}}
+</div>
+<div style="display:inline-block">
+''Poké Ball Pattern''
+{{langtable|color={{bug color}}|bordercolor={{Poké Balls color}}
+|ja=ボールのもよう <small>Ball Pattern</small>
+|fr=Motif Poké Ball
+|de=Pokéball-Muster
+|it=Motivo Poké Ball
+|es_la=Motivo Pokébola
+|es_eu=Motivo Poké Ball
+|ko=볼의 모양 <small>{{tt|Ball ui Moyang|Ball Pattern}}</small>
+|zh_cmn=球球花紋 <small>{{tt|Qiúqiú Huāwén|Ball Pattern}}</small>
+|zh_yue=球球花纹 <small>{{tt|Kàuhkàuh Fāmàhn|Ball Pattern}}</small>
+|pt_br=Padrão Poké Bola
+|hi=पोके बॉल पैटर्न <small>Poké Ball Pattern</small>
+|th=ลายโปเกบอล
+|tr=Poké Topu Deseni
+|vi = Hoa văn bóng Poké
+}}
+</div>
+
+==Related articles==
+* [[List of Pokémon with form differences]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/6|ndex=0666|name=Vivillon|url=vivillon}}
+
+{{EventExclusive}}{{PokémonPrevNext/Head|type=Bug|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0665|prev=Spewpa|nextnum=0667|next=Litleo}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Lental Photodex]]
+[[Category:Pokémon with different forms]]
+[[Category:Blue-colored Pokémon]]<!--Polar, Tundra, Marine Pattern-->
+[[Category:Yellow-colored Pokémon]]<!--Continental Pattern-->
+[[Category:Green-colored Pokémon]]<!--Garden, Savanna, Jungle Pattern-->
+[[Category:Purple-colored Pokémon]]<!--Elegant Pattern-->
+[[Category:White-colored Pokémon]]<!--Icy Snow Pattern-->
+[[Category:Red-colored Pokémon]]<!--Modern, Sun, Ocean, Poké Ball Pattern-->
+[[Category:Brown-colored Pokémon]]<!--Archipelago, High Plains, Sandstorm, River Pattern-->
+[[Category:Gray-colored Pokémon]]<!--Monsoon Pattern-->
+[[Category:Event-exclusive Pokémon]]<!--Poké Ball Pattern-->
+
+[[de:Vivillon]]
+[[es:Vivillon]]
+[[fr:Prismillon]]
+[[it:Vivillon]]
+[[ja:ビビヨン]]
+[[zh:彩粉蝶]]

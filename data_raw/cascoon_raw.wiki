@@ -1,0 +1,487 @@
+{{PokémonPrevNext/Head|type=Bug}}
+{{PokémonPrevNext/GO|species=Cascoon}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0267|prev=Beautifly|nextnum=0269|next=Dustox|round=none}}
+{{PokémonPrevNext/Disambig|species=Cascoon}}
+|}
+{{Pokémon Infobox
+|name=Cascoon
+|jname=マユルド
+|jtranslit=Mayurudo
+|tmname=Mayuld
+|ndex=0268
+|type1=Bug
+|category=Cocoon
+|height-ftin=2'04"
+|height-m=0.7
+|weight-lbs=25.4
+|weight-kg=11.5
+|abilitylayout=1
+|ability1=Shed Skin
+|egggroupn=1
+|egggroup1=Bug
+|eggcycles=15
+|evtotal=2
+|evde=2
+|expyield=72<!--41 in Gen V-VI-->
+|oldexp=72
+|lv100exp=1,000,000
+|gendercode=127
+|color=Purple
+|catchrate=120
+|body=01
+|generation=3
+|friendship=70
+}}
+'''Cascoon''' ([[List of Japanese Pokémon names|Japanese]]: '''マユルド''' ''Mayuld'') is a {{type|Bug}} {{OBP|Pokémon|species}} introduced in [[Generation III]].
+
+It [[Evolution|evolves]] from {{p|Wurmple}} with a corresponding hidden [[Personality value#Wurmple's Evolution|personality value]] starting at [[level]] 7, and evolves into {{p|Dustox}} starting at level 10. It is the parallel of {{p|Silcoon}}, Wurmple's other evolved form.
+
+==Biology==
+Cascoon is a round, cocoon-like Pokémon. It is covered in purple silk, except for two holes where its red eyes are visible. The soft silk hardens into a tough cocoon that is able to endure attacks, and Cascoon will not move even when it is attacked. However, it never forgets the pain it endures and seeks revenge upon Evolution.
+
+It lives in {{DL|List of Pokémon by habitat|Forest Pokémon|forests}}, where it hides underneath large leaves and inside the gaps of tree branches. Additionally, it camouflages itself by attaching dead leaves to its body. As its cells create energy for [[Evolution]], the inside of the cocoon becomes hot. Cracks start to form in its casing when Evolution is near. Cascoon's silk is said to be thin yet strong, with a luster and texture superior to the silk from its counterpart {{p|Silcoon}}. Cascoon's silk is used to make high-quality clothing.
+
+===Evolution===
+Cascoon evolves from {{p|Wurmple}} and evolves into {{p|Dustox}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Bug
+|pictype=art
+|no1=0265
+|name1=Wurmple
+|type1-1=Bug
+|evo1=
+|no2=0268
+|name2=Cascoon
+|type1-2=Bug
+|evo2=
+|no3=0269
+|name3=Dustox
+|type1-3=Bug
+|type2-3=Poison}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Bug}}
+{{Dex/NA|gen=III}}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|num1=017|reg2=Kanto}}
+{{Dex/Entry1|v=Ruby|t=FFF|entry=<sc>Cascoon</sc> makes its protective cocoon by wrapping its body entirely with a fine silk from its mouth. Once the silk goes around its body, it hardens. This {{ScPkmn}} prepares for its evolution inside the cocoon.}}
+{{Dex/Entry1|v=Sapphire|t=FFF|entry=If it is attacked, <sc>Cascoon</sc> remains motionless however badly it may be hurt. It does so because if it were to move, its body would be weak upon evolution. This {{ScPkmn}} will also not forget the pain it endured.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=To avoid detection by its enemies, it hides motionlessly beneath large leaves and in the gaps of branches. It also attaches dead leaves to its body for camouflage.}}
+{{Dex/Entry2|v=FireRed|v2=LeafGreen|entry=Its body, which is made of soft silk, hardens over time. When cracks appear, evolution is near.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=051|reg2=Johto}}
+{{Dex/Entry1|v=Diamond|entry=It is hot inside its cocoon. All the cells in its body create the energy for it to evolve.}}
+{{Dex/Entry1|v=Pearl|entry=Encased within its tough cocoon, it endures attacks. It never forgets the appearance of its foes.}}
+{{Dex/Entry1|v=Platinum|entry=It never forgets any attack it endured while in the cocoon. After evolution, it seeks payback.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=It endures attacks with patience, because the more pain before evolution, the sturdier it becomes.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It never forgets any attack it endured while in the cocoon. After evolution, it seeks payback.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It never forgets any attack it endured while in the cocoon. After evolution, it seeks payback.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn|num4=017}}
+{{Dex/Entry1|v=X|t=FFF|entry=Its body, which is made of soft silk, hardens over time. When cracks appear, evolution is near.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It never forgets any attack it endured while in the cocoon. After evolution, it seeks payback.}}
+{{Dex/Entry1|t=FFF|v=Omega Ruby|entry=Cascoon makes its protective cocoon by wrapping its body entirely with a fine silk from its mouth. Once the silk goes around its body, it hardens. This Pokémon prepares for its evolution inside the cocoon.}}
+{{Dex/Entry1|t=FFF|v=Alpha Sapphire|entry=If it is attacked, Cascoon remains motionless however badly it may be hurt. It does so because if it were to move, its body would be weak upon evolution. This Pokémon will also not forget the pain it endured.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|num4=051|reg5=Hisui|num5=021}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword and Shield]]}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=It is hot inside its cocoon. All the cells in its body create the energy for it to evolve.}}
+{{Dex/Entry1|v=Shining Pearl|entry=Encased within its tough cocoon, it endures attacks. It never forgets the appearance of its foes.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=The silk coating its body is thin but sufficiently strong. Cascoon's silk has a luster and texture superior to that of Silcoon's, and clothes made using Cascoon silk are regarded as top-notch.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Bug}}
+{{Availability/NA|gen=III}}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2|v=Ruby|v2=Sapphire|t=fff|t2=fff|area=[[Petalburg Woods]]}}
+{{Availability/Entry1|v=Emerald|t=FFF|area=[[Petalburg Woods]]}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry1|v=Diamond|area=[[Evolution|Evolve]] {{p|Wurmple}}}}
+{{Availability/Entry1|v=Pearl|area=[[Eterna Forest]]<br>[[Route]]s {{rtn|205|Sinnoh}}, {{rtn|206|Sinnoh}}, {{rtn|207|Sinnoh}}, {{rtn|208|Sinnoh}}, {{rtn|209|Sinnoh}}, {{rtn|210|Sinnoh}}, {{rtn|211|Sinnoh}}, {{rtn|212|Sinnoh}}, {{rtn|213|Sinnoh}}, {{rtn|214|Sinnoh}}, {{rtn|215|Sinnoh}}, {{rtn|218|Sinnoh}}, {{rtn|221|Sinnoh}}, {{rtn|222|Sinnoh}}, [[Eterna Forest]], [[Floaroma Meadow]], [[Fuego Ironworks]], [[Valley Windworks]] ([[Honey Tree]]s)}}
+{{Availability/Entry1|v=Platinum|area={{rt|205|Sinnoh}}, [[Eterna Forest]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[National Park]] ([[Bug-Catching Contest]]){{dotw|Sa}}}}
+{{Availability/Entry1|v=Pal Park|color=71AD64|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Forest}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1/None|v=Black}}
+{{Availability/Entry1|v=White|area=[[Evolution|Evolve]] {{p|Wurmple}}}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Poison-type Safari|Poison]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Petalburg Woods]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry1|v=Brilliant Diamond|area=[[Evolution|Evolve]] {{p|Wurmple}}}}
+{{Availability/Entry1|v=Shining Pearl|area=[[Eterna Forest]]<br>[[Route]]s {{rtn|205|Sinnoh}}, {{rtn|206|Sinnoh}}, {{rtn|207|Sinnoh}}, {{rtn|208|Sinnoh}}, {{rtn|209|Sinnoh}}, {{rtn|210|Sinnoh}}, {{rtn|211|Sinnoh}}, {{rtn|212|Sinnoh}}, {{rtn|213|Sinnoh}}, {{rtn|214|Sinnoh}}, {{rtn|215|Sinnoh}}, {{rtn|218|Sinnoh}}, {{rtn|221|Sinnoh}}, {{rtn|222|Sinnoh}}, [[Eterna Forest]], [[Floaroma Meadow]], [[Fuego Ironworks]], [[Valley Windworks]] ([[Honey Tree]]s)<br>[[Grand Underground]] - [[Grassland Cave]], [[Riverbank Cave]], [[Still-Water Cavern]], [[Sunlit Cavern]]}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' [[Floaro Gardens]]{{Sup/t|N}}, [[Horseshoe Plains]]{{Sup/t|N}}, [[The Heartwood]]{{Sup/t|N}}, massive [[mass outbreak]]s}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Bug}}
+{{Availability/NA|gen=III}}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Pinball: R&S|link=Pokémon Pinball: Ruby & Sapphire|color={{ruby color}}|t=fff|area=Forest ([[Ruby Field]], [[Sapphire Field]])}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Secret Storage 11]], Endless Level 10, Forever Level 10, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Sinister Woods]] (4F-6F), [[Murky Cave]] (1F-2F, 5F, 7F-9F, 11F)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Mt. Horn]] (2F-3F, 6F-7F, 9F-10F, 12F-14F), {{OBP|Mystery Jungle|Explorers of Time, Darkness, and Sky}} (B1F-B29F), [[Lush Prairie]] (1F-5F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Mt. Horn]] (2F-3F, 6F-7F, 9F-10F, 12F-14F), {{OBP|Mystery Jungle|Explorers of Time, Darkness, and Sky}} (B1F-B29F), [[Lush Prairie]] (1F-5F)}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Forest: [[Challenger's Ground]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Challenge Battle#Lord of the Bugs|Challenge Battle: Lord of the Bugs]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Sunday Stage 1|Safari Jungle: Stage 1]]{{dotw|Su}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Distortion Land#Gracious Woodlands|Distortion Land: Gracious Woodlands]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Celebi Sea]], [[Rayquaza Sea]], [[Celebi Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Sinister Woods]] (4F-6F), [[Fantasy Strait]] (20F-21F)<br/>Fainted Pokémon: [[Desert Region]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Prasino Woods|Prasino Woods: Stage 581]]}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Bug}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Apricorn|40|Spoiled Apricorn|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Bug
+|HP=50
+|Attack=35
+|Defense=55
+|SpAtk=25
+|SpDef=25
+|Speed=15}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Bug
+|Speed=1
+|SpeedMax=3
+|Power=2
+|PowerMax=3
+|Technique=1
+|TechniqueMax=4
+|Stamina=2
+|StaminaMax=4
+|Jump=2
+|JumpMax=2
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Bug
+|Normal=  100
+|Fighting= 50
+|Flying=  200
+|Poison=  100
+|Ground=   50
+|Rock=    200
+|Bug=     100
+|Ghost=   100
+|Steel=   100
+|Fire=    200
+|Water=   100
+|Grass=    50
+|Electric=100
+|Psychic= 100
+|Ice=     100
+|Dragon=  100
+|Dark=    100
+|Fairy=   100}}
+
+===Learnset===
+Cascoon is available in {{pkmn|Brilliant Diamond and Shining Pearl}} and [[Pokémon Legends: Arceus]].
+
+====By [[Level|leveling up]]====
+{{gameabbrev8|BDSP}}
+{{learnlist/levelh/8|Cascoon|Bug|Bug|3}}
+{{learnlist/level8|1|Harden|Normal|Status|—|—|30||}}
+{{learnlist/level8|{{tt|Evo.|Learned upon evolving}}|Harden|Normal|Status|—|—|30||}}
+{{learnlist/levelf/8|Cascoon|Bug|Bug|3}}
+
+{{gameabbrev8|LA}}
+{{learnlist/levelh/LA|Cascoon|Bug|Bug|3}}
+{{learnlist/levelLA|1|10|Poison Sting|Poison|Physical|30|40|20|100|100|20||''}}
+{{learnlist/levelLA|{{tt|Evo.|Learned upon evolving}}|15|Iron Defense|Steel|Status|—|—|—|—|—|20||}}
+{{learnlist/levelLA|6|15|Tackle|Normal|Physical|40|50|30|100|100|30||}}
+{{learnlist/levelf/8|Cascoon|Bug|Bug|3}}
+
+====By [[TM]]====
+{{learnlist/tmh/8|Cascoon|Bug|Bug|3}}
+{{learnlist/tm8null}}
+{{learnlist/tmf/8|Cascoon|Bug|Bug|3}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/8|Cascoon|Bug|Bug|3}}
+{{learnlist/breed8null}}
+{{learnlist/breedf/8|Cascoon|Bug|Bug|3}}
+
+====By [[Move Tutor|tutoring]]====
+{{learnlist/tutorh/8|Cascoon|Bug|Bug|3}}
+{{learnlist/tutor8null}}
+{{learnlist/tutorf/8|Cascoon|Bug|Bug|3}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/8|Cascoon|Bug|Bug|3}}
+{{learnlist/prevo8|265|Wurmple|||||Tackle|Normal|Physical|40|100|35|||game=BDSP}}
+{{learnlist/prevo8|265|Wurmple|||||String Shot|Bug|Status|—|95|40|||game=BDSP}}
+{{learnlist/prevo8|265|Wurmple|||||Poison Sting|Poison|Physical|15|100|35|''|game=BDSP}}
+{{learnlist/prevo8|265|Wurmple|||||Bug Bite|Bug|Physical|60|100|20|'''|game=BDSP}}
+{{learnlist/prevof/8|Cascoon|Bug|Bug|3}}
+
+===Side game data===
+{{Spindata/Head|type=Bug}}
+{{Spindata/PinballRS|col=3|type=Bug|ndex=268|acquisition=Catch}}
+{{Spindata/Trozei|col=3|type=Bug|ndex=268|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Bug|ndex=268
+|body=1
+|rate=-19
+|area=Mist-Rise Forest
+|P1= When this cocoon shows cracks, I'll be ready to evolve!
+|P2= I have about half my health left.
+|P3= I'm feeling weak... I'll faint if this keeps up...
+|PL= Hmhm... Looks like I've leveled up.
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Bug|ndex=268
+|body=1
+|rate=-10
+|IQ=A
+}}
+|-
+{{Spindata/PSMD|col=6|type=Bug|ndex=268
+|coset=3
+|conto={{p|Metapod}}, {{p|Kakuna}}, {{p|Silcoon}}, {{p|Wingull}}, {{p|Kricketune}}, {{p|Scatterbug}}
+|recruitment=Rescue
+|P1=Evolution? Well, I don't mind this cozy cocoon.
+|P2=I hope my cocoon will last long enough…
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Bug
+|att=1
+|def=1
+|speed=2
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Bug|ndex=268
+|walk=1.67
+|hp=48
+|attack=60
+|defense=45
+|speed=50
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Bug|ndex=268
+|power=1
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Bug|ndex=268|num=702
+|min=40
+|max=90
+|raisemaxlevel=5
+|skill=Swarm
+|skilldesc=Increases damage when things are looking desperate.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Bug|ndex=268
+|hatch=N/A
+|buddy=1
+|candy=Wurmple
+|evocandy=50
+|stamina=137|attack=60|defense=77
+|fast={{m|Poison Sting}}, {{m|Bug Bite}}
+|special={{m|Struggle}}
+}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Bug
+|pictype=art
+|no1=0265
+|name1=Wurmple
+|type1-1=Bug
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 7}}
+|no2=0268
+|name2=Cascoon
+|type1-2=Bug
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 10}}
+|no3=0269
+|name3=Dustox
+|type1-3=Bug
+|type2-3=Poison}}
+
+===Sprites===
+{{Spritebox/Header|type=Bug}}
+{{Spritebox/NA|gen=III}}
+{{Spritebox/3|ndex=268}}
+{{Spritebox/4|ndex=268}}
+{{Spritebox/5|ndex=268|no_v2=y}}
+{{Spritebox/6|ndex=268|crop=56}}
+{{Spritebox/7|ndex=268|crop=52}}
+{{Spritebox/8/LA|ndex=268|LAcrop=99}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0268}}
+{{Spritebox/Footer|268|Cascoon}}
+
+==In animation==
+[[File:Goh Cascoon.png|thumb|250px|Cascoon in {{aniseries|JN}}]]
+===Main series===
+====Major appearances====
+=====[[Jessie's Cascoon]]=====
+[[Jessie]]'s Wurmple evolved into a Cascoon in ''[[AG024|A Corphish out of Water]]'', which also marked the species' debut. However, Jessie thought Cascoon was a Silcoon. As a result, [[James]] and {{MTR}} were left worried about Jessie's rage when Cascoon evolved into Dustox. Fortunately, Jessie was ultimately not disappointed when Cascoon did indeed evolve into Dustox.
+
+=====Other=====
+In ''[[JN011|Best Friend...Worst Nightmare!]]'', [[Goh]]'s three Wurmple all evolved into {{DL|List of Goh's Pokémon|Dustox|Cascoon}}. They reappeared in ''[[JN015|A Snow Day for Searching!]]''. In ''[[JN023|Panic in the Park!]]'', they all evolved into Dustox. The Wurmple reappeared in a flashback in ''[[JN046|Getting More Than You Battled For!]]''.
+
+====Minor appearances====
+A {{pkmn|Coordinator}}'s Cascoon appeared in ''[[AG121|Hi Ho Silver Wind!]]''.
+
+In ''[[JN007|Serving Up the Flute Cup!]]'', [[Goh]] fantasized about a Cascoon while revealing the three Wurmple he {{pkmn2|caught}} could evolve into them.
+
+In ''[[JN033|Trade, Borrow, and Steal!]]'', a Cascoon was part of [[Kricketina Kylie]]'s Bug-type Pokémon collection, as shown in her [[Rotom Phone]].
+
+===Pokémon Omega Ruby and Alpha Sapphire Animated Trailer===
+In the [[Pokémon Omega Ruby and Pokémon Alpha Sapphire Animated Trailer]], a Cascoon surrounded {{ga|May}} and her {{p|Torchic}}, only for Torchic to scare it away with a {{type|Fire}} attack.
+
+==In the manga==
+[[File:Silcoon Cascoon Adventures.png|thumb|200px|Cascoon in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+A Cascoon appeared in ''[[PS182|Making Mirth with Mightyena]]''.
+{{-}}
+
+==In the TCG==
+{{main|Cascoon (TCG)}}
+
+==Trivia==
+* Cascoon is the only {{type|Bug}} cocoon-based Pokémon whose Defense stat does not decrease upon [[Evolution]].
+* Cascoon and Silcoon have exactly the same type, base stats, moveset, and shape, making them nearly identical.
+* Cascoon shares many similarities with {{p|Metapod}}, {{p|Kakuna}}, and {{p|Silcoon}}.
+** They are all {{pkmn|category|known as}} the Cocoon Pokémon.
+** They share the same [[Ability]], {{a|Shed Skin}}, and lack a [[Hidden Ability]].
+** They share the same Medium Fast [[experience]] growth rate.
+** They share the same [[EV yield]] of 2 Defense.
+** They are all based on the {{wp|pupa}} stage of {{wp|Holometabolism|complete metamorphosis}}.
+** They evolve from their base-stage forms starting at level 7 and into their final forms starting at level 10.
+*** As such, they are tied for evolving from their base-stage forms at the lowest level among Pokémon that evolve by [[List of Pokémon that evolve at or above a certain level|leveling up]].
+*** Along with {{p|Spewpa}}, they are also tied for the shortest level-based interval between evolutionary stages, evolving again after gaining only three levels.
+** They share the same [[Base stats|base stat]] total of 205.
+*** As a result, they are tied for the lowest base stat total of any evolved Pokémon.
+** They share the same [[move]] learnset.
+* Cascoon is the only Pokémon found in a [[Friend Safari]] that is not its own type; it is found in the {{type|Poison}} Friend Safari even though Cascoon is pure Bug. However, it evolves into the Poison-type {{p|Dustox}}.
+* The [[Pokéstar Studios opponents#UFO|UFO and UFO 2]] from [[Pokéstar Studios]] look similar to Cascoon.
+
+===Design variations===
+[[File:Cascoon Design Differences.png|thumb|Cascoon's design differences in {{aniseries|PTS}}]]
+Cascoon, along with {{p|Silcoon}}, is sometimes depicted without the limb protrusions on its body in the {{pkmn|animated series}}, all [[core series]] {{pkmn|games}} since {{g|X and Y}} onward, and occasionally in {{game|HeartGold and SoulSilver|s}}. However, [[James]]'s Pokémon trivia cards showed that Silcoon and Cascoon indeed have those limbs. However, it was revealed in {{g|HOME|s}}, both Cascoon and Silcoon actually pops out of their limbs.
+
+===Origin===
+Cascoon seems to be based on a {{wp|moth}} {{wp|Pupa#Cocoon|cocoon}}.
+
+====Name origin====
+Cascoon may be a combination of ''cask'' (a container), ''cast'' (a shell used to immobilize body parts), ''cáscara'' (Spanish for "shell"), and ''{{wp|Pupa#Cocoon|cocoon}}''.
+
+Mayuld may be a combination of 繭 ''mayu'' (cocoon) and ''shield''.
+
+==In other languages==
+{{Other languages|type=Bug|type2=Bug
+|ja= マユルド ''Mayuld''|jameaning=From 繭 ''mayu'' (cocoon) and ''shield''
+|fr=Blindalys |frmeaning=From ''blindage'' (armoring) and ''chrysalis''
+|es=Cascoon|esmeaning=Same as English name
+|de=Panekon|demeaning=From ''Panzer'' (armor) and ''Kokon'' (cocoon)
+|it=Cascoon|itmeaning=Same as English name
+|ko=카스쿤 ''Cascoon''|komeaning=Transcription of English name
+|zh_cmn=盾甲繭 / 盾甲茧 ''Dùnjiǎjiǎn''|zh_cmnmeaning=From 盾 ''dùn'' (shield), 甲 ''jiǎ'' (armor plate), and 繭 / 茧 ''jiǎn'' (cocoon)
+|zh_yue=盾甲繭 ''Téuhngaapgáan''|zh_yuemeaning=From 盾 ''téuhn'' (shield), 甲 ''gaap'' (armor plate), and 繭 ''gáan'' (cocoon)
+|pt_br=Cascoon|pt_brmeaning=Same as English name
+|hi=रक्षकून ''Rakshakoon''|himeaning=From रक्षक ''rakshak'' (guard/protector) and ''cocoon''
+|ru=Каскун ''Kaskun''|rumeaning=Transcription of English name
+|th=มายูลด์ ''Mayun''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Jessie's Cascoon]]
+
+==External links==
+{{Links/3|ndex=0268|name=Cascoon|url=cascoon}}
+
+{{PokémonPrevNext/Head|type=Bug}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0267|prev=Beautifly|nextnum=0269|next=Dustox}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Panekon]]
+[[es:Cascoon]]
+[[fr:Blindalys]]
+[[it:Cascoon]]
+[[ja:マユルド]]
+[[zh:盾甲茧]]

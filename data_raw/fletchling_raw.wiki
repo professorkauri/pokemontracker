@@ -1,0 +1,602 @@
+{{PokémonPrevNext/Head|type=Normal|type2=Flying}}
+{{PokémonPrevNext/GO|species=Fletchling}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0660|prev=Diggersby|nextnum=0662|next=Fletchinder|round=none}}
+{{PokémonPrevNext/Disambig|species=Fletchling}}
+|}
+{{Pokémon Infobox
+|name=Fletchling
+|jname=ヤヤコマ
+|tmname=Yayakoma
+|category=Tiny Robin
+|typebox=1
+|type1=Normal
+|type2=Flying
+|abilityn=d
+|ability1=Big Pecks
+|abilityd=Gale Wings
+|ndex=0661
+|height-ftin=1'00"
+|height-m=0.3
+|weight-lbs=3.7
+|weight-kg=1.7
+|egggroupn=1
+|egggroup1=Flying
+|gendercode=127
+|eggcycles=15
+|evtotal=1
+|evsp=1
+|expyield=56
+|lv100exp=1,059,860
+|color=Red
+|catchrate=255
+|body=09
+|generation=6
+|friendship=70
+}}
+'''Fletchling''' ([[List of Japanese Pokémon names|Japanese]]: '''ヤヤコマ''' ''Yayakoma'') is a dual-type {{2t|Normal|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] into {{p|Fletchinder}} starting at [[level]] 17, which evolves into {{p|Talonflame}} starting at level 35.
+
+==Biology==
+Fletchling is a small, avian {{OBP|Pokémon|species}} similar in appearance to a {{wp|Japanese robin|robin}}. It has a reddish-orange head with a triangular yellow mark on the back of each eye. Its body and wings are gray, and there are white tips on the wings. It has a long, black tail with a white V-shaped marking near the tip. The tail ends in two points and has two feathers sticking out at the base, resembling the {{wp|fletching}} on the end of an arrow. Its legs, small beak, and eyes are black. The legs are thin and spindly, with two toes facing forward and one facing backward on each foot.
+
+Fletchling is said to be very friendly and is well known for its beautiful songs, which are in fact sounds of warning. It communicates by using chirps and moving its tailfeathers to signal others of its kind. In spite of its typically peaceful disposition, it is relentless in battle and very territorial, attacking perceived threats mercilessly. Its body is warm and doubles in temperature when startled or excited. This increase in temperature spikes hormone production in its body. It can burn someone if they touch it with their bare hands. Fletchling live in both rural and urban areas, and once had massive territorial fights with {{p|Squawkabilly}} in the [[Paldea]] region.
+
+Fletchling and its Evolutions are the [[Signature Ability|only known Pokémon]] that can have {{a|Gale Wings}} as an [[Ability]].
+
+===Evolution===
+Fletchling evolves into {{p|Fletchinder}}, which evolves into {{p|Talonflame}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Normal
+|type2=Flying
+|pictype=art
+|no1=0661
+|name1=Fletchling
+|type1-1=Normal
+|type2-1=Flying
+|evo1=
+|no2=0662
+|name2=Fletchinder
+|type1-2=Fire
+|type2-2=Flying
+|evo2=
+|no3=0663
+|name3=Talonflame
+|type1-3=Fire
+|type2-3=Flying}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Normal|type2=Flying}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=014|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=These friendly Pokémon send signals to one another with beautiful chirps and tail-feather movements.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Despite the beauty of its lilting voice, it's merciless to intruders that enter its territory.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=These friendly Pokémon send signals to one another with beautiful chirps and tail-feather movements.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Despite the beauty of its lilting voice, it's merciless to intruders that enter its territory.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=158|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=192|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=This amiable Pokémon is easy to train. But when battle is joined, it shows its ferocious side.}}
+{{Dex/Entry1|v=Moon|entry=When it's excited, its temperature can double, spiking hormone production in its body.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=While it's an amiable Pokémon, if you touch it unexpectedly, it will heat up its body in an instant, and you'll be burned.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Its body is always warm. Trainers who live in cold areas apparently sleep with it in their bed.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=022|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Its melodious cries are actually warnings. Fletchling will mercilessly peck at anything that enters its territory.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=When this Pokémon gets excited, its body temperature increases sharply. If you touch a Fletchling with bare hands, you might get burned.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=19|reg2=Kitakami|reg3=Blueberry|num3=87|reg4=Lumiose|num4=010|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=This Pokémon is normally calm, but once it enters battle, its hormonal balance changes and it becomes aggressive.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Fletchling can be found in both rural and urban areas. They once had a huge territorial dispute with {{p|Squawkabilly}}. Fights broke out all over town.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Despite the beauty of its lilting voice, it's merciless to intruders that enter its territory.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{flying color dark}}; background:#{{normal color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{flying color dark}}; background:#{{normal color light}}| [[File:Pokédex Image Fletchling SM.png|x200px]]
+|style="border:2px solid #{{normal color light}}; background:#{{normal color light}} | [[File:Pokédex Image Fletchling SV.png|x200px]]
+|style="border:2px solid #{{normal color light}}; background:#{{normal color light}} | [[File:Pokédex Image Fletchling SV Blueberry.png|x200px]]
+|-
+| Fletchling in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Fletchling in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Fletchling in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Normal|type2=Flying}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Route]]s {{rtn|2|Kalos}} and {{rtn|3|Kalos}}, [[Santalune Forest]]}}
+{{Availability/Entry2/None||v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Wela Volcano Park]], [[Poké Pelago]]{{tt|*|Only begin appearing after the player reaches Ula'Ula Island}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area={{rt|8|Alola}}, [[Wela Volcano Park]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Challenge Road]], [[Loop Lagoon]], [[Potbottom Desert]]<br>[[Fields of Honor/Dens|Fields of Honor]], [[Loop Lagoon/Dens|Loop Lagoon]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area One)|Area One]], [[South Province (Area Two)|Area Two]], [[South Province (Area Five)|Area Five]], [[Poco Path]]<br>South Province: [[South Province (Area Two)|Area Two]] ({{t|Fire}} {{Tera}} [[Type]])<br>[[Tera Raid Battle]]s ({{DL|List of 2★ Tera Raid Battles (Paldea)|Fletchling|2★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Coastal Biome]], [[Torchlit Labyrinth]], [[Canyon Biome]]}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area=[[Vernal Avenue]]‚ [[Estival Avenue]]‚ [[Autumnal Avenue]]<br>'''[[Vert District]]:''' [[Vert District]]{{tt|*|One spawner on a lamp post at the Lumi Cab taxi stand east of Station Front}}‚ [[Vert Street]], [[South Boulevard]], [[Vert Sector 1]]‚ [[Vert Sector 2]]‚ [[Vert Sector 3]]‚ [[Vert Sector 4]]‚ [[Vert Sector 5]]‚ [[Vert Sector 6]]‚ [[Vert Sector 7]]‚ [[Vert Sector 8]]‚ [[Vert Sector 9]], [[Wild Zone 1]]<br>'''[[Bleu District]]:''' [[Bleu Street]]‚ [[South Boulevard]]‚ [[Aymlis Park]]‚ [[Bleu Sector 3]]‚ [[Bleu Sector 4]]‚ [[Bleu Sector 5]]‚ [[Bleu Sector 6]]‚ [[Bleu Sector 7]]‚ [[Bleu Sector 8]]<br>'''[[Magenta District]]:''' [[Magenta Sector 1]]‚ [[Magenta Sector 2]]‚ [[Magenta Sector 3]]‚ [[Magenta Sector 4]]‚ [[Magenta Sector 6]]‚ [[Magenta Sector 7]]‚ [[Magenta Sector 8]]‚ [[Magenta Sector 9]]<br>'''[[Rouge District]]:''' [[Rouge Street]]‚ [[North Boulevard]]‚ [[Rouge Sector 1]]‚ [[Rouge Sector 3]]‚ [[Rouge Sector 5]]‚ [[Rouge Sector 6]]‚ [[Rouge Sector 7]]‚ [[Rouge Sector 8]]‚ [[Wild Zone 3]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]<br>'''[[Jaune District]]:''' [[Jaune Street]]‚ [[North Boulevard]]‚ [[Saison Canalside]]‚ [[Jaune Sector 2]]‚ [[Jaune Sector 3]]‚ [[Jaune Sector 5]]‚ [[Jaune Sector 6]]‚ [[Jaune Sector 7]]‚ [[Jaune Sector 9]]‚ [[Jaune Sector 11]]‚ [[Jaune Sector 12]]‚ <br>'''[[Centrico Plaza]]:''' [[Centrico Plaza]]{{tt|*|One spawner southeast of the square near Saison Canalside}}‚ [[Wild Zone 20]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★ & 3★ [[List of Flying-type hyperspace wild zones|Flying-type wild zones]], 3★ [[List of Fire-type hyperspace wild zones|Fire-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Normal|type2=Flying}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Island of Haste#Stage 3|Island of Haste: Stage 3]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Ember Mountains#Fireweed Field|Ember Mountains: Fireweed Field]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 09|Area 09: Stage 02]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Snorlax Sea]], [[Entei Sea]], [[Aegislash Sea]], [[Greninja Sea]], [[Entei Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: [[Pokémon Safari/2015-Feb. 2018#Fifth release|''Pokémon Safari'']] <small>(Fifth release)</small>}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Trainer Lodge]] Friendship Level 100: {{sync|Serena|Fletchling}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Normal
+|type2=Flying
+|HP=45
+|Attack=50
+|Defense=43
+|SpAtk=40
+|SpDef=38
+|Speed=62}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Normal
+|type2=Flying
+|Normal=100
+|Fighting=100
+|Flying=100
+|Poison=100
+|Ground=0
+|Rock=200
+|Bug=50
+|Ghost=0
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=50
+|Electric=200
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|flying=yes
+|newground=1
+|normal=yes
+|newghost=1}}
+
+===Learnset===
+Fletchling is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Fletchling|Normal|Flying|6}}
+{{learnlist/level9|1|Peck|Flying|Physical|35|100|35||'''}}
+{{learnlist/level9|1|Growl|Normal|Status|—|100|40}}
+{{learnlist/level9|5|Quick Attack|Normal|Physical|40|100|30||'''}}
+{{learnlist/level9|10|Ember|Fire|Special|40|100|25||''}}
+{{learnlist/level9|15|Flail|Normal|Physical|—|100|15||'''}}
+{{learnlist/level9|20|Acrobatics|Flying|Physical|55|100|15||'''}}
+{{learnlist/level9|25|Agility|Psychic|Status|—|—|30}}
+{{learnlist/level9|30|Aerial Ace|Flying|Physical|60|—|20||'''}}
+{{learnlist/level9|35|Tailwind|Flying|Status|—|—|15}}
+{{learnlist/level9|40|Steel Wing|Steel|Physical|70|90|25}}
+{{learnlist/level9|45|Roost|Flying|Status|—|—|5}}
+{{learnlist/level9|50|Fly|Flying|Physical|90|95|15||'''}}
+{{learnlist/levelf/9|Fletchling|Normal|Flying|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Fletchling|Normal|Flying|6}}
+{{learnlist/levelZA|1|10|Growl|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Peck|Flying|Physical|35|6||'''}}
+{{learnlist/levelZA|8|11|Quick Attack|Normal|Physical|30|3||'''}}
+{{learnlist/levelZA|12|15|Ember|Fire|Special|40|6||''}}
+{{learnlist/levelZA|16|19|Feather Dance|Flying|Status|—|10}}
+{{learnlist/levelZA|20|23|Whirlwind|Normal|Status|—|7}}
+{{learnlist/levelZA|25|28|Flame Wheel|Fire|Physical|60|6||''}}
+{{learnlist/levelZA|30|33|Steel Wing|Steel|Physical|70|7}}
+{{learnlist/levelZA|35|38|Air Slash|Flying|Special|75|7||'''}}
+{{learnlist/levelZA|40|43|Agility|Psychic|Status|—|12}}
+{{learnlist/levelZA|45|48|Flare Blitz|Fire|Physical|120|8||''}}
+{{learnlist/levelf/9|Fletchling|Normal|Flying|6}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Fletchling|Normal|Flying|6}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||'''}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM014|Acrobatics|Flying|Physical|55|100|15||'''}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||'''}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20||'''}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||'''}}
+{{learnlist/tm9|TM038|Flame Charge|Fire|Physical|50|100|20||''}}
+{{learnlist/tm9|TM040|Air Cutter|Flying|Special|60|95|25||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM060|U-turn|Bug|Physical|70|100|20}}
+{{learnlist/tm9|TM065|Air Slash|Flying|Special|75|95|15||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM097|Fly|Flying|Physical|90|95|15||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM113|Tailwind|Flying|Status|—|—|15}}
+{{learnlist/tm9|TM118|Heat Wave|Fire|Special|95|90|10||''}}
+{{learnlist/tm9|TM157|Overheat|Fire|Special|130|90|5||''}}
+{{learnlist/tm9|TM160|Hurricane|Flying|Special|110|70|10||'''}}
+{{learnlist/tm9|TM164|Brave Bird|Flying|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM165|Flare Blitz|Fire|Physical|120|100|15||''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||'''}}
+{{learnlist/tm9|TM197|Dual Wingbeat|Flying|Physical|40|90|10||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM216|Feather Dance|Flying|Status|—|100|15}}
+{{learnlist/tmf/9|Fletchling|Normal|Flying|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Fletchling|Normal|Flying|6}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM022|Aerial Ace|Flying|Physical|60|9||'''}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5||'''}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM043|Fly|Flying|Physical|90|12||'''}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM050|Overheat|Fire|Special|130|10||''}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM068|Heat Wave|Fire|Special|95|9||''}}
+{{learnlist/tmZA|TM079|Hurricane|Flying|Special|110|10||'''}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM094|Whirlwind|Normal|Status|—|7}}
+{{learnlist/tmZA|TM104|Flare Blitz|Fire|Physical|120|8||''}}
+{{learnlist/tmZA|TM114|Flame Charge|Fire|Physical|50|6||''}}
+{{learnlist/tmZA|TM134|Dual Wingbeat|Flying|Physical|45|6||'''}}
+{{learnlist/tmf/9|Fletchling|Normal|Flying|6}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Fletchling|Normal|Flying|6}}
+{{learnlist/breed9|{{MSP/H|0163|Hoothoot}}{{MSP/H|0164|Noctowl}}{{MSP/H|0580|Ducklett}}{{MSP/H|0581|Swanna}}{{MSP/H|0627|Rufflet}}{{MSP/H|0628|Braviary}}{{MSP/H|0628-Hisui|Braviary}}{{tt|*|Noctowl could not learn Defog via level-up prior to Version 3.0.0}}|Defog|Flying|Status|—|—|15|grid=8}}
+{{learnlist/breed9|{{MSP/H|0662|Fletchinder}}{{MSP/H|0663|Talonflame}}|Flame Charge|Fire|Physical|50|100|20||''|grid=8}}
+{{learnlist/breed9|{{MSP/H|0701|Hawlucha}}|Quick Guard|Fighting|Status|—|—|15|*|grid=8}}
+{{learnlist/breedf/9|Fletchling|Normal|Flying|6}}
+
+====Special moves====
+{{learnlist/eventh/9|Fletchling|Normal|Flying|6}}
+{{learnlist/event9|[[South Province (Area Two)|Wild Tera Pokémon]]|Flame Charge|Fire|Physical|50|100|20||''}}
+{{learnlist/eventf/9|Fletchling|Normal|Flying|6}}
+
+===Side game data===
+{{Spindata/Head|type=Normal|type2=Flying}}
+{{Spindata/PSMD|col=6|type=Normal|ndex=661
+|coset=3
+|conto={{p|Starly}}
+|recruitment=Talk to in [[Lively Town]]
+|P1=It's fun to hang around in [[Lively Town]]. But adventure is fun, too!
+|P2=Eep… I'm burned out… Help me…
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Normal|ndex=661
+|walk=1.45
+|hp=46
+|attack=66
+|defense=45
+|speed=60
+}}
+|-
+{{Spindata/Picross|col=6|type=Flying|pokemon=Fletchling
+|skill=Hyper Scan
+|maxsize=10
+|rank=Normal
+|activation=Anytime
+|recovery=00:30
+|effect=It scans the grid and fixes incorrect squares.
+|uses=3
+|squares=3
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Flying|ndex=661
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Flying|ndex=661|num=371
+|min=40
+|max=90
+|raisemaxlevel=5
+|skill=Counterattack
+|skilldesc=Deals even more damage the more disruptions there are.
+}}
+|-
+{{Spindata/GO|col=6|type=Normal|ndex=661
+|hatch=2 km
+|buddy=1
+|candy=Fletchling
+|evocandy=25
+|stamina=128
+|attack=95
+|defense=80
+|fast={{m|Peck}}, {{m|Quick Attack}}
+|special={{m|Aerial Ace}}, {{m|Heat Wave}}, {{m|Swift}}, {{m|Fly}}{{tt|*|From December 1, 2023 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+In {{g|GO}}, Fletchling can be obtained by completing 1/4 of the {{OBP|Ticketed event|GO|Ticketed Special Research}}, ''The Bravest Bird''.
+
+===Evolution data===
+{{Evobox-3
+|type1=Normal
+|type2=Flying
+|pictype=art
+|no1=0661
+|name1=Fletchling
+|type1-1=Normal
+|type2-1=Flying
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 17}}
+|no2=0662
+|name2=Fletchinder
+|type1-2=Fire
+|type2-2=Flying
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 35}}
+|no3=0663
+|name3=Talonflame
+|type1-3=Fire
+|type2-3=Flying}}
+
+===Sprites===
+{{Spritebox/Header|type=Normal|type2=Flying}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6|ndex=661|crop=53}}
+{{Spritebox/7|ndex=661|crop=49}}
+{{Spritebox/8|ndex=661}}
+<!--{{Spritebox/9|ndex=0661}}-->
+{{Spritebox/HOME|ndex=0661}}
+{{Spritebox/Footer|661|Fletchling}}
+
+==In animation==
+[[File:Gota Fletchling.png|thumb|250px|Fletchling in {{aniseries|HZ}}]]
+[[File:Fletchling Terastal.png|thumb|250px|{{Tera}}stallized Fletchling in ''Pokémon Horizons: The Series'']]
+===Main series===
+====Major appearances====
+=====[[Ash's Fletchling]]=====
+{{Ash}}'s Fletchling debuted in ''[[XY003|A Battle of Aerial Mobility!]]''. It was first shown stealing a [[Berry]] {{an|Bonnie}} was trying to give to a {{pkmn2|wild}} {{TP|Clemont|Dedenne}}. As a result, Ash used his {{AP|Froakie}} to battle it several times, until Ash finally succeeded in catching it. Fletchling evolved into a Fletchinder in ''[[XY036|Battles in the Sky!]]''. It later evolved into a Talonflame in ''[[XY086|A Legendary Photo Op!]]''.
+
+=====Other=====
+Fletchling debuted in ''[[XY001|Kalos, Where Dreams and Adventures Begin!]]'', under the ownership of {{kal|Grace}}. In the episode, she used Fletchling to wake her daughter {{an|Serena}} up. It physically reappeared in ''[[XY002|Lumiose City Pursuit!]]'' and ''[[XY003|A Battle of Aerial Mobility!]]'', and during a flashback in ''[[XY060|A Showcase Debut!]]''. It appeared again in ''[[XY080|Performing with Fiery Charm!]]'', where it watched Serena competing in the [[Dendemille Town]] Pokémon Showcase; and in ''[[XY112|Master Class is in Session!]]'', where it watched Serena's Master Class [[Pokémon Showcase]].
+
+A Fletchling appeared in ''[[XY020|Breaking Titles at the Chateau!]]'', under the ownership of [[Chester]]. It was used at the [[Battle Chateau]], where it went up against [[Ash's Pikachu]] but was defeated by his {{m|Thunderbolt}}.
+
+A Fletchling debuted in ''[[XY060|A Showcase Debut!]]'', under the ownership of [[Clarice]]. It was seen participating in the [[Coumarine City]] [[Pokémon Showcase]]. Clarice's Fletchling later reappeared in ''[[XY109|Master Class Choices!]]'', where it competed alongside its Trainer in the [[Fleurrh City]] Pokémon Showcase. It appeared again in ''[[XY112|Master Class Is in Session!]]'' and ''[[XY113|Performing a Pathway to the Future!]]'', where it competed alongside its Trainer in the {{ci|Gloire}} Master Class Showcase.
+
+Three Fletchling appeared in the Hoopa's Surprise Ring Adventures short ''{{DL|Hoopa's Surprise Ring Adventures|Flying in the Air}}''. They were among the immense {{type|Flying}} Pokémon summoned by {{an|Hoopa}} to create wind for Ash and {{AP|Pikachu}}, but their combined {{m|Gust}} was too much for them and sent them blasting off.
+
+====Minor appearances====
+A Fletchling appeared in ''[[XY002|Lumiose City Pursuit!]]''.
+
+A Fletchling appeared in ''[[XY016|A Jolting Switcheroo!]]''.
+
+Five Fletchling appeared in ''[[XY018|Awakening the Sleeping Giant!]]''.
+
+A {{pkmn|Trainer}}'s Fletchling appeared in ''[[XY026|A Battle by Any Other Name!]]''.
+
+Multiple Fletchling appeared in ''[[M17|Diancie and the Cocoon of Destruction]]''.
+
+A Trainer's Fletchling appeared in ''[[XY039|Summer of Discovery!]]'', ''[[XY040|Day Three Blockbusters!]]'', ''[[XY041|Foggy Pokémon Orienteering!]]'', and ''[[XY042|Battling Into the Hall of Fame!]]'', where it was one of the Pokémon that participated in the [[Pokémon Summer Camp]].
+
+A Trainer's Fletchling appeared in ''[[XY084|Adventures in Running Errands!]]''.
+
+A Trainer's Fletchling appeared in ''[[XY091|A Performance Pop Quiz!]]''.
+
+Five Fletchling appeared in ''[[XY121|Seeing the Forest for the Trees!]]''.
+
+Multiple Fletchling appeared in ''[[XY125|A League of His Own!]]'', where they were released from the inside of a giant {{i|Poké Ball}}, as part of the opening ceremony for the [[Lumiose Conference]].
+
+Multiple Fletchling appeared in ''[[M19|Volcanion and the Mechanical Marvel]]'' as residents of the [[Nebel Plateau]]. One Fletchling alerted the group to an {{p|Amaura}} that had been injured during an attack by a [[Pokémon hunter]].
+
+A Trainer's Fletchling appeared in ''[[XY138|The First Day of the Rest of Your Life!]]''.
+
+Four Fletchling appeared in ''[[XY140|Till We Compete Again!]]'', with two of them under the ownership of a Trainer and the other two being wild.
+
+Four Fletchling appeared during a flashback in ''[[XYS05|The Legend of X, Y, and Z!]]''. One was under the ownership of a Trainer and the other three were wild.
+
+A Fletchling appeared in ''[[SM008|Lillie's Egg-xhilarating Challenge!]]'', where it was among the Pokémon playing in {{an|Lillie}}'s garden. It appeared again in ''[[SM030|The Ol' Raise and Switch!]]''.
+
+A Fletchling appeared in ''[[SM029|Lulled to La-La Land!]]'' during a fantasy.
+
+Seven Fletchling appeared in ''[[SM032|Treasure Hunt, Akala Style!]]''
+
+Multiple Fletchling appeared in ''[[SM046|Deceiving Appearances!]]'', where they were among the Pokémon seen at [[Aether Paradise]]. Some of them appeared again in ''[[SM096|Don't Ignore the Small Stufful!]]''.
+
+Three Fletchling appeared in ''[[SM059|Tasting the Bitter with the Sweet!]]'', with one appearing in a flashback.
+
+A Trainer's Fletchling appeared in ''[[SM083|Dummy, You Shrunk the Kids!]]''.
+
+Two Trainers' Fletchling appeared in ''[[SM090|Securing the Future!]]'', where they joined the rest of [[Alola]] in showering {{an|Necrozma}} with light so it could return to its {{DL|List of Pokémon with form differences|Necrozma|true form}}.
+
+Multiple Fletchling appeared in ''[[SM127|Chasing Memories, Creating Dreams!]]''. Many of them flew off as {{an|Gladion}} and his {{TP|Gladion|Umbreon}} got near them, whilst one remained and watched before flying off as well.
+
+A Fletchling appeared in ''[[SM131|The Battlefield of Truth and Love!]]'', where it was among the Pokémon watching {{an|Bewear}} and {{an|Stufful}} put on a performance in their hot springs.
+
+Two Fletchling appeared in ''[[SM141|Exhibition Unmasked!]]'', with one under the ownership of a Trainer and the other being wild.
+
+A {{DL|List of Goh's Pokémon|Fletchling}} appeared in ''[[JN025|A Festival Reunion!]]'', where it was among the Pokémon caught by [[Goh]] while in [[Kalos]]. Four additional Fletchling also appeared in the episode. Goh's Fletchling has since made further appearances in {{aniseries|JN}}.
+
+A Trainer's Fletchling appeared in ''[[JN103|The Future is Now, Thanks to Strategy!]]''.
+
+Three Fletchling appeared in ''[[JN137|The Road Most Traveled!]]''.
+
+Multiple Fletchling appeared in ''[[HZ011|Arboliva's Forest]]''.
+
+A Trainer's Fletchling appeared in ''[[HZ039|Tinkatink's Ideal Hammer]]''.
+
+A Student's Fletchling appeared in ''[[HZ046|Welcome to Naranja Academy!]]''. Another one, {{Tera}}stallized into a {{t|Fire}} [[type]], appeared as an image.
+
+A Fletchling appeared in ''[[HZ057|The Terapagos I Don't Know]]'', under the ownership of a student.
+
+Multiple Fletchling appeared in ''[[HZ085|The Pokémon Paradise of Laqua!]]'', among the Pokémon living in [[Laqua]].
+
+A Trainer's Fletchling appeared in ''[[HZ112|Mega Evolution - Roy]]''.
+
+A Trainer's Fletchling appeared in ''[[HZ136|Stellar Finale]]''.
+
+A Fletchling appeared in [[HZ143]].
+
+A Trainer's Fletchling appeared in [[HZ147]].
+
+A Fletchling appeared in [[HZ150]], where a young boy called [[Gōta]] was trying to catch it as his first Pokémon, which he eventually did after a few attempts.
+
+A Trainer's Fletchling appeared in [[HZ154]], during a flashback.
+
+====Pokédex entries====
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY003|Fletchling|Ash's Pokédex|Fletchling, the Tiny Robin Pokémon. Although Fletchling's chirp is quite beautiful to hear, it is relentlessly tough with those who enter its territory.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===Pokémon: Paldean Winds===
+Four Fletchling appeared in ''[[PPW01|Breathe Out]]''.
+
+A wild Fletchling appeared in ''[[PPW04|Breathe Together]]''.
+
+===POKÉTOON===
+Multiple Fletchling appeared in ''[[PT12|My Gogoat Journey]]''.
+
+A Fletchling living at a [[Safari Zone]] appeared in ''[[PT14|The Chansey Chase]]''.
+
+Three Fletchling appeared in ''[[PT15|The Legend of Capsakid]]''.
+
+Two Fletchling appeared in ''[[PT19|Another Day with Gardevoir]]''.
+
+==In the manga==
+[[File:Y Fletchy Fletchling.png|thumb|200px|Fletchling in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+{{main|Fletchy}}
+{{adv|Y}} owns a female Fletchling [[nickname]]d Fletchy, which first appeared in ''[[PS549|An X-cuse to Come Out and Play]]''. She was seen with her {{pkmn|Trainer}} as Y tried convincing {{adv|X}} to get out of his house. She later evolved during a {{pkmn|battle}} against several {{tc|Sky Trainer}}s that were being controlled by [[Celosia]]'s {{p|Aegislash}}.
+
+A Fletchling appeared in a flashback in ''[[PS582|Pinsir Glares]]''.
+
+A Fletchling appeared in ''[[PS588|Chesnaught Protects]]'' as a resident of the [[Pokémon Village]].
+
+Multiple Fletchling appeared in ''[[PASV05|Challenge! DJ Giacomo!!]]''.
+
+==In the TCG==
+{{main|Fletchling (TCG)}}
+==Other appearances==
+[[File:Fletchling 3DS trophy SSB4.png|thumb|150px|Fletching trophy in Super Smash Bros. for 3DS]]
+===[[Super Smash Bros. for Nintendo 3DS/Wii U]]===
+Fletchling appears as a {{i|Poké Ball}} summon. It jumps around and {{m|peck}}s opponents. It can fly to reach nearby platforms or come back to the stage if needed.
+
+Fletching also appears as a trophy in both versions of the game.
+
+====Trophy information====
+'''NA''': ''These Normal/Flying-type Pokémon are a popular choice with trainers, thanks to their beautiful voices and friendly personalities. They're found all over the cities of the Kalos region. They are quite territorial, however, and aren't afraid to use Peck on anyone who trespasses.''
+
+'''PAL''': ''Fletchling, the Tiny Robin Pokémon. This Normal- and Flying- Pokémon is often seen in cities in the Kalos region. It's popular with trainers due to its friendly personality and beautiful voice. However, they can be very territorial, and if you bring one out in battle, it won't hesitate to use Peck on one of your opponents.''
+
+===[[Super Smash Bros. Ultimate]]===
+Fletchling returns as a Pokémon summoned from the Poké Ball, retaining the same behavior from the previous game.
+{{-}}
+
+==Trivia==
+* Fletchling is the only regional bird Pokémon to have its primary type changed upon [[Evolution]].
+
+===Concept and development===
+Fletchling was designed by [[Saya Tsuruta]].<ref>[[Pokémon Trading Card Game: Online Illustration Exhibition]]: Commentary by Saya Tsuruta on [[Fletchling (Unified Minds 179)]]</ref>
+
+===Origin===
+Fletchling seems to be based on a {{wp|Japanese robin}}. Its tail design and name might suggest that it was also based in part on an arrow.
+
+====Name origin====
+Fletchling may be a combination of ''{{wp|fletching}}'' (fin-shaped stabilizers on arrows, typically made from feathers) and ''{{wp|fledge|fledgling}}'' or ''{{wp|hatchling}}''.
+
+Yayakoma may be a combination of 矢 ''ya'' (arrow), 稚児 ''yayako'' (baby), and 駒鳥 ''komadori'' ({{wp|Japanese robin}}).
+
+==In other languages==
+{{Other languages|type=Normal|type2=Flying
+|ja=ヤヤコマ ''Yayakoma''|jameaning=From 矢 ''ya'' (arrow), 稚児 ''yayako'' ( baby), and 駒鳥 ''komadori'' (Japanese Robin)
+|fr=Passerouge|frmeaning=From ''passereau'' ({{wp|passerine|passerine}}) and ''rouge-gorge'' (redbreast, robin)
+|es=Fletchling|esmeaning=Same as English name
+|de=Dartiri|demeaning=From ''dart'' and ''tirilieren'' (to warble or trill)
+|it=Fletchling|itmeaning=Same as English name
+|ko=화살꼬빈 ''Hwasal'kkobin''|komeaning=From 화살 ''hwasal'' (arrow), 꼬마 ''kkoma'' (little kid), and ''robin''
+|zh_cmn=小箭雀 ''Xiǎojiànquè''|zh_cmnmeaning=From 小 ''xiǎo'' (small), 箭 ''jiàn'' (arrow), and 雀 ''què'' (sparrow)
+|zh_yue=小箭雀 ''Síujinjeuk''|zh_yuemeaning=From 小 ''síu'' (small), 箭 ''jin'' (arrow), and 雀 ''jeuk'' (sparrow)
+|pt_br=Fletchling|pt_brmeaning=Same as English name
+|he=פלטצ'לינג ''Fletchlin''|hemeaning=Transcription of English name
+|hi=ऐरोबिन ''Arrobin''|himeaning=From ''arrow'' and ''robin''
+|ru=Флетчлинг ''Fletchling''|rumeaning=Transcription of English name
+|th=ยายาโคมะ ''Yayakhoma''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Ash's Fletchling]]
+* [[Fletchy]]
+* [[Talonflame (UNITE)]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/6|ndex=0661|name=Fletchling|url=fletchling}}
+
+{{Smash Bros.}}{{PokémonPrevNext/Head|type=Normal |type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Normal |prevnum=0660|prev=Diggersby|nextnum=0662|next=Fletchinder}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category:Pokémon that lose a type upon evolving]]
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Dartiri]]
+[[es:Fletchling]]
+[[fr:Passerouge]]
+[[it:Fletchling]]
+[[ja:ヤヤコマ]]
+[[zh:小箭雀]]

@@ -1,0 +1,828 @@
+{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/GO|species=Staryu}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0119|prev=Seaking|nextnum=0121|next=Starmie|round=none}}
+{{PokémonPrevNext/Disambig|species=Staryu}}
+|}
+{{Pokémon Infobox
+|name=Staryu
+|jname=ヒトデマン
+|tmname=Hitodeman
+|ndex=0120
+|typebox=1
+|type1=Water
+|category={{tt|Star Shape|STARSHAPE before Generation III}}
+|height-ftin=2'07"
+|height-m=0.8
+|weight-lbs=76.1
+|weight-kg=34.5
+|abilityn=d
+|ability1=Illuminate
+|ability2=Natural Cure
+|abilityd=Analytic
+|egggroupn=1
+|egggroup1=Water 3
+|eggcycles=20
+|evtotal=1
+|evsp=1
+|expyield=68
+|oldexp=106
+|lv100exp=1,250,000
+|gendercode=255
+|color=Brown
+|catchrate=225
+|body=05
+|generation=1
+|friendship=70
+}}
+'''Staryu''' ([[List of Japanese Pokémon names|Japanese]]: '''ヒトデマン''' ''Hitodeman'') is a {{type|Water}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+It [[Evolution|evolve]]s into {{p|Starmie}} when exposed to a [[Water Stone]].
+
+==Biology==
+Staryu is a golden-brown, {{wp|echinoderm}} {{OBP|Pokémon|species}} with faceted skin and five appendages. These appendages surround an exterior organ called the core. The core resembles a golden metal casing with a red gem in the center, which is held in place by a golden ring looped around Staryu's lower left point. Staryu have no jointed limbs to speak of, instead using their psychic powers to move themselves around. If any of Staryu's appendages are lost or eaten by predators like {{p|Lumineon}}, it is unharmed and can grow them back with ease provided the core is still intact.
+
+When the sun goes down, Staryu's core glows its brightest. Many Staryu will float from the seafloor to the surface and align themselves with stars of the night sky as their core flickers, displaying a connection with the celestial bodies of space. In the {{aniseries|OS}} episode ''[[EP091|Bye Bye Psyduck]]'', it is shown that if Staryu becomes weak, its core will grow faint and flash slowly. During the ends of summer, groups of Staryu tend to gather while lighting up in a steady rhythm. Staryu can be found at the very bottom of the ocean on the {{DL|List of Pokémon by habitat|Sea Pokémon|seafloors}}. However, there are times when Staryu finds itself in rivers that lead into the ocean, as seen in [[Pokémon Snap]].
+
+In [[An Illustrated Book of POCKET MONSTERS]] and the original Japanese version of the ''Pokémon the Series: The Beginning'' episode ''[[EP007|The Water Flowers of Cerulean City]]'', Staryu is classified as {{wp|Hermaphrodite|hermaphroditic}}.
+
+Prior to [[Generation IV]], Staryu was the [[Signature move|only known Pokémon]] capable of learning the move {{m|Camouflage}}.
+
+===Evolution===
+Staryu evolves into {{p|Starmie}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Water
+|pictype=art
+|no1=0120
+|name1=Staryu
+|type1-1=Water
+|evo1=
+|no2=0121
+|name2=Starmie
+|type1-2=Water
+|type2-2=Psychic}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Pinball}}: A Staryu appears on the Red Table; however, it is merely decoration.
+
+===Pokédex entries===
+{{Dex/Header|type=Water}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=120}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=An enigmatic {{ScPkmn}} that can effortlessly regenerate any appendage it loses in battle.}}
+{{Dex/Entry1|v=Yellow|entry=As long as the center section is unharmed, it can grow back fully even if it is chopped to bits.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=It is capable of growing back any portion of its body that is cut off. At night, the center core glows with a red light.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=167}}
+{{Dex/Entry1|v=Gold|entry=At night, the center of its body slowly flickers with the same rhythm as a human heartbeat.}}
+{{Dex/Entry1|v=Silver|entry=Even if its body is torn, it can regenerate as long as the glowing central core remains intact.}}
+{{Dex/Entry1|v=Crystal|entry=When the stars twinkle at night, it floats up from the sea floor, and its body's center core flickers.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=At night, the center of its body slowly flickers with the same rhythm as a human heartbeat. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Even if its body is torn, it can regenerate as long as the glowing central core remains intact. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|num1=143|reg2=Kanto|num2=120}}
+{{Dex/Entry1|v=Ruby|t=FFF|entry=<sc>Staryu</sc>'s center section has an organ called the core that shines bright red. If you go to a beach toward the end of summer, the glowing cores of these {{ScPkmn}} look like the stars in the sky.}}
+{{Dex/Entry1|v=Sapphire|t=FFF|entry=<sc>Staryu</sc> apparently communicates with the stars in the night sky by flashing the red core at the center of its body. If parts of its body are torn, this {{ScPkmn}} simply regenerates the missing pieces and limbs.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=It gathers with others in the night and makes its red core glow on and off with the twinkling stars. It can regenerate limbs if they are severed from its body.}}
+{{Dex/Entry1|v=FireRed|entry=It appears in large numbers by seashores. At night, its central core flashes with a red light.}}
+{{Dex/Entry1|v=LeafGreen|entry=An enigmatic {{ScPkmn}} that can effortlessly regenerate any appendage it loses in battle.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=169}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=If its body is torn, it can grow back if the red core remains. The core flashes at midnight.}}
+{{Dex/Entry1|v=HeartGold|entry=At night, the middle of its body slowly flickers with the same rhythm as a human heartbeat.}}
+{{Dex/Entry1|v=SoulSilver|entry=Even if its body is torn, it can regenerate as long as the glowing central core remains intact.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=238|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=If its body is torn, it can grow back if the red core remains. The core flashes at midnight.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=As long as its red core remains, it can regenerate its body instantly, even if it's torn apart.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=034|reg3=Mountain Kalos|reg4=Hoenn|num4=148}}
+{{Dex/Entry1|v=X|t=FFF|entry=Even if its body is torn, it can regenerate as long as the glowing central core remains intact.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It appears in large numbers by seashores. At night, its central core flashes with a red light.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Staryu's center section has an organ called the core that shines bright red. If you go to a beach toward the end of summer, the glowing cores of these Pokémon look like the stars in the sky.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Staryu apparently communicates with the stars in the night sky by flashing the red core at the center of its body. If parts of its body are torn, this Pokémon simply regenerates the missing pieces and limbs.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=184|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=223|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto|num3=120}}
+{{Dex/Entry1|v=Sun|entry=Large numbers of these Pokémon make their home at the seaside. At night, a strange red glow radiates from the center of their bodies.}}
+{{Dex/Entry1|v=Moon|entry=This Pokémon gets nibbled on by {{p|Lumineon}} and others. Thanks to its red core, it regenerates fast, so it's unconcerned by their snack attacks.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=In many places, there are folktales of stardust falling into the ocean and becoming Staryu.}}	
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=No number of injuries can bother Staryu. Its amazing regenerative powers return it to its previous state in half a day!}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=As long as the center section is unharmed, this Pokémon can grow back fully even if it is chopped to bits.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=098|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=If you visit a beach at the end of summer, you'll be able to see groups of Staryu lighting up in a steady rhythm.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Fish Pokémon nibble at it, but Staryu isn't bothered. Its body regenerates quickly, even if part of it is completely torn off.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=If Staryu's body is damaged, it will regenerate as long as the red core remains. The core flashes at midnight.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=036|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Even if its body is torn, it can regenerate as long as the glowing central core remains intact.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia (Bubbly)|num1=006}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=As long as the center section is unharmed, this Pokémon can grow back fully even if it is chopped to bits.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{water color dark}}; background:#{{water color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{water color dark}}; background:#{{water color light}}| [[File:Pokédex Image Staryu SM.png|x200px]]
+|-
+| Staryu in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=water}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry2|v=Red|v2=Blue|t2=fff|area=[[Seafoam Islands]]<br>[[Route]]s {{rtn|19|Kanto}}, {{rtn|20|Kanto}}, {{rtn|21|Kanto}}, [[Cinnabar Island]], [[Seafoam Islands]] ([[Super Rod]])}}
+{{Availability/Entry1|v=Blue|ex=(Japan)|t=fff|link=Pokémon Blue Version (Japanese)|area=[[Seafoam Islands]]<br>[[Route]]s {{rtn|19|Kanto}}, {{rtn|20|Kanto}}, {{rtn|21|Kanto}}, [[Cinnabar Island]], [[Seafoam Islands]] ([[Super Rod]])}}
+{{Availability/Entry1|v=Yellow|area=[[Seafoam Islands]] ({{m|Surf|Surfing}})<br>[[Route]]s {{rtn|19|Kanto}}, {{rtn|20|Kanto}}, {{rtn|21|Kanto}}, [[Pallet Town]], {{DL|Vermilion City|Port|Vermilion Harbor}}, [[Cinnabar Island]], [[Seafoam Islands]] ([[Super Rod]])}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Route]]s {{rtn|19|Kanto}}, {{rtn|34|Johto}}, {{rtn|40|Johto}}, [[Olivine City]], [[Cianwood City]], [[Cerulean City]] and [[Cerulean Gym|Gym]], [[Cherrygrove City]], [[Union Cave]] ([[Good Rod]] and [[Super Rod]]){{Sup/t|N}}}}
+{{Availability/Entry1|v=Crystal|area=[[Route]]s {{rtn|19|Kanto}}, {{rtn|34|Johto}}, {{rtn|40|Johto}}, [[Olivine City]], [[Cianwood City]], [[Cherrygrove City]], [[Union Cave]] ([[Good Rod]] and [[Super Rod]]){{Sup/t|N}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2|v=Ruby|v2=Sapphire|t=fff|t2=fff|area=[[Lilycove City]] ([[Super Rod]])}}
+{{Availability/Entry1|v=Emerald|t=fff|area=[[Lilycove City]] ([[Super Rod]])}}
+{{Availability/Entry1/None|v=FireRed|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|v=LeafGreen|area=[[Pallet Town]], [[Vermilion City]], [[Cinnabar Island]], {{OBP|One Island|town}}, {{OBP|Five Island|town}}, [[Icefall Cave]] ([[Super Rod]])}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Sunyshore City]], [[Canalave City]] ([[Super Rod]])}}
+{{Availability/Entry1|v=Platinum|area=[[Sunyshore City]], [[Canalave City]] ([[Super Rod]])}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Route]]s {{rtn|19|Kanto}}, {{rtn|34|Johto}}, {{rtn|40|Johto}}, [[Cherrygrove City]], [[Cianwood City]], [[Union Cave]] B2F, [[Olivine City]] ([[Good Rod]] and [[Super Rod]]){{Sup/t|N}}<br>{{rt|47|Johto}} ({{m|Surf}}ing)}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|ocean}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Sea}}}}
+{{Availability/Entry1|v=Pokéwalker|color=FF3333|link=Pokéwalker|area={{pw|Beautiful Beach}} and {{pw|Beyond the Sea}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{rt|13|Unova}} ({{m|Surf}}ing or {{m|Surf}}ing in {{DL|Phenomenon|rippling water}})}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area={{rt|13|Unova}}, [[Undella Town]], [[Humilau City]] ({{m|Surf}}ing or {{m|Surf}}ing in {{DL|Phenomenon|rippling water}}) <br> [[Unova Link|Transfer]] from {{pkmn|Dream Radar}}}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{Dwa|Sparkling Sea}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=X|t=fff|area={{rt|8|Kalos}} ([[Good Rod]])}}
+{{Availability/Entry1/None|1|v=Y}}
+{{Availability/Entry1|1|v=Omega Ruby|t=fff|t2=fff|area=[[Lilycove City]], [[Team Magma Hideout]] ([[Super Rod]])}}
+{{Availability/Entry1|1|v=Alpha Sapphire|t=fff|t2=fff|area=[[Lilycove City]], [[Team Aqua Hideout]] ([[Super Rod]])}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Hano Beach]], [[Poké Pelago]]{{tt|*|Only begin appearing after the player reaches Ula'Ula Island}}<br>{{rt|7|Alola}} ([[fishing]])}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Hano Beach]], [[Poké Pelago]]<br>{{rt|7|Alola}} ([[fishing]])}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area=[[Route]]s {{rtn|18|Kanto}}, {{rtn|19|Kanto}}, and {{rtn|21|Kanto}} ([[Secret Technique|Sea Skim]])}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Challenge Beach]], [[Training Lowlands]]}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Canalave City]], [[Sunyshore City]] ([[Super Rod]])<br>[[Grand Underground]] - [[Fountainspring Cave]], [[Icy Cave]], [[Riverbank Cave]], [[Still-Water Cavern]], [[Glacial Cavern]] (After obtaining the [[National Pokédex]])}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Vert District]]:''' [[Wild Zone 2]]{{Sup/t|N}}<br>'''[[Bleu District]]:''' [[Bleu Sector 9]], [[Wild Zone 10]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (2★ & 4★ [[List of Water-type hyperspace wild zones|Water-type wild zones]], 4★ [[List of Psychic-type hyperspace wild zones|Psychic-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Water}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Snap|color={{electric color}}|area=[[Valley]]}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Red Field]]: [[Seafoam Islands]]}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Channel|color={{water color}}|area=[[Cobalt Coast|Secret Cove]]}}
+{{Availability/Entry1|v=Pinball: R&S|link=Pokémon Pinball: Ruby & Sapphire|color={{ruby color}}|t=FFF|area=Ocean ({{color2|{{ruby color}}|Ruby Field}})}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area={{PM|4|Phobos Sub}}marine, Endless Level 36, Trozei Battle, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Silver Trench]] (15F-25F), [[Grand Sea]] (15F-25F), [[Fantasy Strait]] (B15-B25)}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Fall City]], [[Safra Sea]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Brine Cave]] (B8F-B9F, Lower Brine Cave B1F-B5F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Brine Cave]] (B8F-B9F, Lower Brine Cave B1F-B5F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Puel Sea]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Bright Beach]] <small>(Normal Mode A)</small>}}
+<!--{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=}}-->
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Beach: [[Echo Valley]], [[World Axle - B1F]]}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Cove Area]]<sup>Post-game</sup>}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Chill Battle#Chill Battle|Unidentified Flying Objects]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Island of Haste#Stage 1|Island of Haste: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dewdrop Bay#Quiet Inlet|Dewdrop Bay: Quiet Inlet]] <small>(All Areas)</small>, [[Pearl Marsh#Moonlit Island|Pearl Marsh: Moonlit Island]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete {{p|Lunatone}}'s [[Connection Orb]] mission}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 10|Area 10: Stage 08]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Jirachi Sea]], [[Bulbasaur Sea]], [[Charizard Sea]]<sup>Final</sup>, [[Jirachi Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Silver Trench]] (15F-25F), [[Grand Sea]] (15F-25F)<br/>Fainted Pokémon: [[Magma Cavern]]<br/>Mystery House: [[Uproar Forest]], [[Desert Region]], [[Southern Cavern]], [[Wyvern Hill]], [[Grand Sea]], [[Far-Off Sea]], [[Remains Island]], [[Fantasy Strait]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: [[Pokémon Safari/2015-Feb. 2018#Third release|''Pokémon Safari'']] <small>(Third release)</small>}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Egg event]]s (''{{DL|Egg event|Dragon- and Water-Type Egg Event}}, {{DL|Egg event|Water- and Normal-Type Egg Event}}''): {{sync/player|egg|Staryu}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=water}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Twister Staryu|English|United States|5|November 8 to 14, 2002;<br>December 27, 2002 to January 2, 2003|link=List of PCNY event Pokémon distributions in Generation II#Twister Staryu}}
+{{eventAvail|{{gameabbrev3|RS}}|Pokémon Center New York Evolution Stone Promotion Staryu|English|United States|50|August 30 to September 4, 2003|link=List of PCNY event Pokémon distributions in Generation III#Staryu}}
+{{eventAvail|{{gameabbrev3|FRLG}}|Pokémon Trade and Battle Day Staryu|English|United States|18|September 25, 2004|link=List of Trade and Battle Day event Pokémon distributions#Staryu}}
+|}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=Water}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|TM33|TMmove=({{m|Ice Punch}})|100|rows=2|image=Bag TM Ice Sprite.png}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+{{HeldItems/Games2|Gold|Silver|Pokémon Gold and Silver Versions}}
+{{HeldItems/Items2|Stardust|23|Star Piece|2|rows=2}}
+{{HeldItems/Games1|Crystal|Pokémon Crystal Version}}
+{{HeldItems/Games2|Ruby|Sapphire|tcolor1=fff|tcolor2=fff|Pokémon Ruby and Sapphire Versions}}
+{{HeldItems/Items2|Stardust|50|Star Piece|5|rows=6}}
+{{HeldItems/Games2|FireRed|LeafGreen|tcolor1={{firered color}}|gcolor1=FFF|Pokémon FireRed and LeafGreen Versions}}
+{{HeldItems/Games1|Emerald|tcolor=fff|Pokémon Emerald Version}}
+{{HeldItems/Games2|Diamond|Pearl|Pokémon Diamond and Pearl Versions}}
+{{HeldItems/Games1|Platinum|Pokémon Platinum Version}}
+{{HeldItems/Games2|HeartGold|SoulSilver|Pokémon HeartGold and SoulSilver Versions}}
+{{HeldItems/Games1|Pokéwalker|gcolor=FF3333|Pokéwalker}}
+{{HeldItems/Items1|Water Stone|100|availNote=[[Beyond the Sea]],&#32;}}
+{{HeldItems/Games2|Black|White|tcolor1=FFF|Pokémon Black and White Versions}}
+{{HeldItems/Items2|Stardust|50|Star Piece|5|rows=5}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=FFF|Pokémon Black and White Versions 2}}
+{{HeldItems/Games2|X|Y|tcolor1=fff|tcolor2={{y color}}|gcolor2=fff|Pokémon X and Y}}
+{{HeldItems/Games2|Sun|Moon|Pokémon Sun and Moon}}
+{{HeldItems/Games2|Ultra Sun|Ultra Moon|tcolor1=FFF|tcolor2=FFF|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Items2|Stardust|50|Star Piece|5|availNote1=[[Pokémon Sword and Shield Expansion Pass|Expansion Pass]] required,&#32;|availNote2=[[Pokémon Sword and Shield Expansion Pass|Expansion Pass]] required,&#32;}}
+{{HeldItems/Games2|Brilliant Diamond|Shining Pearl|Pokémon Brilliant Diamond and Shining Pearl}}
+{{HeldItems/Items2|Stardust|50|Star Piece|5}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats with RBY
+|HP=30
+|Attack=45
+|Defense=55
+|SpAtk=70
+|SpDef=55
+|Special=70
+|Speed=85
+|type=Water
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Water
+|Speed=4
+|SpeedMax=5
+|Power=1
+|PowerMax=3
+|Technique=3
+|TechniqueMax=3
+|Stamina=2
+|StaminaMax=3
+|Jump=3
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=water
+|Normal=100
+|Flying=100
+|Fighting=100
+|Ground=100
+|Rock=100
+|Bug=100
+|Poison=100
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=50
+|Grass=200
+|Electric=200
+|Psychic=100
+|Ice=50
+|Dragon=100
+|Dark=100
+|Fairy=100}}
+
+===Learnset===
+Staryu is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Staryu|Water|Water|1}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Harden|Normal|Status|—|6}}
+{{learnlist/levelZA|4|7|Water Gun|Water|Special|40|6||'''}}
+{{learnlist/levelZA|8|11|Confuse Ray|Ghost|Status|—|6}}
+{{learnlist/levelZA|12|15|Aqua Jet|Water|Physical|30|3||'''}}
+{{learnlist/levelZA|16|19|Swift|Normal|Special|60|5}}
+{{learnlist/levelZA|20|23|Bubble Beam|Water|Special|65|6||'''}}
+{{learnlist/levelZA|24|27|Psybeam|Psychic|Special|65|6||''}}
+{{learnlist/levelZA|32|35|Light Screen|Psychic|Status|—|12}}
+{{learnlist/levelZA|36|39|Power Gem|Rock|Special|80|8}}
+{{learnlist/levelZA|40|43|Psychic|Psychic|Special|90|8||''}}
+{{learnlist/levelZA|44|47|Surf|Water|Special|90|8||'''}}
+{{learnlist/levelZA|48|51|Recover|Normal|Status|—|15}}
+{{learnlist/levelZA|56|59|Hydro Pump|Water|Special|110|12||'''}}
+{{learnlist/levelf/9|Staryu|Water|Water|1}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Staryu|Water|Water|1}}
+{{learnlist/tmZA|TM008|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/tmZA|TM009|Flip Turn|Water|Physical|60|12||'''}}
+{{learnlist/tmZA|TM013|Ice Beam|Ice|Special|90|8}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM019|Power Gem|Rock|Special|80|8}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM041|Water Pulse|Water|Special|60|6||'''}}
+{{learnlist/tmZA|TM048|Self-Destruct|Normal|Physical|200|15}}
+{{learnlist/tmZA|TM049|Icy Wind|Ice|Special|55|7}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8||''}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8}}
+{{learnlist/tmZA|TM070|Whirlpool|Water|Special|20|7||'''}}
+{{learnlist/tmZA|TM073|Surf|Water|Special|90|8||'''}}
+{{learnlist/tmZA|TM084|Flash Cannon|Steel|Special|80|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8}}
+{{learnlist/tmZA|TM096|Hydro Pump|Water|Special|110|12||'''}}
+{{learnlist/tmZA|TM098|Waterfall|Water|Physical|80|8||'''}}
+{{learnlist/tmZA|TM105|Blizzard|Ice|Special|110|12}}
+{{learnlist/tmZA|TM106|Thunder|Electric|Special|110|10}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM147|Tri Attack|Normal|Special|40|7}}
+{{learnlist/tmZA|TM148|Scald|Water|Special|80|7||'''}}
+{{learnlist/tmf/9|Staryu|Water|Water|1}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg water color}}; border: 3px solid #{{tcg water color dark}}"
+|-
+! style="background: #{{tcg water color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg water color light}}; {{roundytr|5px}}" | Card
+|- style="background:#fff"
+| {{m|DoubleSlap}}
+| [[Staryu (Skyridge 103)]]
+|- style="background:#fff"
+| {{m|Lunge}}
+| [[Staryu (Primal Clash 32)]]
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Pound}}
+| style="background:#fff; {{roundybr|5px}}" | [[Staryu (Neo Revelation 56)]]<br>[[Staryu (EX Delta Species 84)]]<br>[[Staryu (EX Hidden Legends 75)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Water}}
+{{Spindata/Pinball|col=2|type=Water|ndex=120|acquisition=Catch}}
+{{Spindata/PinballRS|col=2|type=Water|ndex=120|acquisition=Catch}}
+{{Spindata/Trozei|col=2|type=Water|ndex=120|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Water|ndex=120
+|body=1
+|rate=8.9
+|area=Bountiful Sea
+|P1=When I glow red, it means I'm in tip-top condition!
+|P2=My health is down to half.
+|P3=I'm ready to give up. Please help me!
+|PL=Ah, my level's gone up!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Water|ndex=120
+|body=1
+|rate=8.2
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Water|ndex=120
+|coset=18
+|conto={{p|Lunatone}}, {{p|Tirtouga}}
+|recruitment=Introduced by {{p|Lunatone}}
+|P1=I want to {{DL|Pokémon Paradise|Sunken Treasure|salvage treasures}}! Argh!
+|P2=I think I'm getting tired...
+}}
+|-
+{{Spindata/Ranger|col=6|type=Water
+|group=Water
+|assist=Water
+|fieldpower=1
+|field=Flash
+|loop=5
+|MinEXP=25
+|MaxEXP=39
+|num=112
+|browser=Staryu attacks while spinning its body. Take care not to touch it then.
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Water
+|group=Water
+|assist=Water
+|field=Cut
+|fieldpower=1
+|num=094
+|browser=It attacks by launching strange orbs and by spinning around.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Water
+|att=2
+|def=2
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Water
+|att=2
+|def=2
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Water|ndex=120
+|walk=2.08
+|hp=41
+|attack=71
+|defense=49
+|speed=60
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Water|ndex=120
+|pad=He thought no Pokémon could exceed his speed. Actually, losing Chase made his life more challenging and fun.
+}}
+|-
+{{Spindata/Picross|col=6|type=Water|pokemon=Staryu
+|skill=Blue Force
+|maxsize=10
+|rank=Normal
+|activation=Anytime
+|recovery=00:30
+|effect=It changes the color of hint numbers to blue on rows with confirmable squares.
+|uses=3
+|duration=90 sec
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Water|ndex=120
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Water|ndex=120|num=277
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Prank
+|skilldesc=Sometimes changes when a foe will next disrupt your play.
+}}
+|-
+{{Spindata/GO|col=6|type=Water|ndex=120
+|hatch=N/A
+|buddy=3
+|candy=Staryu
+|evocandy=50
+|stamina=102
+|attack=137
+|defense=112
+|fast={{m|Tackle}}{{tt|*|From August 19, 2016 onward}}, {{m|Water Gun}}, {{m|Quick Attack}}{{tt|×|Prior to August 19, 2016}}
+|special={{m|Swift}}, {{m|Bubble Beam}}, {{m|Power Gem}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Water
+|ndex=0120
+|dex=Bubbly
+|pokodex=006
+|specialty1=Teleport
+|habitatdex=Bubbly
+|habitat1=003
+|habitat1name=Swaying flower bed
+|idealhabitat=Bright
+|flavor=Bitter
+|favorite1=Lots of water
+|favorite2=Strange stuff
+|favorite3=Spinning stuff
+|favorite4=Colorful stuff
+|favorite5=Sharp stuff
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Water
+|pictype=art
+|no1=0120
+|name1=Staryu
+|type1-1=Water
+|evo1={{Bag/s|Water Stone|SV}}<br>{{color2|000|Water Stone}}
+|no2=0121
+|name2=Starmie
+|type1-2=Water
+|type2-2=Psychic}}
+
+===Sprites===
+{{Spritebox/Header|type=Water}}
+{{Spritebox/1|ndex=120}}
+{{Spritebox/2|ndex=120}}
+{{Spritebox/3|ndex=120}}
+{{Spritebox/4|ndex=120}}
+{{Spritebox/5|ndex=120|no_v2=y}}
+{{Spritebox/6|ndex=120|crop=51}}
+{{Spritebox/7/PE|ndex=120|crop=51|PEcrop=104}}
+{{Spritebox/8|ndex=120}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0120}}
+{{Spritebox/Footer|120|Staryu}}
+
+==In animation==
+[[File:Misty Staryu.png|thumb|250px|Staryu in {{aniseries|JN}}]]
+===Main series===
+====Major appearances====
+=====[[Misty's Staryu]]=====
+Staryu is one of {{an|Misty}}'s main battlers throughout the [[original series]]. It debuted in ''[[EP006|Clefairy and the Moon Stone]]'', thus also marking the species' debut. It also appeared during Misty's cameo arcs in {{aniseries|AG}} and {{aniseries|SM}}.
+
+=====Other=====
+In ''[[AG110|The Great Eight Fate!]]'', two Staryu were part of [[Juan]]'s [[Sootopolis City]] Water Exhibit. They and Juan's other Pokémon were captured by {{TRT}}, but they all worked together to escape.
+
+In the Hoopa's Surprise Ring Adventures short ''{{DL|Hoopa's Surprise Ring Adventures|Shooting Star}}'', a Staryu crashed down on {{Ash}} and {{AP|Pikachu}} and sent them flying, while another blasted {{an|Hoopa}} off.
+
+In ''[[M21|The Power of Us]]'', [[Toren]] lent a Staryu to [[Callahan]] for the [[Pokémon Catch Race]].
+
+====Minor appearances====
+In ''[[EP010|Bulbasaur and the Hidden Village]]'', a Staryu was under [[Melanie]]'s care in the [[Hidden Village]]. It appeared in a flashback in ''[[EP225|Bulbasaur... the Ambassador!]]''.
+
+A Staryu appeared in ''[[EP015|Battle Aboard the St. Anne]]''.
+
+In ''[[EP028|Pokémon Fashion Flash]]'', a Staryu was on [[Scissor Street]].
+
+A Staryu appeared in ''[[EP057|The Breeding Center Secret]]''.
+
+In ''[[EP065|Showdown at the Po-ké Corral]]'', multiple Staryu were living at [[Professor Oak's Laboratory]]. They reappeared in ''[[EP116|The Rivalry Revival]]''.
+
+In ''[[PK01|Pikachu's Vacation]]'', a Staryu was at the [[Pokémon Theme Park]].
+
+A Staryu appeared in {{OBP|Marina|EP091}}'s fantasy in ''[[EP091|Bye Bye Psyduck]]''.
+
+In ''[[M02|The Power of One]]'', a Staryu sensed the disturbance caused by [[Lawrence III]].
+
+A Staryu appeared in the Japanese credits of ''[[PK04|Pikachu's Rescue Adventure]]''.
+
+In ''[[EP206|The Joy of Water Pokémon]]'', a Staryu was receiving special treatment in a salt bath tank at the [[Pokémon Center]] located near [[Lake Lucid]].
+
+In ''[[EP210|Around the Whirlpool]]'', a Staryu was stolen from the [[Pokémon Center]] of [[Blue Point Isle]].
+
+In ''[[EP216|Dueling Heroes]]'', a {{pkmn|Trainer}}'s Staryu competed in the [[Whirl Cup]].
+
+In ''[[AG015|Gonna Rule The School!]]'', the [[Pokémon Trainers' School]] lent a Staryu to the school's underage students for use in lessons.
+
+A Staryu appeared in the opening sequence of ''[[M08|Lucario and the Mystery of Mew]]''.
+
+In ''[[DP091|One Team, Two Team, Red Team, Blue Team!]]'', a student used a Staryu provided by the [[Pokémon Summer Academy]] for the second leg of the [[Pokémon Triathlon]].
+
+Two Staryu appeared in ''[[BW085|All for the Love of Meloetta!]]''.
+
+Multiple Staryu appeared in ''[[BW086|Piplup, Pansage, and a Meeting of the Times!]]''.
+
+In ''[[BW087|Expedition to Onix Island!]]'', multiple Staryu were living on a {{OBP|Deserted Island|BW087|deserted island}}.
+
+A Trainer's Staryu appeared in ''[[BW105|Lost at the League!]]''.
+
+Multiple Staryu appeared in ''[[XY001|Kalos, Where Dreams and Adventures Begin!]]''.
+
+In ''[[XY022|Going for the Gold!]]'', a Staryu lived in the {{DL|Ambrette Town|Ambrette Aquarium}}. It was erroneously depicted with {{p|Starmie}}'s colorization.
+
+In ''[[XY039|Summer of Discovery!]]'' and ''[[XY041|Foggy Pokémon Orienteering!]]'', a Trainer's Staryu attended the [[Pokémon Summer Camp]]. It reappeared in a flashback in ''[[XY040|Day Three Blockbusters!]]'', and in a fantasy in ''[[XY042|Battling Into the Hall of Fame!]]''.
+
+In ''[[PK27|Pikachu and the Pokémon Music Squad]]'', a Staryu was living in the forest.
+
+Two Staryu appeared in ''[[SM001|Alola to New Adventure!]]'', with one under the ownership of a Trainer and the other wild.
+
+A Staryu appeared in a fantasy in ''[[SM005|Yo, Ho, Ho! Go, Popplio!]]''.
+
+In ''[[SM012|The Sun, the Scare, the Secret Lair!]]'', {{an|Sophocles}} chose to observe a Staryu and a {{p|Shellder}} for a class assignment.
+
+A Staryu appeared in ''[[SM022|A Shivering Shovel Search!]]''.
+
+A Staryu appeared in ''[[M20|I Choose You!]]''.
+
+In ''[[SM042|Alola, Kanto!]]'', a {{pkmn2|wild}} Staryu was at Professor Oak's Laboratory.
+
+In ''[[SM086|I Choose Paradise!]]'', two Staryu were at the [[Pokémon Paradise Resort]], including one owned by a Trainer.
+
+In ''[[SM090|Securing the Future!]]'', two Staryu joined the rest of [[Alola]] in showering {{an|Necrozma}} with light so it could return to its {{DL|List of Pokémon with form differences|Necrozma|normal form}}.
+
+Three Staryu appeared in ''[[SM126|Pikachu's Exciting Adventure!]]''.
+
+In ''[[SM129|Battle Royal 151!]]'', a Trainer's Staryu competed in the [[Battle Royal]] preliminary round of the [[Manalo Conference]], but was defeated by [[Sandy]] and {{TP|Mallow|Shaymin}}.
+
+A Trainer's Staryu appeared in ''[[SM141|Exhibition Unmasked!]]''.
+
+Three Staryu appeared in ''[[JN002|Legend? Go! Friends? Go!]]''.
+
+A Trainer's Staryu appeared in ''[[JN031|The Cuteness Quotient!]]''.
+
+In ''[[JN063|On Land, In the Sea, and to the Future!]]'', a Trainer's Staryu competed in the [[Marine Athletic Race|Kids Marine Athletic Race]].
+
+A Staryu appeared in ''[[JN136|This Could be the Start of Something Big!]]''.
+
+A Staryu appeared in ''[[HZ003|For Sure! 'Cause Sprigatito's with Me!]]'' and ''[[HZ004|The Treasure After the Storm!]]''. It reappeared during a flashback in ''[[HZ062|A New Song for Fuecoco]]''.
+
+A Staryu appeared in ''[[HZ077|Ludlow's Homecoming!]]''.
+
+A Staryu appeared in ''[[HZ078|Entei's Fierce Battle Cry!]]''.
+
+A Trainer's Staryu appeared in ''[[HZ125|Battle for the Six Heroes!]]''.
+
+A Staryu appeared in [[HZ145]], during an illusion.
+
+====Pokédex entries====
+{{Animedexheader|Kanto}}
+{{Animedexbody|EP007|Staryu|Ash's Pokédex|Staryu. The core of this {{t|Water}} Pokémon shines in a rainbow of seven colors, a core that is valued by some as a type of jewelry.}}
+{{Animedexfooter/Pokémon|Kanto}}
+
+===Pokémon Masters Animated Trailer===
+In the [[Pokémon Masters Animated Trailer]], a Trainer's Staryu was in a town square in [[Pasio]].
+
+===POKÉTOON===
+A Staryu appeared in ''[[PT21|Summer Days with Wartortle]]''.
+
+==In the manga==
+[[File:Misty Staryu Recover Adventures.png|200px|thumb|Staryu in [[Pokémon Adventures]]]]
+[[File:Misty Staryu AP.png|thumb|200px|Staryu in [[Ash & Pikachu]]]]
+===Ash & Pikachu===
+{{main|Misty's Staryu}}
+{{an|Misty}}'s Staryu appeared in ''[[SP10|The Grand Rhydon Plan]]''.
+
+===Pokémon Adventures===
+{{main|Misty's Staryu}}
+Staryu debuted in the {{MangaArc|Red, Green & Blue}} as one of [[Misty]]'s Pokémon. It defended her from an enraged {{p|Gyarados}} in ''[[PS006|Gyarados Splashes In!]]'' and from [[Koga]]'s {{p|Rhydon}} in ''[[PS007|Raging Rhydon]]''.
+
+A Staryu appeared in ''[[PS058|The Kindest Tentacruel]]'' as one of the Pokémon in {{adv|Yellow}}'s fantasy about [[Evolution]] via [[Evolution stone|stone]].
+
+A Staryu appeared in ''''[[PS060|Breath of the Dragonair Part 1]]'', under the ownership of a {{pkmn|Trainer}}. It was used in a surfing contest, before it was interrupted by Lance controlling the winning prize, a Dragonair.
+
+{{adv|Crystal}} encounters a herd of twelve Staryu during her {{pkmn|journey}} in ''[[PS120|Surrounded by Staryu]]''. The dozen Staryu hound after [[Bill]] in an attempt to play with him, encasing him and his {{p|Farfetch'd}} in a dodecahedral shell not even Crystal's {{p|Cubone}} could penetrate. Crystal was eventually able to {{pkmn2|caught|catch}} and calm Staryu down by breaking them up from the inside, using the new Pokémon Portable Transport System to send her {{p|Natu}} inside. They are later seen playing with Professor Oak in his Laboratory in [[Cherrygrove City]].
+
+A Staryu appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+A {{tc|Swimmer}} named Jack owns a Staryu nicknamed Starry that appeared in ''[[PS206|Not So Fetching Feebas]]'', where it assisted him on the bait of luring {{p|Feebas}}.
+
+A Staryu appeared in a fantasy in ''[[PS414|Double Trouble with Dialga and Palkia IV]]''.
+
+A Trainer's Staryu appeared in ''[[PS418|Deprogramming Porygon-Z]]''.
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS120]]|As long as the sparkling core in the middle of its body is not destroyed, Staryu can reform, even after it has been cut into a thousand pieces.{{tt|*|Chuang Yi's translation}}}}
+{{Mangadexfooter}}
+
+===Pokémon Gold & Silver: The Golden Boys===
+A Staryu appeared in ''[[GB04|Let's Aim For The Goal!]]''.
+
+Multiple Staryu appeared in ''[[GB18|Let's Survive This Sea Battle]]''.
+
+===Pokémon Journeys===
+Two Staryu appeared in ''[[JNM01|Legend? Check! Friends? Check!]]''.
+
+==In the TCG==
+{{main|Staryu (TCG)}}
+
+==Other appearances==
+[[File:Staryu SSBB.png|200px|left|thumb|Staryu in [[Super Smash Bros. Brawl]]]]
+[[File:Staryu SSB4.png|200px|thumb|Staryu in [[Super Smash Bros. for Nintendo 3DS/Wii U|Super Smash Bros. for 3DS]]]]
+===[[Super Smash Bros. Melee]]/[[Super Smash Bros. Brawl|Brawl]]/[[Super Smash Bros. for Nintendo 3DS/Wii U|3DS/Wii U]]/[[Super Smash Bros. Ultimate|Ultimate]]===
+When released from a {{i|Poké Ball}}, Staryu will target one of the opponents, spin towards them, and shoot {{m|Swift}}. Its attack is rapid-fire, but it can easily be escaped from by Directional Influence; the player can still move around while getting hit by Swift. In Ultimate, it appears as a {{sw|Spirit}}. The corresponding Spirit Battle occurs on {{sbw|Tortimer Island}} is against {{sbw|Rosalina}} & {{sbw|Luma}}, who start the battle with a {{sbw|Star Rod}}. Aside from Rosalina & Luma's Star Rod, the only items that spawn is the aforementioned Poké Ball summon.
+
+====Melee trophy information====
+''These starshape Pokémon that evolve into Starmie are found in large numbers at the seashore. At night, Staryu's red center glows and blinks on and off. It's said that as long as its red center remains, it can regrow its limbs. Whether it's related to {{p|Cleffa}}, another Pokémon with a vaguely star-shaped appearance, is unknown.''
+
+====Brawl trophy information====
+''"A Star Shape Pokémon. It gathers in groups and flashes the red jewel in the center of its body in time to the twinkling of the stars in the night sky. If it loses appendages, it can regenerate them right away. It can also use {{m|Camouflage}}, which allows it to change its type to match the surrounding terrain. If a Water Stone is used on it, evolves into Starmie."''
+{{-}}
+
+====3DS/Wii U Trophy information====
+[[File:Staryu 3DS trophy SSB4.png|thumb|150px|Staryu trophy in ''Super Smash Bros. for 3DS'']]
+'''NA''': ''This Water-type Pokémon, Staryu, greatly resembles a star. Exposing one to a Water Stone causes it to evolve into Starmie. Another star-shaped Pokémon, Cleffa, exists, but the two don't look all that similar. In Smash Bros., Staryu will attack foes with Swift. Anyone hit will be seeing stars! ''
+
+'''PAL''': ''This Water-type Pokémon evolves into Starmie when you use a Water Stone. Its star shape makes it rather cute, but that doesn't mean Staryu's not a threat. Its Swift attack will pummel fighters with a flurry of stars. If you notice Staryu's aiming at you, quickly move up or down to get out of the line of fire. ''
+{{-}}
+
+==Trivia==
+* Staryu shares its {{pkmn|category}} name with {{p|Cleffa}}. They are both known as the Star Shape Pokémon.
+* Staryu, {{p|Starmie}}, and {{p|Mew}} are the only Pokémon species that are [[gender unknown]] but can legitimately learn {{m|Attract}} in [[Generation II]]. This move has no effect when used by these Pokémon.
+* Staryu was programmed to learn Egg moves in {{2v2|Gold|Silver}}, but these moves were unobtainable because both Staryu and Starmie are [[gender unknown]] and so could only breed with {{p|Ditto}}. These moves were removed in {{v2|Crystal}}.
+* Staryu may be considered a counterpart of {{p|Shellder}}. Both are Water-types in the {{Egg|Water 3}} [[Egg Group]], both evolve with a Water Stone, and both gain a second type upon [[Evolution]]. {{p|Cloyster}} is seen as a slow defensive Pokémon, while {{p|Starmie}} is seen as a fast attacking Pokémon.
+** They also have a chance of holding [[valuable item]]s, [[Stardust]]/[[Star Piece]] and {{i|Pearl}}/[[Big Pearl]], respectively. Staryu is exclusive to {{game|FireRed and LeafGreen|s|LeafGreen}} and {{pkmn|X and Y|X}}, while {{p|Shellder}} is exclusive to FireRed and Y, with both Pokémon found by fishing in the same locations in their respective versions.
+**Starfishes and oysters are natural enemies, as starfishes prey on oysters.
+* Staryu is one of fourteen Pokémon that one is able to collect [[foreign Pokédex entries]] for in {{game|Diamond and Pearl|s}}.
+* In {{vg|Pokémon Ranger}}, Staryu is the only Pokémon with the {{ra|Field Move}} {{m|Flash}}.
+** Once Staryu serves its purpose with Flash, it cannot be captured again, except during the {{p|Kyogre}} mission.
+* [[PokéPark 2: Wonders Beyond]] erroneously refers to Staryu as a male, despite it being a Pokémon species that is [[gender unknown]].
+* Staryu and [[Onix]], from the [[Unnumbered Promotional cards (TCG)|Unnumbered Promotional cards]], were the first [[Owner's Pokémon (TCG)|Trainer's Pokémon]] to be [[Misty's Staryu (Gym Challenge 92)|featured in]] the [[Pokémon Trading Card Game]].
+
+===Concept and development===
+Staryu was designed by [[Ken Sugimori]].<ref name=1990CapsuleMonstersSpriteSheet>https://web.archive.org/web/20230426182306/https://twitter.com/Lewchube/status/1651287332916428811</ref>
+
+[[File:Early_Blastoise_and_Staryu_sketch.jpg|thumb|150px|"Karabajio VS. Mimī"]]
+[[List of unused Pokémon and character designs|Early concept art]] from ''[[Capsule Monsters]]'', illustrated by [[Ken Sugimori]], depicts a Pokémon called "Mimī" that resembles Staryu but has a slightly different design.
+
+===Origin===
+Staryu seems to be based on a stylized {{wp|starfish}} such as the {{wp|common starfish}}, or the {{wp|Fromia monilis|necklace starfish}} with its vivid red center surrounded by bright plates. Like Staryu, many real starfish have the ability to {{wp|regeneration (biology)|regenerate}} lost body parts. Staryu's [[gender unknown]] designation may be based on {{wp|hermaphrodite|hermaphroditism}} or {{wp|asexual reproduction}}, observed in some real-life starfish species. In the [[Pocket Monsters Encyclopedia]] and the original Japanese version of the {{aniseries|OS}} episode ''[[EP007|The Water Flowers of Cerulean City]]'', Staryu is classified as hermaphroditic.
+
+Given its ties to outer space and ability to emit light, Staryu may also be based on literal {{wp|stars}} and {{wp|meteors}}. It is also reminiscent of ornate {{wp|jewelry}}, with its central core resembling a polished {{wp|cabochon}} gem mounted inside a golden {{wp|prong setting}}. The standard color of its gem resembles a {{wp|ruby}}, while its {{Shiny}} color resembles a {{wp|sapphire}}. Its tendency to rapidly spin its body is reminiscent of {{wp|shuriken}} and {{wp|propellers}}.
+
+Additionally, Staryu's ties to outer space, its Japanese name, its ability to learn various beam attacks, and the gem in its middle acting like a heart may all be a reference to the {{wp|Ultraman}} series, where Ultra Warriors have similar gems on their chests, which are called Color Timers, that start flashing when they are weak, just like Staryu's gem as shown in {{aniseries|PTS}}. Staryu's vocal effects in {{pkmn|animation}} also bring to mind the vocal effects that most Shōwa-era Ultra Warriors use, most notably the original Ultraman. In May 2018, the official Pokémon YouTube channel posted a music video featuring Staryu, which furthers the connection.<ref>@PokemonCoJp, [https://www.youtube.com/watch?v=KBb9YzysT28 "【公式】ヒトデマンのうた「ぼくらのヒトデマン」MV（ポケモンだいすきクラブ）"], YouTube.</ref> 
+
+"Mīmī", the [[Capsule Monsters|early prototype]] of Staryu, appears etymologically reminiscent of the alien Mimy, an adversary from {{wp|Ultraseven}} possessing a starfish-esque starship, with Ultraseven being one of the direct inspiration sources for the [[Pokémon]] franchise.<ref>大月隆寛+ポケモン事件緊急取材班 (1998). ポケモンの魔力. Mainichi Newspaper Co. Ltd. ISBN 4-620-31218-5.</ref> Furthermore, the 1956 film {{wp|Warning from Space}} may have served as an additional inspiration for Staryu. Production of the 1956 film involved several people who later contributed in the Ultra series, and the film also had significant influences on the {{wp|Gamera}} franchise, where the [[List of unused Pokémon and character designs|concept art of Mīmī]] depicts it fighting Karabajio, the early concept of {{p|Blastoise}}.
+
+====Name origin====
+Staryu may be a combination of ''star'' (as in ''{{wp|starfish}}'' or ''sea star'') and ''you'', where the latter contrasts with the ''me'' in {{p|Starmie}}.
+
+Hitodeman may be a compound of 海星 ''hitode'' (starfish) and ''man'' (possibly in reference to {{wp|Ultraman}}).
+
+==In other languages==
+{{Other languages|type=water|type2=water
+|ja=ヒトデマン ''Hitodeman''|jameaning=From 海星 ''hitode'' (starfish) and ''man''
+|fr=Stari|frmeaning=From ''star''
+|es=Staryu|esmeaning=Same as English name
+|de=Sterndu|demeaning=From ''Stern'' (star) and ''du'' (you)
+|it=Staryu|itmeaning=Same as English name
+|ko=별가사리 ''Byulgasari''|komeaning=From 별 ''byeol'' (star) and 불가사리 ''bulgasari'' (starfish)
+|zh_cmn=海星星 ''Hǎixīngxīng''|zh_cmnmeaning=From 海星 ''hǎixīng'' (starfish) and 星星 ''xīngxīng'' (star)
+|zh_yue=海星星 ''Hóisīngsīng''|zh_yuemeaning=From 海星 ''hóisīng'' (starfish) and 星星 ''sīngsīng'' (star)
+|pt_br=Staryu|pt_brmeaning=Same as English name
+|he=סטאריו ''Staryu''|hemeaning=Transcription of English name
+|hi=स्टारयू ''Staryu''|himeaning=Transcription of English name
+|ru=Старью ''Star'yu''|rumeaning=Transcription of English name
+|th=ฮิโตเดมัน ''Hitodeman''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Misty's Staryu]]
+* [[Misty's Starmie]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/1|ndex=0120|name=Staryu|url=staryu}}
+
+{{Smash Bros.}}
+{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0119|prev=Seaking|nextnum=0121|next=Starmie}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category:Pokémon that appear in Pokémon Snap]]
+[[Category:Pokémon that evolve by Evolution stone]]
+[[Category:Pokémon that evolve using Water Stone]]
+[[Category:Super Smash Bros. spirits]]
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Sterndu]]
+[[es:Staryu]]
+[[fr:Stari]]
+[[it:Staryu]]
+[[ja:ヒトデマン]]
+[[zh:海星星]]

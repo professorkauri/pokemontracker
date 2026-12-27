@@ -1,0 +1,539 @@
+{{PokémonPrevNext/Head|type=Grass|type2=Flying}}
+{{PokémonPrevNext/GO|species=Rowlet}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0721|prev=Volcanion|nextnum=0723|next=Dartrix|round=none}}
+{{PokémonPrevNext/Disambig|species=Rowlet}}
+|}
+{{Pokémon Infobox
+|name=Rowlet
+|jname=モクロー
+|jtranslit=Mokurō
+|tmname=Mokuroh
+|ndex=0722
+|type1=Grass
+|type2=Flying
+|category=Grass Quill
+|height-ftin=1'00"
+|height-m=0.3
+|weight-lbs=3.3
+|weight-kg=1.5
+|abilitylayout=2
+|ability1=Overgrow
+|abilityd=Long Reach
+|egggroupn=1
+|egggroup1=Flying
+|eggcycles=15
+|evtotal=1
+|evhp=1
+|expyield=64
+|lv100exp=1,059,860
+|gendercode=31
+|color=Brown
+|catchrate=45
+|body=09
+|generation=7
+|friendship=70
+}}
+'''Rowlet''' ([[List of Japanese Pokémon names|Japanese]]: '''モクロー''' ''Mokuroh'') is a dual-type {{2t|Grass|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation VII]].
+
+It [[Evolution|evolves]] into {{p|Dartrix}} starting at [[level]] 17, which evolves into {{p|Decidueye}} starting at level 34.
+
+In [[Hisui]], it evolves into Dartrix starting at level 17, which evolves into {{rf|Hisuian}} Decidueye starting at level 36.
+
+Along with {{p|Litten}} and {{p|Popplio}}, Rowlet is one of the three [[Alola first partner Pokémon|first partner Pokémon of Alola]] available at the beginning of {{game4|SMUSUM}}. They were the second [[Generation VII]] Pokémon to be revealed to the public on May 10, 2016, after {{p|Magearna}}. Rowlet is also one of the three [[Hisui first partner Pokémon|first partner Pokémon of Hisui]] in {{g|Legends: Arceus}}, alongside {{p|Cyndaquil}} and {{p|Oshawott}}.
+
+==Biology==
+[[File:Rowlet SM concept art.jpg|thumb|left|250px|[[:a:Category:Concept art from Pokémon Sun and Moon|Concept art]] featuring Rowlet from {{g|Sun and Moon}}]]
+Rowlet is a small, avian {{OBP|Pokémon|species}} resembling a young owl with a round body and short legs. Its plumage is primarily beige with a white underside and {{wp|facial disc}}. The facial disc itself is in the shape of two overlapping circles. It has large black eyes and a stubby beak. The top part of its beak is white, while the lower half is orange-brown. Its feet have two forward-facing toes and one backward-facing toe; they are the same color as the lower half of its beak. Two leaves sprout from its chest arranged to resemble a bowtie. Additional leaves form its tail and line the undersides of its wings.
+
+Rowlet is a nocturnal Pokémon who stores energy during the day through photosynthesis. It approaches opponents by silently gliding, before unleashing a volley of kicks. This Pokémon can rotate its head almost 180 degrees and has excellent night vision.<ref>[http://www.pokemon-sunmoon.com/en-us/pokemon/rowlet/ Rowlet | Pokémon Sun and Pokémon Moon] ([https://web.archive.org/web/20160510163655/http://www.pokemon-sunmoon.com/en-us/pokemon/rowlet/ archived])</ref> Its feathers are as sharp as daggers, which it launches at foes from the air. Rowlet feels most relaxed in tight, dark spaces. Rowlet is known to even nestle into its {{pkmn|Trainer}}'s [[bag]] or the front of their jacket. It has been recently seen living in the [[Terarium]] of [[Blueberry Academy]].
+
+Rowlet and its [[Evolution|evolved]] forms are the [[Signature Ability|only known Pokémon]] that can have the [[Ability]] {{a|Long Reach}}.
+{{left clear}}
+
+===Evolution===
+Rowlet evolves into {{p|Dartrix}}, which evolves into {{p|Decidueye}}.
+
+In [[Hisui]], it evolves into Dartrix, which evolves into {{rf|Hisuian}} Decidueye.
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox/2branch2
+|type1=Grass
+|type2=Flying
+|no1=0722
+|name1=Rowlet
+|type1-1=Grass
+|type2-1=Flying
+|evo1=
+|no2=0723
+|name2=Dartrix
+|type1-2=Grass
+|type2-2=Flying
+|evo2a=
+|no3a=0724
+|name3a=Decidueye
+|type1-3a=Grass
+|type2-3a=Ghost
+|evo2b=
+|no3b=0724
+|name3b=Decidueye
+|art3b=0724Decidueye-Hisui
+|type1-3b=Grass
+|type2-3b=Fighting
+|form3b=Hisuian Form}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Grass|type2=Flying}}
+{{Dex/NA|gen=VII}}
+{{Dex/Gen/2|gen=VII|reg1=Alola|num1=001|reg2=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=This wary Pokémon uses photosynthesis to store up energy during the day, while becoming active at night.}}
+{{Dex/Entry1|v=Moon|entry=Silently it glides, drawing near its targets. Before they even notice it, it begins to pelt them with vicious kicks.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It sends its feathers, which are as sharp as blades, flying in attack. Its legs are strong, so its kicks are also formidable.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=It feels relaxed in tight, dark places and has been known to use its Trainer's pocket or bag as a nest.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=001}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond and Shining Pearl]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=At a distance, it launches its sharp feathers while flying about. If the enemy gets too close, Rowlet switches tactics and delivers vicious kicks.{{tt|*|Pokédex entry only found in Pokémon HOME}}}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=During the day, it builds up energy via photosynthesis. At night, it flies silently through the sky, on the prowl for prey.{{tt|*|Pokédex entry only found in Pokémon HOME}}}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Flies noiselessly on delicate wings. It has mastered the art of deftly launching dagger-sharp feathers from those same wings.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=218|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Silently it glides, streaking toward its targets to get close to them. Before they even notice it, it begins to pelt them with vicious kicks.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It feels relaxed in tight, dark places and has been known to nestle into its Trainer’s bag or the front of their jacket.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=185}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=It feels relaxed in tight, dark places and has been known to nestle into its Trainer’s bag or the front of their jacket.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{flying color dark}}; background:#{{grass color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{grass color dark}}; background:#{{grass color light}}| [[File:Pokédex Image Rowlet SM.png|x200px]]
+|style="border:2px solid #{{grass color light}}; background:#{{grass color light}} | [[File:Pokédex Image Rowlet SV Blueberry.png|x200px]]
+|-
+| Rowlet in the {{color2|000|List of Pokémon by Alola Pokédex number|Alolan Pokédex}}
+| Rowlet in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Grass|type2=Flying}}
+{{Availability/NA|gen=VII}}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[First partner Pokémon]] from [[Hala]] in [[Iki Town]]}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[First partner Pokémon]] from [[Professor Kukui]] in [[Alola Route 1|Route 1]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Pokémon HOME]]<br>[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[List of in-game event Pokémon in Pokémon Sword and Shield#Rowlet|Reward]] for finding at least 100 {{rf|Alolan}} {{p|Diglett}} <small>(if the {{player}} [[First partner Pokémon|chose]] {{p|Grookey}})</small>}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Jubilife Village]]:''' [[First partner Pokémon]] from [[Professor Laventon]], [[List of in-game event Pokémon in Pokémon Legends: Arceus#Rowlet|Received]] from Professor Laventon (after completing [[Task (Legends: Arceus)|Mission]] 18, if the {{player}} did not choose Rowlet)<br>'''[[Coronet Highlands]]:''' [[Space-time distortion]]s (after completing Mission 18), massive [[mass outbreak]]s (after completing Request 102)}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]], {{pkmn|breeding|Breed}} {{p|Decidueye}} or {{rf|Hisuian}} Decidueye}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Savanna Biome]] (after {{DL|League Club Room|Terarium Club|boosting biodiversity}} in the Savanna Biome)}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Grass|type2=Flying}}
+{{Availability/NA|gen=VII}}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Rowlet Sea]], [[Buzzwole Sea]], [[Rowlet Sea]]<sup>Final</sup>, [[Buzzwole Sea]]<sup>Final</sup><br>[[Rowlet Sea]], [[Rowlet Sea]]<sup>Final</sup> <small>(Festive Hat)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Great Challenge|Rowlet Appears]]''}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Selene|Rowlet}}}}
+{{Availability/Entry1|1|v=Café ReMix|color={{café color}}|area=Complete Eevee Latte recipe<br>October & November Goals 2021: Level 15 (<small>Grass quill cap</small>)<br>December Goals premium pass 2021: Level 30 (<small>Dapper attire</small>)}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====In-game events=====
+{{eventAvail/h|type=Grass|type2=Flying|lochide=yes}}
+{{eventAvail|{{gameabbrevss|HOME}}|HOME Max EV Rowlet|Worldwide|hide|5|May 18, 2022 onwards|link=List of game-based Pokémon distributions in Generation VIII#Rowlet}}
+|}
+
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Grass|type2=Flying|lochide=yes}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|17, 30, 40, 50, 60|October 1 to 3, 2021|link=Wild Area News/2021#October 1 to 3, 2021}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Grass|type2=Flying}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Oran Berry|35|Spoiled Apricorn|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Grass
+|type2=Flying
+|HP=68
+|Attack=55
+|Defense=55
+|SpAtk=50
+|SpDef=50
+|Speed=42
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Grass
+|type2=Flying
+|Normal=100
+|Fighting=50
+|Flying=200
+|Poison=200
+|Ground=0
+|Rock=200
+|Bug=100
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=50
+|Grass=25
+|Electric=100
+|Psychic=100
+|Ice=400
+|Dragon=100
+|Dark=100
+|Fairy=100
+}}
+
+===Learnset===
+Rowlet is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Rowlet|Grass|Flying|7}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Growl|Normal|Status|—|100|40}}
+{{learnlist/level9|3|Leafage|Grass|Physical|40|100|40||'''}}
+{{learnlist/level9|6|Astonish|Ghost|Physical|30|100|15||''}}
+{{learnlist/level9|9|Peck|Flying|Physical|35|100|35||'''}}
+{{learnlist/level9|12|Shadow Sneak|Ghost|Physical|40|100|30||''}}
+{{learnlist/level9|15|Razor Leaf|Grass|Physical|55|95|25||'''}}
+{{learnlist/level9|18|Synthesis|Grass|Status|—|—|5}}
+{{learnlist/level9|21|Pluck|Flying|Physical|60|100|20||'''}}
+{{learnlist/level9|24|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/level9|27|Sucker Punch|Dark|Physical|70|100|5}}
+{{learnlist/level9|30|Leaf Blade|Grass|Physical|90|100|15||'''}}
+{{learnlist/level9|33|Feather Dance|Flying|Status|—|100|15}}
+{{learnlist/level9|36|Brave Bird|Flying|Physical|120|100|15||'''}}
+{{learnlist/levelf/9|Rowlet|Grass|Flying|7}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Rowlet|Grass|Flying|7}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20||'''}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/tm9|TM040|Air Cutter|Flying|Special|60|95|25||'''}}
+{{learnlist/tm9|TM042|Night Shade|Ghost|Special|—|100|15}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM056|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm9|TM057|False Swipe|Normal|Physical|40|100|40}}
+{{learnlist/tm9|TM061|Shadow Claw|Ghost|Physical|70|100|15||''}}
+{{learnlist/tm9|TM065|Air Slash|Flying|Special|75|95|15||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM137|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tm9|TM140|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/tm9|TM146|Grass Pledge|Grass|Special|80|100|10||'''}}
+{{learnlist/tm9|TM159|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/tm9|TM164|Brave Bird|Flying|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM174|Haze|Ice|Status|—|—|30}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20}}
+{{learnlist/tm9|TM194|Grassy Glide|Grass|Physical|55|100|20||'''}}
+{{learnlist/tm9|TM197|Dual Wingbeat|Flying|Physical|40|90|10||'''}}
+{{learnlist/tm9|TM216|Feather Dance|Flying|Status|—|100|15}}
+{{learnlist/tmf/9|Rowlet|Grass|Flying|7}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Rowlet|Grass|Flying|7}}
+{{learnlist/breed9|{{bag/s|TM Ghost|SV|TM017}}{{tt|*|No Pokémon in the Flying Egg Group can learn Confuse Ray via level-up. However, the move is available via TM017 and can be passed down from the Hoothoot line, the Murkrow line, Hisuian Braviary, the Rowlet line, and the Flittle line, or copied via Mirror Herb.}}|Confuse Ray|Ghost|Status|—|100|10|grid=7}}
+{{learnlist/breed9|{{MSP/H|0163|Hoothoot}}{{MSP/H|0164|Noctowl}}{{MSP/H|0580|Ducklett}}{{MSP/H|0581|Swanna}}{{MSP/H|0627|Rufflet}}{{MSP/H|0628|Braviary}}{{MSP/H|0628-Hisui|Braviary}}{{tt|*|Noctowl could not learn Defog via level-up prior to Version 3.0.0}}|Defog|Flying|Status|—|—|15|grid=7}}
+{{learnlist/breed9|{{MSP/H|0396|Starly}}{{MSP/H|0397|Staravia}}{{MSP/H|0398|Staraptor}}{{MSP/H|0714|Noibat}}{{MSP/H|0715|Noivern}}|Double Team|Normal|Status|—|—|15|grid=7}}
+{{learnlist/breed9|{{MSP/H|0962|Bombirdier}}|Knock Off|Dark|Physical|65|100|20|grid=7}}
+{{learnlist/breed9|{{MSP/H|0163|Hoothoot}}{{MSP/H|0164|Noctowl}}{{MSP/H|0278|Wingull}}{{MSP/H|0279|Pelipper}}{{MSP/H|0580|Ducklett}}{{MSP/H|0581|Swanna}}{{MSP/H|0661|Fletchling}}{{MSP/H|0662|Fletchinder}}{{MSP/H|0663|Talonflame}}{{MSP/H|0701|Hawlucha}}{{MSP/H|0714|Noibat}}{{MSP/H|0715|Noivern}}{{MSP/H|0731|Pikipek}}{{MSP/H|0732|Trumbeak}}{{MSP/H|0733|Toucannon}}{{MSP/H|0741|Oricorio}}{{MSP/H|0931|Squawkabilly}}{{MSP/H|0940|Wattrel}}{{MSP/H|0941|Kilowattrel}}{{MSP/H|0973|Flamigo}}|Roost|Flying|Status|—|—|5|grid=7}}
+{{learnlist/breedf/9|Rowlet|Grass|Flying|7}}
+
+===Side game data===
+{{Spindata/Head|type=Grass|type2=Flying}}
+{{Spindata/Shuffle|col=6|type=Grass|ndex=722|num=707
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Rock Shot
+|skilldesc=Erases two breakable-rock disruptions and increases damage.
+|swapper={{sk|Unity Power}}
+|amelia=1
+|psb=[[Great Challenge#Week 2|Great Challenge (Week 2)]]
+}}
+|-
+{{Spindata/Magikarp Jump|col=6|type=Grass|ranks=5
+|item=Meadow Plate
+|cost=450
+|skill=Grants lots of Coins
+|recoverytime=4 hours
+|rank1desc=+0%
+|rank2desc=+50%|rank2cost=7
+|rank3desc=+140%|rank3cost=10
+|rank4desc=+300%|rank4cost=19
+|rank5desc=+500%|rank5cost=24
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Grass|ndex=722
+|walk=2
+|hp=53
+|attack=69
+|defense=49
+|speed=60
+}}
+|-
+{{Spindata/GO|col=6|type=Grass|ndex=0722
+|hatch=5 km
+|buddy=3
+|candy=Rowlet
+|evocandy=25
+|stamina=169
+|attack=102
+|defense=99
+|fast={{m|Tackle}}, {{m|Razor Leaf}}, {{m|Leafage}}{{tt|*|From June 1, 2023 onward}}, {{m|Magical Leaf}}{{tt|*|From September 1, 2023 onward}}
+|special={{m|Seed Bomb}}, {{m|Energy Ball}}
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Grass
+|type2=Flying
+|ndex=0722
+|dex=Default
+|pokodex=185
+|specialty1=Grow
+|specialty2=Chop
+|habitatdex=Default
+|habitat1=015
+|habitat1name=Fresh veggie field
+|idealhabitat=Dark
+|flavor=Dry
+|favorite1=Lots of nature
+|favorite2=Wooden stuff
+|favorite3=Nice breezes
+|favorite4=Containers
+|favorite5=Spinning stuff
+}}
+|}
+
+===Evolution data===
+{{Evobox/2branch2
+|type1=Grass
+|type2=Flying
+|no1=0722
+|name1=Rowlet
+|type1-1=Grass
+|type2-1=Flying
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 17}}
+|no2=0723
+|name2=Dartrix
+|type1-2=Grass
+|type2-2=Flying
+|evo2a={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 34}}<br>outside of {{color2|000|Hisui}}
+|no3a=0724
+|name3a=Decidueye
+|type1-3a=Grass
+|type2-3a=Ghost
+|evo2b={{bag/s|Rare Candy|SV}} + [[File:Hisui Ribbon IX.png|40px|link=Hisui]]<br>{{color2|000|Level|Level 36}}<br>in {{color2|000|Hisui}}
+|no3b=0724
+|name3b=Decidueye
+|art3b=0724Decidueye-Hisui
+|type1-3b=Grass
+|type2-3b=Fighting
+|form3b=Hisuian Form
+}}
+
+===Sprites===
+{{Spritebox/Header|type=Grass|type2=Flying}}
+{{Spritebox/NA|gen=VII}}
+{{Spritebox/7|ndex=722|crop=52}}
+{{Spritebox/8/SwShLA|ndex=722|LAcrop=96}}
+<!--{{Spritebox/9|ndex=0722}}-->
+{{Spritebox/HOME|ndex=0722}}
+{{Spritebox/Footer|722|Rowlet}}
+
+==In animation==
+===Main series===
+[[File:Ash Rowlet.png|thumb|250px|Rowlet in {{aniseries|SM}}]]
+====Major appearances====
+=====[[Ash's Rowlet]]=====
+{{Ash}} {{pkmn2|caught}} a Rowlet in ''[[SM004|First Catch in Alola, Ketchum-Style!]]'', which also marked the species' debut. It has a naive and relaxed personality and is rather inexperienced.
+
+=====Other=====
+In ''[[JNS01|The Arceus Chronicles (Part 1)]]'', Ash temporarily caught a Rowlet while visiting the [[Sinnoh Festival]] in [[Canalave City]].
+
+====Minor appearances====
+A Rowlet briefly appeared alongside a {{p|Litten}} and {{p|Popplio}} in ''[[M20|I Choose You!]]''.
+
+A {{pkmn|Trainer}}'s Rowlet appeared in ''[[SM144|From Z to Shining Z!]]'', where it watched the {{pkmn|battle}} between [[Ash's Pikachu]] and {{DL|Guardian deities (anime)|Tapu Koko}}.
+
+A Rowlet appeared in a fantasy alongside the other [[first partner Pokémon]] in ''[[JN046|Getting More Than You Battled For!]]''.
+
+Three Rowlet appeared in ''[[HZ001|The Pendant That Starts It All (Part One)]]'', under the ownership of students of [[Indigo Academy]]. Another appeared during a flashback.
+
+A Rowlet appeared in ''[[HZ057|The Terapagos I Don't Know]]'', under the ownership of a student.
+
+A Trainer's Rowlet appeared in ''[[HZ058|Food Fit for a Kingambit!]]''.
+
+A Student's Rowlet appeared in ''[[HZ089|Where the Adventure Leads]]''.
+
+A Student's Rowlet appeared in ''[[HZ090|Eyes to the Skies Once Again (Part One)]]''.
+
+A Trainer's Rowlet appeared in ''[[HZ125|Battle for the Six Heroes!]]''.
+
+A Trainer's Rowlet appeared in ''[[HZ130|Hamber's Moonlight Battle]]''.
+
+A Trainer's Rowlet appeared in [[HZ148]].
+
+====Pokédex entries====
+{{Animedexheader|Alola}}
+{{Animedexbody|SM004|Rowlet|Rotom Dex|Rowlet, the Grass Quill Pokémon. A {{t|Grass}} and {{t|Flying}} type. It stores energy during the day from photosynthesis. It swoops down without making a sound and unleashes a powerful kick without being noticed.}}
+{{Animedexfooter/Pokémon|Alola}}
+
+===GOTCHA!===
+A Rowlet briefly appeared in [[GOTCHA!]].
+
+===POKÉTOON===
+A Rowlet appeared in ''[[PT02|The Pancham Who Wants to Be a Hero]]''.
+
+A Rowlet appeared in ''[[PT04|Wait for Me, Magikarp!]]''.
+
+===Pokémon Evolutions===
+A Rowlet briefly appeared playing with some children in ''[[PE02|The Eclipse]]''.
+
+==In the manga==
+[[File:Moon Rowlet Adventures.png|thumb|250px|Rowlet in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+{{main|Moon's Rowlet}}
+{{adv|Moon}} once owned a Rowlet that first appeared in ''[[PASM02|The Delivery of Rotom and the Girl]]''. [[Professor Kukui]] allowed Moon to keep Rowlet after seeing how close the two had become after their first encounter. Prior to ''[[PASM26|Adventure in the Dark Dimension]]'', he evolved into {{p|Dartrix}} and later evolved into a {{p|Decidueye}} in ''[[PASM36|Regeneration!! The Power of the Sun and the Moon!]]''.
+
+===Pokémon Horizon===
+A Rowlet appeared in ''[[HOR01|Journey to a New Horizon]]'', under the ownership of [[Mana]]. It later fully evolved into a {{p|Decidueye}}.
+
+A Rowlet appeared in a fantasy in ''[[HOR03|Traveling Trainer Tokio]]''.
+
+===Pokémon Journeys===
+{{main|Ash's Rowlet}}
+Ash's Rowlet appeared in a fantasy in ''[[JNM01|Legend? Check! Friends? Check!]]''.
+{{-}}
+
+==In the TCG==
+{{main|Rowlet (TCG)}}
+
+==Other appearances==
+
+===[[Super Smash Bros. Ultimate]]===
+Rowlet appears as a {{sbw|Spirit}}.
+
+==Trivia==
+* Rowlet's Japanese name and its romanization were revealed in a tweet of their trademark on April 17, 2016.<ref>https://twitter.com/trademark_bot/status/721918697921777664</ref>
+* Rowlet is one of only two [[first partner Pokémon]] that is dual-[[type]] in its initial form, with the other being {{p|Bulbasaur}}.
+* Rowlet is the only first partner Pokémon to have a type immunity and a 4× weakness in its initial form.
+** Notably, {{p|Bulbasaur}} also had a 4x weakness in its debut Generation, being 4x weak to {{t|Bug}}.
+* Including those that gain a new [[type]] upon their first [[Evolution]], Rowlet is the only first partner Pokémon whose secondary typing does not remain the same throughout its evolutionary line, with both [[Alola]]n and {{rf|Hisuian}} {{p|Decidueye}} losing the {{t|Flying}} type and gaining {{t|Ghost}} and {{t|Fighting}}, respectively.
+* Rowlet is the [[List of Pokémon by weight|lightest]] of the first-stage [[first partner Pokémon]], at 3.3&nbsp;lbs. (1.5&nbsp;kg).
+* Rowlet and its evolved forms have several distinctions:
+** They are the only {{type|Grass}} Pokémon in the {{egg3|Flying}}.
+** They are the only Grass-type first partner Pokémon family whose [[List of Pokémon by color|Pokédex color]] is not green. Instead, their Pokédex color is brown.
+** They are the only Pokémon introduced in [[Generation VII]] to be in the Hisuian Pokédex.
+
+===Merchandise===
+* Rowlet was featured as a flapping-wings toy in the [[Jollibee]] Pokémon toys.
+* Rowlet was featured as a toy that bounces and flaps its wings in the [[2017 McDonald's promotional Pokémon toys]].
+* Rowlet was featured as a [[Pokémon Trading Card Game|TCG]] card in the [[2021 McDonald's promotional Pokémon toys]].
+* Rowlet was featured as a Match Battle pack/spinner variant in the [[2022 McDonald's promotional Pokémon toys]].
+
+===Origin===
+Rowlet is based on an {{wp|owl}}, sharing the most similarities with members of the {{wp|Barn-owl|Tytonidae}} family — species collectively known as "barn owls" that have heart-shaped faces and dark eyes. In particular, it closely resembles the {{wp|American barn owl}}, which was introduced to {{wp|Hawaii}}, the region which [[Alola]] was based on. Furthermore, Rowlet's {{t|Grass}} type might be a reference to {{wp|grass owl}}s or the local {{wp|Pueo|pueo owl}}, known for flying over grassy areas on the {{wp|Hawaiian Islands}}.
+
+The leaves on its chest may foreshadow {{p|Decidueye}}'s archer-inspired design through a visual pun between ''bow tie'' and an actual ''bow''.
+
+====Name origin====
+Rowlet may be a combination of ''root'', ''round'', or ''arrow'', and ''owlet'' (a young owl).
+
+Mokuroh may be a combination of 木 ''moku'' (wood) and 梟 ''fukurō'' (owl), and メンフクロウ ''menfukurō'' (barn owl).
+
+==In other languages==
+{{Other languages|type=Grass|type2=Flying
+|ja=モクロー ''Mokuroh''|jameaning=From 木 ''moku'' (wood) and 梟 ''fukurō'' (owl)
+|fr=Brindibou|frmeaning=From ''brindille'' (twig) and ''hibou'' (owl)
+|es=Rowlet|esmeaning=Same as English name
+|de=Bauz|demeaning=From ''Baum'' (tree) and ''Kauz'' (owl)
+|it=Rowlet|itmeaning=Same as English name
+|ko=나몰빼미 ''Namolppaemi''|komeaning=From 나무 ''namu'' (tree) and 올빼미 ''olppaemi'' (round-headed owl{{tt|*|If an owl has horns or ear tufts, 부엉이 bueong-i would be used instead}})
+|zh_cmn=木木梟 / 木木枭 ''Mùmùxiāo''|zh_cmnmeaning=From 木 ''mù'' (wood) and 梟 / 枭 ''xiāo'' (owl)
+|zh_yue=木木梟 ''Muhkmuhkhīu''|zh_yuemeaning=From 木 ''muhk'' (wood) and 梟 ''hīu'' (owl)
+|pt_br=Rowlet|pt_brmeaning=Same as English name
+|hi=वुडलू ''Woodloo''|himeaning=From ''wood'' and उल्लू ''ullū'' (owl)
+|ru=Роулет ''Roulet''|rumeaning=Transcription of English name
+|th=โมคุโร ''Mokhuro''|thmeaning=Transcription of Japanese name
+}}
+
+==See also==
+* [[Ash's Rowlet]]
+* [[Moon's Rowlet]]
+* [[Decidueye (UNITE)]]
+* [[Toucannon's flock]]
+* [[First partner Pokémon]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/7|ndex=0722|name=Rowlet|url=rowlet}}
+{{First partner trios|Grass|Flying}}
+{{PokémonPrevNext/Head|type=Grass|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0721|prev=Volcanion|nextnum=0723|next=Dartrix}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category:First partner Pokémon|722]]
+
+[[de:Bauz]]
+[[es:Rowlet]]
+[[fr:Brindibou]]
+[[it:Rowlet]]
+[[ja:モクロー]]
+[[zh:木木枭]]

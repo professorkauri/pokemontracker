@@ -1,0 +1,916 @@
+{{PokémonPrevNext/Head|type=Ghost|type2=Poison}}
+{{PokémonPrevNext/GO|species=Gastly}}
+{{PokémonPrevNext/Pokémon|type=Ghost|prevnum=0091|prev=Cloyster|nextnum=0093|next=Haunter|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Gastly
+|jname=ゴース
+|jtranslit=Gōsu
+|tmname=Ghos
+|ndex=0092
+|type1=Ghost
+|type2=Poison
+|category=Gas
+|height-ftin=4'03"
+|height-m=1.3
+|weight-lbs=0.2
+|weight-kg=0.1
+|abilityn=1
+|abilitylayout=1
+|ability1=Levitate
+|egggroupn=1
+|egggroup1=Amorphous
+|eggcycles=20
+|evtotal=1
+|evsa=1
+|expyield=62
+|oldexp=95
+|lv100exp=1,059,860
+|gendercode=127
+|color=Purple
+|catchrate=190
+|body=01
+|generation=1
+|friendship=70
+}}
+'''Gastly''' ([[List of Japanese Pokémon names|Japanese]]: '''ゴース''' ''Ghos'') is a dual-type {{2t|Ghost|Poison}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+It [[Evolution|evolves]] into {{p|Haunter}} starting at [[level]] 25, which evolves into {{p|Gengar}} when [[Trade Evolution|traded]] or when exposed to a [[Linking Cord]].
+
+(Refer to [[#Evolution data|Game data&rarr;Evolution data]] for more details.)
+
+==Biology==
+[[File:Gastly hands.png|thumb|left|200px|Gastly's "hands"]]
+Gastly has no true form, due to 95% of its body being poisonous gas, with the other 5% believed to be made up of the souls of those who died from the gas. However, it consistently appears as a black, spherical {{OBP|Pokémon|species}} surrounded by a purple haze. Gastly has a wide, pink mouth with two visible fangs. Though its eyes seem to extend past its round body, visible eyelids surround them.
+
+It produces a faint, sweet smell. The toxic gas surrounding the main body can induce fainting and suffocation, and it is capable of enshrouding an enemy of any size. Gastly's gaseous form makes it one of the [[List of Pokémon by weight|lightest Pokémon]] in existence. The ''Pokémon the Series'' episode ''[[EP023|The Tower of Terror]]'' suggests that Gastly has a playful personality, often frightening and playing pranks on people for fun. However, in the episode ''[[EP095|A Shipful of Shivers]]'', it shows a willingness to preserve or pass on the memories of departed humans. It is also shown in ''[[EP020|The Ghost of Maiden's Peak]]'' changing form and creating illusions, and it is capable of phasing through solid objects and forming tangible hands out of its gasses. Gastly can be found within {{DL|List of Pokémon by habitat|Cave Pokémon|caves}} and old, dilapidated buildings, but may also be seen outdoors during nighttime. Its gaseous body will dwindle away when exposed to strong winds, so they huddle together in decent-sized groups under house eaves to avoid the wind. It may also cause flickering lights in abandoned houses. As mentioned in {{g|Sleep}}, Gastly is known to sleep while floating.<ref>[[Sleep style|Sleep Style Dex]]</ref> A sleeping Gastly is said give a sudden surprise should someone approach it.
+
+In [[Generation I]], {{m|Night Shade}} was its [[signature move]].
+
+===Evolution===
+Gastly evolves into {{p|Haunter}}, which evolves into {{p|Gengar}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Ghost
+|type2=Poison
+|pictype=art
+|no1=0092
+|name1=Gastly
+|type1-1=Ghost
+|type2-1=Poison
+|evo1=
+|no2=0093
+|name2=Haunter
+|type1-2=Ghost
+|type2-2=Poison
+|evo2=
+|no3=0094
+|name3=Gengar
+|type1-3=Ghost
+|type2-3=Poison}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Pinball}}: Three Gastly appear in a bonus stage accessible from the Red Table. Once the player knocks them out, they must then proceed to defeat the subsequent pair of {{p|Haunter}} and the {{p|Gengar}} that appears.
+
+===Pokédex entries===
+{{Dex/Header|type=Ghost|type2=Poison}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=092}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=Almost invisible, this gaseous {{ScPkmn}} cloaks the target and puts it to sleep without notice.}}
+{{Dex/Entry1|v=Yellow|entry=Said to appear in decrepit, deserted buildings. It has no real shape as it appears to be made of a gas.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=Made of a thin, gas-like substance that induces fainting if you get enshrouded in it. Will not appear if it is very windy.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=058}}
+{{Dex/Entry1|v=Gold|entry=With its gas-like body, it can sneak into any place it desires. However, it can be blown away by wind.}}
+{{Dex/Entry1|v=Silver|entry=Its thin body is made of gas. It can envelop an opponent of any size and cause suffocation.}}
+{{Dex/Entry1|v=Crystal|entry=It wraps its opponent in its gas-like body, slowly weakening its prey by poisoning it through the skin.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=With its gas-like body, it can sneak into any place it desires. However, it can be blown away by wind. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Its thin body is made of gas. It can envelop an opponent of any size and cause suffocation. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto|num2=092}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Gastly</sc> is largely composed of gaseous matter. When exposed to a strong wind, the gaseous body quickly dwindles away. Groups of this {{ScPkmn}} cluster under the eaves of houses to escape the ravages of wind.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=When exposed to a strong wind, a <sc>Gastly</sc>'s gaseous body quickly dwindles away. They cluster under the eaves of houses to escape the ravages of wind.}}
+{{Dex/Entry1|v=FireRed|entry=A being that exists as a thin gas. It can topple an Indian elephant by enveloping the prey in two seconds.}}
+{{Dex/Entry1|v=LeafGreen|entry=Almost invisible, this gaseous {{ScPkmn}} cloaks the target and puts it to sleep without notice.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=069|reg2=Johto|num2=058}}
+{{Dex/Entry1|v=Diamond|entry=This Pokémon's body is 95% made up of gases, which are blown away by strong gusts of wind.}}
+{{Dex/Entry1|v=Pearl|entry=A Pokémon born from poison gases. It defeats even the largest foes by enveloping them in gas.}}
+{{Dex/Entry1|v=Platinum|entry=Born from gases, anyone would faint if engulfed by its gaseous body, which contains poison.}}
+{{Dex/Entry1|v=HeartGold|entry=With its gas-like body, it can sneak into any place it desires. However, it can be blown away by wind.}}
+{{Dex/Entry1|v=SoulSilver|entry=Its body is made of gas. Despite lacking substance, it can envelop an opponent of any size and cause suffocation.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=Born from gases, anyone would faint if engulfed by its gaseous body, which contains poison.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Born from gases, anyone would faint if engulfed by its gaseous body, which contains poison.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=030|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Its body is made of gas. Despite lacking substance, it can envelop an opponent of any size and cause suffocation.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Born from gases, anyone would faint if engulfed by its gaseous body, which contains poison.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Gastly is largely composed of gaseous matter. When exposed to a strong wind, the gaseous body quickly dwindles away. Groups of this Pokémon cluster under the eaves of houses to escape the ravages of wind.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=061|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=073|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto|num3=092}}
+{{Dex/Entry1|v=Sun|entry=Should a strange light be seen flickering in an abandoned building, Gastly is lurking there.}}
+{{Dex/Entry1|v=Moon|entry=Although Gastly is barely visible, when it's near, a faint sweet smell lingers.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It's said that gas emanating from a graveyard was possessed by the grievances of the deceased and thus became a Pokémon.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Poisonous gas comprises 95% of its body. It's said that the remaining 5% is made up of the souls of those who died from the gas.}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=Said to appear in decrepit, deserted buildings. It has no real shape, as it appears to be made of a gas.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=141|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|num4=069|reg5=Hisui|num5=136}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Born from gases, anyone would faint if engulfed by its gaseous body, which contains poison.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=With its gas-like body, it can sneak into any place it desires. However, it can be blown away by wind.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=This Pokémon's body is 95 percent made up of gases. The Pokémon can be blown away by strong gusts of wind.}}
+{{Dex/Entry1|v=Shining Pearl|entry=It's a Pokémon born from poison gases. It defeats even the largest foes by enveloping them in gas.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Gaseous and completely impalpable. Also highly dangerous—inhaling part of its poisonous body will cause one to faint instantly.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=68|reg2=Kitakami|num2=118|reg3=Blueberry|reg4=Lumiose|num4=065|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It wraps its opponent in its gas-like body, slowly weakening its prey by poisoning it through the skin.}}
+{{Dex/Entry1|v=Violet|t=fff|entry=Its body is made of gas. Despite lacking substance, it can envelop an opponent of any size and cause suffocation.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It's born from gases. Anyone would faint if engulfed by its gaseous body, which contains poison.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=093}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=Said to appear in decrepit, deserted buildings. It has no real shape, as it appears to be made of a gas.}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{poison color dark}}; background:#{{ghost color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="{{roundy|20px}} border:2px solid #{{poison color dark}}; background:#{{ghost color light}};" | [[File:Pokédex Image Gastly SM.png|x200px]]
+| style="border:2px solid #{{poison color dark}}; background:#{{ghost color light}}; {{roundy|5px}};" | [[File:Pokédex Image Gastly SV.png|x200px]]
+| style="border:2px solid #{{poison color dark}}; background:#{{ghost color light}}; {{roundy|5px}};" | [[File:Pokédex Image Gastly SV Kitakami.png|x200px]]
+|-
+| Gastly in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Gastly in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Gastly in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Ghost|type2=Poison}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry2|v=Red|v2=Blue|t2=fff|area=[[Pokémon Tower]]}}
+{{Availability/Entry1|v=Blue|ex=(Japan)|t=fff|link=Pokémon Blue Version (Japanese)|area=[[Pokémon Tower]]}}
+{{Availability/Entry1|v=Yellow|area=[[Pokémon Tower]]}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Bell Tower|Tin Tower]], [[Sprout Tower]]{{Sup/t|Night}}}}
+{{Availability/Entry1|v=Crystal|area=[[Route]]s {{rtn|31|Johto}}, {{rtn|32|Johto}}, and {{rtn|36|Johto}}, [[Bell Tower|Tin Tower]], [[Sprout Tower]]{{Sup/t|Night}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1/None|v=Emerald}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Pokémon Tower]], [[Lost Cave]]}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Old Chateau]], [[Lost Tower]]<br>{{rt|209|Sinnoh}}{{sup/t|Night}}}}
+{{Availability/Entry1|v=Platinum|area=[[Old Chateau]], [[Eterna Forest]], [[Lost Tower]], [[Turnback Cave]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Bell Tower]], [[Sprout Tower]]<br/>[[Johto Safari Zone|Safari Zone]]{{Sup/t|Night}} (Forest, default)}}
+{{Availability/Entry1|v=Pal Park|color=71AD64|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Forest}}}}
+{{Availability/Entry1|v=Pokéwalker|link=Pokéwalker|color=FF3333|area={{pw|Dim Cave}}, {{pw|Scary Cave}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1/None|v=Black}}
+{{Availability/Entry1|v=White|area=[[White Forest]]}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Spooky Manor}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Pokémon breeding|Breed]] {{p|Haunter}} or {{p|Gengar}}}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Hau'oli Cemetery]], [[Memorial Hill]], [[Poké Pelago]]}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Hau'oli Cemetery]], [[Memorial Hill]]<br>{{al|Trainers' School}}{{Sup/t|N}} ([[List of in-game event Pokémon in Pokémon Ultra Sun and Ultra Moon#Gastly|One]])}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area=[[Pokémon Tower]]}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[North Lake Miloch]], [[Watchtower Ruins]], [[Giant's Seat]], [[Hammerlocke Hills]]<br>[[Giant's Cap/Dens|Giant's Cap]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Hammerlocke Hills/Dens|Hammerlocke Hills]], [[Motostoke Riverbank/Dens|Motostoke Riverbank]], [[South Lake Miloch/Dens|South Lake Miloch]], [[Stony Wilderness/Dens|Stony Wilderness]], [[Watchtower Ruins/Dens|Watchtower Ruins]] ([[Max Raid Battle]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area={{rt|209|Sinnoh}}, [[Old Chateau]], [[Lost Tower]]<br>[[Grand Underground]] - [[Dazzling Cave]], [[Stargleam Cavern]]}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Crimson Mirelands]]:''' [[Golden Lowlands]]{{Sup/t|N}}, [[Gapejaw Bog]]{{Sup/t|N}}, [[Holm of Trials]]{{Sup/t|N}}, [[Ursa's Ring]]{{Sup/t|N}}, near [[Sludge Mound]]{{Sup/t|N}}, [[Scarlet Bog]]{{Sup/t|N}}, [[Shrouded Ruins]]{{Sup/t|N}} (also ([[mass outbreak]]s){{Sup/t|D}}{{Sup/t|N}}), [[Cottonsedge Prairie]]{{Sup/t|N}}, [[Droning Meadow]]{{Sup/t|N}}, near [[Lake Valor]]{{Sup/t|N}}, massive mass outbreaks<br>'''[[Coronet Highlands]]:''' [[Clamberclaw Cliffs]]{{Sup/t|N}}, [[Celestica Ruins]]{{Sup/t|N}}, [[Sacred Plaza]]{{Sup/t|N}}, [[Bolderoll Ravine]]{{Sup/t|N}}, massive mass outbreaks<br>'''[[Alabaster Icelands]]:''' [[Bonechill Wastes]]{{Sup/t|N}} (also mass outbreaks{{Sup/t|D}}{{Sup/t|N}}), near [[Avalugg's Legacy]]{{Sup/t|N}}, near [[Icepeak Cavern]]{{Sup/t|N}}, massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area One)|Area One]], [[South Province (Area Three)|Area Three]], [[South Province (Area Four)|Area Four]]<br>East Province: [[East Province (Area One)|Area One]], [[East Province (Area Two)|Area Two]], [[East Province (Area Three)|Area Three]]<br>West Province: [[West Province (Area One)|Area One]], [[West Province (Area Two)|Area Two]], [[West Province (Area Three)|Area Three]]<br>[[Tera Raid Battle]]s ({{DL|List of 2★ Tera Raid Battles (Paldea)|Gastly|2★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Apple Hills]], [[Mossfell Confluence]], [[Oni Mountain]], [[Wistful Fields]], [[Paradise Barrens]]}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Vert District]]:''' [[Vert Sector 1]], [[Vert Sector 5]], [[Vert Sector 7]], [[Vert Sector 9]]<br>'''[[Bleu District]]:''' [[Espace Vide]], [[Bleu Sector 4]], [[Bleu Sector 5]], [[Bleu Sector 8]], [[Old Building]] (only one, during [[Mission (Legends: Z-A)#Main missions|Main Mission 20]]), [[The Sewers]]<br>'''[[Magenta District]]:''' [[Magenta Sector 1]], [[Magenta Sector 3]], [[Magenta Sector 4]], [[Magenta Sector 6]], [[Magenta Sector 9]]<br>'''[[Rouge District]]:''' [[Rouge Sector 8]], [[Wild Zone 4]]<br>'''[[Jaune District]]:''' [[Jaune Sector 4]], [[Jaune Sector 6]], [[Jaune Sector 7]], [[Jaune Sector 9]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★ & 3★ [[List of Ghost-type hyperspace wild zones|Ghost-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Ghost|type2=Poison}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Red Field]]: [[Lavender Town]]}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Phobos Secret Fort: Phobosphere|Phobosphere]], Endless Level 38, Trozei Battle, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Buried Relic]] (B9F-B14F), [[Darknight Relic]] (B1F-B6F)}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Dusk Factory]], [[Sekra Range]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Sky Stairway]] (1F-15F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Sky Stairway]] (1F-15F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Ranger School]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Eternal Tower]] <small>(Both Modes B)</small>}}
+<!--{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=}}-->
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Haunted Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Old Mansion]], [[Dark Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Hauntyard: [[Misty Edgewater]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Viperia]], [[Avia]], [[Spectra]], [[Nixtorm]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Toy Collection#Guided by Pichu|Toy Collection: Guided by Pichu]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Pitch-Black Cavern#Stage 3|Pitch-Black Cavern: Stage 3]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Starlight Islands#Halloween Village|Starlight Islands: Halloween Village]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete Gastly's [[Connection Orb]] mission}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Charizard Sea]]<sup>2019</sup>, [[Dragonite Sea]], [[Gengar Sea]], [[Mimikyu Sea]], [[Mewtwo Sea]], [[Rowlet Sea]], [[Buzzwole Sea]], [[Bulbasaur Sea]], [[Charizard Sea]]<sup>Final</sup>, [[Mimikyu Sea]]<sup>Final</sup>, [[Mewtwo Sea]]<sup>Final</sup>, [[Rowlet Sea]]<sup>Final</sup>, [[Buzzwole Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD red color}}|area=[[Buried Relic]] (11F-14F, 16F), [[Darknight Relic]] (1F-6F), [[Oddity Cave]] (5F-6F), [[Remains Island]] (5F-6F), [[Marvelous Sea]] (5F-6F), [[Fantasy Strait]] (5F-6F)<br/>Mystery House: [[Pitfall Valley]], [[Darknight Relic]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]], [[Taupe Hollow]], [[Snowdrop Tundra]], [[Old Gold Power Plant]] (from Basic 1)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Galerie Rouge|Galerie Rouge: Stage 62]]<br>[[Prasino Woods|Prasino Woods: Stage 551]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area={{sync/player|egg|Gastly}}<br>[[Trainer Lodge]] Friendship Level 100: {{sync|Morty|Gastly}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Ghost|type2=Poison|lochide=yes}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|17|March 9 to 18, 2020|link=Wild Area News/2020#March 9 to 18, 2020}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|17|March 19 to 25, 2020|link=Wild Area News/2020#March 19 to 25, 2020}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|17|August 20 to 22, 2021|link=Wild Area News/2021#August 20 to 22, 2021}}
+|}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=Ghost|type2=Poison}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Bitter Berry|100|rows=2|image=None.png}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Chesto Berry|35|Spoiled Apricorn|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Ghost
+|type2=Poison
+|HP=30
+|Attack=35
+|Defense=30
+|SpAtk=100
+|SpDef=35
+|Speed=80
+|Special=100
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Ghost
+|type2=Poison
+|Speed=4
+|SpeedMax=4
+|Power=1
+|PowerMax=1
+|Technique=4
+|TechniqueMax=4
+|Stamina=1
+|StaminaMax=2
+|Jump=3
+|JumpMax=4}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Ghost
+|type2=Poison
+|Normal=0
+|Flying=100
+|Fighting=0
+|Ground=0
+|Rock=100
+|Bug=25
+|Poison=25
+|Ghost=200
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=50
+|Electric=100
+|Psychic=200
+|Ice=100
+|Dragon=100
+|Dark=200
+|Fairy=50
+|notes=yes
+|ghost=yes
+|levitate=gen1
+|newground=2
+|newfighting=½
+|newnormal=1
+|gen1poison=yes
+|oldbug=1}}
+
+===Learnset===
+Gastly is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Gastly|Ghost|Poison|1}}
+{{learnlist/level9|1|Lick|Ghost|Physical|30|100|30||'''}}
+{{learnlist/level9|1|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/level9|4|Hypnosis|Psychic|Status|—|60|20}}
+{{learnlist/level9|8|Mean Look|Normal|Status|—|—|5}}
+{{learnlist/level9|12|Payback|Dark|Physical|50|100|10}}
+{{learnlist/level9|16|Spite|Ghost|Status|—|100|10}}
+{{learnlist/level9|20|Curse|Ghost|Status|—|—|10}}
+{{learnlist/level9|24|Hex|Ghost|Special|65|100|10||'''}}
+{{learnlist/level9|28|Night Shade|Ghost|Special|—|100|15}}
+{{learnlist/level9|32|Sucker Punch|Dark|Physical|70|100|5}}
+{{learnlist/level9|36|Dark Pulse|Dark|Special|80|100|15}}
+{{learnlist/level9|40|Shadow Ball|Ghost|Special|80|100|15||'''}}
+{{learnlist/level9|44|Destiny Bond|Ghost|Status|—|—|5}}
+{{learnlist/level9|48|Dream Eater|Psychic|Special|100|100|15}}
+{{learnlist/levelf/9|Gastly|Ghost|Poison|1}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Gastly|Ghost|Poison|1}}
+{{learnlist/levelZA|1|10|Confuse Ray|Ghost|Status|—|6}}
+{{learnlist/levelZA|1|10|Lick|Ghost|Physical|30|6||'''}}
+{{learnlist/levelZA|4|7|Hypnosis|Psychic|Status|—|10}}
+{{learnlist/levelZA|8|11|Confusion|Psychic|Special|50|6}}
+{{learnlist/levelZA|12|15|Shadow Sneak|Ghost|Physical|40|3||'''}}
+{{learnlist/levelZA|20|23|Curse|Ghost|Status|—|15}}
+{{learnlist/levelZA|24|27|Haze|Ice|Status|—|15}}
+{{learnlist/levelZA|28|31|Icy Wind|Ice|Special|55|7}}
+{{learnlist/levelZA|36|39|Dark Pulse|Dark|Special|80|8}}
+{{learnlist/levelZA|40|43|Shadow Ball|Ghost|Special|80|8||'''}}
+{{learnlist/levelZA|50|53|Perish Song|Normal|Status|—|20}}
+{{learnlist/levelf/9|Gastly|Ghost|Poison|1}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Gastly|Ghost|Poison|1}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM013|Acid Spray|Poison|Special|40|100|20||'''}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM029|Hex|Ghost|Special|65|100|10||'''}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm9|TM042|Night Shade|Ghost|Special|—|100|15||'''}}
+{{learnlist/tm9|TM045|Venoshock|Poison|Special|65|100|10||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM062|Foul Play|Dark|Physical|95|100|15}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM079|Dazzling Gleam|Fairy|Special|80|100|10}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM092|Imprison|Psychic|Status|—|—|10}}
+{{learnlist/tm9|TM094|Dark Pulse|Dark|Special|80|100|15}}
+{{learnlist/tm9|TM098|Skill Swap|Psychic|Status|—|—|10}}
+{{learnlist/tm9|TM102|Gunk Shot|Poison|Physical|120|80|5||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM107|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/tm9|TM109|Trick|Psychic|Status|—|100|10}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15||'''}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15}}
+{{learnlist/tm9|TM140|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/tm9|TM148|Sludge Bomb|Poison|Special|90|100|10||'''}}
+{{learnlist/tm9|TM161|Trick Room|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM174|Haze|Ice|Status|—|—|30}}
+{{learnlist/tm9|TM175|Toxic|Poison|Status|—|90|10}}
+{{learnlist/tm9|TM177|Spite|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM198|Poltergeist|Ghost|Physical|110|90|5||'''}}
+{{learnlist/tm9|TM202|Pain Split|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM214|Sludge Wave|Poison|Special|95|100|10||'''}}
+{{learnlist/tm9|TM219|Skitter Smack|Bug|Physical|70|90|10}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Gastly|Ghost|Poison|1}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Gastly|Ghost|Poison|1}}
+{{learnlist/tmZA|TM007|Toxic|Poison|Status|—|10}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM042|Giga Drain|Grass|Special|75|9}}
+{{learnlist/tmZA|TM048|Self-Destruct|Normal|Physical|200|15}}
+{{learnlist/tmZA|TM049|Icy Wind|Ice|Special|55|7}}
+{{learnlist/tmZA|TM053|Sludge Bomb|Poison|Special|90|7||'''}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8||'''}}
+{{learnlist/tmZA|TM077|Poison Jab|Poison|Physical|80|8||'''}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM090|Dark Pulse|Dark|Special|80|8}}
+{{learnlist/tmZA|TM091|Curse|Ghost|Status|—|15}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM100|Gunk Shot|Poison|Physical|120|10||'''}}
+{{learnlist/tmZA|TM106|Thunder|Electric|Special|110|10}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM112|Acid Spray|Poison|Special|40|7||'''}}
+{{learnlist/tmZA|TM127|Dream Eater|Psychic|Special|100|7}}
+{{learnlist/tmf/9|Gastly|Ghost|Poison|1}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Gastly|Ghost|Poison|2}}
+{{learnlist/breed9|{{MSP/H|0200|Misdreavus}}{{MSP/H|0429|Mismagius}}{{MSP/H|0353|Shuppet}}{{MSP/H|0355|Duskull}}{{MSP/H|0356|Dusclops}}{{MSP/H|0477|Dusknoir}}{{MSP/H|0358|Chimecho}}{{MSP/H|0425|Drifloon}}{{MSP/H|0426|Drifblim}}{{MSP/H|0607|Litwick}}{{MSP/H|0608|Lampent}}{{MSP/H|0609|Chandelure}}{{MSP/H|0708|Phantump}}{{MSP/H|0709|Trevenant}}{{MSP/H|0769|Sandygast}}{{MSP/H|0770|Palossand}}{{MSP/H|0778|Mimikyu}}{{MSP/H|0885|Dreepy}}{{MSP/H|0886|Drakloak}}{{MSP/H|0887|Dragapult}}|Astonish|Ghost|Physical|30|100|15||'''}}
+{{learnlist/breed9|{{MSP/H|0109|Koffing}}{{MSP/H|0110|Weezing}}{{MSP/H|0110|Weezing|form=-Galar}}{{MSP/H|0218|Slugma}}{{MSP/H|0219|Magcargo}}|Clear Smog|Poison|Special|50|—|15||'''}}
+{{learnlist/breed9|{{MSP/H|0088|Grimer}}{{MSP/H|0088|Grimer|form=-Alola}}{{MSP/H|0089|Muk}}{{MSP/H|0089|Muk|form=-Alola}}{{MSP/H|0355|Duskull}}{{MSP/H|0356|Dusclops}}{{MSP/H|0477|Dusknoir}}|Disable|Normal|Status|—|100|20}}
+{{learnlist/breed9|{{MSP/H|0109|Koffing}}{{MSP/H|0110|Weezing}}{{MSP/H|0110|Weezing|form=-Galar}}|Haze|Ice|Status|—|—|30}}
+{{learnlist/breed9|{{MSP/H|0094|Gengar}}{{MSP/H|0200|Misdreavus}}|Perish Song|Normal|Status|—|—|5}}
+{{learnlist/breed9|{{MSP/H|0094|Gengar}}|Reflect Type|Normal|Status|—|—|15}}
+{{learnlist/breed9|{{MSP/H|0109|Koffing}}{{MSP/H|0110|Weezing}}{{MSP/H|0110|Weezing|form=-Galar}}{{MSP/H|0218|Slugma}}{{MSP/H|0219|Magcargo}}{{MSP/H|0607|Litwick}}{{MSP/H|0608|Lampent}}{{MSP/H|0609|Chandelure}}|Smog|Poison|Special|30|70|20||'''}}
+{{learnlist/breed9|{{MSP/H|0088|Grimer}}{{MSP/H|0088|Grimer|form=-Alola}}{{MSP/H|0089|Muk}}{{MSP/H|0089|Muk|form=-Alola}}{{MSP/H|0109|Koffing}}{{MSP/H|0110|Weezing}}{{MSP/H|0110|Weezing|form=-Galar}}{{MSP/H|0316|Gulpin}}{{MSP/H|0317|Swalot}}|Toxic|Poison|Status|—|90|10}}
+{{learnlist/breedf/9|Gastly|Ghost|Poison|2}}
+
+===Side game data===
+{{Spindata/Head|type=Ghost|type2=Poison}}
+{{Spindata/Pinball|col=3|type=Ghost|ndex=092|acquisition=Catch}}
+{{Spindata/Trozei|col=3|type=Ghost|ndex=092|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Ghost|ndex=092
+|body=1
+|rate=1
+|area=Darkness Ridge
+|P1=Peeeuuw! Do I smell gas?
+|P2=Umm... There goes half my HP.
+|P3=I'm growing faint... My gas is seeping away...
+|PL=I leveled up! Joy of joys! My gas thickened, too!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Ghost|ndex=092
+|body=1
+|rate=8.2
+|IQ=G
+}}
+|-
+{{Spindata/PSMD|col=6|type=Ghost|ndex=092
+|coset=3
+|conto={{p|Haunter}}, {{p|Drifblim}}, {{p|Garbodor}}
+|recruitment=Battle
+|P1=My body's made of a gaseous material!
+|P2=Argh… I'm in pain…
+}}
+|-
+{{Spindata/Ranger|col=6|type=Ghost
+|group=Ghost
+|assist=Ghost
+|fieldpower=0
+|field=None
+|loop=5
+|MinEXP=42
+|MaxEXP=66
+|num=094
+|browser=Gastly fades in and out of view while it tries to spirit your Pokémon away.
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Ghost
+|group=Ghost
+|assist=Ghost
+|field=Psy Power
+|fieldpower=1
+|num=017
+|browser=It attacks by spitting out eerie orbs.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Ghost
+|group=Ghost
+|assist=Ghost
+|field=Psy Power
+|fieldpower=1
+|num=164
+|pastnum=183
+|browser=It shoots out orbs imbued with loathsome emotions that make Pokémon Paused.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Ghost
+|att=3
+|def=1
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Ghost
+|att=3
+|def=1
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Ghost|ndex=092
+|walk=2.08
+|hp=41
+|attack=71
+|defense=42
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Ghost|ndex=092
+|Pad=Gastly live in the [[Haunted Zone]]. They're much kinder than they may appear. They like to have fun at {{DL|Attraction (PokéPark)|Dusknoir's Speed Slam}}.
+}}
+|-
+{{Spindata/Conquest|col=6|type=Ghost|ndex=092
+|HP=1
+|atk=3
+|def=1
+|spd=3
+|range=4
+|move=Lick
+|ability1=Levitate
+|evo=Evolves into {{p|Haunter}} when its Attack is 99 or higher
+|link=[[Bokuzen]], [[Saizō]], and [[Yoshitatsu]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Ghost|ndex=092
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Ghost|ndex=092|num=112
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Spookify
+|skilldesc=Leaves the foe spooked.
+|amelia=1
+|psb=[[Prasino Woods|Main stage 551]]
+}}
+|-
+{{Spindata/GO|col=6|type=Ghost|ndex=092
+|hatch=N/A{{tt|*|5&nbsp;km Eggs obtained prior to February 8, 2017 can hatch into Gastly}}
+|buddy=3
+|candy=Gastly
+|evocandy=25
+|stamina=102
+|attack=186
+|defense=67
+|fast={{m|Lick}}, {{m|Astonish}}{{tt|*|From February 16, 2017 onward}}, {{m|Sucker Punch}}{{tt|†|Prior to February 16, 2017}}
+|special={{m|Night Shade}}{{tt|*|From February 16, 2017 onward}}, {{m|Dark Pulse}}, {{m|Sludge Bomb}}, {{m|Ominous Wind}}{{tt|†|Prior to February 16, 2017}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0092
+|sleeptype=Dozing
+|type=Ghost
+|dexentry=It always floats while it sleeps—perhaps because its body is 95% gaseous. If you approach a Gastly that you think is fast asleep, it may give you a sudden surprise as it dreams!
+|sleepstyle1=Snickering Sleep
+|sleepstyle2=Floaty-Gas Sleep
+|sleepstyle3=Tongue-Out Sleep
+|friendpoints=5
+|specialty=Ingredients
+|evolution=Lv. 19
+|pokemon=Gastly
+|candyNum=40
+|berry=Bluk
+|ingredient1=Fiery Herb
+|ingredient2=Tasty Mushroom
+|ingredient3=Pure Oil
+|carrylimit=10
+|skillname=Charge Strength S
+|skilldesc=Increases Snorlax's Strength by anywhere from 200 to 800.
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Ghost
+|type2=Poison
+|ndex=0092
+|dex=Default
+|pokodex=093
+|specialty1=Gather
+|specialty2=Trade
+|habitatdex=Default
+|habitat1=089
+|habitat1name=Spooky study
+|idealhabitat=Dark
+|flavor=Spicy
+|favorite1=Spooky stuff
+|favorite2=Strange stuff
+|favorite3=Garbage
+|favorite4=Containers
+|favorite5=Group activities
+}}
+|}
+
+In {{g|GO}}, Gastly can be obtained by completing 1/4 of the {{OBP|Ticketed event|GO|Ticketed Special Research}}, ''The Great Gastly''.
+
+===Evolution data===
+Gastly [[Evolution|evolves]] into {{p|Haunter}} starting at [[level]] 25, which evolves into {{p|Gengar}} when [[Trade Evolution|traded]]. In {{g|Legends: Arceus}}, Haunter can also evolve into Gengar when exposed to a [[Linking Cord]].
+{{Evobox-3
+|type1=Ghost
+|type2=Poison
+|pictype=art
+|no1=0092
+|name1=Gastly
+|type1-1=Ghost
+|type2-1=Poison
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 25}}
+|no2=0093
+|name2=Haunter
+|type1-2=Ghost
+|type2-2=Poison
+|evo2=[[File:Link Trade icon SV.png|40px|link=Trade]]<br>{{color2|000|Trade}}<br><big><big>→</big></big><br>{{bag/s|Linking Cord|LA}}<br>{{color2|000|Linking Cord}}<br><small>{{gameIcon|LA}} only</small>
+|no3=0094
+|name3=Gengar
+|type1-3=Ghost
+|type2-3=Poison}}
+
+===Sprites===
+{{Spritebox/Header|type=Ghost|type2=Poison}}
+{{Spritebox/1|ndex=092}}
+{{Spritebox/2|ndex=092}}
+{{Spritebox/3|ndex=092}}
+{{Spritebox/4|ndex=092}}
+{{Spritebox/5|ndex=092|no_v2=y}}
+{{Spritebox/6|ndex=092|crop=51}}
+{{Spritebox/7/PE|ndex=092|crop=53|PEcrop=109}}
+{{Spritebox/8/SwShLA|ndex=092|LAcrop=123}}
+<!--{{Spritebox/9|ndex=0092}}-->
+{{Spritebox/HOME|ndex=0092}}
+{{Spritebox/Footer|0092|Gastly}}
+
+====Other sprites====
+{| style="background: #{{ghost color}}; margin:auto; text-align:center; font-size: 80%; {{roundy|20px}}; border: 2px solid #{{ghost color dark}}"
+|-
+| style="{{roundy|80px}} border: 2px solid #{{poison color dark}}; background: #{{poison color light}}; width:180px"| [[File:Spr 4d 092Boo.png]]
+| style="{{roundy|80px}} border: 2px solid #{{poison color dark}}; background: #{{poison color light}}; width:180px"| [[File:Spr 4d 092Spooky.png]]
+|-
+| Boo in {{color2|000|Pokémon Super Contests}}
+| Spooky in {{color2|000|Pokémon Super Contests}}
+|}
+
+==In animation==
+===Main series===
+[[File:Lon Gastly.png|thumb|250px|Gastly in {{aniseries|XY}}]]
+[[File:Ash Dratini Gastly Egg.png|thumb|250px|Gastly Egg (right) in {{aniseries|JN}}]]
+====Major appearances====
+Gastly debuted in ''[[EP020|The Ghost of Maiden's Peak]]'', where one that [[talking Pokémon|had the ability to talk]] and shapeshift posed as the [[Ghost of Maiden's Peak|spirit of a woman]] whom legend said turned to stone after 2,000 years of waiting for her love to return to her. Using this disguise, Gastly kept on toying with the minds of young men.
+
+In ''[[EP023|The Tower of Terror]]'', a Gastly focused on terrorizing {{TRT}}. It reappeared in a flashback in [[EP024|the following episode]].
+
+In ''[[EP086|Pikachu Re-Volts]]'', an [[Officer Jenny]] used a Gastly since it was the only Pokémon not put under {{m|Hypnosis}} by [[Butch]] and [[Cassidy]]'s {{p|Drowzee}}. It was seen [[Walking Pokémon|outside of its Poké Ball]].
+
+In ''[[EP095|A Shipful Of Shivers]]'', a Gastly and a Haunter guarded the Orange League trophy of its deceased {{OBP|Captain|EP095|Trainer}}.
+
+In ''[[EP181|A Ghost of a Chance]]'', multiple wild Gastly appeared where they lived in the [[Burned Tower]] alongside Haunter. They created massive fire illusions to scare Ash and his friends out of the building. Ash used his Noctowl's Foresight to see through the illusion and expose them. They later helped fend off Team Rocket after they tried to steal Pikachu and Togepi.
+
+In ''[[EP182|From Ghost to Ghost]]'', [[Morty]] used a Gastly during his [[Gym]] {{pkmn|battle}} against Ash. It battled {{AP|Noctowl}}, which used {{m|Foresight}} before being switched for {{AP|Pikachu}}. Gastly was able to defeat Pikachu before being defeated by {{AP|Cyndaquil}}. In the same episode, multiple Gastly hypnotized Team Rocket.
+
+In ''[[AG146|Fear Factor Phony]]'', two Gastly were residents of an abandoned mining colony. The Ghost Pokémon couldn't stand the partying {{t|Psychic}} Pokémon that lived nearby, so they created a {{p|Haunter}}-like illusion to scare everyone away.
+
+In [[PK15]], a Gastly was living in a spooky house.
+
+In ''[[XY072|Scary Hospitality!]]'', [[Lon]] used a Gastly with his Haunter and Gengar to scare visitors of the "Scary House". This included Ash, his friends, and later Team Rocket.
+
+In ''[[SM094|A Haunted House for Everyone!]]'', a Gastly played with [[Harper and Sarah]] at the [[Pokémon School]]. It also appeared in a dream that a {{p|Mismagius}} created.
+
+In ''[[JN090|Showdown at the Gates of Warp!]]'', due to {{OBP|Dialga|recurring}} and {{OBP|Palkia|recurring}}'s influence, [[Ash's Gengar]] [[devolution|devolved]] into a Haunter and then into a Gastly. It was later reverted in the same episode.
+
+====Minor appearances====
+A Gastly appeared in the Japanese credits of ''[[PK04|Pikachu's Rescue Adventure]]''.
+
+In ''[[EP227|For Ho-Oh the Bells Toll!]]'', a Gastly was protecting the [[Bell Tower|Tin Tower]] after {{TRT}} stole the [[Clear Bell|Crystal Bells]] on the top floor.
+
+A Gastly appeared in [[PK13]].
+
+A {{pkmn|Coordinator}}'s Gastly appeared in ''[[AG160|Harley Rides Again]]''.
+
+A Gastly appeared in ''[[DP004|Dawn Of A New Era!]]''.
+
+In ''[[DP028|Drifloon On the Wind!]]'', four Gastly were leaving the [[Pokémon Center]].
+
+A Gastly appeared in [[James]]'s fantasy in ''[[DP050|Tag! We're It...!]]''.
+
+A Gastly made a brief cameo in ''[[M11|Giratina and the Sky Warrior]]''.
+
+A Gastly appeared in ''[[DP090|Ghoul Daze!]]''.
+
+In ''[[SM003|Loading the Dex!]]'', a Gastly appeared with its evolutionary relatives during a fantasy that {{MTR}} had after an encounter with a {{TP|Jessie|Mimikyu}}. They pretended to be a {{p|Lopunny}}, {{p|Glaceon}}, and {{p|Gardevoir}}.
+
+A Gastly appeared in ''[[M20|I Choose You!]]''.
+
+In ''[[SM042|Alola, Kanto!]]'', {{Rotom}} took a photo of a Gastly.
+
+A {{pkmn|Trainer}}'s Gastly appeared in ''[[SM067|Love at First Twirl!]]''.
+
+In ''[[SM090|Securing the Future!]]'', a Trainer's Gastly joined the rest of [[Alola]] in showering {{an|Necrozma}} with light so it could return to its {{DL|List of Pokémon with form differences|Necrozma|normal form}}.
+
+Three Gastly appeared in ''[[JN091|The Spectral Express!]]''.
+
+A Gastly appeared in ''[[JN136|This Could be the Start of Something Big!]]''.
+
+A Trainer's Gastly appeared in ''[[HZ061|Resonating Spirits in a Challenge to Ryme!]]''.
+
+====Pokédex entries====
+{{Animedexheader|Kanto}}
+{{Animedexbody|EP020|Gastly|Ash's Pokédex|Gastly, a {{t|Ghost}} Pokémon. It is usually invisible. Its specialty is {{m|Hypnosis}}.}}
+{{Animedexfooter/Pokémon|Kanto}}
+{{Animedexheader|Orange}}
+{{Animedexbody|EP095|Gastly|Ash's Pokédex|Gastly, the Gas Pokémon. Some researchers believe this Pokémon is a multidimensional being.}}
+{{Animedexfooter/Pokémon|Orange}}
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP028|Gastly|Dawn's Pokédex|Gastly, the Gas Pokémon. Although it can sneak in anywhere with its gaseous body, it can also be blown away by wind.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY072|Gastly|Ash's Pokédex|Gastly, the Gas Pokémon. By enveloping larger opponents with gas, Gastly is able to defeat them.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===Pokémon: Twilight Wings===
+A Gastly appeared in ''[[TW05|Assistant]]'', under the ownership of [[Allister]]. It reappeared in ''[[TW06|Moonlight]]'', ''[[TW07|Sky]]'', and ''[[TW08|The Gathering of Stars]]''.
+
+==In the manga==
+[[File:Agatha Gastly Adventures.png|thumb|200px|Gastly in [[Pokémon Adventures]]]]
+===Ash & Pikachu===
+A Gastly appeared in ''[[SP07|Let's Save The Lugia!]]'', under the ownership of a [[Dr. Namba|Team Rocket Scientist]].
+
+===Pocket Monsters DP===
+A Gastly appeared in [[PMDP03]].
+
+===Pokémon Adventures===
+Gastly debuted in ''[[PS014|That Awful Arbok!]]'', under the ownership of [[Koga]], possessing the corpses of dead Pokémon in [[Pokémon Tower]]. {{adv|Red}}'s [[Saur|Bulbasaur]] managed to defeat it by sucking up the surrounding air with its bulb, along with Gastly's gaseous form, and expelling it in a {{m|Solar Beam}}. In the process, the two also freed Red's rival {{adv|Blue}}, who was under its ghostly possession.
+
+In ''[[PS049|As Gastly as Before]]'', a Gastly was part of the {{type|Ghost}} army [[Agatha]] sent out to attack the [[Gym Leader]]s. She also has a Gastly as a member of her main team.
+
+The [[Masked Man]] used a Gastly, which first appeared in ''[[PS103|You Ain't Nothin' but a Houndour]]''. It was in his [[Party|team]] to capture {{p|Celebi}}, chosen due to its type advantage. It was purposed to possess intruders that entered the [[Ilex Forest]]. Later, during the fight at the [[Indigo Plateau|Indigo Stadium]], it impaired {{p|Suicune}} using its {{m|Curse}} technique, locking it and [[Misty]] inside Suicune's crystal wall. It was later defeated by [[Eusine]]'s {{p|Haunter}}.
+
+[[Morty]] has a Gastly, which was used along with {{p|Misdreavus}} to battle {{p|Suicune}} in ''[[PS125|Misdreavus Misgivings]]''.
+
+In ''[[PS179|The Last Battle XIII]]'', a Gastly was sent to participate in the fight in [[Ilex Forest]].
+
+A Gastly briefly appeared in ''[[PS275|A Vicious Cycle of Possibilities]]'', under the ownership of a {{tc|Biker}} whose [[Kanto Pokémon Federation#In the manga|gang]] attempted to ransack [[Three Island]].
+
+Multiple Gastly appeared in ''[[PS345|Robust Rotom]]'' when {{adv|Diamond}}, {{adv|Pearl}}, and {{adv|Platinum}} spend the night in the [[Old Chateau]].
+
+A Gastly appeared in ''[[PS415|Double Trouble with Dialga and Palkia V]]''.
+
+In ''[[PS426|Softening Up Kakuna]]'', a Gastly was used by a {{pkmn|Trainer}} that was challenging the {{gdis|Battle Factory|IV}}.
+
+Multiple Gastly appeared in ''[[PS430|Unplugging Rotom (Heat, Wash, Mow, Fan, Frost)]]''.
+
+A Gastly appeared in ''[[PS442|Out-Odding Oddish]]'', under the ownership of a [[Pokéathlon]] participant.
+
+A Gastly appeared in ''[[PASM16|A Photoshoot and the Abandoned Thrifty Megamart]]'', where it was seen inside the {{OBP|Thrifty Megamart|Abandoned Site}}.
+
+A Gastly appeared in ''[[PASS29|GRRR!! The Irrepairable Gears]]'' during the [[Darkest Day]].
+
+===Pokémon Gold & Silver: The Golden Boys===
+{{GnB|Black}} owns a Haunter, which evolved from a Gastly.
+
+A Gastly appeared in ''[[GB14|Let's Fight! The Mini Pokémon Tournament]]''.
+
+===Pokémon Pocket Monsters===
+In ''[[PM007|Get Rid of The Ghost Pokémon!!]]'', while {{PPM|Red}}, {{TP|Red|Clefairy}}, and [[Red's Pikachu (Pocket Monsters)|Pikachu]] were in {{PPM|Blue}}'s mansion, they stumbled across a Gastly that Clefairy ended up battling. However, since Blue didn't officially control it, it is unknown if it belongs to him.
+
+A Gastly appeared in ''[[PM018|Which One is the Real Clefairy!?]]'' while Red had a confrontation with {{PPM|Giovanni}} and his twin brother.
+
+A Gastly appeared in ''[[PM021|Fierce Competition at the Pokémon Baseball Tournament!]]'', where it was one of the Pokémon that took part in a baseball match.
+
+A Gastly appeared in ''[[PM042|Red VS Green?!]]''.
+
+A Gastly was with {{PPM|Green}} when he was having a soccer competition with Red.
+
+Giovanni was revealed to have a Gastly in ''[[PM047|Squirtle, the Crybaby Pokémon]]'', where it was seen battling a {{p|Squirtle}} of his.
+
+===Pokémon Zensho===
+A Gastly appeared in [[PZ05]].
+
+==In the TCG==
+{{main|Gastly (TCG)}}
+
+==Other appearances==
+===[[Super Smash Bros. for Nintendo 3DS/Wii U]]===
+[[File:Gastly_3DS_trophy_SSB4.png|thumb|150px|Gastly trophy in ''Super Smash Bros. for 3DS'']]
+Gastly appears in the 3DS version as an enemy in Smash Run mode. It is immune to melee attacks.
+
+Gastly also appears as a trophy in the 3DS version of the game.
+
+====Trophy information====
+'''NA''': ''This Ghost/Poison-type Pokémon is made up of several toxic gases—touching it would be really unpleasant. Instead, try to take it out with projectiles. It's not the fastest enemy in Smash Run, but occasionally it may try to chase down a fighter, so be careful around this gaseous foe.''
+
+'''PAL''': ''In Smash Run, these Ghost- and Poison-type Pokémon tend to move slowly, and then, without warning, chase after you at high speed. You'll get hurt if they so much as come into contact with you, so be on your guard. As ghosts, they're immune to direct attacks. The only way to defeat them is to hit them with projectiles or items.''
+
+==Merchandise==
+Gastly was featured as:
+* a [[Pokémon Trading Card Game|TCG]] card in the [[2019 McDonald's promotional Pokémon toys]].
+
+==Trivia==
+* Despite all of them being {{type|Poison}} Pokémon, Gastly and its [[List of Pokémon by evolutionary line|evolutionary line]] cannot learn any Poison-type moves by leveling up outside of [[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!]] and [[Pokémon Legends: Arceus]].
+* Gastly is tied with:
+** {{p|Haunter}}, {{p|Flabébé}}, {{p|Cosmog}}, {{p|Kartana}}, and {{form|Gimmighoul|Roaming Form}} {{p|Gimmighoul}} for the [[List of Pokémon by weight|lightest]] of all Pokémon.
+*** It is tied with Haunter for the lightest Poison-type Pokémon.
+*** It is tied with Haunter and Roaming Form Gimmighoul for the lightest {{type|Ghost}} Pokémon.
+** {{p|Venipede}} for the lowest base {{stat|HP}} stat of all Poison-type Pokémon.
+** {{p|Weedle}} for the lowest {{stat|Defense}} stat of all Poison-type Pokémon.
+
+===Concept and development===
+Gastly was designed by [[Ken Sugimori]].<ref name=1990CapsuleMonstersSpriteSheet>https://web.archive.org/web/20230426182306/https://twitter.com/Lewchube/status/1651287332916428811</ref>
+
+In the [[Pokémon Red and Green beta]], Gastly was originally known in English as ''Spirit''.
+
+===Origin===
+Gastly may be based on a cloud of poisonous gases; and a {{wp|hitodama}} or an {{wp|onibi}}, Japanese spirits similar to a {{wp|will-o'-the-wisp}}. Its evolutionary line appears to depict a ghost crossing from the afterlife into the living world, with Gastly representing one that has started to break through. This is further supported by {{p|Gengar}}'s forms being able to create portals to other dimensions and the afterlife.
+
+Some of Gastly's traits, such as its {{t|Poison}} type and extremely light weight, could be based on {{jwp|浮遊霊|fuyūrei}}, floating spirits said to be able to spread diseases. Similarly, its Poison type and association with gases may be a reference to the {{wp|miasma theory}}, a belief that diseases were caused by toxic vapors. Notably, the scientific explanation for the aforementioned {{wp|atmospheric ghost lights}} often involves the oxidation of gases emitted in organic decay.
+
+====Name origin====
+Gastly may be a combination of ''{{wp|gas}}'', ''{{wp|ghost}}'', and ''ghastly'' (frightful).
+
+Ghos may be derived from ''ghost'' and ''gas''.
+
+==In other languages==
+{{Other languages|type=Ghost|type2=Poison
+|ja=ゴース ''Ghos''|jameaning=From ''ghost'' and ''gas''
+|fr=Fantominus|frmeaning=From ''fantôme'' (ghost) and ''minus'' (small, weak)
+|es=Gastly|esmeaning=Same as English name
+|de=Nebulak|demeaning=From ''Nebel'' (fog or mist), ''{{wp|nebula}}'', and ''ach'' (oh)
+|it=Gastly|itmeaning=Same as English name
+|ko=고오스 ''Goohs''|komeaning=Transcription of Japanese name
+|zh_cmn=鬼斯 ''Guǐsī''|zh_cmnmeaning=From 鬼 ''guǐ'' (ghost) and the transcription of Japanese name or possibly 瓦斯 ''wǎsī'' (gas)
+|zh_yue=鬼斯 ''Gwáisī''|zh_yuemeaning=From 鬼 ''gwái'' (ghost) and the transcription of Japanese name or possibly 瓦斯 ''ngáhsī'' (gas)
+|pt_br=Gastly|pt_brmeaning=Same as English name
+|hi=गैस्टली ''Gastly''|himeaning=Transcription of English name
+|ru=Гастли ''Gastli''|rumeaning=Transcription of English name
+|th=โกส ''Kot''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Gengar (UNITE)]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/1|ndex=0092|name=Gastly|url=gastly}}
+
+{{PokémonPrevNext/Head|type=Ghost|type2=Poison}}
+{{PokémonPrevNext/Pokémon|type=Ghost|prevnum=0091|prev=Cloyster|nextnum=0093|next=Haunter}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Nebulak]]
+[[es:Gastly]]
+[[fr:Fantominus]]
+[[it:Gastly]]
+[[ja:ゴース]]
+[[zh:鬼斯]]

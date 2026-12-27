@@ -1,0 +1,480 @@
+{{PokémonPrevNext/Head|type=Grass|type2=Fire}}
+{{PokémonPrevNext/GO|species=Scovillain}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0951|prev=Capsakid|nextnum=0953|next=Rellor|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Scovillain
+|jname=スコヴィラン
+|jtranslit=Sukoviran
+|tmname=Scovillain
+|ndex=0952
+|type1=Grass
+|type2=Fire
+|forme=2
+|form2=Mega Scovillain
+|image2=0952Scovillain-Mega.png
+|mega=Scovillainite
+|category=Spicy Pepper
+|height-ftin=2'11"
+|height-m=0.9
+|weight-lbs=33.1
+|weight-kg=15.0
+|abilitylayout=2+1
+|abilitycolm=2
+|abilityn=2
+|ability1=Chlorophyll
+|ability2=Insomnia
+|abilityd=Moody
+|abilitym=Spicy Spray
+|egggroupn=1
+|egggroup1=Grass
+|egggroup2=
+|eggcycles=20
+|evtotal=2
+|evhp=0
+|evat=2
+|evde=0
+|evsa=0
+|evsd=0
+|evsp=0
+|expyield=170
+|lv100exp=1000000
+|gendercode=127
+|color=Green
+|catchrate=75
+|body=06
+|generation=9
+|friendship=50
+|weight-lbs2=48.5|weight-kg2=22.0|height-ftin2=3'11"|height-m2=1.2}}
+'''Scovillain''' ([[List of Japanese Pokémon names|Japanese]]: '''スコヴィラン''' ''Scovillain'') is a dual-type {{2t|Grass|Fire}} {{OBP|Pokémon|species}} introduced in [[Generation IX]].
+
+It [[Evolution|evolves]] from {{p|Capsakid}} when exposed to a [[Fire Stone]].
+
+Scovillain can [[Mega Evolution|Mega Evolve]] into '''Mega Scovillain''' using the [[Scovillainite]]. Mega Scovillain was introduced in the [[Mega Dimension]] [[Downloadable content|DLC]] for {{g|Legends: Z-A}}.
+
+==Biology==
+[[File:Two Red Headed Scovillain.png|250px|thumb|left|A picture of a rare, two red-headed Scovillain]]
+Scovillain is a monstrous, bipedal {{OBP|Pokémon|species}}. It has two {{wp|bell pepper}}-like heads, each connected to its torso through a green, stem-like neck. While, typically, the right head is red and the left head is light green, the {{aniseries|HZ}} episode ''[[HZ102|The Knight in the Ruins]]'' revealed that, on rare occurrences, a Scovillain's heads may have the opposite color scheme or even be of the same color. The red head is depicted with an angry expression, while the light green head appears more mischievous. Both of its heads have black eyes, stick their orange tongues out, and possess short, white fangs, with the bottom pairs jutting out below their jaws. Its upper body and arms are green, and its lower body and short tail are dark green. Scovillain has a leafy growth similar to a collar at the point where the necks connect to the torso, and each of its feet end in a clawed toe.
+
+Scovillain is described as a ferocious Pokémon whose rampage is unstoppable. The spicy chemicals in its brain stimulate both heads, turning the green head vicious while providing a source for the red head to convert into spicy, fiery energy, which it blasts its surroundings with. Scovillain's two heads have different aggressive personalities, and each head excels at different fighting styles. Despite these conflicting personalities, they act in perfect harmony and balance on the battlefield.
+
+Scovillain is the [[signature move|only known Pokémon]] capable of learning the move {{m|Spicy Extract}}.
+
+===Forms===
+Scovillain can [[Mega Evolution|Mega Evolve]] into Mega Scovillain.
+
+As a result of Mega Evolution, Mega Scovillain takes on a more villainous, dinosaur-like aspect. Both of its heads are more rugged and adorned with white spikes: the red head has a single row of four spikes running through the middle, while the light green head has four spikes divided between two rows above each eye, as well as two more on either side of its lower jaw. Its fangs are bigger and sharper, and its tongues have grown to the point of not fitting inside its mouths anymore. Mega Scovillain's upper body, collar, necks, and arms have turned black, resembling a business suit with a popped collar. From the middle of its collar, a jagged, glowing, necktie-like structure similar to a {{wp|chili pepper}} hangs down. Its lower body is much bulkier, and its tail is longer as well, with three spikes near the tip. Above each of its clawed toes, there is a small spike, and the surrounding area is a darker green.
+
+Mega Scovillain's spiciness has been further increased by Mega Evolution. In battle, it swings its pepper-like necktie to whack at its enemies.
+
+Mega Scovillain is the [[Signature Ability|only known Pokémon]] that can have {{a|Spicy Spray}} as an [[Ability]].
+
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{grass color}}; {{roundy|10px}} border: 3px solid #{{fire color dark}}"
+|-
+| {{color2|000|Mega Evolution|Mega}} Scovillain
+|-
+| style="{{roundy|96px}} border: 2px solid #{{fire color dark}}; background: #{{grass color light}}; width:96px; height:96px"| [[File:0952Scovillain-Mega.png|100px]]
+|}
+|}
+
+===Evolution===
+Scovillain evolves from {{p|Capsakid}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{evobox-2
+|pictype=art
+|type1=Grass
+|type2=Fire
+|no1=0951
+|name1=Capsakid
+|type1-1=Grass
+|evo1=
+|no2=0952
+|name2=Scovillain
+|type1-2=Grass
+|type2-2=Fire}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Grass|type2=Fire}}
+{{Dex/NA|gen=IX}}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=251|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=015}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The red head converts spicy chemicals into fire energy and blasts the surrounding area with a super spicy stream of flame.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=The green head has turned vicious due to the spicy chemicals stimulating its brain. Once it goes on a rampage, there is no stopping it.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Its two heads have different temperaments and excel at different fighting styles. Nevertheless, they act in perfect harmony on the battlefield.}}
+{{Dex/Form|Mega Scovillain}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Mega Evolution has dialed up this Pokémon's spiciness. It swings its "necktie" around to wallop its foes.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{fire color dark}}; background:#{{grass color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{grass color light}}; background:#{{grass color light}} | [[File:Pokédex Image Scovillain SV.png|x200px]]
+|-
+| Scovillain in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Grass|type2=Fire}}
+{{Availability/NA|gen=IX}}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area Six)|Area Six]]<br>North Province: [[North Province (Area One)|Area One]], [[North Province (Area Three)|Area Three]], [[Dalizapa Passage]]<br>[[Tera Raid Battle]]s ({{DL|List of 4★ Tera Raid Battles (Paldea)|Scovillain|4★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (3★ [[List of Grass-type hyperspace wild zones|Grass-type]] & [[List of Fire-type hyperspace wild zones|Fire-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Grass|type2=Fire}}
+{{Availability/NA|gen=IX}}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Seasonal [[sync pair scout]]: {{sync|Arven|Scovillain|Holiday 2025}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+===Stats===
+====Base stats====
+=====Scovillain=====
+{{Stats
+|type=Grass
+|type2=Fire
+|HP=65
+|Attack=108
+|Defense=65
+|SpAtk=108
+|SpDef=65
+|Speed=75
+}}
+
+=====Mega Scovillain=====
+{{Stats
+|type=Grass
+|type2=Fire
+|HP=65
+|Attack=138
+|Defense=85
+|SpAtk=138
+|SpDef=85
+|Speed=75
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Grass
+|type2=Fire
+|Normal=100
+|Fighting=100
+|Flying=200
+|Poison=200
+|Ground=100
+|Rock=200
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=100
+|Water=100
+|Grass=25
+|Electric=50
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=50
+}}
+
+===Learnset===
+Scovillain is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Scovillain|Grass|Fire|9}}
+{{learnlist/level9|1|Fire Fang|Fire|Physical|65|95|15||'''}}
+{{learnlist/level9|1|Leafage|Grass|Physical|40|100|40||'''}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Spicy Extract|Grass|Status|—|—|15}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/level9|4|Bite|Dark|Physical|60|100|25}}
+{{learnlist/level9|10|Growth|Normal|Status|—|—|20}}
+{{learnlist/level9|13|Razor Leaf|Grass|Physical|55|95|25||'''}}
+{{learnlist/level9|17|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/level9|21|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/level9|24|Headbutt|Normal|Physical|70|100|15}}
+{{learnlist/level9|28|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/level9|33|Worry Seed|Grass|Status|—|100|10}}
+{{learnlist/level9|38|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/level9|44|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/level9|48|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/level9|48|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/levelf/9|Scovillain|Grass|Fire|9}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Scovillain|Grass|Fire|9}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|10|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|10|Spicy Extract|Grass|Status|—|12}}
+{{learnlist/levelZA|1|10|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Leafage|Grass|Physical|40|6||'''}}
+{{learnlist/levelZA|4|7|Bite|Dark|Physical|60|6}}
+{{learnlist/levelZA|8|11|Rollout|Rock|Physical|60|6}}
+{{learnlist/levelZA|10|13|Growth|Grass|Status|—|15}}
+{{learnlist/levelZA|13|16|Razor Leaf|Grass|Physical|55|6||'''}}
+{{learnlist/levelZA|16|19|Leech Seed|Grass|Status|—|12}}
+{{learnlist/levelZA|21|24|Bullet Seed|Grass|Physical|15|6||'''}}
+{{learnlist/levelZA|24|27|Headbutt|Normal|Physical|70|7}}
+{{learnlist/levelZA|28|31|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/levelZA|32|35|Magical Leaf|Grass|Special|60|6||'''}}
+{{learnlist/levelZA|35|38|Super Fang|Normal|Physical|—|9}}
+{{learnlist/levelZA|38|41|Crunch|Dark|Physical|80|8}}
+{{learnlist/levelZA|44|47|Seed Bomb|Grass|Physical|35|7||'''}}
+{{learnlist/levelZA|48|51|Solar Beam|Grass|Special|120|12||'''}}
+{{learnlist/levelZA|48|51|Overheat|Fire|Special|130|10||'''}}
+{{learnlist/levelf/9|Scovillain|Grass|Fire|9}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Scovillain|Grass|Fire|9}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15||'''}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM051|Sandstorm|Rock|Status|—|—|10}}
+{{learnlist/tm9|TM056|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM107|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM137|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tm9|TM141|Fire Blast|Fire|Special|110|85|5||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM157|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/tm9|TM159|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM183|Super Fang|Normal|Physical|—|90|10}}
+{{learnlist/tm9|TM194|Grassy Glide|Grass|Physical|55|100|20||'''}}
+{{learnlist/tm9|TM195|Burning Jealousy|Fire|Special|70|100|5||'''}}
+{{learnlist/tm9|TM199|Lash Out|Dark|Physical|75|100|5}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM207|Temper Flare|Fire|Physical|75|100|10||'''}}
+{{learnlist/tmf/9|Scovillain|Grass|Fire|9}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Scovillain|Grass|Fire|9}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM014|Fire Fang|Fire|Physical|65|6||'''}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM021|Thunder Fang|Electric|Physical|65|6}}
+{{learnlist/tmZA|TM025|Crunch|Dark|Physical|80|8}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8||'''}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM038|Fire Blast|Fire|Special|110|10||'''}}
+{{learnlist/tmZA|TM040|Bullet Seed|Grass|Physical|15|6||'''}}
+{{learnlist/tmZA|TM042|Giga Drain|Grass|Special|75|9||'''}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM050|Overheat|Fire|Special|130|10||'''}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/tmZA|TM062|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12||'''}}
+{{learnlist/tmZA|TM072|Fire Spin|Fire|Special|20|7||'''}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM093|Outrage|Dragon|Physical|120|15}}
+{{learnlist/tmZA|TM104|Flare Blitz|Fire|Physical|120|8||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM115|Trailblaze|Grass|Physical|40|6||'''}}
+{{learnlist/tmZA|TM128|Seed Bomb|Grass|Physical|35|7||'''}}
+{{learnlist/tmZA|TM132|Double Hit|Normal|Physical|50|6}}
+{{learnlist/tmZA|TM139|Swagger|Normal|Status|—|10}}
+{{learnlist/tmf/9|Scovillain|Grass|Fire|9}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Scovillain|Grass|Fire|9}}
+{{learnlist/breed9|{{MSP/H|0192|Sunflora}}{{MSP/H|0331|Cacnea}}{{MSP/H|0332|Cacturne}}{{MSP/H|0459|Snover}}{{MSP/H|0460|Abomasnow}}{{MSP/H|0590|Foongus}}{{MSP/H|0591|Amoonguss}}{{MSP/H|0708|Phantump}}{{MSP/H|0709|Trevenant}}{{MSP/H|0753|Fomantis}}{{MSP/H|0754|Lurantis}}|Ingrain|Grass|Status|—|—|20}}
+{{learnlist/breed9|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0102|Exeggcute}}{{MSP/H|0103|Exeggutor}}{{MSP/H|0103-Alola|Exeggutor}}{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}{{MSP/H|0187|Hoppip}}{{MSP/H|0188|Skiploom}}{{MSP/H|0189|Jumpluff}}{{MSP/H|0192|Sunflora}}{{MSP/H|0270|Lotad}}{{MSP/H|0271|Lombre}}{{MSP/H|0285|Shroomish}}{{MSP/H|0286|Breloom}}{{MSP/H|0331|Cacnea}}{{MSP/H|0332|Cacturne}}{{MSP/H|0387|Turtwig}}{{MSP/H|0388|Grotle}}{{MSP/H|0389|Torterra}}{{MSP/H|0495|Snivy}}{{MSP/H|0496|Servine}}{{MSP/H|0497|Serperior}}{{MSP/H|0546|Cottonee}}{{MSP/H|0547|Whimsicott}}{{MSP/H|0708|Phantump}}{{MSP/H|0709|Trevenant}}{{MSP/H|0764|Comfey}}{{MSP/H|0841|Flapple}}{{MSP/H|0842|Appletun}}{{MSP/H|0928|Smoliv}}{{MSP/H|0929|Dolliv}}{{MSP/H|0930|Arboliva}}|Leech Seed|Grass|Status|—|90|10}}
+{{learnlist/breed9|{{MSP/H|0590|Foongus}}{{MSP/H|0591|Amoonguss}}|Rage Powder|Bug|Status|—|—|20}}
+{{learnlist/breed9|{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0946|Bramblin}}{{MSP/H|0947|Brambleghast}}|Rollout|Rock|Physical|30|90|20}}
+{{learnlist/breed9|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0102|Exeggcute}}{{MSP/H|0103|Exeggutor}}{{MSP/H|0103-Alola|Exeggutor}}{{MSP/H|0191|Sunkern}}{{MSP/H|0192|Sunflora}}{{MSP/H|0286|Breloom}}{{MSP/H|0906|Sprigatito}}{{MSP/H|0907|Floragato}}{{MSP/H|0908|Meowscarada}}{{MSP/H|0952|Scovillain}}|Worry Seed|Grass|Status|—|100|10}}
+{{learnlist/breedf/9|Scovillain|Grass|Fire|9}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Scovillain|Grass|Fire|9}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Scovillain|Grass|Fire|9}}
+
+<!--===Side game data===
+====Scovillain====
+{{Spindata/Head|type=Grass|type2=Fire}}
+{{Spindata/GO|col=6|type=Grass|ndex=0952
+|hatch=N/A
+|buddy=3
+|evolution=N/A
+|stamina=163
+|attack=216
+|defense=130
+|fast={{m|Leafage}}, {{m|Fire Fang}}
+|special={{m|Leaf Storm}}, {{m|Grass Knot}}, {{m|Overheat}}, {{m|Flamethrower}}
+}}
+|}
+
+====Mega Scovillain====
+{{Spindata/Head|type=Grass|type2=Fire}}
+{{Spindata/GO|col=6|type=Grass|ndex=0952M
+|hatch=N/A
+|buddy=3
+|evolution=N/A
+|stamina=163
+|attack=276
+|defense=170
+|fast={{m|Leafage}}, {{m|Fire Fang}}
+|special={{m|Leaf Storm}}, {{m|Grass Knot}}, {{m|Overheat}}, {{m|Flamethrower}}
+}}
+|}-->
+
+===Form data===
+====Mega Evolution====
+{{Evobox/Formes
+|sprite1=0952Scovillain
+|name1=Scovillain
+|type1-1=Grass
+|type2-1=Fire
+|forme1=Scovillain
+|loc1=Default
+|item1=Scovillainite
+|itemfile1=Bag Scovillainite Champs Sprite.png
+|itemsize1=40px
+|sprite2=0952Scovillain-Mega
+|forme2=Mega Scovillain
+|loc2={{color2|000|Held item|Held}} Scovillainite
+}}
+
+===Evolution data===
+{{evobox-2
+|pictype=art
+|type1=Grass
+|type2=Fire
+|no1=0951
+|name1=Capsakid
+|type1-1=Grass
+|evo1={{Bag/s|Fire Stone|SV}}<br>{{color2|000|Fire Stone}}
+|no2=0952
+|name2=Scovillain
+|type1-2=Grass
+|type2-2=Fire}}
+
+===Sprites===
+{{Spritebox/Header|type=grass|type2=fire}}
+{{Spritebox/NA|gen=IX}}
+<!--{{Spritebox/9|ndex=0952}}-->
+{{Spritebox/HOME/2Forms|ndex=0952|form1=M}}
+{{Spritebox/Footer|952|Scovillain}}
+
+==In animation==
+[[File:Cyclizar Race Scovillain.png|thumb|250px|Scovillain in {{aniseries|HZ}}]]
+===Main series===
+====Major appearances====
+A Scovillain appeared in ''[[HZ102|The Knight in the Ruins]]'', under the ownership of {{OBP|Pepper|HZ102}}. It had ran away from its Trainer due to constant use of the [[Strong Sphere]], which caused it to enter a [[Laquium]]-induced rampage, forcing [[Liko]] to subdue it in battle before having [[Pagogo]] purify it. It reappeared in ''[[HZ136|Stellar Finale]]''.
+
+====Minor appearances====
+Scovillain debuted in ''[[HZ067|Shine on, Terastallization! Liko vs. Roy!]]'', under the ownership of a Trainer.
+
+A Scovillain appeared in [[HZ148]]. It used {{m|Seed Bomb}} to signal the start of the [[Cyclizar Race]].
+
+===Discover Pokémon Together===
+A Scovillain appears in ''{{DL|Discover Pokémon Together|The Mysterious Mismagius}}''. It attacked a {{p|Maushold}} before being stopped by a {{p|Mismagius}}.
+
+===POKÉTOON===
+A Scovillain appeared during a video in ''[[PT16|A Tale of Two Charcadet]]'', under the ownership of a Trainer.
+
+==In the manga==
+[[File:Arven Scovillain Adventures.png|thumb|200px|Scovillain in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Scovillain debuted in ''[[PASV03|Battle! Team Star, the Delinquents!!]]''. {{Violet}} caught one at [[West Province (Area One)]], then immediately [[trade]]d it to {{adv|Arven}} for his {{TP|Arven|Mabosstiff}}.
+{{-}}
+
+==In the TCG==
+{{main|Scovillain (TCG)}}
+
+==Trivia==
+* Excluding [[Legendary Pokémon]], whose names are often the same in all localizations of Pokémon games, Scovillain is the only [[Generation IX]] Pokémon whose English and Japanese names are the same.
+* Scovillain is the only {{type|Fire}} Pokémon in the {{egg3|Grass}}, and the only {{DL|List of Pokémon by color|green}} Fire-type Pokémon.
+* Scovillain is the only Pokémon with {{a|Chlorophyll}} that is not weak to {{type|Fire}} attacks, which have increased power under [[harsh sunlight]].
+* Of all Pokémon (or Pokémon evolutionary lines) who {{DL|List of Pokémon with unique type combinations|List of Pokémon with formerly unique type combinations|formerly had unique type combinations}}, Scovillain held its unique typing for the shortest period of time. When {{g|Scarlet and Violet}} launched on November 18, 2022, Scovillain's Grass/Fire type was unique, but it lost this distinction with the release of [[The Teal Mask]] and {{form|Ogerpon|Hearthflame Mask}} {{p|Ogerpon}} on September 13, 2023 — 299 days later.
+* [[Mega Evolution|Mega]] Scovillain is the only {{OBP|Pokémon|species}} with a base stat total of 586.
+* As a result of Scovillain's introduction, all three [[first partner Pokémon]] types have been paired up with each other.
+
+===Origin===
+Scovillain seems to be based on a {{wp|chili pepper}} plant. The red head seems to be based on a ripe, mature chili, while the green head seems to represent an immature chili that is not as pungent. The shape of the heads seems to be based on the {{wp|habanero}}, as alluded to by its Japanese {{pkmn|category}}, as well as the Japanese names of {{m|Spicy Extract}} (''Habanero Extract'') and {{a|Spicy Spray}} (''Habanero Eruption''). It may also draw on the {{wp|Carolina Reaper}} (the spiciest chili in the world at the time of debut).
+
+Scovillain's red head being the only one to produce spicy and fire energy may allude to the {{wp|Padrón pepper}}, a variety of pepper cultivated in Galicia, {{wp|Spain}}. The flavor of these peppers can vary from mild to very spicy, which has given way to the Galician saying ''"Os pementos de Padrón, uns pican e outros non"'' ("Padrón peppers, some are hot, some are not"). Scovillain's appearance and behavior also suggest inspiration from villains in {{wp|Western films}}; in particular, its typical stance recalls the classic hands-on-belt pose common among {{wp|cowboys}} and the gunslinger's pre-duel stance before a showdown. All of this, together with its Paldean origin, may reference Spain's role as a major filming location for many iconic {{wp|Spaghetti Western}}s.
+
+Its polarized expressions may be based on the {{wp|sock and buskin}} theater masks, with the green and red heads representing {{wp|Thalia (Muse)|Thalia}} (muse of comedy) and {{wp|Melpomene}} (muse of tragedy), respectively. 
+
+Mega Scovillain seems to be wearing a suit jacket and a necktie. The "necktie" also resembles a stylized chili pepper. Its spikes help give it the appearance of a dinosaur or a kaiju. 
+
+====Name origin====
+Scovillain may be a combination of ''Scoville'' (as in the {{wp|Scoville scale}}, the measurement scale for chili pepper pungency) and ''villain''.
+
+==In other languages==
+{{Other languages|type=Grass|type2=Fire
+|ja=スコヴィラン ''Scovillain''|jameaning=From ''Scoville scale'' and ''villain''
+|fr=Scovilain|frmeaning=Similar to English/Japanese name
+|es=Scovillain|esmeaning=Same as English/Japanese name
+|de=Halupenjo|demeaning=From ''Halunke'' (scoundrel) and ''{{wp|Jalapeño}}''
+|it=Scovillain|itmeaning=Same as English/Japanese name
+|ko=스코빌런 ''Seukobilleon''|komeaning=Transcription of Japanese name
+|zh_cmn=狠辣椒 ''Hěnlàjiāo''|zh_cmnmeaning=From 狠 ''hěn'' (vicious) and 辣椒 ''làjiāo'' (chili pepper)
+|zh_yue=狠辣椒 ''Hánlaahtjīu''|zh_yuemeaning=From 狠 ''hán'' (vicious) and 辣椒 ''laahtjīu'' (chili pepper)
+|pt_br=Scovillain|pt_brmeaning=Same as English/Japanese name
+|hi=चिलीफ़ंगा ''Chillifunga''|himeaning=From ''chilli''
+|th=สโกวิลเลิน ''Sakowinloen''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Mega Evolution]]
+* [[Rogue Mega Evolution]]
+==Notes==
+<references/>
+
+==External links==
+{{Links/9|ndex=0952|name=Scovillain|url=scovillain}}
+{{Mega Evolution}}
+{{PokémonPrevNext/Head|type=Grass|type2=Fire}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0951|prev=Capsakid|nextnum=0953|next=Rellor}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Mega Evolution Pokédex]]
+[[de:Halupenjo]]
+[[es:Scovillain]]
+[[fr:Scovilain]]
+[[it:Scovillain]]
+[[ja:スコヴィラン]]
+[[zh:狠辣椒]]

@@ -1,0 +1,422 @@
+{{PokémonPrevNext/Head|type=Ghost|type2=Grass}}
+{{PokémonPrevNext/GO|species=Dhelmise}}
+{{PokémonPrevNext/Pokémon|type=Ghost|prevnum=0780|prev=Drampa|nextnum=0782|next=Jangmo-o|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Dhelmise
+|jname=ダダリン
+|tmname=Dadarin
+|ndex=0781
+|type1=Ghost
+|type2=Grass
+|category=Sea Creeper
+|height-ftin=12'10"
+|height-m=3.9
+|weight-lbs=463.0
+|weight-kg=210.0
+|abilitylayout=1
+|ability1=Steelworker
+|egggroupn=1
+|egggroup1=Mineral
+|eggcycles=25
+|evtotal=2
+|evat=2
+|expyield=181
+|lv100exp=1,000,000
+|gendercode=255
+|color=Green
+|catchrate=25
+|body=05
+|generation=7
+|friendship=70
+}}
+'''Dhelmise''' ([[List of Japanese Pokémon names|Japanese]]: '''ダダリン''' ''Dadarin'') is a dual-type {{2t|Ghost|Grass}} {{OBP|Pokémon|species}} introduced in [[Generation VII]].
+
+It is not known to [[Evolution|evolve]] into or from any other Pokémon.
+
+==Biology==
+[[File:Dhelmise SM concept art.jpg|thumb|left|250px|[[:a:Category:Concept art from Pokémon Sun and Moon|Concept art]] featuring Dhelmise from {{g|Sun and Moon}}]]
+Dhelmise is a {{OBP|Pokémon|species}} made up of an anchor and a ship's wheel, held together by a mass of green seaweed. The anchor is a rusty brown mottled with blackish spots. The seaweed, which is Dhelmise's true body, partially envelops the thick, curved bottom of the anchor in a zigzag fashion, leaving empty spaces that look like sharp teeth. The seaweed continues upward to cover the anchor's thin shank and the spindle of the wheel. Five individual strands of seaweed trail off this small hub in a star shape.
+
+The ship's wheel is lavender on the outside with a yellow inner rim. It is affixed to the back of the spindle by its center and able to rotate freely. The noticeably damaged wheel features six spokes and four handles, all of which are yellow. There are two lavender stubs where the other handles should be. A simple compass, resembling an eye, is set into a yellow ring-shaped component on one side of the wheel; mirroring this is an identical ring on the opposite side, though nothing is set into it.
+
+Dhelmise prefers large prey, such as {{p|Wailmer}} and {{p|Wailord}}. The heavy anchor can be swung with enough force to knock out its prey in a single blow. The victim is then enveloped in seaweed, which can be stretched hundreds of yards, and has its life force drained. In addition to hunting, this Pokémon maintains itself by adding new detritus and seaweed to its body. It is known to get along well with {{p|Skrelp}} and {{p|Dragalge}}.
+
+Dhelmise is the [[signature move|only known Pokémon]] capable of learning the move {{m|Anchor Shot}}. It is also the [[Signature Ability|only known Pokémon]] that can have {{a|Steelworker}} as an [[Ability]].
+{{left clear}}
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Ghost|type2=Grass}}
+{{Dex/NA|gen=VII}}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=263|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=344|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=Swinging its massive anchor, it can KO {{p|Wailord}} in a single blow. What appears to be green seaweed is actually its body.}}
+{{Dex/Entry1|v=Moon|entry=The soul of seaweed adrift in the waves became reborn as this Pokémon. It maintains itself with new infusions of seabed detritus and seaweed.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It wraps its prey in green seaweed and sucks away their vitality. It only likes to go after big prey like {{p|Wailord}}.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Its chain-like green seaweed can stretch outward for hundreds of yards. For some reason, it gets along well with {{p|Skrelp}}.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=360|reg2=Isle of Armor|reg3=Crown Tundra|num3=162|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=After a piece of seaweed merged with debris from a sunken ship, it was reborn as this {{t|ghost}} Pokémon.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=After lowering its anchor, it waits for its prey. It catches large {{p|Wailord}} and drains their life-force.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia (Bubbly)|num1=042}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=After a piece of seaweed merged with debris from a sunken ship, it was reborn as this {{t|ghost}} Pokémon.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{grass color dark}}; background:#{{ghost color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{grass color dark}}; background:#{{ghost color light}}| [[File:Pokédex Image Dhelmise SM.png|x200px]]
+|-
+|Dhelmise in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Ghost|type2=Grass}}
+{{Availability/NA|gen=VII}}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Seafolk Village]] ([[Fishing]])}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Seafolk Village]] ([[Fishing]])}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area={{rt|9|Galar}}<br>[[Dappled Grove/Dens|Dappled Grove]], [[Bridge Field/Dens|Bridge Field]], [[Stony Wilderness/Dens|Stony Wilderness]], [[Giant's Mirror/Dens|Giant's Mirror]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Challenge Beach]], [[Frigid Sea]] ([[Fishing]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Ghost|type2=Grass}}
+{{Availability/NA|gen=VII}}
+{{Availability/Gen|gen=VII}}
+{{Availability/NA/Side|gen=VII}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Great Challenge|Dhelmise Appears]]''}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Seasonal [[sync pair scout]]: {{sync|Gardenia|Dhelmise|Summer 2024}}}}
+{{Availability/Entry1|1|v=UNITE|t=FFF|color={{violet color}}|area=Obtain from License Journey for 1,470 License Points<br>Purchase for 790 Aeos Gems}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+===Stats===
+====Base stats====
+{{Stats
+|type=Ghost
+|type2=Grass
+|HP=70
+|Attack=131
+|Defense=100
+|SpAtk=86
+|SpDef=90
+|Speed=40}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Ghost
+|type2=Grass
+|Normal=0
+|Fighting=0
+|Flying=200
+|Poison=100
+|Ground=50
+|Rock=100
+|Bug=100
+|Ghost=200
+|Steel=100
+|Fire=200
+|Water=50
+|Grass=50
+|Electric=50
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=200
+|Fairy=100
+|notes=yes
+|ghost=yes
+|newnormal=1
+|newfighting=1}}
+
+===Learnset===
+Dhelmise is available in {{pkmn|Sword and Shield}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/8|Dhelmise|Ghost|Grass|7}}
+{{learnlist/level8|1|Absorb|Grass|Special|20|100|25||'''}}
+{{learnlist/level8|1|Rapid Spin|Normal|Physical|50|100|40}}
+{{learnlist/level8|4|Astonish|Ghost|Physical|30|100|15||'''}}
+{{learnlist/level8|8|Wrap|Normal|Physical|15|90|20}}
+{{learnlist/level8|12|Mega Drain|Grass|Special|40|100|15||'''}}
+{{learnlist/level8|16|Growth|Normal|Status|—|—|20}}
+{{learnlist/level8|20|Gyro Ball|Steel|Physical|—|100|5}}
+{{learnlist/level8|24|Switcheroo|Dark|Status|—|100|10}}
+{{learnlist/level8|28|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/level8|32|Whirlpool|Water|Special|35|85|15}}
+{{learnlist/level8|36|Heavy Slam|Steel|Physical|—|100|10}}
+{{learnlist/level8|40|Slam|Normal|Physical|80|75|20}}
+{{learnlist/level8|44|Shadow Ball|Ghost|Special|80|100|15||'''}}
+{{learnlist/level8|48|Metal Sound|Steel|Status|—|85|40}}
+{{learnlist/level8|52|Anchor Shot|Steel|Physical|80|100|20}}
+{{learnlist/level8|56|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/level8|60|Phantom Force|Ghost|Physical|90|100|10||'''}}
+{{learnlist/level8|64|Power Whip|Grass|Physical|120|85|10||'''}}
+{{learnlist/levelf/8|Dhelmise|Ghost|Grass|7}}
+
+====By [[TM]]/[[TR]]====
+{{learnlist/tmh/8|Dhelmise|Ghost|Grass|7}}
+{{learnlist/tm8|TM08|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm8|TM09|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm8|TM11|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm8|TM12|Solar Blade|Grass|Physical|125|100|10||'''}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM22|Rock Slide|Rock|Physical|75|90|10}}
+{{learnlist/tm8|TM23|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM28|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm8|TM33|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm8|TM34|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm8|TM36|Whirlpool|Water|Special|35|85|15}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM41|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm8|TM43|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm8|TM55|Brine|Water|Special|65|100|10}}
+{{learnlist/tm8|TM57|Payback|Dark|Physical|50|100|10}}
+{{learnlist/tm8|TM58|Assurance|Dark|Physical|60|100|10}}
+{{learnlist/tm8|TM65|Shadow Claw|Ghost|Physical|70|100|15||'''}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tm8|TM77|Hex|Ghost|Special|65|100|10||'''}}
+{{learnlist/tm8|TM81|Bulldoze|Ground|Physical|60|100|20}}
+{{learnlist/tm8|TM86|Phantom Force|Ghost|Physical|90|100|10||'''}}
+{{learnlist/tm8|TM97|Brutal Swing|Dark|Physical|60|100|20}}
+{{learnlist/tr|TR00|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tr|TR03|Hydro Pump|Water|Special|110|80|5}}
+{{learnlist/tr|TR04|Surf|Water|Special|90|100|15}}
+{{learnlist/tr|TR10|Earthquake|Ground|Physical|100|100|10}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR33|Shadow Ball|Ghost|Special|80|100|15||'''}}
+{{learnlist/tr|TR45|Muddy Water|Water|Special|90|85|10}}
+{{learnlist/tr|TR46|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/tr|TR52|Gyro Ball|Steel|Physical|—|100|5}}
+{{learnlist/tr|TR65|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tr|TR70|Flash Cannon|Steel|Special|80|100|10}}
+{{learnlist/tr|TR72|Power Whip|Grass|Physical|120|85|10||'''}}
+{{learnlist/tr|TR74|Iron Head|Steel|Physical|80|100|15}}
+{{learnlist/tr|TR77|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tr|TR78|Sludge Wave|Poison|Special|95|100|10}}
+{{learnlist/tr|TR79|Heavy Slam|Steel|Physical|—|100|10}}
+{{learnlist/tr|TR83|Ally Switch|Psychic|Status|—|—|15}}
+{{learnlist/tr|TR98|Liquidation|Water|Physical|85|100|10}}
+{{learnlist/tr|TR99|Body Press|Fighting|Physical|80|100|10}}
+{{learnlist/tmf/8|Dhelmise|Ghost|Grass|7}}
+
+====By {{pkmn|breeding}}====
+{{Learnlist/breedh/8|Dhelmise|Ghost|Grass|7}}
+{{Learnlist/breed8null}}
+{{Learnlist/breedf/8|Dhelmise|Ghost|Grass|7}}
+
+====By [[Move Tutor|tutoring]]====
+{{learnlist/tutorh/8|Dhelmise|Ghost|Grass|7}}
+{{learnlist/tutor8|Grassy Glide|Grass|Physical|70|100|20||'''|no|yes}}
+{{learnlist/tutor8|Poltergeist|Ghost|Physical|110|90|5||'''|no|yes}}
+{{learnlist/tutor8|Steel Roller|Steel|Physical|130|100|5|||no|yes}}
+{{learnlist/tutorf/8|Dhelmise|Ghost|Grass|7}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Dhelmise|Ghost|Grass|7}}
+{{learnlist/prevgen8|Dhelmise|7|Aerial Ace|Flying|Physical|60|—|20|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Dhelmise|7|Attract|Normal|Status|—|100|15|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Dhelmise|7|Block|Normal|Status|—|—|5|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Dhelmise|7|Confide|Normal|Status|—|—|20|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Dhelmise|7|Double Team|Normal|Status|—|—|15|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Dhelmise|7|Embargo|Dark|Status|—|100|15|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Dhelmise|7|Frustration|Normal|Physical|—|100|20|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Dhelmise|7|Hidden Power|Normal|Special|60|100|15|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Dhelmise|7|Knock Off|Dark|Physical|65|100|20|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Dhelmise|7|Pain Split|Normal|Status|—|—|20|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Dhelmise|7|Return|Normal|Physical|—|100|20|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Dhelmise|7|Role Play|Psychic|Status|—|—|10|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Dhelmise|7|Spite|Ghost|Status|—|100|10|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Dhelmise|7|Swagger|Normal|Status|—|85|15|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Dhelmise|7|Synthesis|Grass|Status|—|—|5|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Dhelmise|7|Telekinesis|Psychic|Status|—|—|15|VII=yes<!--tutor-->|x=yes}}
+{{learnlist/prevgen8|Dhelmise|7|Toxic|Poison|Status|—|90|10|VII=yes<!--TM-->}}
+{{learnlist/prevgenf/8|Dhelmise|Ghost|Grass|7}}
+
+===Side game data===
+{{Spindata/Head|type=Ghost|type2=Grass}}
+{{Spindata/Shuffle|col=6|type=Ghost|ndex=781|num=778
+|min=70
+|max=110
+|raisemaxlevel=5
+|skill=Hitting Streak+
+|skilldesc=Deals even more damage the more times in a row it is triggered.
+|swapper={{sk|Shadow Shock}}
+|amelia=2
+|psb=[[Great Challenge#Week 6|Great Challenge (Week 6)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Ghost|ndex=0781
+|hatch=N/A
+|buddy=5
+|evolution=N/A
+|stamina=172
+|attack=233
+|defense=179
+|fast= {{m|Astonish}}, {{m|Shadow Claw}}, {{m|Metal Sound}}{{tt|*|From June 1, 2025 onward}}
+|special= {{m|Power Whip}}, {{m|Heavy Slam}}, {{m|Shadow Ball}}, {{m|Wrap}}{{tt|*|From June 1, 2025 onward}}, {{m|Brutal Swing}}{{tt|*|from December 2, 2025 onward}}
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Ghost
+|type2=Grass
+|ndex=0781
+|dex=Bubbly
+|pokodex=042
+|specialty1=Grow
+|specialty2=Litter
+|habitatdex=Bubbly
+|habitat1=017
+|habitat1name=Playing sailor
+|idealhabitat=Dark
+|flavor=Bitter
+|favorite1=Spooky stuff
+|favorite2=Lots of nature
+|favorite3=Wobbly stuff
+|favorite4=Symbols
+|favorite5=Ocean vibes
+}}
+|}While it's a [[Raid Battle (GO)|raid]]-exclusive Pokémon for now in [[Pokémon Go]], Dhelmise could also be encountered in the [[GO Pass: November (2026)|2026 GO Pass: November]] by reaching tier 39 of the deluxe path.
+
+===Evolution data===
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-1
+|type1=Ghost
+|type2=Grass
+|pictype=art
+|no1=0781
+|name1=Dhelmise
+|type1-1=Ghost
+|type2-1=Grass}}
+</div>
+
+===Sprites===
+{{Spritebox/Header|type=Ghost|type2=Grass}}
+{{Spritebox/NA|gen=VII}}
+{{Spritebox/7|ndex=781|crop=84}}
+{{Spritebox/8|ndex=781}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0781}}
+{{Spritebox/Footer|781|Dhelmise}}
+
+==In animation==
+[[File:Dhelmise anime.png|thumb|250px|Dhelmise in {{aniseries|SM}}]]
+===Main series===
+====Major appearances====
+Dhelmise debuted in ''[[SM040|Balloons, Brionne, and Belligerence!]]'', where it was protecting a [[Mystic Water]] that [[Kanoa]] was trying to get for [[Ida]]. It was eventually defeated by [[Lana's Popplio]], who used {{m|Hydro Vortex}}.
+
+====Minor appearances====
+A Dhelmise appeared in ''[[HZ031|Song Within the Mist]]'' and ''[[HZ032|Lapras's Feelings for its Friends]]'', as part of {{TP|Lucius|Lapras}}'s crew.
+
+====Pokédex entries====
+{{Animedexheader|Alola}}
+{{Animedexbody|SM040|Dhelmise|Rotom Dex|Dhelmise, the Sea Creeper Pokémon. {{tt|A {{t|Grass}} and {{t|Ghost}} type.|Should have said ''A Ghost and Grass type.''}} The anchor Dhelmise throws around can smash even the hardest of rocks.}}
+{{Animedexfooter/Pokémon|Alola}}
+
+===Pokémon: Twilight Wings===
+A Dhelmise appeared in ''[[TW06|Moonlight]]''.
+
+==In the manga==
+[[File:Acerola Dhelmise Adventures.png|thumb|150px|Dhelmise in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Dhelmise debuted in ''[[PASM35|Transcend!! Ultra Necrozma!]]'', under the ownership of [[Acerola]].
+{{-}}
+
+==In the TCG==
+{{main|Dhelmise (TCG)}}
+
+==Other appearances==
+[[File:UNITE Dhelmise.png|150px|thumb|Dhelmise in [[Pokémon UNITE]]]]
+===[[Pokémon UNITE]]===
+{{main|Dhelmise (UNITE)}}
+Dhelmise is playable through obtaining a Unite License. It is a melee all-rounder.{{-}}
+
+==Trivia==
+* Dhelmise is the only Pokémon with a base stat total of 517.
+* In [[Generation VII]], Dhelmise could learn {{m|Attract}} despite the fact that it is a [[gender unknown]] Pokémon, so the move would be useless. Starting in [[Generation VIII]], Dhelmise can no longer learn Attract.
+* Dhelmise is the only Pokémon to be found in [[hidden encounter]]s on the [[Isle of Armor]] that does not appear in the [[List of Pokémon by Isle of Armor Pokédex number|Isle of Armor Pokédex]].
+
+===Merchandise===
+* Dhelmise features alongside {{p|Tentacruel}}, {{p|Skrelp}}, and {{p|Dragalge}} on the [https://www.pokemoncenter.com/product/70-10084/pokemon-tropical-ocean-depths-tropical-shirt-adult Tropical Ocean Depths Shirt] and [https://www.pokemoncenter.com/product/741E14139/pokemon-tropical-ocean-depths-tank-top-adult Tank Top]. The shirt includes a front pocket adorned with a Dhelmise silhouette. 
+
+===Origin===
+Dhelmise is based on a cluster of {{wp|seaweed}} holding together the {{wp|anchor}} and {{wp|Ship's wheel|helm}} of a wrecked {{wp|ship}}. Conceptually, it may be based on various legends of {{wp|ghost ship}}s, such as the ''{{wp|Flying Dutchman}}'', a ghost ship cursed to eternally sail the seas. Dhelmise's behavior may be a reference to two famous captains in classic literature: {{wp|Captain Ahab}}, the main protagonist in {{wp|Herman Melville}}'s ''{{wp|Moby-Dick}}'' that dies tied to his own harpoon while trying to kill a whale; and the captain of the ghost ship ''Demeter'', that in {{wp|Bram Stoker}}'s ''{{wp|Dracula}}'' is found tied to the helm of the ship after being drained by the protagonist. 
+
+The type of seaweed Dhelmise is based on may be the ''{{wp|Codium fragile}}'', also known as "dead man's fingers". Its {{Shiny}} variant's red-colored body may be a reference to {{wp|Red algae|red seaweed}}. Dhelmise's concept as a seaweed-based monster is reminiscent of the works of {{wp|William Hope Hodgson}}, particularly his {{wp|Sargasso Sea Stories}}. It may also draw inspiration from {{wp|Giant squid|giant}} and {{wp|colossal squid}}s, which are preyed upon by sperm whales.
+
+The arrangement of Dhelmise's algal body and the wreckage it holds evokes the stereotypical face of a pop culture pirate with an eyepatch. The four handles remaining on its wheel pair alongside its "face" to mimic a skull and crossbones pattern akin to the [[wp:Jolly_Roger|Jolly Roger]]. 
+
+====Name origin====
+Dhelmise may be a combination of ''demise'' and ''{{wp|Ship's wheel|helm}}'' (steering mechanism of a ship).
+
+Dadarin may be a combination of 祟り ''tatari'' (cursed) and 舵輪 ''darin'' ({{wp|rudder}} wheel).
+
+==In other languages==
+{{Other languages|type=Ghost|type2=Grass
+|ja=ダダリン ''Dadarin''|jameaning=From 祟り ''tatari'' (cursed) and 舵輪 ''darin'' (rudder wheel)
+|fr=Sinistrail|frmeaning=From ''sinistre'' (sinister) and ''gouvernail'' (rudder)
+|es=Dhelmise|esmeaning=Same as English name
+|de=Moruda|demeaning=From ''mors'' (Latin for "death"), ''modrig'' (moldy), and ''Ruder'' (rudder)
+|it=Dhelmise|itmeaning=Same as English name
+|ko=타타륜 ''Tataryun''|komeaning=From 타륜 (舵輪) ''taryun'' (rudder wheel)
+|zh_cmn=破破舵輪 / 破破舵轮 ''Pòpòduòlún''|zh_cmnmeaning=From 破 ''pò'' (broken) and 舵輪 / 舵轮 ''duòlún'' (rudder wheel)
+|zh_yue=破破舵輪 ''Popotòhlèuhn''|zh_yuemeaning=From 破 ''po'' (broken) and 舵輪 ''tòhlèuhn'' (rudder wheel)
+|pt_br=Dhelmise|pt_brmeaning=Same as English name
+|hi=डिस्ट्रोवील ''Destrowheel''|himeaning=From ''destroy'' and ''wheel''
+|ru=Делмайз ''Delmayz''|rumeaning=Transcription of English name
+|th=ดาดาริน ''Dadarin''|thmeaning=Transcription of Japanese name
+}}
+
+==External links==
+{{Links/7|ndex=0781|name=Dhelmise|url=dhelmise}}
+{{PokémonPrevNext/Head|type=Ghost|type2=Grass}}
+{{PokémonPrevNext/Pokémon|type=Ghost|prevnum=0780|prev=Drampa|nextnum=0782|next=Jangmo-o}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Poni Pokédex]]
+
+[[de:Moruda]]
+[[es:Dhelmise]]
+[[fr:Sinistrail]]
+[[it:Dhelmise]]
+[[ja:ダダリン]]
+[[zh:破破舵轮]]

@@ -1,0 +1,683 @@
+{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/GO|species=Politoed}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0185|prev=Sudowoodo|nextnum=0187|next=Hoppip|round=none}}
+{{PokémonPrevNext/Disambig|species=Politoed}}
+|}
+{{Pokémon Infobox
+|name=Politoed
+|jname=ニョロトノ
+|tmname=Nyorotono
+|ndex=0186
+|type1=Water
+|category=Frog
+|height-ftin=3'07"
+|height-m=1.1
+|weight-lbs=74.7
+|weight-kg=33.9
+|abilitylayout=2
+|ability1=Water Absorb
+|ability2=Damp
+|abilityd=Drizzle
+|egggroupn=1
+|egggroup1=Water 1
+|eggcycles=20
+|evtotal=3
+|evsd=3
+|expyield=225
+|oldexp=185
+|lv100exp=1,059,860
+|gendercode=127
+|color=Green
+|catchrate=45
+|body=12
+|generation=2
+|friendship=70
+}}
+'''Politoed''' ([[List of Japanese Pokémon names|Japanese]]: '''ニョロトノ''' ''Nyorotono'') is a {{type|Water}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolves]] from {{p|Poliwhirl}} when [[Trade Evolution|traded]] while holding a [[King's Rock]]. It is one of {{p|Poliwag}}'s final forms, the other being {{p|Poliwrath}}.
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.)
+
+==Biology==
+Politoed is a green, bipedal, {{wp|amphibian}} {{OBP|Pokémon|species}} with yellow hands, belly, throat, and toes that resembles a frog. It has a long, curled hair on top of its head and pink cheek spots that are smaller on the female than on the male. There is a green swirl on its belly. Its legs are well developed and it has bulbous toes and fingers.
+
+Politoed acts as a leader to {{p|Poliwag}} and {{p|Poliwhirl}}, which gather from afar upon hearing its cry. Politoed likes to expand its throat and sing. When three or more assemble, they sing in a chorus with a loud, bellowing voice. The curled hair on Politoed's head is considered proof of its status as a king. The longer and curlier Politoed's hair is, the more Poliwag and Poliwhirl will obey it, and the more it is respected by other Politoed. Politoed is rarely found in the wild, though it is usually seen living [[List of Pokémon by habitat#Water's-edge Pokémon|by the water's edge]].
+
+At nightfall, Politoed appears near lakes to make territorial claims through cries that sound like shouting. A male Politoed's cry is said to be louder than a female Politoed's cry. A male Politoed with a deep, menacing voice will become more popular with the opposite gender.
+
+===Evolution===
+Politoed evolves from {{p|Poliwhirl}} and is one of the final forms of {{p|Poliwag}}, the other being {{p|Poliwrath}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Water
+|pictype=art
+|no1=0060
+|name1=Poliwag
+|type1-1=Water
+|evo1=
+|no2=0061
+|name2=Poliwhirl
+|type1-2=Water
+|evo2=
+|no3=0186
+|name3=Politoed
+|type1-3=Water}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Water}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=075}}
+{{Dex/Entry1|v=Gold|entry=If <sc>{{p|Poliwag}}</sc> and <sc>{{p|Poliwhirl}}</sc> hear its echoing cry, they respond by gathering from far and wide.}}
+{{Dex/Entry1|v=Silver|entry=Whenever three or more of these get together, they sing in a loud voice that sounds like bellowing.}}
+{{Dex/Entry1|v=Crystal|entry=When it expands its throat to croak out a tune, nearby <sc>{{p|Poliwag}}</sc> and <sc>{{p|Poliwhirl}}</sc> gather immediately.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=If <sc>Poliwag</sc> and <sc>Poliwhirl</sc> hear its echoing cry, they respond by gathering from far and wide. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Whenever three or more of these get together, they sing in a loud voice that sounds like bellowing. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=The curled hair on <sc>Politoed</sc>'s head is proof of its status as a king. It is said that the longer and more curled the hair, the more respect this {{ScPkmn}} earns from its peers.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=The curled hair on its head proves its status as a king. It is said that the longer and curlier the hair, the more respect it earns from its peers.}}
+{{Dex/Entry1|v=FireRed|entry=Whenever three or more of these get together, they sing in a loud voice that sounds like bellowing.}}
+{{Dex/Entry1|v=LeafGreen|entry=If <sc>Poliwag</sc> and <sc>Poliwhirl</sc> hear its echoing cry, they respond by gathering from far and wide.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=075}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=It gathers groups of others as their leader. Its cries make <sc>Poliwag</sc> obey.}}
+{{Dex/Entry1|v=HeartGold|entry=If <sc>Poliwag</sc> and <sc>Poliwhirl</sc> hear its echoing cry, they respond by gathering from far and wide.}}
+{{Dex/Entry1|v=SoulSilver|entry=Whenever three or more of these get together, they sing in a loud voice that sounds like bellowing.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It gathers groups of others as their leader. Its cries make {{p|Poliwag}} obey.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It gathers groups of others as their leader. Its cries make {{p|Poliwag}} obey.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=036|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Whenever three or more of these get together, they sing in a loud voice that sounds like bellowing.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=If {{p|Poliwag}} and {{p|Poliwhirl}} hear its echoing cry, they respond by gathering from far and wide.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=The curled hair on Politoed's head is proof of its status as a king. It is said that the longer and more curled the hair, the more respect this Pokémon earns from its peers.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=152|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=185|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=They gather on moonlit nights to form a large chorus. Their cries sound angry and not at all pleasant, but they are certainly distinctive.}}
+{{Dex/Entry1|v=Moon|entry=It's the leader of Poliwag and Poliwhirl. When Politoed roars, they all cower in fear.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Although its cries sound like screams, a composer created a beautiful ballad that was influenced by the sounds.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=The longer and more luxurious the curled hair on its head, the greater the number of Poliwag and Poliwhirl that will obey it.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=145|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=At nightfall, these Pokémon appear on the shores of lakes. They announce their territorial claims by letting out cries that sound like shouting.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=The cry of a male is louder than that of a female. Male Politoed with deep, menacing voices find more popularity with the opposite gender.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=A group of Poliwag and Poliwhirl will form with a Politoed as the leader. Politoed's cries make the Pokémon of the group obey.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=42|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=If Poliwag and Poliwhirl hear its echoing cry, they respond by gathering from far and wide.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It's the leader of Poliwag and Poliwhirl. When Politoed roars, they all cower in fear.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=212}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=They gather on moonlit nights to form a large chorus. Their cries sound angry and not at all pleasant, but they are certainly distinctive.}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{water color dark}}; background:#{{water color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="{{roundy|20px}} border:2px solid #{{water color dark}}; background:#{{water color light}};" | [[File:Pokédex Image Politoed SM.png|x200px]]
+| style="{{roundy|20px}} border:2px solid #{{water color dark}}; background:#{{water color light}};" | [[File:Pokédex Image Politoed-Female SM.png|x200px]]
+| style="border:2px solid #{{water color dark}}; background:#{{water color light}}; {{roundy|5px}};" | [[File:Pokédex Image Politoed SV Kitakami.png|x200px]]
+|-
+| Male Politoed in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Female Politoed in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Politoed in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Water}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1|v=Crystal|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1/None|v=Emerald}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|2|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1|v=Pal Park|color=9DB7F5|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Pond}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{rt|6|Unova}} ([[Fishing]] in {{DL|Phenomenon|rippling water}})}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Route]]s {{rtn|6|Unova}}, {{rtn|19|Unova}}, and {{rtn|20|Unova}}, [[Floccesy Ranch]], [[Lostlorn Forest]], {{OBP|Victory Road|Black 2 and White 2}}{{tt|*|Cave entrance}} ([[Fishing]] in {{DL|Phenomenon|rippling water}})}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|19|Kalos}} ([[Super Rod]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Malie Garden]] ([[SOS Battle]] in {{weather|rain}}){{sup/t|N}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Malie Garden]] ([[SOS Battle]] in {{weather|rain}}){{sup/t|N}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Soothing Wetlands]] ([[Wanderer]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Kitakami)|Politoed|5★}}, {{DL|List of 6★ Tera Raid Battles (Kitakami)|Politoed|6★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Water}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 61, Forever Level 11, Pair Trozei, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Lyra Forest]] (during Net mission), [[Jungle Relic]] (during mission)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Lake Afar]] (B1F-B24F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Lake Afar]] (B1F-B24F)}}
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Canal Ruins]], [[Ice Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Lake: [[Everspring Valley]] (post-ending)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Verdant Plaza#Four Seasons in the Forest|Verdant Plaza: Four Seasons in the Forest]], [[Entranceway#Battle Royale - Cage Match|Entranceway: Battle Royale - Cage Match]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Wednesday Stage 3|Safari Jungle: Stage 3]]{{dotw|We}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Gold Plateau#Purifying Pond|Gold Plateau: Purifying Pond]] <small>(Center Boss, Back, Special)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Automatically added after connecting with {{p|Ludicolo}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Charizard Sea]]<sup>2019</sup>, [[Castform Sea]], [[Lugia Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Charizard Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Northwind Field]] (26F-29F)<br/>Mystery House: [[Silver Trench]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Great Challenge|Politoed Appears]]''}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Water}}
+{{eventAvail|{{gameabbrev5|BWB2W2}}|Yamamoto's Tournament Politoed|Japanese|Japan|50|September 29 to October 6, 2013|link=List of local Japanese event Pokémon distributions in Generation V#Politoed}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Water}}
+{{HeldItems/Games2|Black|White|tcolor1=FFF|Pokémon Black and White Versions}}
+{{HeldItems/Items1|King's Rock|5|rows=5}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=FFF|Pokémon Black and White Versions 2}}
+{{HeldItems/Games2|X|Y|tcolor1=FFF|tcolor2=FFF|Pokémon X and Y}}
+{{HeldItems/Games2|Sun|Moon|Pokémon Sun and Moon}}
+{{HeldItems/Games2|Ultra Sun|Ultra Moon|tcolor1=FFF|tcolor2=FFF|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Items1|King's Rock|5|availNote=[[Pokémon Sword and Shield Expansion Pass|Expansion Pass]] required,&#32;}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Water
+|HP=90
+|Attack=75
+|Defense=75
+|SpAtk=90
+|SpDef=100
+|Speed=70
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Water
+|Speed=3
+|SpeedMax=3
+|Power=3
+|PowerMax=4
+|Technique=3
+|TechniqueMax=4
+|Stamina=3
+|StaminaMax=4
+|Jump=4
+|JumpMax=4
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Water
+|Normal=100
+|Fighting=100
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=50
+|Grass=200
+|Electric=200
+|Psychic=100
+|Ice=50
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|waterabsorb=maybe}}
+
+===Learnset===
+Politoed is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Politoed|Water|Water|2}}
+{{learnlist/level9|1|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/level9|1|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/level9|1|Belly Drum|Normal|Status|—|—|10||}}
+{{learnlist/level9|1|Pound|Normal|Physical|40|100|35||}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Water Gun|Water|Special|40|100|25||'''}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Bubble Beam|Water|Special|65|100|20||'''}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Hypnosis|Psychic|Status|—|60|20}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Perish Song|Normal|Status|—|—|5}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Swagger|Normal|Status|—|85|15}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Hyper Voice|Normal|Special|90|100|10}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Earth Power|Ground|Special|90|100|10}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Bounce|Flying|Physical|85|85|5||}}
+{{learnlist/levelf/9|Politoed|Water|Water|2}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Politoed|Water|Water|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM011|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20||}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20||}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15||}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15||}}
+{{learnlist/tm9|TM039|Low Sweep|Fighting|Physical|65|100|20||}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10||}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10||}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15||}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15||}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM077|Waterfall|Water|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM080|Metronome|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10||'''}}
+{{learnlist/tm9|TM117|Hyper Voice|Normal|Special|90|100|10||}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10||}}
+{{learnlist/tm9|TM122|Encore|Normal|Status|—|100|5||}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tm9|TM128|Amnesia|Psychic|Status|—|—|20||}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10||}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10||}}
+{{learnlist/tm9|TM142|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5||}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5||}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5||}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5||}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM174|Haze|Ice|Status|—|—|30||}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20||}}
+{{learnlist/tm9|TM193|Weather Ball|Normal|Special|50|100|10||}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM208|Whirlpool|Water|Special|35|85|15||'''}}
+{{learnlist/tm9|TM209|Muddy Water|Water|Special|90|85|10||'''}}
+{{learnlist/tmf/9|Politoed|Water|Water|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Politoed|Water|Water|2}}
+{{learnlist/breed9|{{MSP/H|0258|Mudkip}}{{MSP/H|0259|Marshtomp}}{{MSP/H|0260|Swampert}}{{MSP/H|0341|Corphish}}{{MSP/H|0342|Crawdaunt}}|Endeavor|Normal|Physical|—|100|5||}}
+{{learnlist/breed9|{{MSP/H|0131|Lapras}}{{MSP/H|0194|Wooper}}{{MSP/H|0195|Quagsire}}{{MSP/H|0270|Lotad}}{{MSP/H|0271|Lombre}}{{MSP/H|0272|Ludicolo}}{{MSP/H|0278|Wingull}}{{MSP/H|0279|Pelipper}}{{MSP/H|0283|Surskit}}{{MSP/H|0393|Piplup}}{{MSP/H|0394|Prinplup}}{{MSP/H|0395|Empoleon}}{{MSP/H|0875|Eiscue}}|Mist|Ice|Status|—|—|30||}}
+{{learnlist/breed9|{{MSP/H|0194|Wooper}}{{MSP/H|0195|Quagsire}}{{MSP/H|0258|Mudkip}}{{MSP/H|0259|Marshtomp}}{{MSP/H|0260|Swampert}}{{MSP/H|0422|Shellos}}{{MSP/H|0423|Gastrodon}}{{MSP/H|0692|Clauncher}}{{MSP/H|0693|Clawitzer}}|Muddy Water|Water|Special|90|85|10||'''}}
+{{learnlist/breed9|{{MSP/H|0349|Feebas}}{{MSP/H|0350|Milotic}}{{MSP/H|0692|Clauncher}}{{MSP/H|0693|Clawitzer}}|Splash|Normal|Status|—|—|40||}}
+{{learnlist/breed9|{{MSP/H|0007|Squirtle}}{{MSP/H|0008|Wartortle}}{{MSP/H|0009|Blastoise}}{{MSP/H|0054|Psyduck}}{{MSP/H|0055|Golduck}}{{MSP/H|0079|Slowpoke}}{{MSP/H|0079|Slowpoke|form=-Galar}}{{MSP/H|0080|Slowbro}}{{MSP/H|0080|Slowbro|form=-Galar}}{{MSP/H|0199|Slowking}}{{MSP/H|0199|Slowking|form=-Galar}}{{MSP/H|0116|Horsea}}{{MSP/H|0117|Seadra}}{{MSP/H|0230|Kingdra}}{{MSP/H|0131|Lapras}}{{MSP/H|0258|Mudkip}}{{MSP/H|0259|Marshtomp}}{{MSP/H|0260|Swampert}}{{MSP/H|0278|Wingull}}{{MSP/H|0279|Pelipper}}{{MSP/H|0350|Milotic}}{{MSP/H|0422|Shellos}}{{MSP/H|0423|Gastrodon}}{{MSP/H|0580|Ducklett}}{{MSP/H|0581|Swanna}}{{MSP/H|0594|Alomomola}}{{MSP/H|0656|Froakie}}{{MSP/H|0657|Frogadier}}{{MSP/H|0658|Greninja}}{{MSP/H|0690|Skrelp}}{{MSP/H|0691|Dragalge}}{{MSP/H|0692|Clauncher}}{{MSP/H|0693|Clawitzer}}{{MSP/H|0816|Sobble}}{{MSP/H|0817|Drizzile}}{{MSP/H|0818|Inteleon}}{{MSP/H|0913|Quaxwell}}{{MSP/H|0914|Quaquaval}}|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/breedf/9|Politoed|Water|Water|1}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Politoed|Water|Water|2}}
+{{learnlist/prevo8null}}
+{{learnlist/prevof/9|Politoed|Water|Water|2}}
+
+====[[Animated series move errors|Animated series-only moves]]====
+{| class="roundy" style="margin:auto; background:#{{water color}}; border:3px solid #{{water color dark}}"
+|-
+! style="background: #{{water color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{water color light}}" | Type
+! style="background: #{{water color light}}; {{roundytr|5px}}" | Episode
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Jump Kick}}
+| style="background:#{{Fighting color}}" | {{typecolor|Fighting}}
+| style="background:#fff; {{roundybr|5px}}" | ''[[DP139|A Faux Oak Finish!]]''
+|}
+
+===Side game data===
+{{Spindata/Head|type=Water}}
+{{Spindata/Trozei|col=6|type=Water|ndex=186|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Water|ndex=186
+|body=1
+|rate=Evolve
+|area=Tadpole Pond
+|P1=I like to sing in a big chorus for a good time~♪
+|P2=Already~♪ Half my HP~♪ Has gone away~♪ From me-ee-ee-eeh~♪
+|P3=I'm gonna croak... Because I can't sing anymore...
+|PL=Level uh-uh-uh-up~♪ My singing skills went up, lalalalala~♪
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Water|ndex=186
+|body=1
+|rate=-12
+|IQ=F
+}}
+|-
+{{Spindata/PSMD|col=6|type=Water|ndex=186
+|coset=10
+|conto={{p|Ludicolo}}
+|recruitment=Introduced by {{p|Ludicolo}}
+|P1=I'll do my best! I'm pumped up!
+|P2=This is...too much...
+}}
+|-
+{{Spindata/Ranger|col=6|type=Water
+|group=Water
+|assist=Water
+|fieldpower=3
+|field=Soak
+|loop=7
+|MinEXP=68
+|MaxEXP=
+|num=055
+|browser=Politoed rhythmically hops about and squirts water vigorously.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Water
+|group=Water
+|assist=Water
+|field=Soak
+|fieldpower=3
+|num=239
+|pastnum=125
+|browser=It attacks by spitting bubbles that makes Pokémon Slowed.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Water
+|att=3
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Water|ndex=186 f
+|walk=1.67
+|hp=57
+|attack=79
+|defense=57
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Water|ndex=186
+|power=3
+}}
+{{Spindata/Shuffle|col=3|type=Water|ndex=186|num=594
+|min=70
+|max=110
+|raisemaxlevel=5
+|skill=Crowd Control
+|skilldesc=Increases damage when there are more Politoed in the puzzle area.
+|swapper={{sk|Relentless|link=Relentless (Shuffle skill)}}
+|amelia=2
+|psb=[[Great Challenge#Week 16|Great Challenge (Week 16)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Water|ndex=186
+|hatch=N/A
+|buddy=3
+|candy=Poliwag
+|evolution=N/A
+|stamina=207|attack=174|defense=179
+|fast={{m|Mud Shot}}, {{m|Bubble}}
+|special={{m|Hydro Pump}}, {{m|Blizzard}}, {{m|Surf}}{{tt|*|From December 8, 2017 onward}}, {{m|Weather Ball}} (Water){{tt|*|From January 11, 2021 onward}}, {{m|Scald}}{{tt|*|From December 1, 2023 onward}}, {{m|Earthquake}}{{tt|†|Prior to December 8, 2017}}, {{m|Ice Beam}}{{tt|†|Event-exclusive from Poliwag Community Day}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Water
+|ndex=0186
+|dex=Default
+|pokodex=212
+|specialty1=Water
+|specialty2=Hype
+|habitatdex=Default
+|habitat1=114
+|habitat1name=Harmonious hot spring
+|habitat2=107
+|habitat2name=Flower garden stump stage
+|habitat3=106
+|habitat3name=Hydrated graceful flower bed
+|idealhabitat=Humid
+|flavor=Sour
+|favorite1=Lots of water
+|favorite2=Play spaces
+|favorite3=Noisy stuff
+|favorite4=Gatherings
+|favorite5=Group activities
+}}
+|}
+
+===Evolution data===
+Politoed [[Evolution|evolves]] from {{p|Poliwhirl}} when [[Trade Evolution|traded]] while holding a [[King's Rock]]. Poliwhirl cannot evolve into Politoed in {{game|FireRed and LeafGreen|s}} before the player obtains the [[National Pokédex]], and its Evolution will be interrupted. Poliwhirl also cannot evolve into Politoed in {{LGPE}}, as Politoed is not present in those games.
+{{Evobox-3
+|type1=Water
+|pictype=art
+|no1=0060
+|name1=Poliwag
+|type1-1=Water
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 25}}
+|no2=0061
+|name2=Poliwhirl
+|type1-2=Water
+|evo2=[[File:Link Trade icon SV.png|40px|link=Trade]] + {{Bag/s|King's Rock|SV}}<br>{{color2|000|Trade}}<br>holding {{color2|000|King's Rock}}
+|no3=0186
+|name3=Politoed
+|type1-3=Water}}
+
+===Sprites===
+{{Spritebox/Header|type=water}}
+{{Spritebox/NA|II}}
+{{Spritebox/2/JP|ndex=186}}
+{{Spritebox/3|ndex=186}}
+{{Spritebox/4/Gender|ndex=186}}
+{{Spritebox/5/Gender|ndex=186|no_v2=y}}
+{{Spritebox/6/Gender|ndex=186|crop=76}}
+{{Spritebox/7/Gender|ndex=186|crop=77}}
+{{Spritebox/8|ndex=186}}
+<!--{{Spritebox/9|ndex=0186}}-->
+{{Spritebox/HOME/Gender|ndex=0186}}
+{{Spritebox/Footer|186|Politoed}}
+
+==In animation==
+[[File:Misty Politoed.png|thumb|250px|Politoed in {{aniseries|JN}}]]
+===Major appearances===
+====[[Misty's Politoed]]====
+{{an|Misty}} has a Politoed that debuted in ''[[EP247|Outrageous Fortunes]]'' upon evolving from her {{p|Poliwhirl}}, thus marking the species' debut. It is very cheerful to the point where it would occasionally lose focus in a {{pkmn|battle}} and start clapping.
+
+====Other====
+In ''[[EP249|I Politoed Ya So]]'', {{OBP|Tammy|EP249}} owns a Politoed [[nickname]]d Bean and uses it and other Pokémon for a cheerleading squad. Bean is distinctive from other Politoed by the red band it wears around its head. It had a falling-out with Tammy, prompting her to ask Misty to lend her own Politoed to her for a while. Later, she and her Politoed made amends, and Tammy returned Misty's Politoed to her.
+
+In ''[[DP139|A Faux Oak Finish!]]'', a Politoed was the leader of a group of swamp Pokémon. It battled [[Brock's Croagunk]] and acquired {{an|Professor Oak}}'s assistance in cheering up a sad {{p|Lombre}} by giving it a [[Water Stone]] to [[Evolution|evolve]] into {{p|Ludicolo}}.
+
+In ''[[XY065|Good Friends, Great Training!]]'', {{an|Tierno}} was revealed to have {{pkmn2|caught}} a Politoed to {{Ash}}, {{an|Serena}}, and {{an|Bonnie}}.
+
+In ''[[PK27|Pikachu and the Pokémon Music Squad]]'', a Politoed was living in the forest.
+
+===Minor appearances===
+A Politoed appeared in a flashback in ''[[AG055|Poetry Commotion!]]''.
+
+In ''[[AG160|Harley Rides Again]]'', a {{pkmn|Coordinator}}'s Politoed battled [[May's Munchlax]] during the [[Contest Battle|Battle Stage]] of the {{to|Wisteria}} {{pkmn|Contest}}.
+
+In ''[[M09|Pokémon Ranger and the Temple of the Sea]]'', the [[Marina Group]] uses a Politoed in their water show. It was later borrowed by [[Jack Walker]] to help him reach an ancient ruin site.
+
+A Politoed appeared in [[BWS01]].
+
+Two Politoed appeared in ''[[XY001|Kalos, Where Dreams and Adventures Begin!]]''.
+
+A Politoed appeared in ''[[XY002|Lumiose City Pursuit!]]''.
+
+A Politoed appeared in ''[[XY008|Grooming Furfrou!]]''.
+
+A Politoed appeared in ''[[XY016|A Jolting Switcheroo!]]''.
+
+A Politoed appeared in ''[[M21|The Power of Us]]''.
+
+In ''[[SM129|Battle Royal 151!]]'', a Trainer's Politoed competed in the [[Battle Royal]] preliminary round of the [[Manalo Conference]], but it was defeated by {{TP|Sophocles|Togedemaru}}.
+
+In ''[[SM131|The Battlefield of Truth and Love!]]'' and ''[[SM133|Battling on the Wing!]]'', a Trainer's Politoed watched the battles during the Manalo Conference.
+
+From ''[[SM141|Exhibition Unmasked!]]'' to ''[[SM144|From Z to Shining Z!]]'', a Trainer's Politoed watched the {{wp|exhibition game|exhibition match}} between Ash and {{an|Professor Kukui}}.
+
+A Politoed appeared in a flashback in ''[[JN032|Time After Time!]]''.
+
+A Politoed appeared in ''[[HZ094|The Pokémon Center Lady]]''.
+
+A Trainer's Politoed appeared in ''[[HZ095|The Strong Sphere]]''.
+
+A Politoed appeared in [[HZ158]].
+
+===Pokédex entries===
+{{Animedexheader|Johto}}
+{{Animedexbody|EP247|Politoed|Ash's Pokédex|Politoed, the Frog Pokémon. Politoed likes to expand its throat and sing out, drawing in {{p|Poliwag}} and {{p|Poliwhirl}} from all around.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP139|Politoed|Ash's Pokedéx|Politoed, the Frog Pokémon. It gathers groups of others as their leader. Its cries make Poliwag obey.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+
+==In the manga==
+[[File:Polibo.png|thumb|150px|Politoed in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+{{main|Polibo}}
+In ''[[PS109|Ampharos Amore]]'', {{adv|Silver}} borrowed {{adv|Gold}}'s Poliwhirl, Polibo, in exchange for his {{p|Seadra}}. Due to the effects of the [[King's Rock]] Polibo was holding, along with the [[trade]] between Silver and Gold, Polibo [[Evolution|evolved]] into a Politoed. Later, he was returned to his original {{pkmn|Trainer}}.
+
+===Pokémon: Yeah! I Got Pokémon!===
+[[Rin and Ran|Ran]] had a Politoed in [[GDZ66]].
+{{-}}
+
+==In the TCG==
+{{main|Politoed (TCG)}}
+
+==Trivia==
+* Unlike other [[trade]] Evolutions, Politoed has a greatly reduced movepool in comparison to its pre-Evolution, akin to an [[Evolution stone]] Evolution. This is likely to bring it in line with its counterpart Poliwrath, which evolves using the [[Water Stone]].
+* Prior to [[Generation VI]], Politoed and its [[List of Pokémon with branched Evolutions|evolutionary counterpart]] {{p|Poliwrath}} shared the same base stat total. This changed in Generation VI when Poliwrath received a ten-point increase to its Attack, but Politoed did not receive a stat increase. It shares this counterpart difference with {{p|Dustox}}.
+
+===Concept and development===
+[[File:Spr 2d 199.png|thumb|150px|right|Early design of Politoed]]
+Politoed appeared with a drastically different design in the {{game|Gold and Silver|s}} {{pkmn|Gold and Silver Spaceworld '97 demo|Spaceworld '97 demo}}. In the demo, it had a more frog-like appearance, lacked its antenna, and had the swirling pattern seen on the rest of the Poliwag line; it also evolved from {{p|Poliwhirl}} when exposed to a Heart Stone.
+
+===Cultural impact===
+Politoed was [[List of references to Pokémon in science|the inspiration for the naming]] of ''{{wp|Parapharyngodon politoedi}}'', a species of {{wp|Nematode|roundworm}}.<ref>[https://www.cambridge.org/core/journals/journal-of-helminthology/article/abs/new-species-of-parapharyngodon-chatterji-1933-oxyuroidea-pharyngodonidae-parasitic-in-osteocephalus-taurinus-anura-hylidae-from-brazil/EF3628BCF9F39DE5F9FF8C60E9CFD00F A new species of Parapharyngodon Chatterji, 1933 (Oxyuroidea: Pharyngodonidae), parasitic in Osteocephalus taurinus (Anura: Hylidae) from Brazil]</ref>
+
+===Origin===
+Politoed appears to be based on a {{wp|frog}}. The swirl on its stomach may represent visible internal {{wp|Organ (anatomy)|organs}} like those of {{wp|tadpole}}s and of most {{wp|glass frog}} genera that can sometimes be seen through their transparent abdominal skin. Politoed's status as a king to {{p|Poliwag}} and {{p|Poliwhirl}} and its Evolution method using the [[King's Rock]] may be based on the story of {{wp|The Frog Prince}}, where the prince or the king is enchanted into a frog. 
+
+Politoed's Hidden Ability {{a|Drizzle}} likely alludes to the association between frogs and rain in Japan. Japanese frogs come out of hibernation during the {{wp|East Asian rainy season}} (梅雨 ''tsuyu''), which is an important period for farming; thus, they're seen as harbingers of rain and good fortune.
+
+====Name origin====
+Politoed may be a combination of ''{{wp|tadpole|polliwog}}'' (outdated term for tadpole) and ''toad''. It may also involve ''poly-'' (prefix for many) and ''toed''.
+
+Nyorotono may be a combination of ニョロニョロ ''nyoronyoro'' (onomatopoeia for wriggling) and 殿 ''tono'' (lord), as well as 殿様蛙 ''tonosama-gaeru'' ({{wp|Pelophylax nigromaculatus|dark-spotted frog}}).
+
+==In other languages==
+{{Other languages|type=water|type2=water
+|ja=ニョロトノ ''Nyorotono''|jameaning=From ニョロニョロ ''nyoronyoro'' (onomatopoeia for wriggling), 殿 ''tono'' (lord), and 殿様蛙 ''tonosama-gaeru'' (dark-spotted frog)
+|fr=Tarpaud|frmeaning=From ''têtard'' (tadpole) and ''crapaud'' (toad)
+|es=Politoed|esmeaning=Same as English name
+|de=Quaxo|demeaning=From ''Kaulquappe'' (tadpole), ''quaken'' (to croak), and ''Ach so!'' (I see!)
+|it=Politoed|itmeaning=Same as English name
+|ko=왕구리 ''Wangguri''|komeaning=From 왕 (王) ''wang'' (king) and 개구리 ''gaeguri'' (frog)
+|zh_cmn=蚊香蛙皇 ''Wénxiāngwāhuáng''{{tt|*|Games}}<br>牛蛙君 ''Niúwājūn''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 蚊香 ''{{wp|Mosquito coil|wénxiāng}}'', 蛙 ''wā'' (frog), and 皇 ''huáng'' (emperor)<br>From 牛蛙 ''niúwā'' (bullfrog) and 君 ''jūn'' (monarch)
+|zh_yue=蚊香蛙皇 ''Mānhēungwāwòhng''{{tt|*|Games}}<br>牛蛙君 ''Ngàuhwāgwān''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 蚊香 ''mānhēung'' (mosquito coil), 蛙 ''wā'' (frog), and 皇 ''wòhng'' (emperor)<br>From 牛蛙 ''ngàuhwā'' (bullfrog) and 君 ''gwān'' (monarch)
+|pt_br=Politoed|pt_brmeaning=Same as English name
+|hi=बैंगचीकिंग ''Bangchiking''|himeaning=From बैंग/बेँग ''bang'' (uncommonly used word for frog) and ''King''
+|ru=Политоед ''Politoyed''|rumeaning=Transcription of English name
+|th=เนียวโรโทโนะ ''Niaorothono''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Misty's Politoed]]
+* [[Polibo]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/2|ndex=0186|name=Politoed|url=politoed|overstrat=politoed}}
+
+{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0185|prev=Sudowoodo|nextnum=0187|next=Hoppip}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Pokémon with cross-generational Evolutions]]
+
+[[de:Quaxo]]
+[[es:Politoed]]
+[[fr:Tarpaud]]
+[[it:Politoed]]
+[[ja:ニョロトノ]]
+[[zh:蚊香蛙皇]]

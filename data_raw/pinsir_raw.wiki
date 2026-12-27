@@ -1,0 +1,932 @@
+{{PokémonPrevNext/Head|type=Bug}}
+{{PokémonPrevNext/GO|species=Pinsir}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0126|prev=Magmar|nextnum=0128|next=Tauros|round=none}}
+{{PokémonPrevNext/Disambig|species=Pinsir}}
+|}
+{{Pokémon Infobox
+|name=Pinsir
+|jname=カイロス
+|jtranslit=Kairosu
+|tmname=Kailios
+|forme=2
+|form2=Mega Pinsir
+|image2=127Pinsir-Mega.png
+|mega=Pinsirite
+|ndex=0127
+|type1=Bug
+|form2type1=Bug
+|form2type2=Flying
+|category={{tt|Stag Beetle|STAGBEETLE before Generation III}}
+|height-ftin=4'11"
+|height-m=1.5
+|height-ftin2=5'07"
+|height-m2=1.7
+|weight-lbs=121.3
+|weight-kg=55.0
+|weight-lbs2=130.1
+|weight-kg2=59.0
+|abilitylayout=2+1
+|abilitycolm=2
+|ability1=Hyper Cutter
+|ability2=Mold Breaker
+|ability2note=<sup>{{color2|000|Generation IV|Gen&nbsp;IV+}}</sup>
+|abilitym=Aerilate
+|abilityd=Moxie
+|egggroupn=1
+|egggroup1=Bug
+|eggcycles=25
+|evtotal=2
+|evat=2
+|expyield=175
+|oldexp=200
+|lv100exp=1,250,000
+|gendercode=127
+|color=Brown
+|catchrate=45
+|body=12
+|formbody=yes
+|generation=1
+|friendship=70
+}}
+'''Pinsir''' ([[List of Japanese Pokémon names|Japanese]]: '''カイロス''' ''Kailios'') is a {{type|Bug}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+While it is not known to [[Evolution|evolve]] into or from any other Pokémon, Pinsir can [[Mega Evolution|Mega Evolve]] into '''Mega Pinsir''' using the [[Pinsirite]].
+
+==Biology==
+[[File:Bandai Pinsir card.jpg|thumb|left|180px|The flexibility of Pinsir's horns]]
+Pinsir is a bipedal, {{wp|Coleoptera|coleopteran}} {{wp|insectoid}} {{OBP|Pokémon|species}} with a wide, dull-brown body divided into segments by thin lines. On top of its head is a large pair of gray, spiky pincers on top of its head. In its mouth are many long, flat teeth arranged horizontally, and it has triangular eyes. Capable of seeing color to some degree, Pinsir appears to be attracted to the color green. Its legs are short and thick, while its arms are long and thin. It has three claws on each hand and foot; two of its toes face forward and one backward.
+
+Pinsir can use its pincers to crush, toss, bludgeon, or tear opponents, lift things twice its weight, and shatter logs. Captured prey is kept in place by the piercing thorns and sheer strength of Pinsir's horns and will not be released until they are torn in half. Pinsir's horns are quite flexible as depicted in the [[Bandai Pokémon Carddass Cards]] where they have a wide range of motion. In addition to hunting prey, it's shown in the ''[[Pokémon the Series]]'' episode ''[[EP119|A Sappy Ending]]'' that it enjoys tree sap. Pinsir lives deep in the {{DL|List of Pokémon by habitat|Forest Pokémon|temperate forests and jungles}}, where it burrows underground or hides in the treetops on nights cold enough to render it immobile. In {{g|Sleep}}, Pinsir burrows itself into the ground to sleep during cold nights but its pincers can be seen sticking out of the ground as it slumbers. In [[Alola]], it has a rivalry with {{p|Vikavolt}} and gets along with {{p|Heracross}}. Pinsir are known to judge each other based on their pincers. The pincers determine its popularity with the opposite gender based on how more thick and impressive it looks.
+
+===Forms===
+Pinsir can [[Mega Evolution|Mega Evolve]] into Mega Pinsir.
+
+As Mega Pinsir, it gains a large pair of clear, yellow wings with an area of orange {{wp|Insect wing#Venation|venation}} near the base. Additionally, a set of brown {{wp|elytron|elytra}} appear. Slicing through each elytron is a pair of orange blades. Its arms become longer, and it has a T-shaped spike on each forearm. The pincers on its head are now longer with larger spikes, and its eyes are now yellow.
+
+When it Mega Evolves, Pinsir is left in a constant state of excitement. It rarely touches the ground due to its ability to now fly. Mega Pinsir can travel up to approximately 30&nbsp;mph (50&nbsp;km/h) and uses its two large horns to pierce its enemies before shredding them. Mega Pinsir can lift opponents up to 10 times heavier than itself with its horns and still fly around easily.
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{bug color}}; {{roundy|10px}} border: 3px solid #{{flying color dark}}"
+|-
+| {{color2|000|Mega Evolution|Mega}} Pinsir
+|-
+| style="{{roundy|96px}} border: 2px solid #{{flying color dark}}; background: #{{bug color light}}; width:96px; height:96px"| [[File:0127Pinsir-Mega.png|100px]]
+|}
+|}
+
+==Game data==
+===NPC appearances===
+* {{g|Stadium 2}}: Pinsir stars in a mini-game alongside {{p|Scyther}} called "Clear Cut Challenge." Each player chops a falling log for each round of the game. The score for each player is determined by how close the player is to the white line on the log. Cuts anywhere above the log will cause the player to lose points.
+
+===Pokédex entries===
+{{Dex/Header|type=Bug}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=127}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=If it fails to crush the victim in its pincers, it will swing it around and toss it hard.}}
+{{Dex/Entry1|v=Yellow|entry=Grips its prey in its pincers and squeezes hard! It can't move if it's cold, so it lives in warm places.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=Grips and tears at its enemy with the two pincers on its head. Enemies with hard bodies are gripped and tossed.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=112}}
+{{Dex/Entry1|v=Gold|entry=With its horns, it digs burrows to sleep in at night. In the morning, damp soil clings to its body.}}
+{{Dex/Entry1|v=Silver|entry=Swings its long antlers wildly to attack. During cold periods, it hides deep in forests.}}
+{{Dex/Entry1|v=Crystal|entry=When the temperature drops at night, it sleeps on treetops or among roots where it is well hidden.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=With its horns, it digs burrows to sleep in at night. In the morning, damp soil clings to its body. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Swings its long antlers wildly to attack. During cold periods, it hides deep in forests. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|num1=167|reg2=Kanto|num2=127}}
+{{Dex/Entry1|v=Ruby|t=FFF|entry=<sc>Pinsir</sc> is astoundingly strong. It can grip a foe weighing twice its weight in its horns and easily lift it. This {{ScPkmn}}'s movements turn sluggish in cold places.}}
+{{Dex/Entry1|v=Sapphire|t=FFF|entry=<sc>Pinsir</sc> has a pair of massive horns Protruding from the surface of these horns are thorns. These thorns are driven deeply into the foe's body when the pincer closes, making it tough for the foe to escape.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=Their pincers are strong enough to shatter thick logs. Because they dislike cold, <sc>Pinsir</sc> burrow and sleep under the ground on chilly nights.}}
+{{Dex/Entry1|v=FireRed|entry=Its two long pincer horns are powerful. Once they grip an enemy, they won't release until the foe is torn.}}
+{{Dex/Entry1|v=LeafGreen|entry=If it fails to crush the foe in its pincers, it will swing around and toss the opponent.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=113}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=It grips prey with its pincers until the prey is torn in half. What it can't tear, it tosses far.}}
+{{Dex/Entry1|v=HeartGold|entry=With its pincer horns, it digs burrows to sleep in at night. In the morning, damp soil clings to its body.}}
+{{Dex/Entry1|v=SoulSilver|entry=It swings its long pincer horns wildly to attack. During cold periods, it hides deep in forests.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=146|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It grips prey with its pincers until the prey is torn in half. What it can't tear, it tosses far.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It grips prey with its powerful pincers and will not let go until the prey is torn in half.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=130|reg3=Mountain Kalos|reg4=Hoenn|num4=174}}
+{{Dex/Entry1|v=X|t=FFF|entry=It grips prey with its pincers until the prey is torn in half. What it can't tear, it tosses far.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It swings its long pincer horns wildly to attack. During cold periods, it hides deep in forests.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Pinsir is astoundingly strong. It can grip a foe weighing twice its weight in its horns and easily lift it. This Pokémon's movements turn sluggish in cold places.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Pinsir has a pair of massive horns. Protruding from the surface of these horns are thorns. These thorns are driven deeply into the foe's body when the pincer closes, making it tough for the foe to escape.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=175|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=211|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto|num3=127}}
+{{Dex/Entry1|v=Sun|entry=It grips its prey in its pincers and splits them apart. Although it is a powerful Pokémon, it can't deal with the cold.}}
+{{Dex/Entry1|v=Moon|entry=One solid blow from its horns is enough to split apart a large tree. Its greatest rival in Alola is {{p|Vikavolt}}.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It gets into territorial disputes with {{p|Vikavolt}}. For some reason, it apparently gets along well with {{p|Heracross}} in Alola.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Although it's tough, it can't handle cold well. When night falls, it buries itself in leafage and sleeps.}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=Grips its prey in its pincers and squeezes hard! It can't move if it's cold out, so it lives in warm places.}}
+{{Dex/Form|Mega Pinsir}}
+{{Dex/Entry1|v=Sun|entry=The influence of Mega Evolution leaves it in a state of constant excitement. It pierces enemies with its two large horns before shredding them.}}
+{{Dex/Entry1|v=Moon|entry=Bathed in the energy of Mega Evolution, its wings become unusually developed. It flies at speeds of approximately {{tt|30 mph|50 km/h}}.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=After Mega Evolution, it becomes able to fly. Perhaps because it's so happy, it rarely touches the ground.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=It zips around at blistering speeds, looking for an opening to skewer its opponent on its giant pincers.}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=With its vaunted horns, it can lift an opponent 10 times heavier than itself and fly about with ease.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=120|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=These Pokémon judge one another based on pincers. Thicker, more impressive pincers make for more popularity with the opposite gender.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=This Pokémon clamps its pincers down on its prey and then either splits the prey in half or flings it away.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It grips prey with its pincers until the prey is torn apart. What it can't tear, it tosses far away.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=178|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It swings its long pincers wildly to attack. During cold periods, it hides deep in forests.}}
+{{Dex/Form|Mega Pinsir}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=After Mega Evolution, it becomes able to fly. Perhaps because it's so happy, it rarely touches the ground.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=044}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=It swings its long pincers wildly to attack. During cold periods, it hides deep in forests.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{bug color dark}}; background:#{{bug color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{bug color dark}}; background:#{{bug color light}}| [[File:Pokédex Image Pinsir SM.png|x200px]]
+|style="{{roundy|20px}} border:2px solid #{{flying color dark}}; background:#{{bug color light}}| [[File:Pokédex Image Pinsir-Mega SM.png|x200px]]
+|-
+|Pinsir in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|Mega Pinsir in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=bug}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1/None|1|v=Red}}
+{{Availability/Entry1|1|v=Blue|t=fff|area={{safari|Kanto}}, [[Celadon City]] ([[Celadon Game Corner|Rocket Game Corner]])}}
+{{Availability/Entry1|1|v=Blue|ex=(Japan)|t=fff|link=Pokémon Blue Version (Japanese)|area={{safari|Kanto}}}}
+{{Availability/Entry1|1|v=Yellow|area={{safari|Kanto}}, [[Celadon City]] ([[Celadon Game Corner|Rocket Game Corner]])}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[National Park]] ([[Bug-Catching Contest]]){{dotw|Tu}}{{dotw|Th}}{{dotw|Sa}}}}
+{{Availability/Entry1|v=Crystal|area=[[National Park]] ([[Bug-Catching Contest]]){{dotw|Tu}}{{dotw|Th}}{{dotw|Sa}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2|v=Ruby|v2=Sapphire|t=fff|t2=fff|area={{safari|Hoenn}}}}
+{{Availability/Entry1|v=Emerald|t=FFF|area={{safari|Hoenn}}}}
+{{Availability/Entry1/None|v=FireRed}}
+{{Availability/Entry1|v=LeafGreen|area={{safari|Kanto}}, [[Celadon City]] ([[Celadon Game Corner|Rocket Game Corner]])}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Citadark Isle]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry1/None|v=Diamond}}
+{{Availability/Entry1|v=Pearl|area={{rt|229|Sinnoh}}}}
+{{Availability/Entry1|v=Platinum|area={{rt|229|Sinnoh}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[National Park]] ([[Bug-Catching Contest]]){{dotw|Tu}}{{dotw|Th}}{{dotw|Sa}}}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|forest}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Forest}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{rt|12|Unova}}}}
+{{Availability/Entry1|v=Black 2|t=fff|area=[[Lostlorn Forest]] ([[Hidden Grotto]])}}
+{{Availability/Entry1|v=White 2|area={{rt|12|Unova}} and [[Lostlorn Forest]]<br/>[[Lostlorn Forest]] ([[Hidden Grotto]])}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Dream Park}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|2|v=X|t=fff|area={{rt|12|Kalos}}, [[Friend Safari]] ([[Friend Safari#Bug-type Safari|Bug]])}}
+{{Availability/Entry1|2|v=Y|t=FFF|area=[[Friend Safari]] ([[Friend Safari#Bug-type Safari|Bug]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area={{safari|Hoenn}} (Zone 4, {{DL|Tall grass|long grass}})}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Lush Jungle]], [[Poni Grove]], [[Poké Pelago]]{{tt|*|Only begin appearing after the player reaches Ula'ula Island}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Lush Jungle]], [[Poni Grove]], [[Exeggutor Island]], [[Poké Pelago]]{{tt|*|Only begin appearing after the player reaches Ula'ula Island}}<br/>[[Exeggutor Island]] ([[List of in-game event Pokémon in Pokémon Ultra Sun and Ultra Moon#Pinsir|Three]])}}
+{{Availability/Entry1/None|v=Let's Go Pikachu}}
+{{Availability/Entry1|v=Let's Go Eevee|area=[[Route]]s {{rtn|14|Kanto}} and {{rtn|15|Kanto}}}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Sword Expansion Pass|color={{sword color dark}}|t=fff|link=Pokémon Sword and Shield Expansion Pass|area=[[Training Lowlands]]<br>[[Challenge Road]], [[Training Lowlands]] ([[Wanderer]])<br>[[Fields of Honor/Dens|Fields of Honor]] ([[Max Raid Battle]])}}
+{{Availability/Entry1/None|v=Brilliant Diamond}}
+{{Availability/Entry1|v=Shining Pearl|area={{rt|229|Sinnoh}}<br>[[Grand Underground]] - [[Grassland Cave]], [[Riverbank Cave]], [[Still-Water Cavern]], [[Sunlit Cavern]]{{tt|*|After obtaining the National Pokédex}}, [[Big Bluff Cavern]]}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Rouge District]]:''' [[Wild Zone 13]]<br>'''[[Centrico Plaza]]:''' [[Wild Zone 20]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ [[List of Bug-type hyperspace wild zones|Bug-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Bug}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Blue Field]]: [[Celadon City]], {{safari|Kanto}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Pinball: R&S|link=Pokémon Pinball: Ruby & Sapphire|color={{ruby color}}|t=FFF|area=Safari Zone ({{color2|{{ruby color}}|Ruby Field}})}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 43, Endless Level 58, Forever Level 17, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Mt. Steel]] (7F-8F), [[Western Cave]] (21F-28F), [[Joyous Tower]] (9F-11F)}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Dusk Factory]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Foggy Forest]] (7F-11F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Foggy Forest]] (7F-11F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Peril Cliffs]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Silent Forest]] <small>(Normal Mode A & S)</small>}}
+<!--{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=}}-->
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Treetops: [[World Axle - B2F]] (post-ending)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Entranceway#A Fateful Showdown!|Entranceway: A Fateful Showdown!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Pitch-Black Cavern#Stage 1|Pitch-Black Cavern: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Legend Terrain#Primeval Thicket|Legend Terrain: Primeval Thicket]] <small>(Center Boss, Back, Special)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete Pinsir's [[Connection Orb]] mission}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 14|Area 14: Stage 06]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Pinsir Sea]], [[Gengar Sea]], [[Entei Sea]], [[Mewtwo Sea]], [[Butterfree Sea]], [[Bulbasaur Sea]], [[Entei Sea]]<sup>Final</sup>, [[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Mt. Steel]] (7F-8F), [[Joyous Tower]] (9F-11F), [[Oddity Cave]] (7F-8F), [[Remains Island]] (7F-9F), [[Marvelous Sea]] (7F-9F), [[Fantasy Strait]] (7F-9F)<br/>Fainted Pokémon: [[Solar Cave]]}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Florio Nature Park]]<sup><span style="color:#3A546B;">Night</span></sup>, [[Secret Side Path]]<sup><span style="color:#3A546B;">Night</span></sup>, [[Sweltering Sands]]<sup><span style="color:#F05D31;">Day</span></sup>}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Ultra 2)<br>[[Cyan Beach]] (from Great 4)<br>[[Greengrass Isle]]<sup>Expert</sup> (from Great 2)<br>[[Amber Canyon]] (from Basic 4)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[One Chance a Day|Seize Hold of Pinsir]]''<br>Event: ''[[One Chance a Day|Pinsir Appears]]''}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Noland|Pinsir}} <small>('''{{me|Pinsir}}''')</small><br>{{sync/player|egg|Pinsir}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Language/Region|type=bug}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Rock Throw Pinsir|English|United States|5|February 28 to March 6, 2003|link=List of PCNY event Pokémon distributions in Generation II#Rock Throw Pinsir}}
+{{eventAvail|{{gameabbrev6|Y}}|2014 Korean World Championship Series Pinsir|All|South Korea|50|July 5, 2014|link=List of local event Pokémon distributions in Generation VI#Pinsir}}
+{{eventAvail|{{gameabbrev6|Y}}|Summer 2014 Pinsir|American region|Nintendo Network|50|August 13 to September 17, 2014|link=List of American region Nintendo Network event Pokémon distributions in Generation VI#Pinsir}}
+|}
+
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Bug|lochide=yes}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|17, 30, 40, 50, 60|August 6 to 8, 2021
+|link=Wild Area News/2021#August 6 to 8, 2021}}
+|}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=Bug}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Bitter Berry|100|rows=2|image=None.png}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+|}
+
+===Stats===
+====Base stats====
+=====Pinsir=====
+{{BaseStats with RBY
+|HP=65
+|Attack=125
+|Defense=100
+|SpAtk=55
+|SpDef=70
+|Special=55
+|Speed=85
+|type=Bug}}
+
+=====Mega Pinsir=====
+{{Base Stats
+|type=Bug
+|type2=Flying
+|HP=65
+|Attack=155
+|Defense=120
+|SpAtk=65
+|SpDef=90
+|Speed=105}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Bug
+|Speed=2
+|SpeedMax=2
+|Power=4
+|PowerMax=5
+|Technique=3
+|TechniqueMax=4
+|Stamina=4
+|StaminaMax=5
+|Jump=2
+|JumpMax=3
+}}
+
+===Type effectiveness===
+=====Pinsir=====
+{{TypeEffectiveness
+|type1=Bug
+|Normal=100
+|Flying=200
+|Fighting=50
+|Ground=50
+|Rock=200
+|Bug=100
+|Poison=100
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=100
+|Grass=50
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|gen1bug=yes
+|oldpoison=2}}
+
+=====Mega Pinsir=====
+{{TypeEffectiveness
+|type1=Bug
+|type2=Flying
+|Normal=100
+|Flying=200
+|Fighting=25
+|Ground=0
+|Rock=400
+|Bug=50
+|Poison=100
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=100
+|Grass=25
+|Electric=200
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|flying=helditem
+|newground=½}}
+
+===Learnset===
+Pinsir is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Pinsir|Bug|Bug|1}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Harden|Normal|Status|—|6}}
+{{learnlist/levelZA|4|7|Focus Energy|Normal|Status|—|10}}
+{{learnlist/levelZA|8|11|Rock Smash|Fighting|Physical|40|6}}
+{{learnlist/levelZA|16|19|Brutal Swing|Dark|Physical|60|6}}
+{{learnlist/levelZA|20|23|Detect|Fighting|Status|—|13}}
+{{learnlist/levelZA|24|27|Take Down|Normal|Physical|90|8}}
+{{learnlist/levelZA|32|35|X-Scissor|Bug|Physical|80|8||'''}}
+{{learnlist/levelZA|36|39|Lunge|Bug|Physical|80|9||'''}}
+{{learnlist/levelZA|40|43|Swords Dance|Normal|Status|—|15}}
+{{learnlist/levelZA|50|53|Close Combat|Fighting|Physical|120|12}}
+{{learnlist/levelf/9|Pinsir|Bug|Bug|1}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Pinsir|Bug|Bug|1}}
+{{learnlist/tmZA|TM004|Rock Smash|Fighting|Physical|40|6}}
+{{learnlist/tmZA|TM010|Brick Break|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM011|Bulk Up|Fighting|Status|—|18}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM022|Aerial Ace|Flying|Physical|60|9||''}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM036|Rock Tomb|Rock|Physical|60|10}}
+{{learnlist/tmZA|TM037|Stealth Rock|Rock|Status|—|10}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM065|Stone Edge|Rock|Physical|100|10}}
+{{learnlist/tmZA|TM069|Earthquake|Ground|Physical|100|10}}
+{{learnlist/tmZA|TM080|Iron Defense|Steel|Status|—|9}}
+{{learnlist/tmZA|TM081|X-Scissor|Bug|Physical|80|8||'''}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM093|Outrage|Dragon|Physical|120|15}}
+{{learnlist/tmZA|TM102|Focus Blast|Fighting|Special|120|12}}
+{{learnlist/tmZA|TM107|Close Combat|Fighting|Physical|120|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM122|False Swipe|Normal|Physical|40|6}}
+{{learnlist/tmZA|TM129|Circle Throw|Fighting|Physical|60|6}}
+{{learnlist/tmZA|TM132|Double Hit|Normal|Physical|50|6}}
+{{learnlist/tmZA|TM134|Dual Wingbeat|Flying|Physical|45|6||''}}
+{{learnlist/tmZA|TM137|Storm Throw|Fighting|Physical|65|7}}
+{{learnlist/tmf/9|Pinsir|Bug|Bug|1}}
+
+====[[Animated series move errors|Animated series-only moves]]====
+{| class="roundy" style="margin:auto; background: #{{bug color}}; border: 3px solid #{{bug color dark}}"
+|-
+! style="background: #{{bug color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{bug color light}}" | Type
+! style="background: #{{bug color light}}; {{roundytr|5px}}" | Episode
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Tackle}}
+| style="background:#{{normal color}}" | {{typecolor|Normal}}
+| style="background:#fff; {{roundybr|5px}}"| ''[[EP004|Challenge of the Samurai]]''
+|}
+
+===Side game data===
+====Pinsir====
+{{Spindata/Head|type=Bug}}
+{{Spindata/Pinball|col=2|type=Bug|ndex=127|acquisition=Catch}}
+{{Spindata/PinballRS|col=2|type=Bug|ndex=127|acquisition=Catch}}
+{{Spindata/Trozei|col=2|type=Bug|ndex=127|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Bug|ndex=127
+|body=1
+|rate=8.3
+|area=Overgrown Forest
+|P1=My pincers are a one-way ride to your oblivion!
+|P2=They managed to cut my HP in half...
+|P3=I'm out of power... I can't even close my pincers...
+|PL=Leveled up! I can feel the power in my pincers!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Bug|ndex=127
+|body=1
+|rate=8.2
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Bug|ndex=127
+|coset=3
+|conto={{p|Heracross}}, {{p|Audino}}
+|recruitment=Find Pinsir's precious belonging
+|P1=I'm proud of my huge pincer horns! You don't want to see me cross!
+|P2=My pincer horns feel numb...
+}}
+|-
+{{Spindata/Ranger|col=6|type=Bug
+|group=Bug
+|assist=Bug
+|fieldpower=2
+|field=Cut
+|loop=6
+|MinEXP=82
+|MaxEXP=102
+|num=093
+|browser=Pinsir grips items with its two long horns. It cuts through a Metal Fence with ease.
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Bug
+|group=Bug
+|assist=Bug
+|field=Cut
+|fieldpower=2
+|num=123
+|browser=It rams with the powerful horns on its head to attack.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Bug
+|att=4
+|def=3
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Bug
+|att=4
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Bug|ndex=127
+|walk=1.5
+|hp=52
+|attack=80
+|defense=56
+|speed=60
+}}
+|-
+{{Spindata/Picross|col=6|type=Bug|pokemon=Pinsir
+|skill=Hyper Scan
+|maxsize=10
+|rank=Normal
+|activation=Anytime
+|recovery=00:30
+|effect=It scans the grid and fixes incorrect squares.
+|uses=2
+|squares=7
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Bug|ndex=127
+|power=2
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Bug|ndex=127|num=233
+|mega=1
+|stone=Pinsirite
+|min=70
+|max=125
+|raisemaxlevel=10
+|skill=Power of 4
+|skilldesc=Increases damage when you make a match of four.
+|swapper={{sk|Bug Combo}}
+|megaspeedup=20
+|effectdesc=Erases Pokémon and disruptions around two spots you tap.
+|amelia=2
+|psb=[[A Great Chance a Day#Week 1, 9, and 17|A Great Chance a Day (Weeks 1, 9, and 17)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Bug|ndex=127
+|hatch=N/A{{tt|*|10&nbsp;km Eggs obtained prior to February 8, 2017 can hatch into Pinsir}}
+|buddy=5
+|candy=Pinsir
+|evolution={{Mega Energy|Pinsir}}{{tt|200|First time}}/{{tt|40|1st Mega Level}}/{{tt|20|2nd Mega Level}}/{{tt|10|3rd Mega Level}}
+|stamina=163
+|attack=238
+|defense=182
+|fast={{m|Rock Smash}}, {{m|Bug Bite}}{{tt|*|From February 16, 2017 onward}}, {{m|Fury Cutter}}{{tt|*|Prior to February 16, 2017 and from December 11, 2019 onward}}
+|special={{m|Vise Grip}}, {{m|X-Scissor}}, {{m|Close Combat}}{{tt|*|From February 16, 2017 onward}}, {{m|Superpower}}{{tt|*|From December 11, 2019 onward}}, {{m|Submission}}{{tt|†|Prior to February 16, 2017}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Bug|ndex=127|pdex=013
+|dex=You may have spotted Pinsir's prominent horns sticking out of the ground in the [[Florio Nature Park|nature park]] at night. It burrows beneath the ground to protect itself from the cold.}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0127
+|sleeptype=Dozing
+|type=Bug
+|dexentry=Although it's tough, it can't handle cold well. On especially cold nights, it buries itself in the ground and sleeps. Apparently, its two impressive pincers always stick out aboveground when this happens.
+|sleepstyle1=Fearless Sleep
+|sleepstyle2=Upright Sleep
+|sleepstyle3=Burrowing Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=16
+|specialty=Ingredients
+|evolution=
+|candyNum=
+|pokemon=Pinsir
+|berry=Lum
+|ingredient1=Honey
+|ingredient2=Fancy Apple
+|ingredient3=Bean Sausage
+|carrylimit=24
+|skillname=Charge Strength M
+|skilldesc=Increases Snorlax's Strength by 880.
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Bug
+|ndex=0127
+|dex=Default
+|pokodex=044
+|specialty1=Chop
+|specialty2=Build
+|habitatdex=Default
+|habitat1=002
+|habitat1name=Tree-shaded tall grass
+|idealhabitat=Bright
+|flavor=Spicy
+|favorite1=Lots of nature
+|favorite2=Wooden stuff
+|favorite3=Pretty flowers
+|favorite4=Sharp stuff
+|favorite5=Exercise
+}}
+|}
+
+In {{g|GO}}, Pinsir could be obtained by completing 2/4 of the [[Special Research]], ''Distracted by Something Shiny''. It can also be obtained by completing 1/5 of the {{OBP|Ticketed event|GO|Ticketed Special Research}}, ''A Drive to Investigate''.
+
+====Mega Pinsir====
+{{Spindata/Head|type=Bug|type2=Flying}}
+{{Spindata/PSMD|col=6|type=Bug|ndex=127M
+|coset=3
+|conto={{p|Heracross}}, {{p|Audino}}
+|recruitment=Find Pinsir's precious belonging
+|P1=I'm proud of my huge pincer horns! You don't want to see me cross!
+|P2=My pincer horns feel numb...
+}}
+|-
+{{Spindata/Picross|col=6|type=Bug|pokemon=Mega Pinsir
+|skill=Hyper Scan
+|maxsize=15
+|rank=Expert
+|activation=Anytime
+|recovery=01:00
+|effect=It scans the grid and fixes incorrect squares.
+|uses=2
+|squares=10
+}}
+|-
+{{Spindata/GO|col=6|type=Bug|ndex=127M
+|hatch=N/A{{tt|*|10&nbsp;km Eggs obtained prior to February 8, 2017 can hatch into Pinsir}}
+|buddy=5
+|candy=Pinsir
+|evolution=N/A
+|stamina=163
+|attack=305
+|defense=231
+|fast={{m|Rock Smash}}, {{m|Bug Bite}}{{tt|*|From February 16, 2017 onward}}, {{m|Fury Cutter}}{{tt|*|Prior to February 16, 2017 and from December 11, 2019 onward}}
+|special={{m|Vise Grip}}, {{m|X-Scissor}}, {{m|Close Combat}}{{tt|*|From February 16, 2017 onward}}, {{m|Superpower}}{{tt|*|From December 11, 2019 onward}}, {{m|Submission}}{{tt|†|Prior to February 16, 2017}}, {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Form data===
+====Mega Evolution====
+{{Evobox/Formes
+|sprite1=0127Pinsir
+|name1=Pinsir
+|type1-1=Bug
+|forme1=Pinsir
+|loc1=Default
+|item1=Pinsirite
+|itemfile1=Bag Pinsirite Champs Sprite.png
+|itemsize1=40px
+|sprite2=0127Pinsir-Mega
+|type1-2=Bug
+|type2-2=Flying
+|forme2=Mega Pinsir
+|loc2={{color2|000|Held item|Held}} Pinsirite
+}}
+
+===Evolution data===
+<div style="float:center; display:flex; flex-flow:row wrap;">{{Evobox-1
+|type1=Bug
+|pictype=art
+|no1=0127
+|name1=Pinsir
+|type1-1=Bug}}</div>
+
+===Sprites===
+{{Spritebox/Header|type=Bug}}
+{{Spritebox/1|ndex=127}}
+{{Spritebox/2/JP|ndex=127}}
+{{Spritebox/3|ndex=127}}
+{{Spritebox/4|ndex=127}}
+{{Spritebox/5|ndex=127|no_v2=y}}
+{{Spritebox/6/2Forms|ndex=127|form1=M|crop=131}}
+{{Spritebox/7/2Forms/PE|ndex=127|form1=M|crop=128|PEcrop=251}}
+<!--{{Spritebox/8|ndex=127}}-->
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME/2Forms|ndex=0127|form1=M}}
+{{Spritebox/Footer|127|Pinsir}}
+
+==In animation==
+===Main series===
+[[File:Goh Pinsir.png|thumb|250px|Pinsir in {{aniseries|JN}}]]
+[[File:M19 Mega Pinsir.png|thumb|250px|[[Mega Evolution|Mega]] Pinsir in ''[[M19|Volcanion and the Mechanical Marvel]]'']]
+====Major appearances====
+=====[[Goh's Pinsir]]=====
+In ''[[JN006|Working My Way Back to Mew!]]'', [[Goh]] caught a Pinsir. It has a timid personality.
+
+=====Other=====
+[[Samurai]] has a Pinsir that debuted in ''[[EP004|Challenge of the Samurai]]'' during a {{pkmn|battle}} with {{Ash}}. It easily defeated {{AP|Pidgeotto}}, but lost to his {{AP|Metapod}}.
+
+In ''[[EP119|A Sappy Ending]]'', multiple Pinsir were driven into a forest that was the territory of multiple {{p|Heracross}} because {{TRT}} was stealing the sap from the trees and thus the food supply in their territory.
+
+In ''[[AG123|Rhapsody in Drew]]'', {{OBP|Anthony|AG122}} used a Pinsir and {{p|Swalot}} during the [[Contest Battle|Battle Round]] of the [[Hoenn Grand Festival]]. They went up against [[May's Combusken]] and {{TP|May|Bulbasaur}}.
+
+In ''[[AG176|The Ole' Berate and Switch]]'', [[Howie]] used a Pinsir in a battle against Ash and {{AP|Corphish}} during a bogus competition created by [[Team Rocket]] agents [[Cassidy]] and [[Butch]].
+
+In ''[[XY069|Defending the Homeland!]]'', multiple Pinsir served as {{an|Florges}}'s minions. They were ordered to attack {{AP|Goodra}}'s homeland and its friends. They have since made further appearances in {{aniseries|XY}}.
+
+In ''[[M19|Volcanion and the Mechanical Marvel]]'', a Pinsir capable of [[Mega Evolution|Mega Evolving]] was under the control of [[Levi]]'s Mega Wave. Pinsir was briefly lent to [[James]] to use in an attempt to capture {{OBP|Magearna|M19}}. It was later freed when [[Alva]]'s Mega Wave Crystal was destroyed, and it escaped.
+
+In ''[[M20|I Choose You!]]'', {{OBP|Ash Ketchum|M20|Ash}} attempted to catch a Pinsir by battling it with his {{p|Caterpie}}. During the battle, Caterpie evolved into a {{AP|Metapod}}, allowing Pinsir to get away.
+
+In ''[[SM095|Sparking Confusion!]]'', a [[rock hunters|rock hunter]] sent out a Pinsir to battle the [[Ultra Guardians]], only to be defeated by [[Kiawe's Marowak]].
+
+====Minor appearances====
+In ''[[EP047|A Chansey Operation]]'', an injured Pinsir was brought to the clinic for treatment.
+
+In ''[[EP052|Princess vs. Princess]]'', a Pinsir competed in the [[Queen of the Princess Festival]].
+
+In ''[[M01|Mewtwo Strikes Back]]'' and its remake ''[[M22|Mewtwo Strikes Back—Evolution]]'', [[Raymond]] used a Pinsir with two of his other Pokémon to fight [[Ash's Pikachu]], only for all of them to be defeated with {{m|Thunderbolt}}.
+
+In ''[[PK01|Pikachu's Vacation]]'', a Pinsir was at the [[Pokémon Theme Park]].
+
+In ''[[EP097|Tracey Gets Bugged]]'', a Pinsir was living on [[Murcott Island]] with other Bug-type Pokémon.
+
+In ''[[M02|The Power of One]]'', a Pinsir sensed the disturbance caused by [[Lawrence III]].
+
+In ''[[EP108|Pokémon Double Trouble]]'', a Pinsir was at the [[Kumquat Gym]]. However, this scene was removed from the dub due to the presence of {{p|Jynx}}'s original design.
+
+In ''[[EP169|Beauty and the Breeder]]'', a {{tc|Pokémon Breeder}}'s Pinsir participated in the [[Pokémon Beauty Contest]].
+
+In ''[[EP180|Houndoom's Special Delivery]]'', a {{pkmn2|wild}} Pinsir was about to attack {{TP|Misty|Togepi}}, only to be warded off by a {{p|Houndoom}}.
+
+A Pinsir appeared in ''[[M04|Celebi: The Voice of the Forest]]''.
+
+A Pinsir appeared in {{AP|Bulbasaur}}'s flashback in ''[[EP225|Bulbasaur... the Ambassador!]]''.
+
+Multiple Pinsir appeared in ''[[AG005|In the Knicker of Time!]]''.
+
+In ''[[HS13|Celebi and Joy!]]'', a [[demolition crew]] used a Pinsir for a construction project. In the new timeline, Pinsir was still employed by what had become a construction crew.
+
+In ''[[AG135|Numero Uno Articuno]]'', a Pinsir was one of the Pokémon [[Noland]] offered for challengers to battle at the {{gdis|Battle Factory|III}}. However, Ash instead chose to battle {{TP|Noland|Articuno}}.
+
+In ''[[M09|Pokémon Ranger and the Temple of the Sea]]'', [[the Phantom]] used a Pinsir alongside a {{p|Parasect}} to attack [[Jack Walker]].
+
+A Pinsir appeared in ''[[M11|Giratina and the Sky Warrior]]''.
+
+In ''[[DP171|Dawn of a Royal Day!]]'', a {{pkmn|Coordinator}}'s Pinsir competed in the Battle Stage of the [[Arrowroot Town]] [[Pokémon Contest]].
+
+A Pinsir appeared in the ending credits of ''[[PK25|Eevee & Friends]]''.
+
+A Pinsir capable of Mega Evolving appeared in the opening of ''[[XYS01|Mega Evolution Special I]]''.
+
+A Pinsir appeared in a flashback in ''[[XY055|A Slippery Encounter!]]''.
+
+In ''[[XYS04|Mega Evolution Special IV]]'', a Trainer's Mega Pinsir was one of the ten Mega-Evolved Pokémon that [[Alain]] and his {{TP|Alain|Charizard}} had to defeat.
+
+In ''[[SM013|Racing to a Big Event!]]'', a Trainer's Pinsir competed in the [[Pokémon Pancake Race]].
+
+In ''[[SM047|A Masked Warning!]]'', five Pinsir confronted [[Gladion's Silvally]] at [[Ten Carat Hill]]. At that moment, Ash was {{m|teleport}}ed on top of them by [[Ash's Solgaleo|Nebby]]. They became angry at Ash, but Silvally stopped them from retaliating.
+
+In ''[[SM105|Showdown on Poni Island!]]'', {{an|Lillie}} took a photo of a Pinsir during her time on [[Poni Island]].
+
+In ''[[SM129|Battle Royal 151!]]'', a Trainer's Pinsir competed in the [[Battle Royal]] preliminary round of the [[Manalo Conference]] but ended up losing.
+
+In ''[[JN033|Trade, Borrow, and Steal!]]'', Goh caught a second Pinsir, which he [[trade]]d for [[Kricketina Kylie]]'s {{TP|Goh|Heracross}} shortly afterwards.
+
+====Pokédex entries====
+{{Animedexheader|Kanto}}
+{{Animedexbody|EP004|Pinsir|Ash's Pokédex|Pinsir. This fearsome Pokémon uses its powerful claws to put the squeeze on its opponents.}}
+{{Animedexfooter/Pokémon|Kanto}}
+{{Animedexheader|Galar}}
+{{Animedexbody|JN006|Pinsir|Goh's Rotom Phone|Pinsir, the Stag Beetle Pokémon. A {{t|Bug}} type. When Pinsir's horns clamp onto an opponent, they won't release until it's defeated.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===POKÉTOON===
+In ''[[PT03|Blossom's Dream]]'', {{OBP|Blossom|POKÉTOON}} attempted to catch a Pinsir, but failed.
+
+==In the manga==
+[[File:X Rute.png|thumb|150px|Pinsir in [[Pokémon Adventures]]]]
+[[File:X Rute Mega Pinsir.png|thumb|150px|Mega Pinsir in [[Pokémon Adventures]]]]
+===The Electric Tale of Pikachu===
+A Pinsir attacked a group of {{pkmn2|wild}} {{p|Pikachu}} in ''[[ET08|You Gotta Have Friends]]''. [[Ash's Pikachu]] was able to defeat the Stag Beetle Pokémon.
+
+===Pokémon Adventures===
+===={{MangaArc|Red, Green & Blue}}====
+Pinsir debuted in ''[[PS015|Wartortle Wars]]'', where {{adv|Red}} fought a {{pkmn2|wild}} one using [[Pika]] using items he bought from {{adv|Green}}. As the items were fakes, Pika lost the {{pkmn|battle}}.
+
+A Pinsir appeared as a silhouette when {{adv|Green}} talks about {{adv|Mew}} in ''[[PS017|The Jynx Jinx]]''.
+
+===={{MangaArc|Yellow}}====
+A Pinsir appeared in ''[[PS067|Can You Diglett?]]'' as a silhouette when [[Agatha]] and [[Lorelei]] explain to Red about how Pokémon and people cannot coexist with each other.
+
+===={{MangaArc|Emerald}}====
+In ''[[PS306|Pinsir Me, I Must Be Dreaming]]'', a Pinsir was used by {{adv|Emerald}} in the {{gdis|Battle Factory|III}} in his challenge against [[Noland]].
+
+The Battle Factory rented a Pinsir, which was stolen by [[Guile Hideout]] in ''[[PS315|Skirting Around Surskit I]]''.
+
+The {{gdis|Battle Tower|III}} rented a Pinsir, which was stolen by Guile Hideout in ''[[PS334|The Final Battle VII]]''.
+
+===={{MangaArc|HeartGold & SoulSilver}}====
+A Pinsir appeared in ''[[PS442|Out-Odding Oddish]]'', under the ownership of a [[Pokéathlon]] participant.
+
+===={{MangaArc|Black 2 & White 2}}====
+A Trainer's Pinsir appeared in ''[[PS547|The Final Battle]]''.
+
+===={{MangaArc|X & Y}}====
+In ''[[PS583|Scizor Defends]]'', {{adv|X}} {{pkmn2|caught}} a Pinsir that he [[nickname]]d Rute, who first appeared in ''[[PS582|Pinsir Glares]]''. He was later given a [[Pinsirite]], allowing him to Mega Evolve into Mega Pinsir.
+
+===Pokémon Battrio: Aim to be Battrio Master!===
+[[Ryū Tendō|Ryū]] owns a Pinsir.
+
+===Pokémon: Yeah! I Got Pokémon!===
+A Pinsir appeared in ''[[GDZ13|The Forest Insect Hunt]]'', where [[Shu]] attempted to catch it but failed.
+
+===Pokémon Journeys===
+[[Goh]] caught a Pinsir in ''[[JNM03|Battle Frontier Challenge: The Flute Cup!]]'', just like he does in the animated series.
+
+===Pokémon Pocket Monsters===
+{{PPM|Giovanni}} and his brother have a Pinsir, which debuted in ''[[PM028|Seize the Dream of One Million Yen!!]]''.
+
+A Pinsir appeared in ''[[PM038|The Final Battle!!]]''.
+
+A Pinsir appeared in ''[[PM051|Pikachu's Birthday Party]]''.
+
+==In the TCG==
+{{main|Pinsir (TCG)}}
+
+==Other appearances==
+===[[Super Smash Bros. Ultimate]]===
+Pinsir appears as a {{sbw|Spirit}}. The corresponding Spirit Battle is set on {{sbw|Garden of Hope}} against four {{sbw|Ridley}}s who favor their side special. The only items that spawn are {{sbw|Beetle}}s, likely in reference to Pinsir's origins.
+
+==Trivia==
+* Pinsir shares its category with {{p|Vikavolt}}. They are both known as the Stag Beetle Pokémon.
+* In [[Generation VI]], Mega Pinsir has the same [[List of Pokémon by shape|shape]] as when it is not Mega Evolved.
+* Pinsir can be seen as a counterpart to {{p|Scyther}}.
+** Both are {{type|Bug}} {{cat|Generation I Pokémon}}.
+** They are both in the {{egg|Bug}} Egg Group.
+** They are the same height, at 4'11" (1.5 m).
+** Mega Pinsir and Scyther have the same [[File:Body13.png|32px]] [[List of Pokémon by shape|shape]].
+** Pinsir is exclusive to {{game3|Red and Blue|Blue|s}}, {{game3|FireRed and LeafGreen|LeafGreen|s}}, {{game3|Diamond and Pearl|Pearl|s}}, {{LGPE|Let's Go, Eevee!}}, and [[Pokémon Brilliant Diamond and Shining Pearl|Shining Pearl]], while Scyther is exclusive to Red, FireRed, Diamond, {{LGPE|Let's Go, Pikachu!}}, and Brilliant Diamond.
+** Pinsir's attraction to the color green may be a reference to how it is exclusive to {{game|Red and Green|s|Pokémon Green}}; this is similar to {{p|Scyther}}'s depiction in the {{aniseries|OS}} episode ''[[EP042|Showdown at Dark City]]'', where Scyther becomes enraged at the sight of the color red, with Scyther likewise being exclusive to {{game|Red and Green|s|Pokémon Red}}.
+* Pinsir can be seen as a counterpart to {{p|Heracross}}.
+** Both of their Japanese names end in the same two characters, ロス ''rosu''.
+*** In English, Pinsir contains the masculine "sir", while Heracross contains the feminine "her".
+** Both are part {{type|Bug}} Pokémon based on beetles and lack an [[evolution]]ary line.
+*** Pinsir's single type contrasts with Heracross's dual type.
+*** Pinsir is not part {{t|Fighting}} like Heracross, but it learns several Fighting-type moves by leveling up.
+** They both have the [[Hidden Ability]] {{a|Moxie}}.
+** They have the same height both in their regular forms, at 4'11" (1.5 m), and when [[Mega Evolution|Mega Evolved]], at 5'07" (1.7 m).
+** They have the same base [[experience]] yield of 175.
+** They share the same Slow [[experience]] growth rate.
+** They have the same [[EV yield]] of 2 Attack.
+** They have the same [[File:Body12.png|32px]] shape.
+** They both have [[Mega Evolution|Mega Evolved]] forms.
+** They have the same [[Base stats|base stat]] total of 500.
+*** They also have the same base {{stat|Attack}} stat.
+*** Their Mega Evolved forms also have the same base stat total of 600.
+** Pinsir is [[Version-exclusive Pokémon|exclusive]] to {{B2W2|White 2}}, the [[The Isle of Armor|Isle of Armor]] in {{pkmn|Sword and Shield|Sword}}, and [[Pokémon Mystery Dungeon (WiiWare)|Light Adventure Squad]], while Heracross is exclusive to Black 2, the Isle of Armor in Shield, and Blazing Adventure Squad.
+*** Excluding the [[Friend Safari]], both Pokémon and their [[Mega Stone]]s are version exclusives in {{pkmn|X and Y}}.
+*** Pinsir and [[Pinsirite]] are exclusive to X, while Heracross and [[Heracronite]] are exclusive to Y.
+*** Each Mega Stone can be found in [[Santalune Forest]] in its respective version.
+
+===Concept and development===
+[[File:Spr 2d 234.png|thumb|150px|Early design of Pinsir's Evolution]]
+Pinsir was designed by [[Ken Sugimori]].<ref name=1990CapsuleMonstersSpriteSheet>https://web.archive.org/web/20230426182306/https://twitter.com/Lewchube/status/1651287332916428811</ref>
+
+In the [[Spaceworld '97 demo]], Pinsir appears to have had an Evolution known as ''Purakkusu'' (プラックス). It resembled a larger stag beetle-like Pokémon with a third pincer.
+
+===Origin===
+Pinsir seems to be based on a {{wp|stag beetle}}, possibly ''{{wp|Prosopocoilus inclinatus}}'', a species commonly used in {{wp|insect fighting}}. Its thorn-like {{wp|Mandible (insect mouthpart)|mandibles}} most closely resemble that of ''{{wp|Lucanus maculifemoratus}} hopei'', whereas its Mega Evolved form's diagonal spikes resemble ''Calcodes versicolor''.
+
+====Name origin====
+Pinsir is a corruption of ''pincer'', referring to its horns.
+
+Kailios may be a combination of the Greek letter ''{{wp|Chi (letter)|Χ}}'' (カイ ''kai''), 刈 ''kai'' (shear), 魁偉 ''kaii'' (brawny), ''cross'' (referring to its {{m|X-Scissor|scissor-like horns}}), and κοριός ''korios'' ({{wp|Greek language|Greek}} for ''bug'').
+
+==In other languages==
+{{Other languages|type=bug|type2=bug
+|ja=カイロス ''Kailios''|jameaning=From ''Χ'' ({{wp|Chi (letter)|the Greek letter chi}}), 刈 ''kai'' (shear), 魁偉 ''kaii'' (brawny), ''cross'', and κοριός ''korios'' (Greek for "bug")
+|fr=Scarabrute|frmeaning=From ''scarabée'' (scarab) and ''brute''
+|es=Pinsir|esmeaning=Same as English name
+|de=Pinsir|demeaning=Same as English name
+|it=Pinsir|itmeaning=Same as English name
+|ko=쁘사이저 ''Ppeusaizeo''|komeaning=From 부수다 ''busuda'' (break, crash), 뿔 ''ppul'' (horn), and ''scissors''
+|zh_cmn=凱羅斯 / 凯罗斯 ''Kǎiluósī''{{tt|*|Games}}<br>大甲 ''Dàjiǎ''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=Transcription of Japanese name<br>From 大 ''dà'' (big), 甲 ''jiǎ'' (armor), and 甲蟲 / 甲虫 ''jiǎchóng'' (beetle)
+|zh_yue=凱羅斯 ''Hóilòhsī''{{tt|*|Games}}<br>鉗刀甲蟲 ''Kìhmdōugaapchùhng''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=Mandarin-based transcription of Japanese name<br>From 鉗 ''kìhm'' (pincers), 刀 ''dōu'' (blade), and 甲蟲 ''gaapchùhng'' (beetle)
+|pt_br=Pinsir|pt_brmeaning=Same as English name
+|hi=पिंसर ''Pinsir''|himeaning=Transcription of English name
+|ru=Пинсир ''Pinsir''|rumeaning=Transcription of English name
+|th=ไคลอส ''Khailot''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Goh's Pinsir]]
+* [[Mega Evolution]]
+
+==External links==
+{{Links/1|ndex=0127|name=Pinsir|url=pinsir|overstrat=pinsir}}
+*{{wp|Pinsir|Article on Wikipedia}}
+
+{{Mega Evolution}}{{PokémonPrevNext/Head|type=Bug}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0126|prev=Magmar|nextnum=0128|next=Tauros}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category: Pokémon in the Poni Pokédex]]
+[[Category:Pokémon in the Mega Evolution Pokédex]]
+[[Category:Body style 13 Pokémon]]<!--Mega Pinsir; after Omega Ruby and Alpha Sapphire-->
+[[Category:Pokémon in the Lental Photodex]]
+[[Category:Pokémon that appear in Pokémon Snap]]
+[[Category:Pokémon that are included in the Japan-only Pokémon Stadium]]
+[[Category:Shadow Pokémon in Pokémon XD]]
+[[Category:Super Smash Bros. spirits]]
+
+[[de:Pinsir]]
+[[es:Pinsir]]
+[[fr:Scarabrute]]
+[[it:Pinsir]]
+[[ja:カイロス]]
+[[zh:凯罗斯]]

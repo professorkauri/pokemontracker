@@ -1,0 +1,677 @@
+{{PokémonPrevNext/Head|type=Ground|type2=Flying}}
+{{PokémonPrevNext/GO|species=Gligar}}
+{{PokémonPrevNext/Pokémon|type=Ground|prevnum=0206|prev=Dunsparce|nextnum=0208|next=Steelix|round=none}}
+{{PokémonPrevNext/Disambig|species=Gligar}}
+|}
+{{Pokémon Infobox
+|name=Gligar
+|jname=グライガー
+|jtranslit=Guraigā
+|tmname=Gliger
+|ndex=0207
+|typebox=1
+|type1=Ground
+|type2=Flying
+|category={{tt|Fly Scorpion|FLYSCORPIO in Generation II; FlyScorpion in Generations III-V}}
+|height-ftin=3'07"
+|height-m=1.1
+|weight-lbs=142.9
+|weight-kg=64.8
+|abilityn=d
+|ability1=Hyper Cutter
+|ability2=Sand Veil
+|abilityd=Immunity
+|egggroupn=1
+|egggroup1=Bug
+|eggcycles=20
+|evtotal=1
+|evde=1
+|expyield=86
+|oldexp=108
+|lv100exp=1,059,860
+|gendercode=127
+|color=Purple
+|catchrate=60
+|body=09
+|generation=2
+|friendship=70
+}}
+'''Gligar''' ([[List of Japanese Pokémon names|Japanese]]: '''グライガー''' ''Gliger'') is a dual-type {{2t|Ground|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s into {{p|Gliscor}} when [[level]]ed up while holding a [[Razor Fang]] during the [[Time-based Evolution|night]]. 
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.)
+
+==Biology==
+Gligar is a purple, {{wp|Chiroptera|chiropteran}} {{OBP|Pokémon|species}} with {{wp|scorpion}} features. Its head and body are round and roughly equal in size. It has long, triangular ears and triangular eyes with small pupils. Two large pointed teeth protrude from its upper jaw, and a pink tongue is often seen lolling from its mouth. Its arms are segmented at the wrists and end in large pincers. Spread between its arms are two blue wing membranes, each tipped with a purple claw. Its legs are thin and likewise segmented at the ankles, with its round feet having one claw each. Gligar has a long tail split into spherical sections, ending in a large, round stinger. The female Gligar will have a smaller stinger than the male.
+
+As shown in the ''[[Pokémon the Series]]'' episode ''[[DP064|Riding the Winds of Change!]]'', Gligar feed on {{Berries}} and can emit sound waves to detect obstacles and fly around them. It glides smoothly and silently through the air with its limbs extended, and startles its prey and enemies by flying straight toward them. It attacks by clamping onto its enemy's face with its clawed hind legs and pincers, then jabbing it with its poisonous stinger. Gligar itself is {{a|Immunity|resistant to opponents' venom}}. Gligar lives in {{DL|List of Pokémon by habitat|mountainous, boreal regions}}, making its nest along cliff sides. When it is done gliding, it hops along the ground back to its nest.
+
+===Evolution===
+Gligar evolves into {{p|Gliscor}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Ground
+|type2=Flying
+|pictype=art
+|no1=0207
+|name1=Gligar
+|type1-1=Ground
+|type2-1=Flying
+|evo1=
+|no2=0472
+|name2=Gliscor
+|type1-2=Ground
+|type2-2=Flying
+}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Mystery Dungeon: Explorers of Sky}}: Gligar during the Special Episode, [[Bidoof's Wish]], where he and his teammates from [[Team Rogue]] attempt to rob Bidoof at the end of [[Star Cave]]. They are defeated, however, when members of [[Wigglytuff's Guild]] arrive to help Bidoof.
+* {{g|Super Mystery Dungeon}}: The same Gligar appears as a recruitable Pokémon, but his quest will only become available upon connecting with Bidoof.
+
+===Pokédex entries===
+{{Dex/Header|type=Ground|type2=Flying}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=189}}
+{{Dex/Entry1|v=Gold|entry=It flies straight at its target's face then clamps down on the startled victim to inject poison.}}
+{{Dex/Entry1|v=Silver|entry=It usually clings to cliffs. When it spots its prey, it spreads its wings and glides down to attack.}}
+{{Dex/Entry1|v=Crystal|entry=It builds its nest on a steep cliff. When it is done gliding, it hops along the ground back to its nest.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=It flies straight at its target's face then clamps down on the startled victim to inject poison. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>It usually clings to cliffs. When it spots its prey, it spreads its wings and glides down to attack. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Gligar</sc> glides through the air without a sound as if it were sliding. This {{ScPkmn}} hangs on to the face of its foe using its clawed hind legs and the large pincers on its forelegs, then injects the prey with its poison barb.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=It glides without making a single sound. It grasps the face of its foe using its hind and large front claws, then stabs with its poison barb.}}
+{{Dex/Entry1|v=FireRed|entry=It usually clings to cliffs. When it spots its prey, it spreads its wings and glides down to attack.}}
+{{Dex/Entry1|v=LeafGreen|entry=It flies straight at its target's face, then clamps down on the startled victim to inject poison.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=153|label1={{gameIcon|Pt}}:|reg2=Johto|num2=193}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=It sails on the winds with its limbs extended to strike from the sky. It aims for the prey's face.}}
+{{Dex/Entry1|v=Platinum|entry=It glides as if sliding. It startles foes by clamping on to their faces, then jabs with its poison stinger.}}
+{{Dex/Entry1|v=HeartGold|entry=It flies straight at its target's face, then clamps down on the startled victim to inject poison.}}
+{{Dex/Entry1|v=SoulSilver|entry=It usually clings to cliffs. When it spots its prey, it spreads its wings and glides down to attack.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=221|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It glides as if sliding. It startles foes by clamping on to their faces, then jabs with its poison stinger.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It clamps on to its chosen prey then jabs the stinger on its tail into the prey while it's stunned with surprise.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=115|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It usually clings to cliffs. When it spots its prey, it spreads its wings and glides down to attack.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It flies straight at its target's face, then clamps down on the startled victim to inject poison.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Gligar glides through the air without a sound as if it were sliding. This Pokémon hangs on to the face of its foe using its clawed hind legs and the large pincers on its forelegs, then injects the prey with its poison barb.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=185}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword and Shield]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It sails on the winds with its limbs extended to strike from the sky. It aims for the prey's face.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Its tail is tipped by a thick, horrible stinger. To bring down prey, it will first obscure their vision by covering their faces with its body, and then it will use the stinger to inject them with venom.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=121|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It builds its nest on a steep cliff. When it is done gliding, it hops along the ground back to its nest.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It glides as if sliding. It startles foes by clamping on to their faces, then jabs with its poison stinger.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{flying color dark}}; background:#{{ground color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{flying color dark}}; background:#{{ground color light}}; {{roundy|5px}};" | [[File:Pokédex Image Gligar SV Kitakami.png|x200px]]
+|-
+| Gligar in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Ground|type2=Flying}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry1|1|v=Gold|area={{rt|45|Johto}}}}
+{{Availability/Entry1/None|1|v=Silver}}
+{{Availability/Entry1|1|v=Crystal|area={{rt|45|Johto}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|v=Emerald|t=FFF|area={{safari|Hoenn}} extension}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|v=Colosseum|area=[[The Under Subway]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area={{DL|Poké Spot|Rock Poké Spot}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Route]]s {{rtn|206|Sinnoh}}, {{rtn|207|Sinnoh}}, {{rtn|214|Sinnoh}}, {{rtn|215|Sinnoh}}, and {{rtn|227|Sinnoh}}, [[Stark Mountain]] {{color2|{{emerald color dark}}|Dual-slot mode|(Emerald)}}}}
+{{Availability/Entry1|v=Platinum|area={{rt|206|Sinnoh}}}}
+{{Availability/Entry1|v=HeartGold|area={{rt|45|Johto}}}}
+{{Availability/Entry1/None|v=SoulSilver}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area=[[Route]]s {{rtn|11|Unova}} and {{rtn|15|Unova}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Route]]s {{rtn|11|Unova}}, {{rtn|15|Unova}}, and {{rtn|23|Unova}}<br>{{rt|23|Unova}} ([[Hidden Grotto]])}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Windswept Sky}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|19|Kalos}} ([[Horde Encounter]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry1|v=Brilliant Diamond|area=[[Grand Underground]] - [[Rocky Cave]], [[Swampy Cave]], [[Big Bluff Cavern]], [[Sunlit Cavern]], [[Big Bluff Cavern]], [[Bogsunk Cavern]]}}
+{{Availability/Entry1/None|v=Shining Pearl}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Coronet Highlands]]:''' [[Clamberclaw Cliffs]], [[Celestica Ruins]] and nearby (additional&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]), near [[Primeval Grotto]], near [[Cloudcap Pass]], massive [[mass outbreak]]s<br>'''[[Alabaster Icelands]]:''' [[Arena's Approach]], [[Glacier Terrace]]{{Sup/t|D}}, Glacier Terrace ([[mass outbreak]]s)}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero (Scarlet)|color={{scarlet color dark}}|t=fff|link=The Hidden Treasure of Area Zero|area=[[Fellhorn Gorge]], [[Oni Mountain]], [[Wistful Fields]], [[Paradise Barrens]], [[Kitakami Wilds]], [[Timeless Woods]]<br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Kitakami)|Gligar|3★}})}}
+{{Availability/Entry1/None|v=The Hidden Treasure of Area Zero (Violet)|color={{violet color dark}}|t={{violet color dark}}|link=The Hidden Treasure of Area Zero |area=[[Union Circle]]<br>[[Tera Raid Battle|Tera Raid Battle Search]] ({{DL|List of 3★ Tera Raid Battles (Kitakami)|Gligar|3★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Ground|type2=Flying}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry1|1|v=Stadium 2|color=000|t=FFF|area=Beat the {{ga|Silver|Rival}} at the end of {{DL|Pokémon Stadium 2|Round 2}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Secret Storage 11]], Endless Level 26, Trozei Battle, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Mt. Thunder]] (7F-10F, Mt. Thunder Peak 1F-2F), [[Wish Cave]] (31F-35F), [[Desert Region]] (15F-20F), [[Southern Cavern]] (15F-25F), [[Joyous Tower]] (31F-35F)}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Olive Jungle]], [[Sekra Range]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Spacial Rift]] (B6F-B15F, Deep Spacial Rift B1F-B9F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Spacial Rift]] (B6F-B15F, Deep Spacial Rift B1F-B9F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|color={{SoA color}}|link=Pokémon Ranger: Shadows of Almia|area=[[Peril Cliffs]]}}
+<!--{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=}}-->
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Wireless Tower]], [[Light Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Cave: [[Everspring Valley]], Canyon: [[Sunny Seashore]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Magical Lake#In Need of Trees|Magical Lake: In Need of Trees]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Infinite Ruins#Stage 2|Infinite Ruins: Stage 2]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Plasma Tundra#Endless Cave|Plasma Tundra: Endless Cave]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete Gligar's [[Connection Orb]] mission}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Zapdos Sea]], [[Garchomp Sea]], [[Lugia Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Arceus Sea]], [[Garchomp Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Mt. Thunder]] (6F-12F), [[Wish Cave]] (31F-35F), [[Desert Region]] (15F-19F), [[Southern Cavern]] (15F-25F), [[Joyous Tower]] (31F-35F), [[Purity Forest]] (31F-35F)<br/>Fainted Pokémon: [[Silent Chasm]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 269]]}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Ground|type2=Flying}}
+{{eventAvail|{{gameabbrev3|RSEFRLG}}|Gather More Pokémon! Sixth Campaign Gligar|Japanese|Japan|10|April 22 to May 8, 2006|link=List of Gather More Pokémon! Campaign event Pokémon#Gligar}}
+|}
+
+=====In-game events=====
+{{eventAvail/h|type=Ground|type2=Flying|lochide=yes}}
+{{eventAvail|{{gameabbrev2|GSC}}|Earthquake Gligar|Japanese|hide|5|December 14, 2000 onwards|link=List of game-based Pokémon distributions in Generation II#Earthquake Gligar 2}}
+{{eventAvail|{{gameabbrev2|GSC}}|Earthquake Gligar|English|hide|5|March 28, 2001 onwards|link=List of game-based Pokémon distributions in Generation II#Earthquake Gligar}}
+{{eventAvail|{{gameabbrev2|GSC}}|Earthquake Gligar|French|hide|5|October 10, 2001 onwards|link=List of game-based Pokémon distributions in Generation II#Earthquake Gligar}}
+{{eventAvail|{{gameabbrev2|GSC}}|Earthquake Gligar|German|hide|5|October 10, 2001 onwards|link=List of game-based Pokémon distributions in Generation II#Earthquake Gligar}}
+{{eventAvail|{{gameabbrev2|GSC}}|Earthquake Gligar|Italian|hide|5|October 10, 2001 onwards|link=List of game-based Pokémon distributions in Generation II#Earthquake Gligar}}
+{{eventAvail|{{gameabbrev2|GSC}}|Earthquake Gligar|Spanish|hide|5|October 10, 2001 onwards|link=List of game-based Pokémon distributions in Generation II#Earthquake Gligar}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Ground|type2=Flying}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Crunchy Salt|35|Razor Fang|8|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Ground
+|type2=Flying
+|HP=65
+|Attack=75
+|Defense=105
+|SpAtk=35
+|SpDef=65
+|Speed=85}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Ground
+|type2=Flying
+|Speed=3
+|SpeedMax=4
+|Power=2
+|PowerMax=3
+|Technique=3
+|TechniqueMax=3
+|Stamina=2
+|StaminaMax=2
+|Jump=5
+|JumpMax=5
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Ground
+|type2=Flying
+|Normal=  100
+|Fighting= 50
+|Flying=  100
+|Poison=   50
+|Ground=    0
+|Rock=    100
+|Bug=      50
+|Ghost=   100
+|Steel=   100
+|Fire=    100
+|Water=   200
+|Grass=   100
+|Electric=  0
+|Psychic= 100
+|Ice=     400
+|Dragon=  100
+|Dark=    100
+|Fairy=   100
+|notes=yes
+|flying=yes
+|newground=1
+|ground=yes
+|newelectric=2}}
+
+===Learnset===
+Gligar is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Gligar|Ground|Flying|2}}
+{{learnlist/level9|1|Poison Sting|Poison|Physical|15|100|35||}}
+{{learnlist/level9|4|Sand Attack|Ground|Status|—|100|15||}}
+{{learnlist/level9|7|Harden|Normal|Status|—|—|30||}}
+{{learnlist/level9|10|Knock Off|Dark|Physical|65|100|20||}}
+{{learnlist/level9|13|Quick Attack|Normal|Physical|40|100|30||}}
+{{learnlist/level9|16|Fury Cutter|Bug|Physical|40|95|20||}}
+{{learnlist/level9|19|Poison Tail|Poison|Physical|50|100|25||}}
+{{learnlist/level9|22|Acrobatics|Flying|Physical|55|100|15||'''}}
+{{learnlist/level9|27|Slash|Normal|Physical|70|100|20||}}
+{{learnlist/level9|30|U-turn|Bug|Physical|70|100|20||}}
+{{learnlist/level9|35|Screech|Normal|Status|—|85|40||}}
+{{learnlist/level9|40|X-Scissor|Bug|Physical|80|100|15||}}
+{{learnlist/level9|45|Crabhammer|Water|Physical|100|90|10||}}
+{{learnlist/level9|50|Swords Dance|Normal|Status|—|—|20||}}
+{{learnlist/levelf/9|Gligar|Ground|Flying|2}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Gligar|Ground|Flying|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30||}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10||'''}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15||}}
+{{learnlist/tm9|TM009|Thunder Fang|Electric|Physical|65|95|15||}}
+{{learnlist/tm9|TM010|Ice Fang|Ice|Physical|65|95|15||}}
+{{learnlist/tm9|TM014|Acrobatics|Flying|Physical|55|100|15||'''}}
+{{learnlist/tm9|TM015|Struggle Bug|Bug|Special|50|100|20||}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM026|Poison Tail|Poison|Physical|50|100|25||}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20||'''}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM031|Metal Claw|Steel|Physical|50|95|35||}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15||'''}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15||}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10||}}
+{{learnlist/tm9|TM045|Venoshock|Poison|Special|65|100|10||}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm9|TM051|Sandstorm|Rock|Status|—|—|10||}}
+{{learnlist/tm9|TM057|False Swipe|Normal|Physical|40|100|40||}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15||}}
+{{learnlist/tm9|TM060|U-turn|Bug|Physical|70|100|20||}}
+{{learnlist/tm9|TM063|Psychic Fangs|Psychic|Physical|85|100|10||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20||}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10||}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20||}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM090|Spikes|Ground|Status|—|—|20||}}
+{{learnlist/tm9|TM091|Toxic Spikes|Poison|Status|—|—|20||}}
+{{learnlist/tm9|TM094|Dark Pulse|Dark|Special|80|100|15||}}
+{{learnlist/tm9|TM102|Gunk Shot|Poison|Physical|120|80|5||}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM105|X-Scissor|Bug|Physical|80|100|15||}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15||}}
+{{learnlist/tm9|TM113|Tailwind|Flying|Status|—|—|15||}}
+{{learnlist/tm9|TM116|Stealth Rock|Rock|Status|—|—|20||}}
+{{learnlist/tm9|TM132|Baton Pass|Normal|Status|—|—|40||}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10||'''}}
+{{learnlist/tm9|TM148|Sludge Bomb|Poison|Special|90|100|10||}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||'''}}
+{{learnlist/tm9|TM150|Stone Edge|Rock|Physical|100|80|5||}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM175|Toxic|Poison|Status|—|90|10||}}
+{{learnlist/tm9|TM176|Sand Tomb|Ground|Physical|35|85|15||'''}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20||}}
+{{learnlist/tm9|TM185|Lunge|Bug|Physical|80|100|15||}}
+{{learnlist/tm9|TM186|High Horsepower|Ground|Physical|95|95|10||'''}}
+{{learnlist/tm9|TM197|Dual Wingbeat|Flying|Physical|40|90|10||'''}}
+{{learnlist/tm9|TM200|Scale Shot|Dragon|Physical|25|90|20||}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM219|Skitter Smack|Bug|Physical|70|90|10}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM222|Breaking Swipe|Dragon|Physical|60|100|15}}
+{{learnlist/tmf/9|Gligar|Ground|Flying|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Gligar|Ground|Flying|2}}
+{{learnlist/breed9|{{MSP/H|0214|Heracross}}{{MSP/H|0917|Tarountula}}{{MSP/H|0918|Spidops}}|Counter|Fighting|Physical|—|100|20|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0167|Spinarak}}{{MSP/H|0168|Ariados}}|Cross Poison|Poison|Physical|70|100|20|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0204|Pineco}}{{MSP/H|0205|Forretress}}{{MSP/H|0313|Volbeat}}{{MSP/H|0636|Larvesta}}{{MSP/H|0637|Volcarona}}|Double-Edge|Normal|Physical|120|100|15|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0330|Flygon}}{{MSP/H|0469|Yanmega}}{{MSP/H|0917|Tarountula}}{{MSP/H|0918|Spidops}}{{MSP/H|0919|Nymble}}{{MSP/H|0920|Lokix}}|Feint|Normal|Physical|30|100|10|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0402|Kricketune}}{{MSP/H|0469|Yanmega}}{{MSP/H|0472|Gliscor}}|Night Slash|Dark|Physical|70|100|15|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0123|Scyther}}{{MSP/H|0212|Scyther}}{{MSP/H|0193|Yanma}}|Wing Attack|Flying|Physical|60|100|35||'''|grid=6}}
+{{learnlist/breedf/9|Gligar|Ground|Flying|2}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg fighting color}}; border: 3px solid #{{tcg fighting color dark}}"
+|-
+! style="background: #{{tcg fighting color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg fighting color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{Roundybl|5px}};" | {{m|Vice Grip}}
+| style="background:#fff; {{Roundybr|5px}};" | [[Gligar (Skyridge 59)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Ground|type2=Flying}}
+{{Spindata/Trozei|col=6|type=Ground|ndex=207|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Ground|ndex=207
+|body=1
+|rate=8.5
+|area=Mt. Deepgreen
+|P1=I startle my foes, then jab them with my {{m|Poison Sting}}er!
+|P2=Shoot... My health is down by half this soon?
+|P3=I'm banged up... I'm too beat to even ride the wind...
+|PL=There's me leveling up! I've got lots of scaring to do!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Ground|ndex=207
+|body=1
+|rate=8.2
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Ground|ndex=207
+|coset=3
+|conto={{p|Bidoof}}, {{p|Snover|Snover (♂)}}
+|recruitment=Escort to find Gligar's precious belonging
+|P1=I like to glide in the wind! Wind feels great! Gahahaha!
+|P2=Aeeee! Eeeek…
+}}
+|-
+{{Spindata/Ranger|col=6|type=Ground
+|group=Ground
+|assist=Ground
+|fieldpower=1
+|field=Cut
+|loop=5
+|MinEXP=35
+|MaxEXP=49
+|num=160
+|browser=Gligar rides the winds to launch attacks. Its claws can cut down small trees.
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Ground
+|group=Ground
+|assist=Flying
+|field=Cut
+|fieldpower=1
+|num=128
+|browser=It flits around, ramming and slashing to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Ground
+|group=Ground
+|assist=Ground
+|field=Cut
+|fieldpower=2
+|num=107
+|pastnum=212
+|browser=It triggers tremors to attack.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Ground
+|att=2
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Ground|ndex=207 f
+|walk=1.67
+|hp=52
+|attack=75
+|defense=56
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Ground|ndex=207
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Ground|ndex=207|num=418
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Cloud Clear
+|skilldesc=Clears away one black-cloud disruption without fail.
+|swapper={{sk|Block Shot}}
+}}
+|-
+{{Spindata/GO|col=6|type=Ground|ndex=207
+|hatch=N/A
+|buddy=5
+|candy=Gligar
+|evocandy=100 + {{bag/GO|Sinnoh Stone}}1
+|stamina=163|attack=143|defense=184
+|fast={{m|Fury Cutter}}, {{m|Wing Attack}}
+|special={{m|Dig}}, {{m|Aerial Ace}}, {{m|Night Slash}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+Gligar [[Evolution|evolve]]s into {{p|Gliscor}} when [[level]]ed up while holding a [[Razor Fang]] during the [[Time-based Evolution|night]]. In {{g|Legends: Arceus}}, Gligar evolves into Gliscor when exposed to a Razor Fang during the night. 
+{{Evobox-2
+|type1=Ground
+|type2=Flying
+|pictype=art
+|no1=0207
+|name1=Gligar
+|type1-1=Ground
+|type2-1=Flying
+|evo1={{bag/s|Rare Candy|SV}} + {{bag/s|Razor Fang|SV}} + [[File:Night Icon SV.png|40px|link=Time]]<br>{{color2|000|Level|Level up}}<br>holding {{color2|000|Razor Fang}}<br><small>at {{color2|000|Time|night}}</small>
+|no2=0472
+|name2=Gliscor
+|type1-2=Ground
+|type2-2=Flying
+}}
+
+===Sprites===
+{{Spritebox/Header|type=Ground|type2=Flying}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=207}}
+{{Spritebox/3|ndex=207}}
+{{Spritebox/4/Gender|ndex=207}}
+{{Spritebox/5/Gender|ndex=207|no_v2=y}}
+{{Spritebox/6/Gender|ndex=207|crop=85}}
+{{Spritebox/7/Gender|ndex=207|crop=83}}
+{{Spritebox/8/LAGender|ndex=207|LAcrop=154}}
+<!--{{Spritebox/9|ndex=0207}}-->
+{{Spritebox/HOME/Gender|ndex=0207}}
+{{Spritebox/Footer|207|Gligar}}
+
+==In animation==
+[[File:Ash Gligar.png|thumb|250px|Gligar in {{aniseries|DP}}]]
+===Major appearances===
+====[[Ash's Gligar]]====
+{{Ash}} {{pkmn2|caught}} a Gligar in ''[[DP064|Riding the Winds of Change!]]''. It later evolved into a Gliscor in ''[[DP085|Fighting Fear With Fear!]]''.
+
+====Other====
+Gligar debuted in ''[[EP138|The Superhero Secret]]'', where a superhero named [[Mr. Parker|Gligarman]] had one as a sidekick. At the end of the episode, he passed it down to [[Latoya Parker|his daughter]] when he retired from crime-fighting.
+
+In ''[[AG127|From Brags to Riches]]'', [[Morrison]] used his Gligar and Growlithe in a [[Double Battle]] against [[Gavin]] during the [[Ever Grande Conference]], where it defeated both his {{p|Machamp}} and {{p|Marowak}}. Morrison then used Gligar during his match against {{Ash}} in ''[[AG130|Choose It or Lose It!]]'', and it was able to defeat {{AP|Grovyle}} and tie with {{AP|Swellow}}.
+
+===Minor appearances===
+In ''[[EP146|Tricks of the Trade]]'', a Gligar was at the [[Pokémon Swap Meet]] in [[Palmpona]].
+
+In ''[[EP227|For Ho-Oh the Bells Toll!]]'', multiple Gligar protected the [[Bell Tower|Tin Tower]] after {{TRT}} stole the [[Clear Bell|Crystal Bells]] on the top floor.
+
+In ''[[The Legend of Thunder!]]'', a Gligar was at a [[Pokémon Center]].
+
+In ''[[AG159|Off the Unbeaten Path]]'', a {{pkmn|Trainer}}'s Gligar participated in the [[Pokémon Orienteering]] competition.
+
+Multiple Gligar appeared in ''Riding the Winds of Change!'' alongside Ash's.
+
+===Pokédex entries===
+{{Animedexheader|Johto}}
+{{Animedexbody|EP138|Gligar|Ash's Pokédex|Gligar, the FlyScorpio Pokémon. Gligar uses the cape-like wings on its back to glide from tree to tree quickly and quietly.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP064|Gligar|Dawn's Pokédex|Gligar, the FlyScorpion Pokémon. It glides using the membrane attached to its arms and legs, and attacks the face of its prey with its claws.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+
+==In the manga==
+[[File:Morrison Gligar AP.png|thumb|250px|Gligar in [[Ash & Pikachu]]]]
+===Ash & Pikachu===
+Like his animated series counterpart, [[Morrison]] owns a Gligar. It appeared in ''[[SP31|A Clash Of Wills!! Eternal Rivals?!]]''.
+
+===How I Became a Pokémon Card===
+Gligar appeared in [[PW30]] in How I Became a Pokémon Card.
+
+===Pokémon Adventures===
+A Gligar appeared in ''[[PS107|Gligar Glide]]'' that stole {{adv|Gold}}'s {{p|Togepi}} {{pkmn|Egg}}. With its {{m|Poison Sting}}, it felled both [[Aibo]] and [[Polibo]], then a {{p|Poliwag}}, before being {{pkmn2|caught}} by [[Sudobo]], Gold's {{p|Sudowoodo}}, and then attacked by [[Exbo]], and Gold's {{p|Sunkern}}, Sunbo, as it tried to escape. It was then beaten by [[Togebo]], the newly hatched {{p|Togepi}} it tried to eat, waking Gold in the process.
+
+A Gligar appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+A Gligar liberated by [[Team Plasma]] appeared in ''[[PS547|The Final Battle]]'' as one of the Pokémon stuck in [[N's Castle]].
+
+A Gligar appeared in ''[[PS585|Pinsir Changes]]''.
+
+===Pokémon Colosseum Snatchers===
+A Gligar appeared in [[PCS3]].
+
+===Pokémon Gold & Silver: The Golden Boys===
+A Trainer's Gligar appeared in ''[[GB23|Let's Fight For The Future!!]]''.
+
+===Pokémon Ranger the Comic: Double Mission===
+A Gligar appeared in ''[[PR2|Pokémon Ranger the Comic: Double Mission Episode Two]]'' as one of the Pokémon that [[Lunick]] captured with his [[Capture Styler]]. It reappeared in ''[[PR3|Pokémon Ranger the Comic: Double Mission Episode Three]]'' and was released in ''[[PR5|Pokémon Ranger the Comic: Double Mission Episode Five]]''.
+
+==In the TCG==
+{{main|Gligar (TCG)}}
+
+==Trivia==
+* Gligar can be seen as a parallel to {{p|Sneasel}}.
+** They are both dual-type [[Generation II]] Pokémon.
+** They share the same Medium Slow [[experience]] growth rate.
+** They have the same [[Base stats|base stat]] total of 430.
+*** They also have the same base {{stat|Special Attack}} stat, at 35.
+** They both evolve into Pokémon introduced in [[Generation IV]]: {{p|Gliscor}} and {{p|Weavile}}, respectively.
+** They both evolve by leveling up at night while holding an [[Evolution item]] whose name includes the word ''razor'': [[Razor Fang]] and [[Razor Claw]], respectively.
+*** In [[Pokémon Legends: Arceus]], they can each be found holding their respective Evolution item.
+** Both are available as [[Shadow Pokémon]] in [[Pokémon Colosseum]].
+** Both can be found in [[The Under Subway]].
+* Although Gligar could not learn {{m|Earthquake}} by [[TM]] in [[Generation II]], a Gligar that knew Earthquake was a reward in [[Pokémon Stadium 2]] for beating the {{ga|Silver|rival}} in Round 2.
+
+===Design variations===
+Prior to [[Pokémon HeartGold and SoulSilver Versions|Pokémon HeartGold and SoulSilver]], Gligar was sometimes depicted with white claws on its wings and hindlimbs instead of purple.
+
+===Origin===
+Gligar shares physical traits with both {{wp|bat}}s and {{wp|scorpion}}s. Due to its chimeric bat-like appearance and {{t|Ground}} typing, it may also be based on a {{wp|gargoyle}}.
+
+Gligar's aggressive face-hugging behavior, along with its scorpion features, may be inspired by [https://tvtropes.org/pmwiki/pmwiki.php/Main/FaceHugger face-hugging creatures] in sci-fi media, commonly depicted with arachnid traits. Gligar may also be based on Japanese flying squirrels such as the {{wp|Japanese dwarf flying squirrel|''momonga''}} and the {{wp|Japanese giant flying squirrel|''musasabi''}}, gliding creatures depicted as face-hugging. The latter is also related to the ''yōkai'' {{wp|nobusuma}}, often described as having bat features or appearing as a monstrous bat. 
+
+Gligar may also draw inspiration from the ''yōkai'' {{wp|Amikiri}}, a creature with an elongated body and scorpion-like pincers.
+
+====Name origin====
+Gligar and Gliger may be a combination of ''glide'' and ''{{wp|gargoyle}}''. It may also incorporate the surname ''Giger'', as in {{wp|H. R. Giger}}, the creator of the {{wp|xenomorph}} alien, whose larval {{wp|facehugger}} stage Gligar appears to draw some inspiration from.
+
+==In other languages==
+{{Other languages|type=Ground|type2=Flying
+|ja=グライガー ''Gliger''|jameaning=From ''glide'', ''gargoyle'' and possibly ''Giger''
+|fr=Scorplane|frmeaning=From ''scorpion'' and ''planer'' (to glide)
+|es=Gligar|esmeaning=Same as English name
+|de=Skorgla|demeaning=From ''Skorpion'' (scorpion) and ''glide''
+|it=Gligar|itmeaning=Same as English name
+|ko=글라이거 ''Glaiger''|komeaning=Transcription of its Japanese name
+|zh_cmn=天蠍 / 天蝎 ''Tiānxiē''|zh_cmnmeaning=From 天 ''tiān'' (sky), 蠍 / 蝎 ''xiē'' (scorpion), and 天蠍 / 天蝎 ''Tiānxiē'' (Scorpius constellation)
+|zh_yue=天蠍 ''Tīnkit''|zh_yuemeaning=From 天 ''tīn'' (sky), 蠍 ''kit'' (scorpion), and 天蠍 ''Tīnkit'' (Scorpius constellation)
+|pt_br=Gligar|pt_brmeaning=Same as English name
+|hi=ग्लाइडंक ''Glidank''|himeaning=From ''glide'' and डंक ''dank'' (sting/stinger)
+|ru=Глайгар ''Glaygar''|rumeaning=Transcription of English name
+|th=ไกลกา ''Klaika''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Ash's Gliscor|Ash's Gligar]]
+
+==External links==
+{{Links/2|ndex=0207|name=Gligar|url=gligar}}
+
+{{PokémonPrevNext/Head|type=Ground|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Ground|prevnum=0206|prev=Dunsparce|nextnum=0208|next=Steelix}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon that evolve based on time]]
+[[Category:Pokémon that evolve by leveling up with a held item]]
+[[Category:Pokémon that evolve only at night]]
+[[Category:Pokémon that evolve through held items]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Shadow Pokémon in Pokémon Colosseum]]
+
+[[de:Skorgla]]
+[[es:Gligar]]
+[[fr:Scorplane]]
+[[it:Gligar]]
+[[ja:グライガー]]
+[[zh:天蝎]]

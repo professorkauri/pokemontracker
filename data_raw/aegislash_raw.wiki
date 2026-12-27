@@ -1,0 +1,653 @@
+{{#seo:|image=0681Aegislash.png}}
+{{PokémonPrevNext/Head|type=Steel|type2=Ghost}}
+{{PokémonPrevNext/GO|species=Aegislash}}
+{{PokémonPrevNext/Pokémon|type=Steel|prevnum=0680|prev=Doublade|nextnum=0682|next=Spritzee|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Aegislash
+|jname=ギルガルド
+|jtranslit=Girugarudo
+|tmname=Gillgard
+|forme=2
+|form1=Shield Forme
+|form2=Blade Forme
+|image=0681Aegislash-Shield.png
+|image2=0681Aegislash-Blade.png
+|category=Royal Sword
+|type1=Steel
+|type2=Ghost
+|abilitylayout=1
+|ability1=Stance Change
+|ndex=0681
+|height-ftin=5'07"
+|height-m=1.7
+|weight-lbs=116.8
+|weight-kg=53.0
+|egggroupn=1
+|egggroup1=Mineral
+|eggcycles=20
+|evforms=2
+|evtotal=3
+|evde=2
+|evsd=1
+|evat2=2{{tt|*|0 in Generation VI}}
+|evde2=0{{tt|*|2 in Generation VI}}
+|evsa2=1{{tt|*|0 in Generation VI}}
+|evsd2=0{{tt|*|1 in Generation VI}}
+|expyield=234
+|lv100exp=1,000,000
+|gendercode=127
+|color=Brown
+|catchrate=45
+|body=05
+|generation=6
+|friendship=70
+}}
+'''Aegislash''' ([[List of Japanese Pokémon names|Japanese]]: '''ギルガルド''' ''Gillgard'') is a dual-type {{2t|Steel|Ghost}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] from {{p|Doublade}} when exposed to a [[Dusk Stone]]. It is the final form of {{p|Honedge}}.
+
+Aegislash has the ability to change [[#Form data|forms]] during battle, depending on the [[move]]s it uses. It changes from its '''Shield Forme''' into its '''Blade Forme''' when using a damaging move, changing back when using {{m|King's Shield}} or when [[recall|switched out]].
+
+(Refer to [[#Form data|Game data&rarr;Form data]] for more details.)
+
+==Biology==
+Aegislash is a {{OBP|Pokémon|species}} whose body resembles a golden sword. The edge of the steel blade is white and somewhat serrated near the tip. Where the blade meets the hilt is a single, purple eye with a white slit pupil surrounded by black space. The handle forms a thick, striated spike. Two cloth-like arms emerge from the sides of the hilt. Each arm is primarily black and transitions to a pale purple with a slight swirl pattern at the tip. The sash-like arms split into four tassels at the tips. It always carries an ornate shield in at least one of its arms. The shield is gold and has three brown rings surrounded by black in the middle. It also has a brown rim with three lines radiating toward the center.
+
+Aegislash possesses incredible spectral powers, enabling it to manipulate people and Pokémon alike. It once used this power to force people and Pokémon to build a kingdom to its liking. It is also able to detect the innate qualities of leadership. Legend has it that whoever it recognizes as a worthy leader with this power is destined to become king. In fact, this Pokémon has attended and served generations of kings. However, one Aegislash is known to have drained the life of one king, causing his kingdom to fall alongside him. 
+
+Aegislash is the [[Signature move|only known Pokémon]] capable of learning the move {{m|King's Shield}}.
+
+===Forms===
+Aegislash has two forms: Shield Forme and Blade Forme.
+
+Aegislash is capable of {{a|Stance Change|changing its stance}} depending on what moves it uses. Defensive moves are performed in its Shield Forme while offensive moves are performed in its Blade Forme.
+
+====Shield Forme====
+In this form, it holds its shield up in front of its blade with both of its arms crossed behind the shield. The centers of the rings on its shield are white. Its Shield Forme can block and reduce the damage of any attack. It accomplishes this through a combination of its steel body and a force field made from its spectral power.
+
+====Blade Forme====
+In this form, it carries its shield in its left arm and exposes its blade, which it uses to slash its opponents. The Blade Forme can use the strength and weight of its blade to cut through any opponent.
+
+<div class="scrollbox">
+{| style="margin:auto; text-align:center; font-size:80%; background: #{{steel color}}; {{roundy|10px}} border: 3px solid #{{ghost color dark}}"
+|-
+| {{color|000|Shield Forme}}
+| {{color|000|Blade Forme}}
+|-
+| style="{{roundy|96px}} border: 2px solid #{{ghost color dark}}; background: #{{steel color light}}; width:96px; height:96px"| [[File:0681Aegislash-Shield.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{ghost color dark}}; background: #{{steel color light}}; width:96px; height:96px"| [[File:0681Aegislash-Blade.png|100px]]
+|}
+</div>
+
+===Evolution===
+Aegislash evolves from {{p|Doublade}} and is the final form of {{p|Honedge}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|pictype=sprite
+|type1=steel
+|type2=ghost
+|no1=0679Honedge
+|name1=Honedge
+|type1-1=Steel
+|type2-1=Ghost
+|evo1=
+|no2=0680Doublade
+|name2=Doublade
+|type1-2=Steel
+|type2-2=Ghost
+|evo2=
+|no3=0681Aegislash-Shield
+|name3=Aegislash
+|type1-3=Steel
+|type2-3=Ghost}}
+</div>
+
+==Game data==
+===NPC appearances===
+* [[Pokémon Super Mystery Dungeon]]: An Aegislash in [[Noe Town]] has the name Gilbrand, a reference to a shield and sword.
+
+===Pokédex entries===
+{{Dex/Header|type=Steel|type2=Ghost}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=119|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Generations of kings were attended by these Pokémon, which used their spectral power to manipulate and control people and Pokémon.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Apparently, it can detect the innate qualities of leadership. According to legend, whoever it recognizes is destined to become king.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Generations of kings were attended by these Pokémon, which used their spectral power to manipulate and control people and Pokémon.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Apparently, it can detect the innate qualities of leadership. According to legend, whoever it recognizes is destined to become king.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=332|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Form|Shield Forme}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=In this defensive stance, Aegislash uses its steel body and a force field of spectral power to reduce the damage of any attack.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Its potent spectral powers allow it to manipulate others. It once used its powers to force people and Pokémon to build a kingdom to its liking.}}
+{{Dex/Form|Blade Forme}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=This stance is dedicated to offense. It can cleave any opponent with the strength and weight of its steel blade.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Once upon a time, a king with an Aegislash reigned over the land. His Pokémon eventually drained him of life, and his kingdom fell with him.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=073|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Form|Shield Forme}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Apparently, it can detect the innate qualities of leadership. According to legend, whoever it recognizes is destined to rule.}}
+{{Dex/Form|Blade Forme}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=This stance is dedicated to offense. It can cleave any opponent with the strength and weight of its steel blade.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=steel|type2=ghost}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Doublade}}}}
+{{Availability/Entry2/None||v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Doublade}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Doublade}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Watchtower Ruins/Dens|Watchtower Ruins]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Centrico Plaza]]:''' [[Wild Zone 20]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ [[List of Steel-type hyperspace wild zones|Steel-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Steel|type2=Ghost}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Blade-and-Shield Path#Stage 4|Blade-and-Shield Path: Stage 4]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dark Land#Royal Armory|Dark Land: Royal Armory]] <small>(Back Boss)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 11|Area 11: Stage 06]] <small>('''Shield Form''')</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Aegislash Sea]], [[Greninja Sea]], [[Zygarde Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Pedra Valley|Pedra Valley: Stage 207]]<br>[[Marron Trail|Marron Trail: Stage 680]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Wikstrom|Aegislash}} <small>('''Shield Forme''' ↔ '''Blade Forme''')</small>}}
+{{Availability/Entry1|1|v=UNITE|t=FFF|color={{violet color}}|area=Obtain from License Journey for 980 License Points<br>Purchase for 575 Aeos Gems}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Region|type=steel|type2=ghost}}
+{{eventAvail|{{gameabbrev6|XY}}|2014 World Championships Aegislash|All|United States|50|August 16 to 17, 2014|link=List of local event Pokémon distributions in Generation VI#2014 World Championships Aegislash}}
+|}
+
+===Held items===
+{{HeldItems
+|type=steel|type2=ghost
+|event1=Weakness Policy|event1type=None|event1rar=100
+}}
+
+===Stats===
+====Base stats====
+=====Shield Forme=====
+======Generations VI-VII======
+{{Stats
+|type=Steel
+|type2=Ghost
+|HP=60
+|Attack=50
+|Defense=150
+|SpAtk=50
+|SpDef=150
+|Speed=60
+}}
+======Generation VIII onward======
+{{Stats
+|type=Steel
+|type2=Ghost
+|HP=60
+|Attack=50
+|Defense=140
+|SpAtk=50
+|SpDef=140
+|Speed=60
+}}
+=====Blade Forme=====
+======Generations VI-VII======
+{{Stats
+|type=Steel
+|type2=Ghost
+|HP=60
+|Attack=150
+|Defense=50
+|SpAtk=150
+|SpDef=50
+|Speed=60
+}}
+======Generation VIII onward======
+{{Stats
+|type=Steel
+|type2=Ghost
+|HP=60
+|Attack=140
+|Defense=50
+|SpAtk=140
+|SpDef=50
+|Speed=60
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Steel
+|type2=Ghost
+|Normal=0
+|Fighting=0
+|Flying=50
+|Poison=0
+|Ground=200
+|Rock=50
+|Bug=25
+|Ghost=200
+|Steel=50
+|Fire=200
+|Water=100
+|Grass=50
+|Electric=100
+|Psychic=50
+|Ice=50
+|Dragon=50
+|Dark=200
+|Fairy=50
+|notes=yes
+|ghost=yes
+|newfighting=2
+|newnormal=½
+|steel=yes
+|newpoison=½
+}}
+
+===Learnset===
+Aegislash is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Aegislash|Steel|Ghost|6}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|10|King's Shield|Steel|Status|—|15}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}{{tt|*|Version 2.0.0 onwards}}|10|Sacred Sword|Fighting|Physical|90|8}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Screech|Normal|Status|—|10}}
+{{learnlist/levelZA|4|7|Shadow Sneak|Ghost|Physical|40|3||'''}}
+{{learnlist/levelZA|12|15|Aerial Ace|Flying|Physical|60|9}}
+{{learnlist/levelZA|16|19|Metal Sound|Steel|Status|—|10}}
+{{learnlist/levelZA|20|23|Slash|Normal|Physical|70|7}}
+{{learnlist/levelZA|22|25|Psycho Cut|Psychic|Physical|70|7}}
+{{learnlist/levelZA|24|27|Shadow Claw|Ghost|Physical|70|7||'''}}
+{{learnlist/levelZA|32|35|Iron Defense|Steel|Status|—|9}}
+{{learnlist/levelZA|38|41|Iron Head|Steel|Physical|80|8||'''}}
+{{learnlist/levelZA|44|47|Swords Dance|Normal|Status|—|15}}
+{{learnlist/levelZA|50|53|Head Smash|Rock|Physical|150|10}}
+{{learnlist/levelf/9|Aegislash|Steel|Ghost|6}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Aegislash|Steel|Ghost|6}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM010|Brick Break|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM022|Aerial Ace|Flying|Physical|60|9}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM034|Night Slash|Dark|Physical|70|7}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM058|Iron Head|Steel|Physical|80|8||'''}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/tmZA|TM061|Shadow Claw|Ghost|Physical|70|7||'''}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8||'''}}
+{{learnlist/tmZA|TM080|Iron Defense|Steel|Status|—|9}}
+{{learnlist/tmZA|TM084|Flash Cannon|Steel|Special|80|8||'''}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM107|Close Combat|Fighting|Physical|120|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM119|Ominous Wind|Ghost|Special|60|6||'''}}
+{{learnlist/tmZA|TM122|False Swipe|Normal|Physical|40|6}}
+{{learnlist/tmZA|TM132|Double Hit|Normal|Physical|50|6}}
+{{learnlist/tmZA|TM135|Dual Chop|Dragon|Physical|45|6}}
+{{learnlist/tmZA|TM145|Razor Wind|Normal|Special|40|12}}
+{{learnlist/tmZA|TM152|Solar Blade|Grass|Physical|125|12}}
+{{learnlist/tmZA|TM157|Steel Beam|Steel|Special|140|20||'''}}
+{{learnlist/tmf/9|Aegislash|Steel|Ghost|6}}
+
+===Side game data===
+====Shield Forme====
+{{Spindata/Head|type=Steel|type2=Ghost}}
+{{Spindata/PSMD|col=6|type=Steel|ndex=681
+|coset=15
+|conto={{p|Voltorb}}
+|recruitment=Battle
+|P1=They call me Gilbrand. It means shield and sword.
+|P2=Augh… I don't think my shield is doing what it's supposed to be doing…
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Steel|ndex=681
+|walk=1.5
+|hp=51
+|attack=78
+|defense=67
+|speed=60
+}}
+|-
+{{Spindata/Picross|col=6|type=Steel|pokemon=Aegislash Shield
+|formname=Shield Forme
+|skill=Auto Fix X
+|maxsize=20
+|rank=Hyper
+|activation=Automatic
+|recovery=01:30
+|effect=It automatically fixes squares when you fill them in or place X marks incorrectly.
+|squares=12
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Steel|ndex=681
+|power=3
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Steel|ndex=681|num=205
+|min=70
+|max=140
+|raisemaxlevel=20
+|skill=Counterattack
+|skilldesc=Deals even more damage the more disruptions there are.
+|swapper={{sk|Blindside}}
+|amelia=1
+|psb=[[Marron Trail|Main stage 680]]
+}}
+|-
+{{Spindata/GO|col=6|type=Steel|ndex=0681
+|hatch=N/A
+|buddy=5
+|evolution=N/A
+|stamina=155
+|attack=97
+|defense=272
+|fast={{m|Psycho Cut}}, {{m|Air Slash}}
+|special= {{m|Shadow Ball}}, {{m|Flash Cannon}}, {{m|Gyro Ball}}
+}}
+|}
+
+====Blade Forme====
+{{Spindata/Head|type=Steel|type2=Ghost}}
+{{Spindata/PSMD|col=6|type=Steel|ndex=681B
+|coset=15
+|conto={{p|Voltorb}}
+|recruitment=Battle
+|P1=They call me Gilbrand. It means shield and sword.
+|P2=Augh… I don't think my shield is doing what it's supposed to be doing…
+}}
+|-
+{{Spindata/GO|col=6|type=Steel|ndex=0681B
+|hatch=N/A
+|buddy=5
+|evolution=N/A
+|stamina=155
+|attack=272
+|defense=97
+|fast={{m|Psycho Cut}}, {{m|Air Slash}}
+|special= {{m|Shadow Ball}}, {{m|Flash Cannon}}, {{m|Gyro Ball}}
+}}
+|}
+
+===Form data===
+Aegislash, due to its [[Ability]] {{a|Stance Change}}, can change forms in {{pkmn|battle}} depending on the [[move]]s it uses. It starts battles in its Shield Forme; using a damaging move will change it to Blade Forme, and using {{m|King's Shield}} will change it back into Shield Forme (both form changes take place immediately before the move is used). It reverts to Shield Forme when [[Recall|switched out]]. Outside of battles and [[Pokémon Contest|Pokémon Contest Spectaculars]], it is always in Shield Forme.
+
+Aegislash has unique form change animations that show it physically switching between the two forms.
+
+Despite [[Pokémon Legends: Z-A]] not featuring Abilities, Aegislash changes forms in the same way it does in other games. Its form is not considered to have changed until the form change animation finishes.
+
+{{Evobox/Formes|
+|sprite1=0681Aegislash-Shield
+|name1=Aegislash
+|forme1=Shield Forme
+|type1-1=Steel
+|type2-1=Ghost
+|loc1={{acolor|Stance Change|000}}<br>{{mcolor|King's Shield|000}}
+<!--|item={{acolor|Stance Change|000}}-->
+|sprite2=0681Aegislash-Blade
+|forme2=Blade Forme
+|type1-2=Steel
+|type2-2=Ghost
+|loc2={{acolor|Stance Change|000}}<br>{{color2|000|List of moves that do damage|Damaging move}}
+}}
+
+The two forms have different [[base stats]], with Shield Forme Aegislash having high {{stat|Defense}} and {{stat|Special Defense}} and Blade Forme Aegislash having high {{stat|Attack}} and {{stat|Special Attack}}.
+
+{| style="margin:auto"
+|- style="vertical-align:bottom"
+|
+{{Compare|name=Aegislash|forme=Shield Forme|type=Steel|type2=Ghost|image=681Aegislash-Shield|how=Default<br>Use {{mcolor|King's Shield|000}}|ab=Stance Change|HP=60|Attack=50|Defense={{tt|140|150 prior to Generation VIII}}|SpAtk=50|SpDef={{tt|140|150 prior to Generation VIII}}|Speed=60}}
+|
+{{Compare|name=Aegislash|forme=Blade Forme|type=Steel|type2=Ghost|image=681Aegislash-Blade|ab=Stance Change|how=Use a damaging {{color2|000|move}}|HP=60|Attack={{tt|140|150 prior to Generation VIII}}|Defense=50|SpAtk={{tt|140|150 prior to Generation VIII}}|SpDef=50|Speed=60}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|pictype=sprite
+|type1=steel
+|type2=ghost
+|no1=0679Honedge
+|name1=Honedge
+|type1-1=Steel
+|type2-1=Ghost
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 35}}
+|no2=0680Doublade
+|name2=Doublade
+|type1-2=Steel
+|type2-2=Ghost
+|evo2={{Bag/s|Dusk Stone|SV}}<br>{{color2|000|Dusk Stone}}
+|no3=0681Aegislash-Shield
+|name3=Aegislash
+|type1-3=Steel
+|type2-3=Ghost
+}}
+
+===Sprites===
+{{Spritebox/Header|type=steel|ghost}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6/2Forms|ndex=681|form1=B|crop=102}}
+{{Spritebox/7/2Forms|ndex=681|form1=B|crop=104}}
+{{Spritebox/8/2Forms|ndex=681|form1=B}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME/2Forms|ndex=0681|form1=B}}
+{{Spritebox/Footer|681|Aegislash}}
+
+==In animation==
+[[File:Wikstrom Aegislash.png|thumb|left|250px|Aegislash in its Shield Forme in {{aniseries|JN}}]]
+[[File:Sawyer Aegislash Blade Forme.png|thumb|250px|Aegislash in its Blade Forme in {{aniseries|XY}}]]
+===Main series===
+====Major appearances====
+Aegislash debuted in ''[[M17|Diancie and the Cocoon of Destruction]]'', under the ownership of [[Argus Steel]]. It is his main Pokémon, often being used by him for transportation.
+
+Aegislash made its animated series debut in ''[[XY126|Valuable Experience for All!]]'', under the ownership of [[Sawyer]]. It was revealed to have evolved from his {{p|Doublade}} sometime before the episode. He used it in his [[Lumiose Conference]] battles against {{an|Tierno}} and {{Ash}}.
+
+An Aegislash appeared in ''[[JN056|Searching for Chivalry!]]'', under the ownership of [[Wikstrom]]. It reappeared in a flashback in ''[[JN060|Beyond Chivalry… Aiming to be a Leek Master!]]''.
+
+====Minor appearances====
+An Aegislash appeared in ''[[M19|Volcanion and the Mechanical Marvel]]''.
+
+An Aegislash appeared in ''[[JN012|Flash of the Titans!]]'', under the ownership of [[Gym guide|Dan]]. It assisted him in refereeing the {{pkmn|battle}} between {{an|Lance}} and {{an|Leon}}. It has since made further appearances during {{aniseries|JN}}.
+
+A Trainer's Aegislash appeared in ''[[HZ112|Mega Evolution - Roy]]''.
+
+====Pokédex entries====
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY126|Aegislash|Ash's Pokédex|Aegislash, the Royal Sword Pokémon and the evolved form of Doublade. Stories say Aegislash can detect the natural qualities of leadership, recognizing a true king.}}
+{{Animedexfooter/Pokémon|Kalos}}
+{{Animedexheader|Galar}}
+{{Animedexbody|JN056|Aegislash|Goh's Rotom Phone|Aegislash, the Royal Sword Pokémon. A {{t|Steel}} and {{t|Ghost}} type. Aegislash has two [[form]]s, one offensive and one defensive, that it uses in battle. Its Ghost-type powers can also control the movements of [[human|people]] and Pokémon.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===Pokémon: Twilight Wings===
+[[File:Leon Aegislash Shield Forme TW.png|thumb|left|250px|Aegislash Shield Forme in [[Pokémon: Twilight Wings]]]]
+[[File:Leon Aegislash Blade Forme TW.png|thumb|250px|Aegislash Blade Forme in Pokémon: Twilight Wings]]
+An Aegislash appeared in ''[[TW07|Sky]]'', under the ownership of [[Leon]].
+
+===GOTCHA!===
+Two Aegislash briefly appeared in their Shield Forme in [[GOTCHA!]], with one under the ownership of [[Wikstrom]] and the other under the ownership of [[Leon]].
+
+===Pokémon Evolutions===
+An Aegislash appeared in a flashback in ''[[PE01|The Champion]]'', under the ownership of [[Leon]].
+{{-}}
+
+==In the manga==
+[[File:Celosia Aegislash Adventures.png|100px|thumb|left|Shield Forme Aegislash in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+[[File:Celosia Aegislash Blade Forme Adventures.png|200px|thumb|Blade Forme Aegislash in [[Pokémon Adventures]]]]
+[[Celosia]] of [[Team Flare]] owns an Aegislash, which she used in conjunction with her {{p|Honedge}} to possess {{adv|Shauna}} in ''[[PS554|Kangaskhan...Kangascan't]]'', which it was in her Shield Forme. She later battled against [[Korrina's Lucario]] in both her Shield and Blade Forme in ''[[PS556|Lucky Lucario Was Here]]''. Later she was used to possess numerous {{tc|Sky Trainer}}s and later possessed the [[Vaniville Town]] residents before they escaped. During the final battle in ''[[PS593|Xerneas Gives]]'', after {{adv|Shauna}}'s {{p|Skitty}}, Kitty, defeated Celosia's {{p|Doublade}}, Aegislash attempted to attack them, only to be defeated by Korrina's Lucario, knocking both it and its Trainer out.
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS555]]|Generations of kings were attended by these Pokémon, which used their spectral power to manipulate and control people and Pokémon.}}
+{{Mangadexfooter}}
+
+==In the TCG==
+{{main|Aegislash (TCG)}}
+
+==Other appearances==
+[[File:Pokkén Aegislash.png|200px|thumb|Aegislash in Pokkén Tournament]]
+[[File:UNITE Aegislash.png|200px|left|thumb|Aegislash in Pokémon UNITE]]
+===[[Pokkén Tournament|Pokkén Tournament DX]]===
+{{main|Aegislash (Pokkén)}}
+Aegislash is a DLC Battle Pokémon in the Nintendo Switch version of [[Pokkén Tournament]]. Its moves include {{m|Fury Cutter}}, {{m|Iron Head}}, {{m|King's Shield}}, {{m|Gyro Ball}}, {{m|Shadow Sneak}}, {{m|Flash Cannon}}, and {{m|Sacred Sword}}. During Synergy Burst, it can use the Burst Attack Underworld Ruler.
+
+===[[Super Smash Bros. Ultimate]]===
+Aegislash appears as a {{sbw|Spirits (characters)|Spirit}}.
+
+===[[Pokémon UNITE]]===
+{{main|Aegislash (UNITE)}}
+Aegislash is playable through obtaining a Unite License. It is a melee all-rounder that starts as Honedge and evolves into Doublade at level 5, which evolves into Aegislash at level 7.
+{{-}}
+
+==Trivia==
+* Aegislash was included in a segment featuring commonly mispronounced Pokémon names in the [[2023 Pokémon World Championships]] livestreams, where the pronunciation of its name was given as "EE-jih-SLASH".<ref>[https://www.youtube.com/live/0osUMcJcffE?t=14727 2023 Pokémon World Championships livestream]</ref><ref>[https://www.youtube.com/live/TPCZwMOAq-s?t=37834 2023 Pokémon World Championships livestream]</ref>
+* Aegislash is the first Pokémon to have its base stat total lowered, and the only one before {{g|Scarlet and Violet}}.
+* Shield Forme Aegislash has the highest base {{stat|Special Defense}} stat of all {{type|Ghost}} Pokémon.
+* Discounting forms, Aegislash and its pre-evolved forms Honedge and Doublade were the last [[Generation VI]] Pokémon to debut in [[Pokémon GO]], debuting on July 22, 2025.
+* Shield Forme Aegislash is featured on the utility hole of [[Lumiose City]]'s [[Magenta District]] and represents grace.<ref>[[Mission (Legends: Z-A)#Side missions|Couver]]: ''"Each series of Pokémon utility holes has a theme. [...] The Bleu District's theme is said to be "modesty," Magenta should be "grace," and Jaune, "joviality.""'' ({{g|Legends: Z-A}} — [[Mega Dimension]])</ref>
+* Aegislash is the only Pokémon that is not a {{pkmn2|Legendary}} or [[Mythical Pokémon]] to have forms that use the spelling ''Forme'' instead of ''Form'' in their names.
+** This is the opposite of {{p|Terapagos}} and {{p|Keldeo}}, which are the only Legendary and Mythical Pokémon respectively to have forms that use ''Form'' instead of ''Forme'' in their names.
+===Concept and development===
+Aegislash and its pre-evolved forms were designed by [[Hitoshi Ariga]].<ref>[http://hitoshiariga.deviantart.com/art/Pocket-Monsters-XY-413536751 Pocket Monsters XY by HitoshiAriga on deviantART]</ref>
+
+===Origin===
+Aegislash appears to be based on a possessed {{wp|sword}} and {{wp|shield}}. Its disposition to sense an owner's potential as leaders and kings seem to draw inspiration from the ideas of mythical swords of European legend, such as {{wp|Durendal}} and {{wp|Excalibur}}.
+
+====Name origin====
+Aegislash may be a combination of ''{{wp|Aegis}}'' ({{wp|Zeus}}'s shield in Greek mythology) and ''slash''.
+
+Gillgard may be a combination of ''{{wp|Gilgamesh}}'' or ''gild'' (to cover with a layer of gold), 斬る ''kiru'' (to slay with a blade) or ''kill'', and ''guard''.
+
+==In other languages==
+{{Other languages|type=steel|type2=ghost
+|ja=ギルガルド ''Gillgard''|jameaning=From 斬る ''kiru'' (to slay with a blade), ''kill'', ''guard'', and possibly ''{{wp|Gilgamesh}}'' and ''gild''
+|fr=Exagide|frmeaning=From ''{{wp|Excalibur}}'' (mythical sword of {{wp|King Arthur}}), ''Égide'' (Aegis), and possibly ''Agiades'' (''{{wp|Agiads}}'', one of the two dynasties in Sparta)
+|es=Aegislash|esmeaning=Same as English name
+|de=Durengard|demeaning=From ''{{wp|Durendal}}'' (mythical sword of {{wp|Roland}}) and ''garde'' (French for "guard"), as well as ''{{wp|en garde}}'' (French for "on your guard"; warning phrase in {{wp|fencing}})
+|it=Aegislash|itmeaning=Same as English name
+|ko=킬가르도 ''Killguardo''|komeaning=From ''kill'', ''guard'', 가르다 ''gareuda'' (cut), and 도 (刀) ''do'' (sword), and possibly ''Gilgamesh''
+|zh_cmn=堅盾劍怪 / 坚盾剑怪 ''Jiāndùnjiànguài''|zh_cmnmeaning=From 堅 / 坚 ''jiān'' (solid), 盾 ''dùn'' (shield), 劍 / 剑 ''jiàn'' (sword), and 怪 ''guài'' (monster)
+|zh_yue=堅盾劍怪 ''Gīntéuhngimgwaai''|zh_yuemeaning=From 堅 ''gīn'' (solid), 盾 ''téuhn'' (shield), 劍 ''gim'' (sword), and 怪 ''gwaai'' (monster)
+|pt_br=Aegislash|pt_brmeaning=Same as English name
+|hi=चीरागार्ड ''Cheeraguard''|himeaning=From चीरना ''cīrnā'' (to slash/to rend) and ''guard''
+|ru=Иджислаш ''Idzhislash''|rumeaning=Transcription of English name
+|th=กิลการ์ด ''Kinkat''|thmeaning=Transcription of Japanese name
+}}
+{{-}}
+<div style="display:inline-block">
+''Shield Forme''
+{{langtable
+|color={{steel color}}|bordercolor={{ghost color}}
+|ja=シールドフォルム ''Shield Forme''
+|zh_yue=盾牌形態 ''{{tt|Téuhnpàaih Yìhngtaai|Shield Forme}}''
+|zh_cmn=盾牌形態 / 盾牌形态 ''{{tt|Dùnpái Xíngtài|Shield Forme}}''
+|fr=Forme Parade
+|de=Schildform
+|hi=शील्ड फ़ॉर्म ''Shield Form''
+|it=Forma Scudo
+|ko=실드폼 ''Shield Forme''
+|pt_br=Forma Escudo
+|es=Forma Escudo
+|th=ฟอร์มโล่
+|tr=Kalkan Formu
+}}
+</div>
+<div style="display:inline-block">
+''Blade Forme''
+{{langtable
+|color={{steel color}}|bordercolor={{ghost color}}
+|ja=ブレードフォルム ''Blade Forme''
+|zh_yue=刀劍形態 ''{{tt|Dōugim Yìhngtaai|Blade Forme}}''
+|zh_cmn=刀劍形態 / 刀剑形态 ''{{tt|Dāojiàn Xíngtài|Blade Forme}}''
+|fr=Forme Assaut
+|de=Klingenform
+|hi=ब्लेड फ़ॉर्म ''Blade Form''
+|it=Forma Spada
+|ko=블레이드폼 ''Blade Forme''
+|pt_br=Forma Lâmina
+|es_la=Forma Espada
+|es_eu=Forma Filo
+|th=ฟอร์มดาบ
+|tr=Kılıç Formu
+}}
+</div>
+{{-}}
+
+==Related articles==
+* [[Aegislash (UNITE)]]
+* [[List of Pokémon with form differences]]
+* [[Pokémon fusion]]
+* [[Weaponry in the Pokémon world]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/6|ndex=0681|name=Aegislash|url=aegislash|overstrat=aegislash}}
+
+{{PokémonPrevNext/Head|type=Steel|type2=Ghost}}
+{{PokémonPrevNext/Pokémon|type=Steel|prevnum=0680|prev=Doublade|nextnum=0682|next=Spritzee}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon whose EV yield changed]]
+[[Category:Pokémon whose base stats changed in Generation VIII]]
+
+[[de:Durengard]]
+[[es:Aegislash]]
+[[fr:Exagide]]
+[[it:Aegislash]]
+[[ja:ギルガルド]]
+[[zh:坚盾剑怪]]

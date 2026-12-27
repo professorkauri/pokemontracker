@@ -1,0 +1,394 @@
+{{PokémonPrevNext/Head|type=Fairy}}
+{{PokémonPrevNext/GO|species=Aromatisse}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=0682|prev=Spritzee|nextnum=0684|next=Swirlix|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Aromatisse
+|jname=フレフワン
+|tmname=Frefuwan
+|jtranslit=Furefuwan
+|category=Fragrance
+|typebox=1
+|type1=Fairy
+|ndex=0683
+|height-ftin=2'07"
+|height-m=0.8
+|weight-lbs=34.2
+|weight-kg=15.5
+|abilityn=d
+|ability1=Healer
+|abilityd=Aroma Veil
+|egggroupn=1
+|egggroup1=Fairy
+|gendercode=127
+|eggcycles=20
+|evtotal=2
+|evhp=2
+|expyield=162
+|lv100exp=1,000,000
+|color=Pink
+|catchrate=140
+|body=12
+|generation=6
+|friendship=70
+}}
+'''Aromatisse''' ([[List of Japanese Pokémon names|Japanese]]: '''フレフワン''' ''Frefuwan'') is a {{type|Fairy}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] from {{p|Spritzee}} when [[Trade Evolution|traded]] while holding a [[Sachet]].
+
+==Biology==
+Aromatisse is a bipedal, semi-humanoid {{OBP|Pokémon|species}}. Its head and upper body are covered in fluffy purple fur or feathers. The exact hue varies: they are vivid purple in the official art, and pinkish-purple in all other appearances of the Pokémon. Around its lower body is an even fluffier mass of pink fur, resembling a skirt. There is a black bow on its lower back. It has a pale blue-gray face with a small, curved beak or snout that resembles a mask worn by {{wp|plague doctor}}s or a {{wp|masquerade}} mask. Its eyes are black with red sclerae and pupils and full black lashes. It has two wavy ears or tufts with yellow centers on its head. Each of its hands has three yellow claws, and it has paw-like feet with three toes.
+
+Aromatisse can give off a variety of different smells, ranging from a pleasant fragrance to bolster its allies to an odor so repugnant that its opponent loses the will to fight. The scent emitted by its pink fur is so strong that its companions and Trainer will gradually lose the ability to smell. In [[Generation VI]], {{m|Aromatic Mist}} was its [[signature move]]. Additionally, prior to [[Generation VIII]], Aromatisse and its pre-evolved form, {{p|Spritzee}}, were the [[Signature Ability|only known Pokémon]] that could have {{a|Aroma Veil}} as an [[Ability]].
+
+===Evolution===
+Aromatisse evolves from {{p|Spritzee}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=fairy
+|pictype=art
+|no1=0682
+|name1=Spritzee
+|type1-1=Fairy
+|evo1=
+|no2=0683
+|name2=Aromatisse
+|type1-2=Fairy}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fairy}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=130|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It devises various scents, pleasant and unpleasant, and emits scents that its enemies dislike in order to gain an edge in battle.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Its scent is so overpowering that, unless a Trainer happens to really enjoy the smell, he or she will have a hard time walking alongside it.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=It devises various scents, pleasant and unpleasant, and emits scents that its enemies dislike in order to gain an edge in battle.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Its scent is so overpowering that, unless a Trainer happens to really enjoy the smell, he or she will have a hard time walking alongside it.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=213|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=The scent that constantly emits from its fur is so powerful that this Pokémon's companions will eventually lose their sense of smell.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=The scents Aromatisse can produce range from sweet smells that bolster allies to foul smells that sap an opponent's will to fight.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=097|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Its scent is so overpowering that, unless they happen to really enjoy the smell, Trainers will have a hard time walking alongside it.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=fairy}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Spritzee}}}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1/None|v=Sword}}
+{{Availability/Entry1|v=Shield|t=FFF|area=[[Rolling Fields/Dens|Rolling Fields]], [[Bridge Field/Dens|Bridge Field]], [[Hammerlocke Hills/Dens|Hammerlocke Hills]], [[Lake of Outrage/Dens|Lake of Outrage]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area=[[Evolution|Evolve]] {{p|Spritzee}}}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (3★ [[List of Fairy-type hyperspace wild zones|Fairy-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fairy}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Mountain of Order#Stage 1|Mountain of Order: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dark Land#Boundless Prairie|Dark Land: Boundless Prairie]] <small>(All Areas, Entrance Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Mimikyu Sea]], [[Zygarde Sea]], [[Greninja Sea]], [[Mimikyu Sea]]<sup>Final</sup>, [[Zygarde Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 249]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Story event]] (''[[Fishing Up a Golden New Year]]''): {{sync|Linnea|Aromatisse|Furisode Girl}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Region|type=fairy}}
+{{eventAvail|{{gameabbrev6|OR}}|Shigeki Morimoto's Aromatisse|PAL region|Online|50|August 5, 2015 to January 22, 2016|link=List of PAL region serial code event Pokémon distributions in Generation VI#Aromatisse}}
+|}
+
+===Held items===
+{{HeldItems
+|type=fairy
+|event1=Babiri Berry|event1type=Berry|event1rar=100}}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Fairy
+|HP=101
+|Attack=72
+|Defense=72
+|SpAtk=99
+|SpDef=89
+|Speed=29
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Fairy
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=200
+|Ground=100
+|Rock=100
+|Bug=50
+|Ghost=100
+|Steel=200
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=0
+|Dark=50
+|Fairy=100
+|notes=yes
+|fairy=yes
+|newdragon=1
+}}
+
+===Learnset===
+Aromatisse is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Aromatisse|Fairy|Fairy|6}}
+{{learnlist/levelZA|1|10|Fairy Wind|Fairy|Special|40|6||'''}}
+{{learnlist/levelZA|8|11|Fake Tears|Dark|Status|—|10}}
+{{learnlist/levelZA|10|13|Disarming Voice|Fairy|Special|40|6||'''}}
+{{learnlist/levelZA|15|18|Draining Kiss|Fairy|Special|50|7||'''}}
+{{learnlist/levelZA|22|25|Wish|Normal|Status|—|12}}
+{{learnlist/levelZA|24|27|Psybeam|Psychic|Special|65|6}}
+{{learnlist/levelZA|27|30|Dazzling Gleam|Fairy|Special|80|8||'''}}
+{{learnlist/levelZA|30|33|Charm|Fairy|Status|—|10}}
+{{learnlist/levelZA|33|36|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/levelZA|36|39|Moonblast|Fairy|Special|95|8||'''}}
+{{learnlist/levelZA|40|43|Psychic|Psychic|Special|90|8}}
+{{learnlist/levelZA|44|47|Heal Block|Psychic|Status|—|12}}
+{{learnlist/levelZA|48|51|Hypnosis|Psychic|Status|—|10}}
+{{learnlist/levelf/9|Aromatisse|Fairy|Fairy|6}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Aromatisse|Fairy|Fairy|6}}
+{{learnlist/tmZA|TM003|Psyshock|Psychic|Special|80|8}}
+{{learnlist/tmZA|TM006|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM084|Flash Cannon|Steel|Special|80|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8||'''}}
+{{learnlist/tmZA|TM097|Heal Block|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM099|Metronome|Normal|Status|—|4}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM117|Silver Wind|Bug|Special|60|6}}
+{{learnlist/tmZA|TM119|Ominous Wind|Ghost|Special|60|6}}
+{{learnlist/tmZA|TM127|Dream Eater|Psychic|Special|100|7}}
+{{learnlist/tmZA|TM130|Charge Beam|Electric|Special|50|6}}
+{{learnlist/tmZA|TM131|Drain Punch|Fighting|Physical|75|7}}
+{{learnlist/tmf/9|Aromatisse|Fairy|Fairy|6}}
+
+===Side game data===
+{{Spindata/Head|type=Fairy}}
+{{Spindata/PSMD|col=6|type=Fairy|ndex=683
+|coset=21
+|conto={{p|Castform}}
+|recruitment=Traveling Pokémon
+|P1=What? I stink? Thank you. That's the highest compliment you could pay! ♪
+|P2=Ahh… I still have a long way to go in perfecting my perfume.
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Fairy|ndex=683
+|walk=1.67
+|hp=59
+|attack=78
+|defense=55
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Fairy|ndex=683
+|power=2
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Fairy|ndex=683|num=353
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Power of 4
+|skilldesc=Increases damage when you make a match of four.
+|amelia=1
+}}
+|-
+{{Spindata/GO
+| col = 6
+| type = Fairy
+| ndex = 0683
+| hatch = N/A
+| buddy = 3
+| evolution = N/A
+| stamina = 226
+| attack = 173
+| defense = 150
+| fast = {{m|Charm}}, {{m|Charge Beam}}, {{m|Fairy Wind}}{{tt|*|From June 2, 2026 onward}}
+| special = {{m|Moonblast}}, {{m|Thunderbolt}}, {{m|Psychic}}, {{m|Draining Kiss}}, {{m|Psyshock}}{{tt|*|From September 2, 2025 onward}}
+| candy = 
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=fairy
+|pictype=art
+|no1=0682
+|name1=Spritzee
+|type1-1=Fairy
+|evo1=[[File:Link Trade icon SV.png|40px|link=Trade]] + [[File:Dream Sachet Sprite.png|40px|link=Sachet]]<br>{{color2|000|Trade}}<br>while holding {{color2|000|Sachet}}
+|no2=0683
+|name2=Aromatisse
+|type1-2=Fairy
+}}
+
+===Sprites===
+{{Spritebox/Header|type=fairy}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6|ndex=683|crop=81}}
+{{Spritebox/7|ndex=683|crop=81}}
+{{Spritebox/8|ndex=683}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0683}}
+{{Spritebox/Footer|683|Aromatisse}}
+
+==In animation==
+[[File:Aria Aromatisse.png|thumb|250px|Aromatisse in {{aniseries|XY}}]]
+===Main series===
+====Major appearances====
+Aromatisse physically debuted in ''[[XY064|Battling with Elegance and a Big Smile!]]'', where one appeared under the ownership of the reigning {{DL|Pokémon Performer|Kalos Queen}}, {{an|Aria}}. It made further appearances throughout {{aniseries|XY}}.
+
+An Aromatisse appeared in ''[[PK27|Pikachu and the Pokémon Music Squad]]''. It noticed the fight between {{MTR}}, {{TP|Clemont|Chespin}}, and a {{p|Torchic}} over a [[Pecha Berry]].
+
+====Minor appearances====
+An Aromatisse appeared in ''[[XY039|Summer of Discovery!]]'', where it was seen on a [[Pokévision]] video icon.
+
+A Trainer's Aromatisse appeared in ''[[HZ112|Mega Evolution - Roy]]''.
+
+A Trainer's Aromatisse appeared in [[HZ142]].
+
+Two Aromatisse appeared in [[HZ143]], under the ownership of two Trainers.
+
+====Pokédex entries====
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY064|Aromatisse|Serena's Pokédex|Aromatisse, the Fragrance Pokémon and the evolved form of {{p|Spritzee}}. Aromatisse can create many scents, some unpleasant enough to opponents to gain the advantage in battle.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===POKÉTOON===
+Multiple Aromatisse appeared in ''[[PT20|Sing! Dance! Altaria!]]'', under the ownership of different {{pkmn|Trainer}}s.
+
+==In the manga==
+
+==In the TCG==
+{{main|Aromatisse (TCG)}}
+
+==Trivia==
+* Aromatisse is the [[List of Pokémon with unique base stat totals|only Pokémon]] with a base stat total of 462.
+* Aromatisse can be seen as a parallel to {{p|Slurpuff}}. Both are [[Generation VI]] {{type|Fairy}} Pokémon that are {{pkmn2|version-exclusive}}s in [[Pokémon X and Y]] and [[Pokémon Sword and Shield]], with Aromatisse being exclusive to Pokémon Y and Pokémon Shield while Slurpuff is exclusive to Pokémon X and Pokémon Sword. Both have [[Signature Ability|signature Abilities]] that affect themselves as well as their allies, and both evolve from their base forms when traded holding a certain item. Additionally, both Pokémon are themed around smell, with Aromatisse having a strong scent while Slurpuff has a strong sense of smell.
+
+===Concept and development===
+Aromatisse was designed by [[Saya Tsuruta]].<ref>[https://twitter.com/saya_tsuruta/status/1131920610995531776 Saya Tsuruta's Twitter account. Posted on May 24, 2019].</ref>
+
+===Glitches===
+Aromatisse’s current menu sprite in [[Pokémon GO]] depicts a glitched version of its model, with extra eyelashes that partially clip through its eyes.
+
+===Origin===
+Aromatisse appears to be based on an aristocratic woman wearing a {{wp|masquerade ball|masquerade ball mask}}, with its fur forming the shape of a fluffy dress. This aligns with Spritzee’s Pokédex entry, which states that it was once the preferred partner of noblewomen. It may also take traits from the appearances of {{wp|flamenco}} and {{wp|can-can}} {{wp|cabaret}} dancers. Aromatisse also loosely resembles a fluffy cosmetics applicator (such as a {{wp|powder puff}}) and a perfume bottle.
+
+Aromatisse may also be based on a few different birds: Its pink coloration, as well as diet-sensitive characteristics of {{p|Spritzee}}, may point specifically to a {{wp|flamingo}}, while the upper half of its body resembles an {{wp|owl}}. 
+
+Its bird-like face may also be based on a {{wp|plague doctor}}'s mask, referencing the Pokémon's healing abilities, as well as the fact that plague doctors filled their masks with perfumed concoctions. Alternatively, the bird-like traits, healing abilities, and aromatic themes may reference the {{wp|nest protection hypothesis}}, which theorizes certain bird species add aromatic plant materials to nests to ward off or kill parasites and pathogens. The association between aromas and healing may also involve {{wp|aromatherapy}}.
+
+====Name origin====
+Aromatisse may be a combination of ''aromatic'' and ''finesse''. It may also involve a corruption of ''aromatize''.
+
+Frefuwan may be a combination of ''fragrance'' or ''fresh'' and フワフワ ''fuwafuwa'' (light, airy, fluffy).
+
+==In other languages==
+{{Other languages|type=Fairy|type2=Fairy
+|ja=フレフワン ''Frefuwan''|jameaning=From ''fragrance'', ''fresh'', and フワフワ ''fuwafuwa'' (light, airy, fluffy)
+|fr=Cocotine|frmeaning=From ''cocotter'' (to emit a powerful smell), ''cocotte'' (hen), ''{{wp|Lutin|lutine}}'', and possibly ''{{wp|Coco Chanel}}''
+|es=Aromatisse|esmeaning=Same as English name
+|de=Parfinesse|demeaning=From ''Parfum'' (perfume) and ''finesse''
+|it=Aromatisse|itmeaning=Same as English name
+|ko=프레프티르 ''Frepetire''|komeaning=From ''fragrance'', ''fresh'', and ''petite''
+|zh_cmn=芳香精 ''Fāngxiāngjīng''|zh_cmnmeaning=From 芳香 ''fāngxiāng'' (aromatic) and 精 ''jīng'' (essence; sprite)
+|zh_yue=芳香精 ''Fōnghēungjīng''|zh_yuemeaning=From 芳香 ''fōnghēung'' (aromatic) and 精 ''jīng'' (essence; sprite)
+|pt_br=Aromatisse|pt_brmeaning=Same as English name
+|hi=फुलासेंट ''Foolascent''|himeaning=From फुला ''phulā'' (puffed up/inflated) and ''scent''
+|ru=Ароматисс ''Aromatiss''|rumeaning=Transcription of English name
+|th=เฟรฟุวัน ''Frefuwan''|thmeaning=Transcription of Japanese name
+}}
+
+==References==
+<references />
+
+==External links==
+{{Links/6|ndex=0683|name=Aromatisse|url=aromatisse}}
+
+{{PokémonPrevNext/Head|type=Fairy}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=0682|prev=Spritzee|nextnum=0684|next=Swirlix}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Parfinesse]]
+[[es:Aromatisse]]
+[[fr:Cocotine]]
+[[it:Aromatisse]]
+[[ja:フレフワン]]
+[[zh:芳香精]]

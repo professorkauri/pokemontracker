@@ -1,0 +1,455 @@
+{{PokémonPrevNext/Head|type=Fire|type2=Ghost}}
+{{PokémonPrevNext/GO|species=Ceruledge}}
+{{PokémonPrevNext/Pokémon|type=Fire|prevnum=0936|prev=Armarouge|nextnum=0938|next=Tadbulb|round=none}}
+{{PokémonPrevNext/Disambig|species=Ceruledge}}
+|}
+{{Pokémon Infobox
+|name=Ceruledge
+|jname=ソウブレイズ
+|jtranslit=Soubureizu
+|tmname=Soublades
+|ndex=0937
+|type1=Fire
+|type2=Ghost
+|category=Fire Blades
+|height-ftin=5'03"
+|height-m=1.6
+|weight-lbs=136.7
+|weight-kg=62.0
+|abilityn=1
+|ability1=Flash Fire
+|ability2=
+|abilityd=Weak Armor
+|egggroupn=1
+|egggroup1=Human-Like
+|egggroup2=
+|eggcycles=35
+|evtotal=2
+|evhp=0
+|evat=2
+|evde=0
+|evsa=0
+|evsd=0
+|evsp=0
+|expyield=263
+|lv100exp=1250000
+|gendercode=127
+|color=Purple
+|catchrate=25
+|body=12
+|generation=9
+|friendship=20
+}}
+'''Ceruledge''' ([[List of Japanese Pokémon names|Japanese]]: '''ソウブレイズ''' ''Soublades'') is a dual-type {{2t|Fire|Ghost}} {{OBP|Pokémon|species}} introduced in [[Generation IX]].
+
+It [[Evolution|evolves]] from {{p|Charcadet}} when exposed to a set of [[Malicious Armor]]. It is one of Charcadet's final forms, the other being {{p|Armarouge}}.
+
+==Biology==
+[[File:Ceruledge shorter blade.png|thumb|left|250px|Ceruledge's retracted blade]]
+Ceruledge is a bipedal, humanoid Pokémon. Its body is primarily black, though some regions on its head, arms, and legs are dark blue. From each side of its head, a sharp pale blue protrusion extends outward, giving the impression of ears; from the back of its head, a blue and purple fire burns upward, resembling the plume on a knight's helmet. Its eyes have pink irises and wisps emanating from its white pupils. A plate with three pink indentations on its center covers its face. Instead of hands, Ceruledge possesses purple-cyan blades created from both fire and spectral energy—specifically, the lingering regrets of the fallen. These blades can transform into great swords in battle, increasing Ceruledge's power in the process.<ref name=SVsite />
+
+Ceruledge's [[Evolution]] is triggered by the [[Malicious Armor|old set of purple and blue armor steeped in grudges]], which it dons. The fiery blades on its arms burn fiercely with the lingering resentment of a sword wielder who fell before they were able to accomplish their goal. Ceruledge is merciless and will do anything to win a battle, preferring close-quarters combat with a mix of sneak and surprise attacks. By using its quick speed to locate a foe's blind spots, it will then move closer before slashing them with its large swords. Any cuts from Ceruledge's swords will cause wounds that leak life energy, which the swords then absorb. It can gather the remaining regrets of the fallen<ref name=SVsite>[https://scarletviolet.pokemon.com/en-us/pokemon/ceruledge/ Ceruledge | Pokémon Scarlet and Pokémon Violet]</ref> and focus its bitter feelings towards the living world into {{m|Bitter Blade|a fiery slashing attack}}. Ceruledge is very loyal to its {{pkmn|Trainer}}, pledging to protect and assist them. It is known to attack anyone who dares to show hostility towards its Trainer and will ruthlessly cut down the offender without a second thought. As seen in the {{aniseries|HZ}} episode ''[[HZ065|Liko and Amethio]]'', Ceruledge's blades can emit heat even when retracted.
+
+Ceruledge is the [[Signature move|only known Pokémon]] capable of learning the move {{m|Bitter Blade}}.
+
+===Evolution===
+Ceruledge evolves from {{p|Charcadet}} and is one of its final forms, the other being {{p|Armarouge}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Fire
+|type2=Ghost
+|pictype=art
+|no1=0935
+|name1=Charcadet
+|type1-1=Fire
+|evo1=
+|no2=0937
+|name2=Ceruledge
+|type1-2=Fire
+|type2-2=Ghost}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fire|type2=Ghost}}
+{{Dex/NA|gen=IX}}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=167|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=099}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The fiery blades on its arms burn fiercely with the lingering resentment of a sword wielder who fell before accomplishing their goal.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=An old set of armor steeped in grudges caused this Pokémon's evolution. Ceruledge cuts its enemies to pieces without mercy.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It swears loyalty to its Trainer. Should anyone dare to show that Trainer hostility, Ceruledge will cut the offender down without a second thought.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=202}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=The fiery blades on its arms burn fiercely with the lingering resentment of a sword wielder who fell before accomplishing their goal.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{ghost color dark}}; background:#{{fire color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{fire color light}}; background:#{{fire color light}} | [[File:Pokédex Image Ceruledge SV.png|x200px]]
+|-
+| Ceruledge in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Fire|type2=Ghost}}
+{{Availability/NA|gen=IX}}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1/None|1|v=Scarlet|area=[[Tera Raid Battle|Tera Raid Battle Search]] ({{DL|List of 5★ Tera Raid Battles (Paldea)|Ceruledge|5★}}, {{DL|List of 6★ Tera Raid Battles (Paldea)|Ceruledge|6★}}, [[Poké Portal News/2023#February 3 to 5, 2023|Poké Portal News]])}}
+{{Availability/Entry1|1|v=Violet|t=FFF|area=[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Paldea)|Ceruledge|5★}}, {{DL|List of 6★ Tera Raid Battles (Paldea)|Ceruledge|6★}})}}
+{{Availability/Entry1/None|1|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|1|v=Mega Dimension|area=[[Evolution|Evolve]] {{p|Charcadet}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fire|type2=Ghost}}
+{{Availability/NA|gen=IX}}
+{{Availability/Gen|gen=IX}}
+{{Availability/NA/Side|gen=IX}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=UNITE|t=FFF|color={{violet color}}|area=Obtain from License Journey for 980 License Points<br>Purchase for 575 Aeos Gems}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Poké Portal News]]=====
+{{eventAvail/h|Tera Type|type=Fire|type2=Ghost|lochide=yes}}
+{{eventAvail|{{gameabbrev9|V}}|Armarouge and Ceruledge Spotlight|Various|hide|45, 75|February 3 to 5, 2023|link=Poké Portal News/2023#February 3 to 5, 2023}}
+{{eventAvail|{{gameabbrev9|SV}}|Challenge Hard-to-Find Pokémon|Varies|hide|35, 75|February 16 to 18, 2024<br>October 18 to 20, 2024|link=Poké Portal News/2024#February 16 to 18, 2024}}
+|}
+
+===Held items===
+===Stats===
+====Base stats====
+{{Stats
+|type=Fire
+|type2=Ghost
+|HP=75
+|Attack=125
+|Defense=80
+|SpAtk=60
+|SpDef=100
+|Speed=85
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Fire
+|type2=Ghost
+|Normal=0
+|Fighting=0
+|Flying=100
+|Poison=50
+|Ground=200
+|Rock=200
+|Bug=25
+|Ghost=200
+|Steel=50
+|Fire=50
+|Water=200
+|Grass=50
+|Electric=100
+|Psychic=100
+|Ice=50
+|Dragon=100
+|Dark=200
+|Fairy=50
+|notes=yes
+|ghost=yes
+|newnormal=1
+|newfighting=1
+|flashfire=maybe
+}}
+
+===Learnset===
+Ceruledge is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Ceruledge|Fire|Ghost|9}}
+{{learnlist/level9|1|Ember|Fire|Special|40|100|25||'''}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Astonish|Ghost|Physical|30|100|15||'''}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Night Slash|Dark|Physical|70|100|15}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Shadow Sneak|Ghost|Physical|40|100|30||'''}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Quick Guard|Fighting|Status|—|—|15}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Solar Blade|Grass|Physical|125|100|10}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Shadow Claw|Ghost|Physical|70|100|15||'''}}
+{{learnlist/level9|8|Clear Smog|Poison|Special|50|—|15}}
+{{learnlist/level9|12|Fire Spin|Fire|Special|35|85|15||'''}}
+{{learnlist/level9|16|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/level9|20|Night Shade|Ghost|Special|—|100|15}}
+{{learnlist/level9|24|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/level9|28|Incinerate|Fire|Special|60|100|15||'''}}
+{{learnlist/level9|32|Lava Plume|Fire|Special|80|100|15||'''}}
+{{learnlist/level9|37|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/level9|42|Ally Switch|Psychic|Status|—|—|15}}
+{{learnlist/level9|48|Bitter Blade|Fire|Physical|90|100|10||'''}}
+{{learnlist/level9|56|Psycho Cut|Psychic|Physical|70|100|20}}
+{{learnlist/level9|62|Flare Blitz|Fire|Physical|120|100|15||'''}}
+{{learnlist/levelf/9|Ceruledge|Fire|Ghost|9}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Ceruledge|Fire|Ghost|9}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|10|Shadow Claw|Ghost|Physical|70|7||'''}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|10|Shadow Sneak|Ghost|Physical|40|3||'''}}
+{{learnlist/levelZA|1|10|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Ember|Fire|Special|40|6||'''}}
+{{learnlist/levelZA|8|11|Smokescreen|Normal|Status|—|10}}
+{{learnlist/levelZA|10|13|Confuse Ray|Ghost|Status|—|6}}
+{{learnlist/levelZA|12|15|Fire Spin|Fire|Special|20|7||'''}}
+{{learnlist/levelZA|16|19|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/levelZA|24|27|Flame Charge|Fire|Physical|50|6||'''}}
+{{learnlist/levelZA|32|35|Lava Plume|Fire|Special|80|8||'''}}
+{{learnlist/levelZA|37|40|Swords Dance|Normal|Status|—|15}}
+{{learnlist/levelZA|44|47|Solar Blade|Grass|Physical|125|12}}
+{{learnlist/levelZA|48|51|Bitter Blade|Fire|Physical|90|9||'''}}
+{{learnlist/levelZA|54|57|Psycho Cut|Psychic|Physical|70|7}}
+{{learnlist/levelZA|58|61|Phantom Force|Ghost|Physical|90|12||'''}}
+{{learnlist/levelZA|62|65|Flare Blitz|Fire|Physical|120|8||'''}}
+{{learnlist/levelf/9|Ceruledge|Fire|Ghost|9}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Ceruledge|Fire|Ghost|9}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM024|Fire Spin|Fire|Special|35|85|15||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM029|Hex|Ghost|Special|65|100|10||'''}}
+{{learnlist/tm9|TM038|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM041|Stored Power|Psychic|Special|20|100|10}}
+{{learnlist/tm9|TM042|Night Shade|Ghost|Special|—|100|15}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM057|False Swipe|Normal|Physical|40|100|40}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm9|TM061|Shadow Claw|Ghost|Physical|70|100|15||'''}}
+{{learnlist/tm9|TM064|Bulk Up|Fighting|Status|—|—|20}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM074|Reflect|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM078|Dragon Claw|Dragon|Physical|80|100|15}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM099|Iron Head|Steel|Physical|80|100|15}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/tm9|TM105|X-Scissor|Bug|Physical|80|100|15}}
+{{learnlist/tm9|TM107|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15||'''}}
+{{learnlist/tm9|TM118|Heat Wave|Fire|Special|95|90|10||'''}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM141|Fire Blast|Fire|Special|110|85|5||'''}}
+{{learnlist/tm9|TM151|Phantom Force|Ghost|Physical|90|100|10||'''}}
+{{learnlist/tm9|TM157|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/tm9|TM165|Flare Blitz|Fire|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM167|Close Combat|Fighting|Physical|120|100|5}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM177|Spite|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM184|Vacuum Wave|Fighting|Special|40|100|30}}
+{{learnlist/tm9|TM190|Solar Blade|Grass|Physical|125|100|10}}
+{{learnlist/tm9|TM198|Poltergeist|Ghost|Physical|110|90|5||'''}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Ceruledge|Fire|Ghost|9}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Ceruledge|Fire|Ghost|9}}
+{{learnlist/tmZA|TM002|Dragon Claw|Dragon|Physical|80|8}}
+{{learnlist/tmZA|TM010|Brick Break|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM011|Bulk Up|Fighting|Status|—|18}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM034|Night Slash|Dark|Physical|70|7}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM038|Fire Blast|Fire|Special|110|10||'''}}
+{{learnlist/tmZA|TM050|Overheat|Fire|Special|130|10||'''}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM058|Iron Head|Steel|Physical|80|8}}
+{{learnlist/tmZA|TM061|Shadow Claw|Ghost|Physical|70|7||'''}}
+{{learnlist/tmZA|TM062|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/tmZA|TM065|Stone Edge|Rock|Physical|100|10}}
+{{learnlist/tmZA|TM068|Heat Wave|Fire|Special|95|9||'''}}
+{{learnlist/tmZA|TM072|Fire Spin|Fire|Special|20|7||'''}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8||'''}}
+{{learnlist/tmZA|TM077|Poison Jab|Poison|Physical|80|8}}
+{{learnlist/tmZA|TM080|Iron Defense|Steel|Status|—|9}}
+{{learnlist/tmZA|TM081|X-Scissor|Bug|Physical|80|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM091|Curse|Ghost|Status|—|15}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM104|Flare Blitz|Fire|Physical|120|8||'''}}
+{{learnlist/tmZA|TM107|Close Combat|Fighting|Physical|120|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM114|Flame Charge|Fire|Physical|50|6||'''}}
+{{learnlist/tmZA|TM119|Ominous Wind|Ghost|Special|60|6||'''}}
+{{learnlist/tmZA|TM122|False Swipe|Normal|Physical|40|6}}
+{{learnlist/tmZA|TM145|Razor Wind|Normal|Special|40|12}}
+{{learnlist/tmZA|TM150|Vacuum Wave|Fighting|Special|40|3}}
+{{learnlist/tmZA|TM152|Solar Blade|Grass|Physical|125|12}}
+{{learnlist/tmf/9|Ceruledge|Fire|Ghost|9}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Ceruledge|Fire|Ghost|9}}
+{{learnlist/breed9|{{MSP/H|0331|Cacnea}}{{MSP/H|0332|Cacturne}}|Destiny Bond|Ghost|Status|—|—|5|grid=3}}
+{{learnlist/breed9|{{MSP/H|0096|Drowzee}}{{MSP/H|0097|Hypno}}{{MSP/H|0302|Sableye}}|Disable|Normal|Status|—|100|20|grid=3}}
+{{learnlist/breed9|{{bag/s|TM Ghost|SV|TM177}}{{tt|*|No Pokémon in the Human-Like Egg Group can learn Spite via level-up. However, the move is available via TM177 and can be passed down from Sableye, the Cacnea line, the Croagunk line, the Pawniard line, and the Charcadet line, or copied via Mirror Herb.}}|Spite|Ghost|Status|—|100|10|grid=3}}
+{{learnlist/breedf/9|Ceruledge|Fire|Ghost|9}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Ceruledge|Fire|Ghost|9}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Ceruledge|Fire|Ghost|9}}
+
+===Side game data===
+{{Spindata/Head|type=Fire|type2=Ghost}}
+{{Spindata/GO|col=6|type=Fire|ndex=0937
+|hatch=N/A
+|buddy=5
+|evolution=N/A
+|stamina=181
+|attack=239
+|defense=189
+|fast={{m|Ember}}, {{m|Incinerate}}
+|special={{m|Flame Charge}}, {{m|Heat Wave}}, {{m|Flamethrower}}, {{m|Shadow Ball}}, {{m|Bitter Blade}}{{tt|†|Event-exclusive from Charcadet Community Day}}
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Fire
+|type2=Ghost
+|ndex=0937
+|dex=Default
+|pokodex=202
+|specialty1=Burn
+|specialty2=Trade
+|habitatdex=Default
+|habitat1=191
+|habitat1name=Malicious knight's shrine
+|idealhabitat=Warm
+|flavor=Bitter
+|favorite1=Lots of fire
+|favorite2=Stone stuff
+|favorite3=Spooky stuff
+|favorite4=Strange stuff
+|favorite5=Luxury
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Fire
+|type2=Ghost
+|pictype=art
+|no1=0935
+|name1=Charcadet
+|type1-1=Fire
+|evo1={{Bag/s|Malicious Armor|SV}}<br>{{color2|000|Malicious Armor}}
+|no2=0937
+|name2=Ceruledge
+|type1-2=Fire
+|type2-2=Ghost}}
+
+===Sprites===
+{{Spritebox/Header|type=fire|type2=ghost}}
+{{Spritebox/NA|gen=IX}}
+<!--{{Spritebox/9|ndex=0937}}-->
+{{Spritebox/HOME|ndex=0937}}
+{{Spritebox/Footer|937|Ceruledge}}
+
+==In animation==
+===Main series===
+[[File:Amethio Ceruledge.png|thumb|250px|Ceruledge in {{aniseries|HZ}}]]
+[[File:Amethio Ceruledge Terastal.png|left|thumb|250px|{{Tera}}stallized Ceruledge in ''Pokémon Horizons: The Series'']]
+====Major appearances====
+=====[[Amethio's Ceruledge]]=====
+Ceruledge debuted in ''[[HZ001|The Pendant That Starts It All (Part One)]]'', under the ownership of [[Amethio]]. He {{Tera}}stallized into a {{t|Ghost}} [[type]] for the first time in ''[[HZ045|From So Far Away]]'' during a {{pkmn|battle}} against the [[Black Rayquaza]].
+
+====Minor appearances====
+{{-}}
+
+===POKÉTOON===
+[[File:Shiny Ceruledge PT.png|thumb|250px|{{Shiny}} Ceruledge in [[POKÉTOON]]]]
+{{main|Ceruledge (POKÉTOON)}}
+A {{Shiny}} Ceruledge appeared in ''[[PT16|A Tale of Two Charcadet]]''. It evolved from a Shiny {{p|Charcadet}} after touching a set of [[Malicious Armor]].
+{{-}}
+
+==In the manga==
+==In the TCG==
+{{main|Ceruledge (TCG)}}
+
+==Other appearances==
+[[File:UNITE Ceruledge.png|thumb|200px|Ceruledge in Pokémon UNITE]]
+===[[Pokémon UNITE]]===
+{{main|Ceruledge (UNITE)}}
+Ceruledge is playable through obtaining a Unite License. It is a melee all-rounder that starts as Charcadet, which evolves into Ceruledge at level 5.
+{{-}}
+
+==Trivia==
+* Ceruledge is tied with {{p|Nymble}} and {{p|Armarouge}} for the lowest non-zero base [[List of Pokémon by base friendship|friendship]] of all Pokémon, at 20.
+* Ceruledge has the same base stat values as its counterpart {{p|Armarouge}}, but with their assignments reversed between HP and Speed, Attack and Special Attack, and Defense and Special Defense.
+
+===Concept and development===
+Ceruledge and its evolutionary relatives were designed by [[Tomohiro Kitakaze]].<ref>[https://web.archive.org/web/20231117163306/https://twitter.com/kitakazeee/status/1725529436752326916 Tweet by 北風友裕 (@kitakazeee).] Posted on November 17, 2023 (archived).</ref>
+
+===Origin===
+Ceruledge may be based on a possessed suit of armor. Its design could also be based on medieval heroic tales of European knights, specifically on the poem ''{{wp|Cantar de mio Cid|El Cantar de mio Cid}}''. The poem relates the legend of the Spanish knight {{wp|El Cid}}, known for wielding two famous swords, {{wp|Tizona}} and {{wp|Colada}}, and is said to have won his most important battle after death, which would explain Ceruledge's Ghost typing.
+
+====Name origin====
+Ceruledge may be a combination of ''{{wp|cerulean}}'' (a shade of dark blue), ''cruel'', and ''edge''.
+
+Soublades may be a combination of 蒼 ''sō'' (azure) or ''soul'' and ''blades''. It may also involve ''blaze'' or レイス ''reisu'' (wraith).
+
+==In other languages==
+{{Other languages|type=Fire|type2=Ghost
+|ja=ソウブレイズ ''Soublades''|jameaning=From 蒼 ''sō'' (azure), ''soul'', and ''blades'', also possibly ''blaze'' or ''wraith''
+|fr=Malvalame|frmeaning=From ''mal'' (evil), ''malva'' (Spanish for "mauve") and ''lame'' (blade)
+|es=Ceruledge|esmeaning=Same as English name
+|de=Azugladis|demeaning=From ''azur'' (Spanish and Portuguese for "azure") and ''gladius'' (Latin for "sword")
+|it=Ceruledge|itmeaning=Same as English name
+|ko=파라블레이즈 ''Parabeulleijeu''|komeaning=From 파랑 ''parang'' (blue) and ''blaze'' or ''blades''
+|zh_cmn=蒼炎刃鬼 / 苍炎刃鬼 ''Cāngyánrènguǐ''|zh_cmnmeaning=From 蒼 / 苍 ''cāng'' (azure), 炎 ''yán'' (flame), 刃 ''rèn'' (blade), and 鬼 ''guǐ'' (ghost)
+|zh_yue=蒼炎刃鬼 ''Chōngyìhmyahngwái''|zh_yuemeaning=From 蒼 ''chōng'' (azure), 炎 ''yìh'' (flame), 刃 ''myah'' (blade), and 鬼 ''ngwái'' (ghost)
+|pt_br=Ceruledge|pt_brmeaning=Same as English name
+|hi=ब्लेनीलेड ''Blaneelade''|himeaning=From ''blaze'', नीला ''nīlā'' (blue), and ''blade''
+|th=โซเบลดส์ ''Soblet''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Amethio's Ceruledge]]
+* [[Ceruledge (POKÉTOON)]]
+* [[Ceruledge (UNITE)]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/9|ndex=0937|name=Ceruledge|url=ceruledge|overstrat=ceruledge}}
+{{PokémonPrevNext/Head|type=Fire|type2=Ghost}}
+{{PokémonPrevNext/Pokémon|type=Fire|prevnum=0936|prev=Armarouge|nextnum=0938|next=Tadbulb}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Azugladis]]
+[[es:Ceruledge]]
+[[fr:Malvalame]]
+[[it:Ceruledge]]
+[[ja:ソウブレイズ]]
+[[zh:苍炎刃鬼]]

@@ -1,0 +1,785 @@
+{{PokémonPrevNext/Head|type=Bug|type2=Poison}}
+{{PokémonPrevNext/GO|species=Spinarak}}
+{{PokémonPrevNext/Pokémon|type=Bug|species=Spinarak|prevnum=0166|prev=Ledian|nextnum=0168|next=Ariados|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Spinarak
+|jname=イトマル
+|tmname=Itomaru
+|ndex=0167
+|typebox=1
+|type1=Bug
+|type2=Poison
+|category={{tt|String Spit|STRINGSPIT in Generation II}}
+|height-ftin=1'08"
+|height-m=0.5
+|weight-lbs=18.7
+|weight-kg=8.5
+|abilityn=d
+|ability1=Swarm
+|ability2=Insomnia
+|abilityd=Sniper
+|egggroupn=1
+|egggroup1=Bug
+|eggcycles=15
+|evtotal=1
+|evat=1
+|expyield=50
+|oldexp=54
+|lv100exp=800,000
+|gendercode=127
+|color=Green
+|catchrate=255
+|body=14
+|generation=2
+|friendship=70
+}}
+'''Spinarak''' ([[List of Japanese Pokémon names|Japanese]]: '''イトマル''' ''Itomaru'') is a dual-type {{2t|Bug|Poison}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s into {{p|Ariados}} starting at [[level]] 22.
+
+==Biology==
+Spinarak is a green {{wp|arachnid}} {{OBP|Pokémon|species}} that resembles a {{wp|spider}}. It has black eyes with white pupils, a white horn on its forehead, and a pair of red {{wp|Mandible (arthropod mouthpart)|mandibles}}. On the back of its abdomen are two black dots and a line that resembles a face; the face on its back can change expression.<ref>Shown in the ''[[Pokémon the Series]]'' episode ''[[EP123|Spinarak Attack]]'' and the 3D [[Pokémon games]]</ref> There is an additional line encircling the end of its abdomen. It has three pairs of yellow legs, each with a black band around the middle.
+
+Spinarak is a [[nocturnal Pokémon]] that lives in {{DL|List of Pokémon by habitat|Forest Pokémon|temperate and tropical forests}}. It spins webs that are strong enough to withstand having stones set on them and act as nets for fishermen. A patient hunter, it can wait for days for prey to become ensnared in its web. It senses what kind of prey has been caught by the vibrations in the web and its preferred prey is {{p|Cutiefly}}. Once its prey is captured, a motionless Spinarak will wait until darkness falls. Its poison is not very strong but is potent enough to weaken caught prey. As seen in the ''[[Pokémon the Series]]'' episodes ''[[EP165|Hassle in the Castle]] and [[EP176|Ariados, Amigos]],'' silk produced by a Spinarak can be used in various medicinal treatments such as skin moisturizers and bandages.
+
+Spinarak and its evolved form, {{p|Ariados}}, are the [[signature move|only known Pokémon]] capable of learning the move {{m|Toxic Thread}}. Prior to [[Generation V]], this was also true for {{m|Spider Web}}.
+
+<gallery>
+Spinarak happy expression.png|A Spinarak with a happy expression
+Spinarak angry expression.png|A Spinarak with an angry expression
+SpinarakMysteriousTreasures103.jpg|A Spinarak with a sad expression
+Spinarak anime.png|Two Spinarak with a "straight face" expression
+</gallery>
+
+===Evolution===
+Spinarak evolves into {{p|Ariados}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Bug
+|type2=Poison
+|pictype=art
+|no1=0167
+|name1=Spinarak
+|type1-1=Bug
+|type2-1=Poison
+|evo1=
+|no2=0168
+|name2=Ariados
+|type1-2=Bug
+|type2-2=Poison}}
+</div>
+
+==Game data==
+===NPC appearances===
+* [[Pokémon Stadium 2]]: Multiple Spinarak make a cameo in "Clear {{m|Cut}} Challenge". With strings of web, they hoist the logs that the {{p|Scyther}} and {{p|Pinsir}} cut.
+
+===Pokédex entries===
+{{Dex/Header|type=Bug|type2=Poison}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=032}}
+{{Dex/Entry1|v=Gold|entry=It lies still in the same pose for days in its web, waiting for its unsuspecting prey to wander close.}}
+{{Dex/Entry1|v=Silver|entry=It spins a web using fine--but durable--thread. It then waits patiently for prey to be trapped.}}
+{{Dex/Entry1|v=Crystal|entry=If prey becomes ensnared in its nest of spun string, it waits motionlessly until it becomes dark.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=It lies still in the same pose for days in its web, waiting for its unsuspecting prey to wander close. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>It spins a web using fine--but durable--thread. It then waits patiently for prey to be trapped. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=The web spun by <sc>Spinarak</sc> can be considered its second nervous system. It is said that this {{ScPkmn}} can determine what kind of prey is touching its web just by the tiny vibrations it feels through the web's strands.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=The web it spins can be considered its second nervous system. It is said that a <sc>Spinarak</sc> determines its prey by the tiny vibrations it feels through the web.}}
+{{Dex/Entry1|v=FireRed|entry=It spins a web using fine--but durable--thread. It then waits patiently for prey to be trapped.}}
+{{Dex/Entry1|v=LeafGreen|entry=It lies still in the same pose for days in its web, waiting for its unsuspecting prey to wander close.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=032}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=It sets a trap by spinning a web with thin but strong silk. It waits motionlessly for prey to arrive.}}
+{{Dex/Entry1|v=HeartGold|entry=It lies still in the same pose for days in its web, waiting for its unsuspecting prey to wander close.}}
+{{Dex/Entry1|v=SoulSilver|entry=It spins a web using fine--but durable--thread. It then waits patiently for prey to be trapped.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It sets a trap by spinning a web with thin but strong silk. It waits motionlessly for prey to arrive.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It sets a trap by spinning a web with thin but strong silk. It waits motionlessly for prey to arrive.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=107|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It spins a web using fine--but durable--thread. It then waits patiently for prey to be trapped.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It lies still in the same pose for days in its web, waiting for its unsuspecting prey to wander close.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=The web spun by Spinarak can be considered its second nervous system. It is said that this Pokémon can determine what kind of prey is touching its web just by the tiny vibrations it feels through the web's strands.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|num1=022|reg2=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=It waits intently until its preferred prey, {{p|Cutiefly}}, gets caught in its web. In fact, it's quite a patient Pokémon.}}
+{{Dex/Entry1|v=Moon|entry=Some fishermen weave its sturdy thread into nets to catch fish Pokémon.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=With threads from its mouth, it fashions sturdy webs that won't break even if you set a rock on them.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Although the poison from its fangs isn't that strong, it's potent enough to weaken prey that gets caught in its web.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword, Shield]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It sets a trap by spinning a web with thin but strong thread. It waits motionlessly for prey to arrive.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=1|reg3=Blueberry|reg4=Lumiose|num4=058|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Even while there are prey ensnared in its nest of spun thread, Spinarak will wait motionlessly until darkness falls.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Some fishers weave its sturdy thread into nets to catch fish Pokémon.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It spins a web using fine yet durable thread. It then waits patiently for prey to be trapped.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=109}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=With threads from its mouth, it fashions sturdy webs that won't break even if you set a rock on them.}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{poison color dark}}; background:#{{bug color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="{{roundy|20px}} border:2px solid #{{poison color dark}}; background:#{{bug color light}};" | [[File:Pokédex Image Spinarak SM.png|x200px]]
+| style="border:2px solid #{{poison color dark}}; background:#{{bug color light}}; {{roundy|5px}};" | [[File:Pokédex Image Spinarak SV Kitakami.png|x200px]]
+|-
+| Spinarak in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Spinarak in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=bug|type2=poison}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry1|1|v=Gold|area=[[Route]]s {{rtn|2|Kanto}}, {{rtn|30|Johto}}, {{rtn|31|Johto}}, and {{rtn|37|Johto}}{{sup/t|N}}}}
+{{Availability/Entry1/None|1|v=Silver}}
+{{Availability/Entry1|1|v=Crystal|area=[[Route]]s {{rtn|2|Kanto}}, {{rtn|30|Johto}}, {{rtn|31|Johto}}, {{rtn|36|Johto}}, and {{rtn|37|Johto}}, [[National Park]]{{sup/t|N}}<br>[[Route]]s {{rtn|29|Johto}}, {{rtn|30|Johto}}, {{rtn|31|Johto}}, {{rtn|34|Johto}}, {{rtn|35|Johto}}, {{rtn|36|Johto}}, {{rtn|37|Johto}}, {{rtn|38|Johto}}, and {{rtn|39|Johto}} ([[Headbutt tree]]s)}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1|v=Emerald|t=FFF|area={{safari|Hoenn}} extension}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Pattern Bush]]}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Cipher Lab]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Pokémon breeding|Breed]] {{p|Ariados}}}}
+{{Availability/Entry1|v=Platinum|area=[[Pokémon breeding|Breed]] {{p|Ariados}}}}
+{{Availability/Entry1|v=HeartGold|area={{rt|2|Kanto}}{{sup/t|M}}{{sup/t|N}}<br>[[Route]]s {{rtn|30|Johto}}, {{rtn|31|Johto}}, and {{rtn|37|Johto}}{{sup/t|N}}<br>[[Route]]s {{rtn|1|Kanto}}, {{rtn|2|Kanto}}, {{rtn|12|Kanto}}, {{rtn|13|Kanto}}, {{rtn|14|Kanto}}, {{rtn|15|Kanto}}, {{rtn|18|Kanto}}, {{rtn|21|Kanto}}, {{rtn|22|Kanto}}, {{rtn|26|Kanto}}, {{rtn|27|Kanto}}, {{rtn|29|Johto}}, {{rtn|30|Johto}}, {{rtn|31|Johto}}, {{rtn|34|Johto}}, {{rtn|35|Johto}}, {{rtn|36|Johto}}, {{rtn|37|Johto}}, {{rtn|38|Johto}}, {{rtn|39|Johto}}, {{rtn|47|Johto}}, and {{rtn|48|Johto}}, [[New Bark Town]], [[Cherrygrove City]], [[National Park]], [[Safari Zone Gate]], [[Ecruteak City]], [[Pallet Town]], [[Viridian Forest]], [[Viridian City]], [[Fuchsia City]] ([[Headbutt tree]]s)}}
+{{Availability/Entry1/None|v=SoulSilver}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|land}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Field}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{pkmn|breeding|Breed}} {{p|Ariados}}}}
+{{Availability/Entry1|v=Black 2|t=fff|area={{pkmn|breeding|Breed}} {{p|Ariados}}}}
+{{Availability/Entry1/None|v=White 2}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Spooky Manor}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{pkmn|breeding|Breed}} {{p|Ariados}}}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area={{pkmn|breeding|Breed}} {{p|Ariados}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area={{rt|1|Alola}}{{sup/t|Night}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area={{rt|1|Alola}}{{sup/t|Night}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Pokémon breeding|Breed]] {{p|Ariados}}}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Kitakami Road]], [[Apple Hills]], [[Loyalty Plaza]], [[Reveler's Road]], [[Kitakami Hall]], [[Mossfell Confluence]], [[Fellhorn Gorge]], [[Kitakami Wilds]], [[Timeless Woods]]<br>[[Tera Raid Battle]]s ({{DL|List of 1★ Tera Raid Battles (Kitakami)|Spinarak|1★}})}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Vert District]]:''' [[Vert Sector 6]], [[Vert Sector 8]], [[Vert Sector 9]]<br>'''[[Bleu District]]:''' [[Bleu Sector 3]], [[Bleu Sector 7]]<br>'''[[Magenta District]]:''' [[Magenta Sector 4]]<br>'''[[Rouge District]]:''' [[Wild Zone 4]]<br>'''[[Jaune District]]:''' [[Jaune Sector 5]], [[Jaune Sector 6]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★ [[List of Bug-type hyperspace wild zones|Bug-type wild zones]] & 3★ [[List of Poison-type hyperspace wild zones|Poison-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Bug|type2=Poison}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Secret Storage 2]], [[Secret Storage 12]], Endless Level 8, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Silent Chasm]] (6F-9F), [[Northern Range]] (6F-11F), [[Wish Cave]] (26F-32F), [[Joyous Tower]] (27F-32F), [[Remains Island]] (B16-B20)}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Lyra Forest]], [[Olive Jungle]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Mt. Bristle]] (1F-9F), [[Final Maze]] (B1F-B48F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Mt. Bristle]] (1F-9F), [[Final Maze]] (B1F-B48F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|color={{SoA color}}|link=Pokémon Ranger: Shadows of Almia|area=[[Cargo Ship]]}}
+<!--{{Availability/Entry1|v=MD Stormy|link=Pokémon Mystery Dungeon (WiiWare)|color={{water color}}|area=}}-->
+{{Availability/Entry1|v=PokéPark Wii|color={{grass color}}|link=PokéPark Wii: Pikachu's Adventure|area=[[Haunted Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Teakwood Forest]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Tower: [[Soothing Shore]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Model Train Room#All Aboard!|Model Train Room: All Aboard!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Sunday Stage 2|Safari Jungle: Stage 2]]{{dotw|Su}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Starlight Islands#Halloween Village|Starlight Islands: Halloween Village]] <small>(All Areas)</small>, [[Distortion Land#Withered Cemetery|Distortion Land: Withered Cemetery]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete Spinarak's [[Connection Orb]] mission}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 11|Area 11: Stage 01]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Dragonite Sea]], [[Entei Sea]], [[Rowlet Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Entei Sea]]<sup>Final</sup>, [[Rowlet Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Silent Chasm]] (7F-9F), [[Northern Range]] (17F-22F), [[Wish Cave]] (26F-32F), [[Joyous Tower]] (27F-32F), [[Purity Forest]] (26F-32F)<br/>Fainted Pokémon: [[Tiny Woods]], [[Northern Range]], [[Oddity Cave]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 275]]}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=bug|type2=poison}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Growth Spinarak|English|United States|5|February 28 to March 6, 2003|link=List of PCNY event Pokémon distributions in Generation II#Growth Spinarak}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=bug
+|type2=poison
+|HP=40
+|Attack=60
+|Defense=40
+|SpAtk=40
+|SpDef=40
+|Speed=30}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Bug
+|type2=Poison
+|Speed=3
+|SpeedMax=4
+|Power=2
+|PowerMax=3
+|Technique=4
+|TechniqueMax=4
+|Stamina=1
+|StaminaMax=4
+|Jump=2
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=bug
+|type2=poison
+|Normal=100
+|Fighting=25
+|Flying=200
+|Poison=50
+|Ground=100
+|Rock=200
+|Bug=50
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=100
+|Grass=25
+|Electric=100
+|Psychic=200
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=50}}
+
+===Learnset===
+Spinarak is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+ and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Spinarak|Bug|Poison|2}}
+{{learnlist/level9|1|Poison Sting|Poison|Physical|15|100|35||'''}}
+{{learnlist/level9|1|String Shot|Bug|Status|—|95|40||}}
+{{learnlist/level9|5|Absorb|Grass|Special|20|100|25||}}
+{{learnlist/level9|8|Infestation|Bug|Special|20|100|20||'''}}
+{{learnlist/level9|12|Scary Face|Normal|Status|—|100|10||}}
+{{learnlist/level9|15|Night Shade|Ghost|Special|—|100|15||}}
+{{learnlist/level9|19|Shadow Sneak|Ghost|Physical|40|100|30||}}
+{{learnlist/level9|22|Fury Swipes|Normal|Physical|18|80|15||}}
+{{learnlist/level9|26|Sucker Punch|Dark|Physical|70|100|5||}}
+{{learnlist/level9|29|Agility|Psychic|Status|—|—|30||}}
+{{learnlist/level9|33|Pin Missile|Bug|Physical|25|95|20||'''}}
+{{learnlist/level9|36|Psychic|Psychic|Special|90|100|10||}}
+{{learnlist/level9|40|Poison Jab|Poison|Physical|80|100|20||'''}}
+{{learnlist/level9|44|Cross Poison|Poison|Physical|70|100|20||'''}}
+{{learnlist/level9|47|Sticky Web|Bug|Status|—|—|20||}}
+{{learnlist/level9|51|Toxic Thread|Poison|Status|—|100|20||}}
+{{learnlist/levelf/9|Spinarak|Bug|Poison|2}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Spinarak|Bug|Poison|2}}
+{{learnlist/levelZA|1|10|Poison Sting|Poison|Physical|30|6||'''}}
+{{learnlist/levelZA|1|10|String Shot|Bug|Status|—|9}}
+{{learnlist/levelZA|5|8|Absorb|Grass|Special|20|7}}
+{{learnlist/levelZA|8|11|Infestation|Bug|Special|20|6||'''}}
+{{learnlist/levelZA|12|15|Shadow Sneak|Ghost|Physical|40|3}}
+{{learnlist/levelZA|16|19|X-Scissor|Bug|Physical|80|8||'''}}
+{{learnlist/levelZA|21|24|Screech|Normal|Status|—|10}}
+{{learnlist/levelZA|24|27|Sticky Web|Bug|Status|—|7}}
+{{learnlist/levelZA|27|30|Pin Missile|Bug|Physical|15|6||'''}}
+{{learnlist/levelZA|30|33|Psychic|Psychic|Special|90|8}}
+{{learnlist/levelZA|33|36|Poison Jab|Poison|Physical|80|8||'''}}
+{{learnlist/levelZA|35|38|Bug Buzz|Bug|Special|90|8||'''}}
+{{learnlist/levelZA|37|40|Leech Life|Bug|Physical|80|9||'''}}
+{{learnlist/levelZA|40|43|Lunge|Bug|Physical|80|9||'''}}
+{{learnlist/levelZA|44|47|Megahorn|Bug|Physical|120|10||'''}}
+{{learnlist/levelf/9|Spinarak|Bug|Poison|2}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Spinarak|Bug|Poison|2}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30||}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM013|Acid Spray|Poison|Special|40|100|20||'''}}
+{{learnlist/tm9|TM015|Struggle Bug|Bug|Special|50|100|20||'''}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||}}
+{{learnlist/tm9|TM021|Pounce|Bug|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM029|Hex|Ghost|Special|65|100|10||}}
+{{learnlist/tm9|TM042|Night Shade|Ghost|Special|—|100|15||}}
+{{learnlist/tm9|TM045|Venoshock|Poison|Special|65|100|10||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10||}}
+{{learnlist/tm9|TM062|Foul Play|Dark|Physical|95|100|15||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM091|Toxic Spikes|Poison|Status|—|—|20||}}
+{{learnlist/tm9|TM095|Leech Life|Bug|Physical|80|100|10||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM105|X-Scissor|Bug|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10||}}
+{{learnlist/tm9|TM132|Baton Pass|Normal|Status|—|—|40||}}
+{{learnlist/tm9|TM148|Sludge Bomb|Poison|Special|90|100|10||'''}}
+{{learnlist/tm9|TM162|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM175|Toxic|Poison|Status|—|90|10||}}
+{{learnlist/tm9|TM177|Spite|Ghost|Status|—|100|10||}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20||}}
+{{learnlist/tm9|TM182|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM185|Lunge|Bug|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM211|Electroweb|Electric|Special|55|95|15}}
+{{learnlist/tm9|TM214|Sludge Wave|Poison|Special|95|100|10||'''}}
+{{learnlist/tm9|TM219|Skitter Smack|Bug|Physical|70|90|10||'''}}
+{{learnlist/tmf/9|Spinarak|Bug|Poison|2}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Spinarak|Bug|Poison|2}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM007|Toxic|Poison|Status|—|10}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM042|Giga Drain|Grass|Special|75|9}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM053|Sludge Bomb|Poison|Special|90|7||'''}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM077|Poison Jab|Poison|Physical|80|8||'''}}
+{{learnlist/tmZA|TM081|X-Scissor|Bug|Physical|80|8||'''}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM089|Toxic Spikes|Poison|Status|—|7}}
+{{learnlist/tmZA|TM101|Electroweb|Electric|Special|55|7}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM112|Acid Spray|Poison|Special|40|7||'''}}
+{{learnlist/tmZA|TM115|Trailblaze|Grass|Physical|40|6}}
+{{learnlist/tmf/9|Spinarak|Bug|Poison|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Spinarak|Bug|Poison|2}}
+{{learnlist/breed9|{{MSP/H|0048|Venonat}}{{MSP/H|0049|Venomoth}}|Disable|Normal|Status|—|100|20|||grid=5}}
+{{learnlist/breed9|{{MSP/H|0751|Dewpider}}{{MSP/H|0752|Araquanid}}{{MSP/H|0920|Lokix}}{{MSP/H|0953|Rellor}}{{MSP/H|0954|Rabsca}}|Lunge|Bug|Physical|80|100|15||'''|grid=5}}
+{{learnlist/breed9|{{MSP/H|0214|Heracross}}|Megahorn|Bug|Physical|120|85|10||'''|grid=5}}
+{{learnlist/breed9|{{MSP/H|0402|Kricketune}}{{MSP/H|0469|Yanmega}}{{MSP/H|0472|Gliscor}}|Night Slash|Dark|Physical|70|100|15|||grid=5}}
+{{learnlist/breed9|{{MSP/H|0637|Volcarona}}|Rage Powder|Bug|Status|—|—|20|||grid=5}}
+{{learnlist/breedf/9|Spinarak|Bug|Poison|2}}
+
+===Side game data===
+{{Spindata/Head|type=Bug|type2=Poison}}
+{{Spindata/Trozei|col=6|type=Bug|ndex=167|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Bug|ndex=167
+|body=1
+|rate=7.8
+|area=Secretive Forest
+|P1=Don't get tangled up in the webbing I spit!
+|P2=Well, my health is down by about half now.
+|P3=It's rough... I can't even spit any webbing...
+|PL=I leveled up! My webbing is more durable!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Bug|ndex=167
+|body=1
+|rate=6.4
+|IQ=F
+}}
+|-
+{{Spindata/PSMD|col=6|type=Bug|ndex=167
+|coset=3
+|conto={{p|Weedle}}, {{p|Bonsly}}, {{p|Karrablast}}
+|recruitment=Find Spinarak's precious belonging
+|P1=First, I spin my web.
+|P2=I'm running out of silk...
+}}
+|-
+{{Spindata/Ranger|col=6|type=Bug
+|group=Bug
+|assist=Bug
+|fieldpower=0
+|field=None
+|loop=3
+|MinEXP=18
+|MaxEXP=31
+|num=157
+|browser=Spinarak spits silk to interfere with capture attempts.
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Bug
+|group=Bug
+|assist=Bug
+|field=Tackle
+|fieldpower=1
+|num=155
+|browser=It spits gooey silk from its mouth. It also spins webs around itself.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Bug
+|group=Bug
+|assist=Bug
+|field=Tackle
+|fieldpower=1
+|past=NA
+|num=034
+|browser=It shoots stingers that make Pokémon Tired.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Bug
+|att=1
+|def=1
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Bug|ndex=167
+|walk=3.33
+|hp=45
+|attack=65
+|defense=45
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Bug|ndex=167
+|Pad=Spinarak dwells in the Haunted House in the [[Haunted Zone]]. The thread he spins is thin but durable. You could use it for Piano Wire.}}
+|-
+{{Spindata/Picross|col=6|type=Bug|pokemon=Spinarak
+|skill=Hyper Scan
+|maxsize=10
+|rank=Normal
+|activation=Anytime
+|recovery=00:30
+|effect=It scans the grid and fixes incorrect squares.
+|uses=1
+|squares=10
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Bug|ndex=167
+|power=1
+}}
+{{Spindata/Shuffle|col=6|type=Bug|ndex=167|num=401
+|min=30
+|max=85
+|raisemaxlevel=5
+|skill=Rock Break
+|skilldesc=Destroys one breakable-rock disruption without fail.
+}}
+|-
+{{Spindata/GO|col=6|type=Bug|ndex=167
+|buddy=1
+|candy=Spinarak
+|hatch=N/A
+|evocandy=50
+|stamina=120
+|attack=105
+|defense=73
+|fast={{m|Poison Sting}}, {{m|Bug Bite}}
+|special={{m|Night Slash}}, {{m|Signal Beam}}, {{m|Cross Poison}}
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Bug
+|type2=Poison
+|ndex=0167
+|dex=Default
+|pokodex=109
+|specialty1=Litter
+|habitatdex=Default
+|habitat1=050
+|habitat1name=Yellow tall grass
+|idealhabitat=Humid
+|flavor=Bitter
+|favorite1=Lots of nature
+|favorite2=Wooden stuff
+|favorite3=Garbage
+|favorite4=Rides
+|favorite5=Colorful stuff
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Bug
+|type2=Poison
+|pictype=art
+|no1=0167
+|name1=Spinarak
+|type1-1=Bug
+|type2-1=Poison
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 22}}
+|no2=0168
+|name2=Ariados
+|type1-2=Bug
+|type2-2=Poison}}
+
+===Sprites===
+{{Spritebox/Header|type=bug|type2=poison}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=167}}
+{{Spritebox/3|ndex=167}}
+{{Spritebox/4|ndex=167}}
+{{Spritebox/5|ndex=167|no_v2=y}}
+{{Spritebox/6|ndex=167|crop=59}}
+{{Spritebox/7|ndex=167|crop=60}}
+<!--{{Spritebox/8/BDSP|ndex=167}}
+{{Spritebox/9|ndex=0167}}-->
+{{Spritebox/HOME|ndex=0167}}
+{{Spritebox/Footer|167|Spinarak}}
+
+==In animation==
+[[File:Spinarak anime.png|thumb|250x250px|Spinarak in {{aniseries|JN}}]]
+[[File:Spinarak Egg.png|thumb|A Spinarak {{pkmn|Egg}} in {{aniseries|AG}}]]
+===Main series===
+====Major appearances====
+Spinarak debuted in ''[[EP123|Spinarak Attack]]''. The [[Officer Jenny]] in [[Catallia City]] uses Spinarak rather than {{TP|Officer Jenny|Growlithe}}, in order to honor the Spinarak that foiled a notorious cat burglar known as [[The Black Arachnid]]. It reappeared in a flashback in the Japanese version of ''[[EP273|Gotta Catch Ya Later!]]''.
+
+In ''[[EP144|Gettin' the Bugs Out]]'', [[Bugsy]] used a Spinarak in his [[Gym]] {{pkmn|battle}} against Ash. It first battled {{AP|Cyndaquil}}, who was eventually recalled for {{AP|Chikorita}}, who in turn was able to defeat Spinarak despite the type disadvantage.
+
+In ''[[EP176|Ariados, Amigos]]'', five Spinarak were living at the [[Pokémon Jujitsu Academy]]. Their silk was being used as beauty masks.
+
+In ''[[AG032|Abandon Ship!]]'', a Spinarak living on the [[Abandoned Ship]] tied up and hung {{TP|May|Torchic}}, [[Max]], and {{MTR}} in its silk.
+
+In ''[[DP153|The Treasure Is All Mine!]]'', {{OBP|Sebastian|DP153}} used a Spinarak in an attempt to tie [[James]] up, but they were both defeated by {{TP|James|Mime Jr.}}'s {{m|Teeter Dance}}.
+
+In ''[[SM065|Turning Heads and Training Hard!]]'', a {{tc|Team Skull Grunt}} used a Spinarak that was quickly defeated by [[Ilima]] and his {{p|Eevee}}. In ''[[SM128|League Offenders and Defenders!]]'', it was defeated by {{TRT}}.
+
+====Minor appearances====
+In ''[[PK07|Pikachu & Pichu]]'', a Spinarak was living in [[Big Town]].
+
+In ''[[EP161|The Bug Stops Here]]'', {{an|Misty}} chased a Spinarak away after it scared her.
+
+In ''[[EP165|Hassle In The Castle]]'', [[Dr. Anna]] uses her Spinarak's thread to make bandages for her patients.
+
+A {{pkmn|Trainer}}'s Spinarak appeared in ''[[EP174|Imitation Confrontation]]''.
+
+Five Spinarak appeared in ''[[EP176|Ariados, Amigos]]''.
+
+In ''[[EP186|UnBEARable]]'', a Spinarak dropped in front of Misty and scared her.
+
+Multiple Spinarak appeared in ''[[M04|Celebi: The Voice of the Forest]]''.
+
+In ''[[EP227|For Ho-Oh the Bells Toll!]]'', multiple Spinarak defended the [[Bell Tower|Tin Tower]] after {{TRT}} stole the [[Clear Bell|Crystal Bells]] on the top floor.
+
+Three {{pkmn2|wild}} Spinarak appeared in ''[[The Legend of Thunder!]]''.
+
+In ''[[EP235|Talkin' 'Bout an Evolution]]'', a Spinarak fell sick from [[Team Rocket]]'s experiments.
+
+In ''[[EP241|Hocus Pokémon]]'', three Spinarak covered Misty with strings.
+
+In the [[Banned episodes|banned episode]] [[EP250]], a Spinarak lived in the forest outside the [[Ice Path]].
+
+In ''[[HS04|Showdown at the Oak Corral]]'', a Spinarak was living at [[Professor Oak's Laboratory]].
+
+A Spinarak appeared in ''[[AG011|A Bite to Remember]]''.
+
+A {{pkmn|Coordinator}}'s Spinarak appeared in ''[[AG121|Hi Ho Silver Wind!]]''.
+
+In ''[[AG147|Sweet Baby James]]'', a Spinarak was being looked after by [[Nanny and Pop-Pop]].
+
+A Spinarak appeared in ''[[DP091|One Team, Two Team, Red Team, Blue Team!]]''.
+
+In ''[[XY119|A Full-Strength Battle Surprise!]]'', two Spinarak fled from [[Team Flare]] as they were conducting an experiment.
+
+In ''[[SM008|Lillie's Egg-xhilarating Challenge!]]'', a Spinarak was playing in {{an|Lillie}}'s garden. It reappeared in ''[[SM030|The Ol' Raise and Switch!]]''.
+
+A Spinarak appeared in a flashback in ''[[SM029|Lulled to La-La Land!]]''.
+
+A Spinarak appeared in a flashback in ''[[SM059|Tasting the Bitter with the Sweet!]]''.
+
+In ''[[M21|The Power of Us]]'', a Spinarak was available during the [[Pokémon Catch Race]].
+
+Four Spinarak appeared in ''[[SM090|Securing the Future!]]'', with three under the ownership of different Trainers and the fourth being {{pkmn2|wild}}. All four joined the rest of [[Alola]] in showering {{an|Necrozma}} with light so it could return to its {{DL|List of Pokémon with form differences|Necrozma|true form}}.
+
+In ''[[SM096|Don't Ignore the Small Stufful!]]'', a Spinarak was at [[Aether Paradise]].
+
+In ''[[SM102|Alola, Alola!]]'', two Spinarak were on [[Treasure Island]].
+
+In ''[[SM105|Showdown on Poni Island!]]'', Lillie and [[Snowy]] observed a Spinarak on [[Poni Island]].
+
+Two Spinarak appeared in ''[[SM110|Keeping Your Eyes on the Ball!]]''.
+
+In ''[[SM131|The Battlefield of Truth and Love!]]'', a Spinarak watched {{an|Bewear}} and {{an|Stufful}}'s performance in their hot springs.
+
+A Spinarak appeared in ''[[SM146|Thank You, Alola! The Journey Continues!]]'', under the ownership of a {{tc|Team Skull Grunt}}.
+
+A Spinarak appeared in a flashback in ''[[JN032|Time After Time!]]''.
+
+Multiple Spinarak appeared in a fantasy in ''[[JN033|Trade, Borrow, and Steal!]]''.
+
+A Spinarak appeared in ''[[JN079|Night and Day, You are the Ones!]]''.
+
+In ''[[JN139|Must Be Our Heroes and the Witch!]]'', a Spinarak appeared in a fantasy.
+
+Two Spinarak appeared in ''[[JN146|Ash and Latios]]''.
+
+Two Spinarak appeared in ''[[HZ047|Put Your Heart Into It!]]'', one under the ownership of a Trainer and one wild.
+
+A Spinarak appeared in ''[[HZ077|Ludlow's Homecoming!]]''.
+
+A Trainer's Spinarak appeared in [[HZ148]].
+
+====Pokédex entries====
+{{Animedexheader|Johto}}
+{{Animedexbody|EP123|Spinarak|Ash's Pokédex|Spinarak, the String Spit Pokémon. Spinarak can climb any surface easily, and shoot a strong web from both the front and back of its body. Its prey is caught and held tight in its web.}}
+{{Animedexfooter/Pokémon|Johto}}
+
+===POKÉTOON===
+A Spinarak appeared in ''[[PT05|The Slugma-Powered Home]]'', under the ownership of {{OBP|Anna|POKÉTOON}}'s grandparents.
+
+A Spinarak appeared in ''[[PT17|Murkrow and the Nighttime Adventure]]''.
+
+==In the manga==
+[[File:Giovanni Spinarak PM.png|thumb|200px|Spinarak in [[Pokémon Pocket Monsters]]]]
+[[File:Al Spinarak Adventures.png|thumb|200px|Spinarak in [[Pokémon Adventures]]]]
+===Ash & Pikachu===
+Similar to her animated series counterpart, [[Dr. Anna|Anna]] owns a Spinarak. It appeared in ''[[SP03|Treasure Hunting?! Try The Maze!]]''.
+
+===Pokémon Adventures===
+Spinarak debuted in ''[[PS090|The Legend]]'', where it was seen spinning its silk down from a tree when {{adv|Green}} had finished her message to {{adv|Silver}} in [[Johto]].
+
+One of [[Team Rocket]]'s [[Team Rocket Elite Trio|elite operatives]] owns a Spinarak that uses its webs to trap its targets. It first appeared in ''[[PS100|Into the Unown]]'' and again in ''[[PS127|Miltank Melee]]'', where it was used in an attempt to capture Suicune. It temporarily fell asleep because of {{DL|Crystal (Adventures)|Parasee}}'s {{m|Spore}} in ''[[PS128|Indubitably Ditto]]''. It was later used to make a {{m|Spider Web}} surrounding Eusine and Harry in ''[[PS129|Great Girafarig]]''. After Harry's Girafarig had been defeated, it, along with Ken's Elekid, had quietly escaped.
+
+A Spinarak was one of the Pokémon at Earl's Pokémon Academy in [[Violet City]] in ''[[PS117|Slugging It Out With Slugma]]''.
+
+{{adv|Crystal}} mentioned that she {{pkmn2|caught}} a Spinarak on her way to [[Professor Elm]]'s Lab in ''[[PS118|Three Cheers for Chikorita]]''.
+
+A Spinarak was seen in a [[Poké Ball]] at Elm's Laboratory in ''[[PS121|Off Course with Corsola]]''.
+
+A Spinarak appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+A Spinarak appeared in ''[[PS331|The Final Battle IV]]'', where it was one of the Pokémon that helped {{adv|Emerald}} with his disabilities.
+
+===Pokémon Gold & Silver: The Golden Boys===
+A Spinarak appeared in the intro of ''[[GB01|Let's Go! The Journey Towards The Championship]]''.
+
+A Spinarak appeared in ''[[GB02|Falkner The Bird Keeper's Challenge!!]]''.
+
+A Spinarak appeared in ''[[GB23|Let's Fight For The Future!!]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+[[Shu]] {{pkmn2|caught}} a Spinarak, as seen in [[GDZ44]].
+
+A Spinarak appeared in [[GDZ61]].
+
+===Pokémon Pocket Monsters===
+{{PPM|Giovanni}} used a Spinarak in ''[[PM081|Showdown at the Radio Tower!!]]''.
+
+==In the TCG==
+{{main|Spinarak (TCG)}}
+
+==In the TFG==
+One Spinarak figure has been released.
+* {{TFG|Groundbreakers}}: {{TFG ID|Groundbreakers|Spinarak|31}}
+
+==Trivia==
+* The [[List of Pokémon by Pokédex number in Pokémon Pokopia|Pokédex]] in {{g|Pokopia}} formerly listed Spinarak as being a purely Bug-type Pokémon. The error has been corrected.
+* Spinarak can be seen as a parallel to {{p|Ledyba}}. Both of them are {{type|Bug}} {{cat|Generation II Pokémon}}. Spinarak is exclusive to {{game3|Gold and Silver|Pokémon Gold|s}} and {{game3|HeartGold and SoulSilver|HeartGold|s}}, while Ledyba is exclusive to {{game3|Gold and Silver|Silver|s}} and {{game3|HeartGold and SoulSilver|SoulSilver|s}}. Spinarak are nocturnal, while Ledyba are matutinal. Additionally, their rarity is also reversed, with Spinarak being more common in {{game3|FireRed and LeafGreen|FireRed|s}}, and Ledyba in {{game3|FireRed and LeafGreen|LeafGreen|s}}. Both were also added to the expanded {{safari|Hoenn}} in {{v2|Emerald}}, and both can only be obtained by breeding their evolved forms in {{game3|Diamond and Pearl|Diamond, Pearl|s}}, {{v2|Platinum}}, {{game3|Black and White|Black, and White|s}}. Additionally, in [[Pokémon Black and White Versions 2|Black 2]] its evolved form swarms on {{rt|22|Unova}} while Ledyba's evolved form does so in [[Pokémon Black and White Versions 2|White 2]].
+
+===Concept and development===
+[[File:Spr 2d 185.png|thumb|150px|right|Early design of Spinarak]]
+Spinarak appeared with a slightly different design in the {{game|Gold and Silver|s}} {{pkmn|Gold and Silver Spaceworld '97 demo|Spaceworld '97 demo}}. In the demo, it was named コクモ''Kokumo'' and had a light purple color palette.
+
+===Origin===
+Spinarak may be based on the {{wp|Trichonephila clavata|Jorō spider}}, a spider with similar coloring found throughout Japan. The face-like marking on its back has however given rise to a number of other theories, including the {{wp|Theridion grallator|happy face spider}}, an arachnid from Hawaii with similar coloring and a face-like marking on its abdomen. It could also be based on any number of spiders with face-like markings, including the Asian {{wp|Araneus mitificus|kidney garden spider}}, whose markings appear as a frowning face like most of Spinarak's official artwork; or some {{wp|jumping spider}}s, which have a similar build to Spinarak but do not spin webs. The horn on its head may be based on the {{wp|Ceratogyrus}} tarantulas, some species of which have similar horns.
+
+====Name origin====
+Spinarak may be a combination of ''{{wp|Spinneret (spider)|spinneret}}'', the verb ''spin'' (to form a web from threads), or ''Spinne'' (German for "spider"), and ''{{wp|arachnid}}''. Incidentally, ''spinnerak'' is the {{wp|Afrikaans}} word for ''spider web''.
+
+Itomaru may be a combination of 糸 ''ito'' (thread) and 丸 ''maru'' (circle; suffix in young boy's names).
+
+==In other languages==
+{{Other languages|type=bug|type2=poison
+|ja=イトマル ''Itomaru''|jameaning=From 糸 ''ito'' (thread) and 丸 ''maru'' (circle; suffix in young boy's names)
+|fr=Mimigal|frmeaning=From ''mignon'' (cute) and ''mygale'' (tarantula)
+|es=Spinarak|esmeaning=Same as English name
+|de=Webarak|demeaning=From ''web'' and ''arachnid''
+|it=Spinarak|itmeaning=Same as English name
+|ko=페이검 ''Peigeom''|komeaning=From ''face'' and 거미 ''geomi'' (spider)
+|zh_cmn=圓絲蛛 / 圆丝蛛 ''Yuánsīzhū''{{tt|*|Games}}<br>線球 / 线球 ''Xiànqiú''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 圓 / 圆 ''yuán'' (round), 絲 / 丝 ''sī'' (silk), and 蜘蛛 ''zhīzhū'' (spider)<br>From 線 / 线 ''xiàn'' (thread) and 球 ''qiú'' (ball)
+|zh_yue=圓絲蛛 ''Yùhnsījyū''{{tt|*|Games}}<br>線球 ''Sinkàuh''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 圓 ''yùhn'' (round), 絲 ''sī'' (silk), and 蜘蛛 ''jījyū'' (spider)<br>From 線 ''sin'' (thread) and 球 ''kàuh'' (ball)
+|pt_br=Spinarak|pt_brmeaning=Same as English name
+|hi=रेशमक ''Reshmak''|himeaning=From रेशम ''resham'' (silk or fiber) and मकड़ी ''makdi'' (spider)
+|ru=Спинарак ''Spinarak''|rumeaning=Transcription of English name
+|th=อิโตมารุ ''Itomaru''|thmeaning=Transcription of Japanese name
+}}
+<br clear="left">
+
+==References==
+<references/>
+
+==External links==
+{{Links/2|ndex=0167|name=Spinarak|url=spinarak}}
+
+{{PokémonPrevNext/Head|type=Bug|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Bug|species=Spinarak|prevnum=0166|prev=Ledian|nextnum=0168|next=Ariados|round=yes}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Shadow Pokémon in Pokémon XD]]
+
+[[de:Webarak]]
+[[es:Spinarak]]
+[[fr:Mimigal]]
+[[it:Spinarak]]
+[[ja:イトマル]]
+[[zh:圆丝蛛]]

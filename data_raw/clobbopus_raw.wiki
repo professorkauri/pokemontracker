@@ -1,0 +1,290 @@
+{{PokémonPrevNext/Head|type=Fighting}}
+{{PokémonPrevNext/GO|species=Clobbopus}}
+{{PokémonPrevNext/Pokémon|type=Fighting|prevnum=0851|prev=Centiskorch|nextnum=0853|next=Grapploct|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Clobbopus
+|jname=タタッコ
+|tmname=Tatakko
+|ndex=0852
+|type1=Fighting
+|category=Tantrum
+|height-ftin=2'00"
+|height-m=0.6
+|weight-lbs=8.8
+|weight-kg=4.0
+|abilityn=d
+|ability1=Limber
+|abilityd=Technician
+|egggroupn=2
+|egggroup1=Water 1
+|egggroup2=Human-Like
+|eggcycles=25
+|evtotal=1
+|evat=1
+|expyield=62
+|lv100exp=1,059,860
+|gendercode=127
+|color=Brown
+|catchrate=180
+|body=10
+|generation=8
+|friendship=50
+}}
+'''Clobbopus''' ([[List of Japanese Pokémon names|Japanese]]: '''タタッコ''' ''Tatakko'') is a {{type|Fighting}} {{OBP|Pokémon|species}} introduced in [[Generation VIII]].
+
+It [[Evolution|evolves]] into {{p|Grapploct}} when [[level]]ed up while knowing {{m|Taunt}}.
+
+==Biology==
+Clobbopus is a small, beige cephalopod {{OBP|Pokémon|species}}. It has a rather large head with six orange spots on the top, an orange mask-shaped pattern on the face, and a small, orange {{wp|Siphon (mollusc)|siphon}} on the left side. It has small, blue eyes with horizontal, slit-shaped pupils. Clobbopus has six small tentacles that it uses to get around, and two large tentacles that act as arms. These large tentacles have rounded indigo bumps on each end, resembling boxing gloves; these bulbous shapes allow Clobbopus to hit things with its arm tentacles, although they make gripping difficult. Each of its tentacles are lined with orange suction cups. Clobbopus's underside is indigo and contains its mouth, which is circular in shape and has two sharp beak-like protrusions.
+
+Clobbopus has easily torn tentacles, which allow it to escape from predators; these tentacles can be regrown later. Its intelligence is comparable to that of a three-year-old human. It is a very curious creature and often investigates things by punching them with its tentacles. It normally lives underwater, but is known to surface onto land to search for food.
+
+===Evolution===
+Clobbopus evolves into {{p|Grapploct}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Fighting
+|pictype=art
+|no1=0852
+|name1=Clobbopus
+|type1-1=Fighting
+|evo1=
+|no2=0853
+|name2=Grapploct
+|type1-2=Fighting}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fighting}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=351|reg2=Isle of Armor|num2=129|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and {{pkmn|Legends: Arceus}}}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It's very curious, but its means of investigating things is to try to punch them with its tentacles. The search for food is what brings it onto land.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Its tentacles tear off easily, but it isn't alarmed when that happens—it knows they'll grow back. It's about as smart as a three-year-old.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=066}}
+{{Dex/NE|{{pkmn|Scarlet and Violet}}}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The bulbous ends of its tentacles are perfect for pummeling but next to useless for gripping.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Fighting}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area={{rt|9|Galar}}<br>[[North Lake Miloch/Dens|North Lake Miloch]], [[Dusty Bowl/Dens|Dusty Bowl]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Courageous Cavern]], [[Loop Lagoon]]}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★ & 4★ [[List of Fighting-type hyperspace wild zones|Fighting-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+<!--====In side games====-->
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Fighting
+|HP=50
+|Attack=68
+|Defense=60
+|SpAtk=50
+|SpDef=50
+|Speed=32
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Fighting
+|Normal=100
+|Fighting=100
+|Flying=200
+|Poison=100
+|Ground=100
+|Rock=50
+|Bug=50
+|Ghost=100
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=200
+|Ice=100
+|Dragon=100
+|Dark=50
+|Fairy=200
+}}
+
+===Learnset===
+Clobbopus is available in {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Clobbopus|Fighting|Fighting|8}}
+{{learnlist/levelZA|1|10|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Rock Smash|Fighting|Physical|40|6||'''}}
+{{learnlist/levelZA|10|13|Power-Up Punch|Fighting|Physical|40|10||'''}}
+{{learnlist/levelZA|12|15|Bullet Punch|Steel|Physical|30|3}}
+{{learnlist/levelZA|15|18|Detect|Fighting|Status|—|13}}
+{{learnlist/levelZA|18|21|Mach Punch|Fighting|Physical|30|3||'''}}
+{{learnlist/levelZA|20|23|Circle Throw|Fighting|Physical|60|6||'''}}
+{{learnlist/levelZA|24|27|Brick Break|Fighting|Physical|75|7||'''}}
+{{learnlist/levelZA|28|31|Bulk Up|Fighting|Status|—|18}}
+{{learnlist/levelZA|30|33|Knock Off|Dark|Physical|65|10}}
+{{learnlist/levelZA|32|35|Double Hit|Normal|Physical|50|6}}
+{{learnlist/levelZA|35|38|Taunt|Dark|Status|—|12}}
+{{learnlist/levelZA|46|49|Close Combat|Fighting|Physical|120|12||'''}}
+{{learnlist/levelf/9|Clobbopus|Fighting|Fighting|8}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Clobbopus|Fighting|Fighting|8}}
+{{learnlist/tmZA|TM004|Rock Smash|Fighting|Physical|40|6||'''}}
+{{learnlist/tmZA|TM010|Brick Break|Fighting|Physical|75|7||'''}}
+{{learnlist/tmZA|TM011|Bulk Up|Fighting|Status|—|18}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM018|Power-Up Punch|Fighting|Physical|40|10||'''}}
+{{learnlist/tmZA|TM024|Ice Punch|Ice|Physical|75|7}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6}}
+{{learnlist/tmZA|TM070|Whirlpool|Water|Special|20|7}}
+{{learnlist/tmZA|TM076|Liquidation|Water|Physical|85|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM098|Waterfall|Water|Physical|80|8}}
+{{learnlist/tmZA|TM102|Focus Blast|Fighting|Special|120|12||'''}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM107|Close Combat|Fighting|Physical|120|12||'''}}
+{{learnlist/tmZA|TM108|Comet Punch|Normal|Physical|30|6}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM110|Chilling Water|Water|Special|50|7}}
+{{learnlist/tmZA|TM129|Circle Throw|Fighting|Physical|60|6||'''}}
+{{learnlist/tmZA|TM131|Drain Punch|Fighting|Physical|75|7||'''}}
+{{learnlist/tmZA|TM132|Double Hit|Normal|Physical|50|6}}
+{{learnlist/tmZA|TM135|Dual Chop|Dragon|Physical|45|6}}
+{{learnlist/tmZA|TM137|Storm Throw|Fighting|Physical|65|7||'''}}
+{{learnlist/tmZA|TM140|Muddy Water|Water|Special|90|8}}
+{{learnlist/tmZA|TM150|Vacuum Wave|Fighting|Special|40|3||'''}}
+{{learnlist/tmf/9|Clobbopus|Fighting|Fighting|8}}
+
+===Side game data===
+{{Spindata/Head|type=Fighting}}
+{{Spindata/GO|col=6|type=Fighting|ndex=0852
+|egg=N/A
+|buddy=3
+|candy=Clobbopus
+|evocandy=50
+|stamina=137
+|attack=121
+|defense=103
+|fast={{m|Rock Smash}}
+|special={{m|Brick Break}}, {{m|Ice Punch}}, {{m|Superpower}}
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Fighting
+|pictype=art
+|no1=0852
+|name1=Clobbopus
+|type1-1=Fighting
+|evo1={{bag/s|Rare Candy|SV}} + [[File:Bag TM Dark SV Sprite.png|40px|link=Taunt (move)]]<br>{{color2|000|Level|Level up}}<br>knowing {{color2|000|Taunt (move)|Taunt}}
+|no2=0853
+|name2=Grapploct
+|type1-2=Fighting}}
+
+===Sprites===
+{{Spritebox/Header|type=Fighting}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8|ndex=852}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0852}}
+{{Spritebox/Footer|852|Clobbopus}}
+
+==In animation==
+===Main series===
+====Major appearances====
+
+====Minor appearances====
+Clobbopus debuted in ''[[JN115|Curtain Up! Fight the Fights!]]'', under the ownership of a {{pkmn|Trainer}}. It reappeared in ''[[JN125|Whittle While You Work!]]''.
+
+Two Clobbopus belonging to Trainers appeared in ''[[JN122|It's... Champion Time!]]''.
+
+A Trainer's Clobbopus appeared in ''[[JN127|Just a Scone's Throw From Here!]]''.
+
+A Trainer's Clobbopus appeared in ''[[HZ105|Riding the Waves]]''.
+
+==In the manga==
+[[File:Clobbopus Adventures.png|thumb|150px|Clobbopus in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Multiple Clobbopus debuted in ''[[PASS21|Swaying!! Murky Memories]]''.
+{{-}}
+
+==In the TCG==
+{{main|Clobbopus (TCG)}}
+==Trivia==
+* Clobbopus is the [[List of Pokémon by weight|lightest]] {{type|Fighting}} Pokémon.
+* Clobbopus and its Evolution are the only Pokémon that are in the {{egg|Water 1}} and {{egg|Human-Like}} [[Egg Group]]s.
+
+===Origin===
+Clobbopus appears to be based on an {{wp|octopus}} and a {{wp|boxer}}. The orange markings on its head resemble the patterns on {{wp|wrestling mask}}s. Its Fighting-type and design might be a visual pun with タコ殴り ''takonaguri'' (hitting endlessly), an expression that means "octopus beating" if taken literally. Its low intelligence and tentacles that cannot grasp onto things may be a reversal of traits of octopuses; specifically, octopuses are intelligent, and their tentacles can grasp onto things.
+
+====Name origin====
+Clobbopus may be a combination of ''clobber'' and ''octopus''.
+
+Tatakko may be a combination of 叩く ''tataku'' (to strike), 戦い ''tatakai'' (fight, battle), ''attack'', 蛸 ''tako'' (octopus), and possibly 子 ''ko'' (child, referring to its childish mentality). It could also be a pun on 駄々っ子 ''dadakko'' (spoiled child), which is the name of its {{pkmn|category}} in Japanese.
+
+==In other languages==
+{{Other languages|type=Fighting|type2=Fighting
+|ja=タタッコ ''Tatakko''|jameaning=From 叩く ''tataku'' (to strike), 戦い ''tatakai'' (fight, battle), ''attack'', 蛸 ''tako'' (octopus), and 駄々っ子 ''dadakko'' (spoiled child)
+|fr=Poulpaf|frmeaning=From ''poulpe'' (octopus) and ''paf'' (onomatopoeia for a strike)
+|es=Clobbopus|esmeaning=Same as English name
+|de=Klopptopus|demeaning=From ''kloppen'' (to beat) and ''Oktopus'' (octopus)
+|it=Clobbopus|itmeaning=Same as English name
+|ko=때때무노 ''Ttaettaemuno''|komeaning=From 때리다 ''ttaerida'' (to hit) and 문어 ''mun-eo'' (octopus)
+|zh_cmn=拳拳蛸 ''Quánquánxiāo''|zh_cmnmeaning=From 拳 ''quán'' (fist) and 蛸 ''xiāo'' (octopus)
+|zh_yue=拳拳蛸 ''Kyùhnkyùhnsīu''|zh_yuemeaning=From 拳 ''kyùhn'' (fist) and 蛸 ''sīu'' (octopus)
+|pt_br=Clobbopus|pt_brmeaning=Same as English name
+|hi=ऑक्टोपीट ''Octopeat''|himeaning=From ''octopus'' and ''beat'' or पीटना ''pīṭnā'' (to beat up)
+|th=ทาทักโกะ ''Thathakko''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+<!--
+==References==
+<references/>-->
+
+==External links==
+{{Links/8|ndex=0852|name=Clobbopus|url=clobbopus}}
+{{PokémonPrevNext/Head|type=Fighting}}
+{{PokémonPrevNext/Pokémon|type=Fighting|prevnum=0851|prev=Centiskorch|nextnum=0853|next=Grapploct}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon that evolve with certain moves]]
+[[Category:Pokémon that evolve with Taunt]]
+
+[[de:Klopptopus]]
+[[es:Clobbopus]]
+[[fr:Poulpaf]]
+[[it:Clobbopus]]
+[[ja:タタッコ]]
+[[zh:拳拳蛸]]

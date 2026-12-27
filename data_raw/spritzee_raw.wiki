@@ -1,0 +1,400 @@
+{{PokémonPrevNext/Head|type=Fairy}}
+{{PokémonPrevNext/GO|species=Spritzee}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=0681|prev=Aegislash|nextnum=0683|next=Aromatisse|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Spritzee
+|jname=シュシュプ
+|tmname=Shushupu
+|category=Perfume
+|typebox=1
+|type1=Fairy
+|abilityn=d
+|ability1=Healer
+|abilityd=Aroma Veil
+|ndex=0682
+|height-ftin=0'08"
+|height-m=0.2
+|weight-lbs=1.1
+|weight-kg=0.5
+|egggroupn=1
+|egggroup1=Fairy
+|gendercode=127
+|eggcycles=20
+|evtotal=1
+|evhp=1
+|expyield=68
+|lv100exp=1,000,000
+|color=Pink
+|catchrate=200
+|body=04
+|generation=6
+|friendship=70
+}}
+'''Spritzee''' ([[List of Japanese Pokémon names|Japanese]]: '''シュシュプ''' ''Shushupu'') is a {{type|Fairy}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] into {{p|Aromatisse}} when [[Trade Evolution|traded]] while holding a [[Sachet]].
+
+==Biology==
+Spritzee is a pink, avian {{OBP|Pokémon|species}}. It has a rounded body and a pale blue-gray face. Most of its facial area is taken up by its curved beak, which somewhat resembles a {{wp|plague doctor}}'s mask. It has large red-orange eyes with long black lashes. On top of its head is a curly tuft of feathers or fur. It has small wings and purple feet with no visible digits. 
+
+Spritzee emits a scent that varies based on its diet and enraptures those around it using a scent pouch. In the past, royal ladies carried Spritzee with them instead of using perfume.
+
+Prior to [[Generation VIII]], Spritzee and its evolved form, {{p|Aromatisse}}, were the [[Signature Ability|only known Pokémon]] that could have {{a|Aroma Veil}} as an [[Ability]].
+
+===Evolution===
+Spritzee evolves into {{p|Aromatisse}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=fairy
+|pictype=art
+|no1=0682
+|name1=Spritzee
+|type1-1=Fairy
+|evo1=
+|no2=0683
+|name2=Aromatisse
+|type1-2=Fairy}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fairy}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=129|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It emits a scent that enraptures those who smell it. This fragrance changes depending on what it has eaten.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=In the past, rather than using perfume, royal ladies carried a Spritzee that would waft a fragrance they liked.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=It emits a scent that enraptures those who smell it. This fragrance changes depending on what it has eaten.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=In the past, rather than using perfume, royal ladies carried a Spritzee that would waft a fragrance they liked.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=212|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=A scent pouch within this Pokémon's body allows it to create various scents. A change in its diet will alter the fragrance it produces.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=The scent its body gives off enraptures those who smell it. Noble ladies had no shortage of love for Spritzee.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=096|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=In the past, rather than using perfume, royal ladies carried a Spritzee that would waft a fragrance they liked.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=fairy}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|2|v=X|t=FFF|area=[[Friend Safari]] ([[Friend Safari#Fairy-type Safari|Fairy]])}}
+{{Availability/Entry1|2|v=Y|t=FFF|area={{rt|7|kalos}}, [[Friend Safari]] ([[Friend Safari#Fairy-type Safari|Fairy]])}}
+{{Availability/Entry2/None||v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1/None|v=Sword}}
+{{Availability/Entry1|v=Shield|t=FFF|area={{rt|5|galar}}, [[Glimwood Tangle]], [[Giant's Mirror]], [[Stony Wilderness]]<br>[[Rolling Fields/Dens|Rolling Fields]], [[Bridge Field/Dens|Bridge Field]], [[Hammerlocke Hills/Dens|Hammerlocke Hills]], [[Lake of Outrage/Dens|Lake of Outrage]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Bleu District]]:''' [[South Boulevard]], [[Bleu Sector 5]]<br>'''[[Magenta District]]:''' [[Magenta Sector 1]], [[Magenta Sector 6]]<br>'''[[Rouge District]]:''' [[Rouge Sector 1]], [[Rouge Sector 2]], [[Rouge Sector 4]], [[Rouge Sector 6]], [[Rouge Sector 7]]<br>'''[[Jaune District]]:''' [[Saison Canalside]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (2★ & 3★ [[List of Fairy-type hyperspace wild zones|Fairy-type wild zones]])}}
+
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fairy}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Blade-and-Shield Path#Stage 6|Blade-and-Shield Path: Stage 6]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dark Land#Boundless Prairie|Dark Land: Boundless Prairie]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Mimikyu Sea]], [[Zygarde Sea]], [[Greninja Sea]], [[Mimikyu Sea]]<sup>Final</sup>, [[Zygarde Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 246]]}}
+|}
+|}
+{{Availability/Footer}}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Fairy
+|HP=78
+|Attack=52
+|Defense=60
+|SpAtk=63
+|SpDef=65
+|Speed=23
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Fairy
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=200
+|Ground=100
+|Rock=100
+|Bug=50
+|Ghost=100
+|Steel=200
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=0
+|Dark=50
+|Fairy=100
+|notes= yes
+|fairy=yes
+|newdragon=1
+}}
+
+===Learnset===
+Spritzee is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Spritzee|Fairy|Fairy|6}}
+{{learnlist/levelZA|1|10|Fairy Wind|Fairy|Special|40|6||'''}}
+{{learnlist/levelZA|8|11|Fake Tears|Dark|Status|—|10}}
+{{learnlist/levelZA|10|13|Disarming Voice|Fairy|Special|40|6||'''}}
+{{learnlist/levelZA|15|18|Draining Kiss|Fairy|Special|50|7||'''}}
+{{learnlist/levelZA|22|25|Wish|Normal|Status|—|12}}
+{{learnlist/levelZA|24|27|Psybeam|Psychic|Special|65|6}}
+{{learnlist/levelZA|27|30|Dazzling Gleam|Fairy|Special|80|8||'''}}
+{{learnlist/levelZA|30|33|Charm|Fairy|Status|—|10}}
+{{learnlist/levelZA|33|36|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/levelZA|36|39|Moonblast|Fairy|Special|95|8||'''}}
+{{learnlist/levelZA|40|43|Psychic|Psychic|Special|90|8}}
+{{learnlist/levelZA|44|47|Heal Block|Psychic|Status|—|12}}
+{{learnlist/levelZA|48|51|Hypnosis|Psychic|Status|—|10}}
+{{learnlist/levelf/9|Spritzee|Fairy|Fairy|6}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Spritzee|Fairy|Fairy|6}}
+{{learnlist/tmZA|TM006|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM084|Flash Cannon|Steel|Special|80|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8||'''}}
+{{learnlist/tmZA|TM097|Heal Block|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmf/9|Spritzee|Fairy|Fairy|6}}
+
+===Side game data===
+{{Spindata/Head|type=Fairy}}
+{{Spindata/PSMD|col=6|type=Fairy|ndex=682
+|coset=3
+|conto={{p|Togetic}}, {{p|Froslass}}
+|recruitment=Rescue
+|P1=Here, smell me and be amazed!
+|P2=Ooh... I'm gonna swoon...
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Fairy|ndex=682
+|walk=2.08
+|hp=55
+|attack=70
+|defense=51
+|speed=50
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Fairy|ndex=682
+|power=1
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Fairy|ndex=682|num=352
+|min=50
+|max=120
+|raisemaxlevel=15
+|skill=Mega Boost+
+|skilldesc=Fills the Mega Gauge of the same type of Pokémon more.
+|amelia=2
+}}
+|-
+{{Spindata/GO|col=6|type=Fairy|ndex=682
+|hatch=N/A
+|buddy=3
+|candy=Spritzee
+|evolution={{candy|Spritzee}}50<br> + [[File:GO Buddy icon.png|20px|link=Buddy Pokémon]] Use an {{OBP|Incense|GO}}
+|stamina=186
+|attack=110
+|defense=113
+|fast= {{m|Charm}}, {{m|Charge Beam}}
+|special={{m|Draining Kiss}}, {{m|Thunderbolt}}
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=fairy
+|pictype=art
+|no1=0682
+|name1=Spritzee
+|type1-1=Fairy
+|evo1=[[File:Link Trade icon SV.png|40px|link=Trade]] + [[File:Dream Sachet Sprite.png|40px|link=Sachet]]<br>{{color2|000|Trade}}<br>while holding {{color2|000|Sachet}}
+|no2=0683
+|name2=Aromatisse
+|type1-2=Fairy
+}}
+
+===Sprites===
+{{Spritebox/Header|type=fairy}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6|ndex=682|crop=56}}
+{{Spritebox/7|ndex=682|crop=62}}
+{{Spritebox/8|ndex=682}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0682}}
+{{Spritebox/Footer|682|Spritzee}}
+
+==In animation==
+[[File:Valerie Spritzee.png|thumb|250px|Spritzee in {{aniseries|XY}}]]
+===Main series===
+====Major appearances====
+A Spritzee debuted in ''[[XY073|A Fashionable Battle!]]'', under the ownership of [[Valerie]]. It was used in Valerie's [[Gym]] {{pkmn|battle}} against [[Sawyer]], where it battled {{p|Bagon}} and won. Spritzee reappeared in ''[[XY074|Fairy-Type Trickery!]]'', where it was used in her Gym battle against {{Ash}}. It managed to beat {{AP|Fletchinder}} but lost to {{AP|Hawlucha}}. Spritzee reappeared again in ''[[XY135|Rocking Kalos Defenses!]]'' and ''[[XY136|Forming a More Perfect Union!]]'', where it participated in the fight against the [[Giant Rock]].
+
+====Minor appearances====
+Two Spritzee debuted in ''[[XY001|Kalos, Where Dreams and Adventures Begin!]]'', where Ash saw them flying through the air while stepping out of the airplane upon his arrival at [[Kalos]]. They appeared again in ''[[XY140|Till We Compete Again!]]'', during a flashback.
+
+A Spritzee appeared in ''[[XY005|A Blustery Santalune Gym Battle!]]''.
+
+A Spritzee appeared in ''[[XY009|Clemont's Got a Secret!]]''.
+
+A Spritzee appeared in ''[[XY021|A PokéVision of Things to Come!]]''.
+
+A Spritzee appeared in ''[[XY028|The Bonds of Evolution!]]''.
+
+Multiple Spritzee appeared in ''[[M17|Diancie and the Cocoon of Destruction]]''.
+
+A Spritzee appeared in a flashback in ''[[M19|Volcanion and the Mechanical Marvel]]'', under the ownership of [[Nikola]].
+
+A {{pkmn|Trainer}}'s Spritzee appeared in a flashback in ''[[XYS05|The Legend of X, Y, and Z!]]''.
+
+Two Spritzee appeared in ''[[M20|I Choose You!]]''.
+
+Three Spritzee appeared in ''[[JN046|Getting More Than You Battled For!]]''.
+
+Multiple Spritzee appeared in ''[[JN082|The Sweet Taste of Battle!]]'', where they were among the Pokémon seen in [[Glimwood Tangle]].
+
+A Trainer's Spritzee appeared in ''[[HZ112|Mega Evolution - Roy]]''.
+
+A Spritzee appeared in [[HZ143]].
+
+====Pokédex entries====
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY073|Spritzee|Ash's Pokédex|Spritzee, the Perfume Pokémon. Spritzee gives off a fragrance that delights anyone who smells it, which changes depending on what Spritzee eats.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===POKÉTOON===
+A Spritzee appeared in ''[[PT20|Sing! Dance! Altaria!]]'', under the ownership of a {{pkmn|Trainer}}.
+
+==In the manga==
+[[File:Team Flare Spritzee Adventures.png|thumb|150px|Spritzee in [[Pokémon Adventures]]]]
+===Movie adaptations===
+A Spritzee appeared in the {{ma|Diancie and the Cocoon of Destruction|manga adaptation}} of ''[[M17|Diancie and the Cocoon of Destruction]]'' as a resident of [[Allearth Forest]].
+
+===Pokémon Adventures===
+Spritzee debuted in ''[[PS549|An X-cuse to Come Out and Play]]'' with its {{pkmn|Trainer}} in [[Vaniville Town]].
+
+In ''[[PS551|Inn-teresting Developments]]'', a Spritzee was seen in [[Aquacorde Town]], belonging to an innkeeper who was secretly a {{tc|Team Flare Grunt}}.
+
+A Spritzee appeared in a flashback in ''[[PS582|Pinsir Glares]]''.
+
+Multiple Spritzee were seen by the Sundial at [[Anistar City]] in ''[[PS584|Hawlucha Attacks]]''. They were soon startled by {{adv|Zygarde}} and flew away.
+{{-}}
+
+==In the TCG==
+{{main|Spritzee (TCG)}}
+
+==Trivia==
+* Spritzee can be seen as a parallel to {{p|Swirlix}}. Both are [[Generation VI]] {{type|Fairy}} Pokémon that are version exclusives of [[Pokémon X and Y]] and [[Pokémon Sword and Shield]], with Spritzee being exclusive to Y and Shield and Swirlix to X and Sword. Both have former [[Signature Ability|signature Abilities]] that affect themselves as well as their allies, and both evolve when traded holding a certain item.
+* In [[Generation VIII]], due to a coding error, Spritzee learns {{m|Draining Kiss}} twice, both at Level 9 and Level 15, while its Evolution, {{p|Aromatisse}}, learns the move only once at Level 15. It was meant to learn {{m|Disarming Voice}} at Level 9 instead.
+
+===Origin===
+Spritzee may be based on a {{wp|sprite (folklore)|sprite}} or {{wp|pixie}}, types of fairy-like creatures in European folklore. Spritzee also seems to be inspired by different kinds of {{wp|cosmetics}}: its fluffy body may be based on powder puffs or other cosmetics applicators, while its shape seems to reference different aspects and parts of a {{wp|perfume}} bottle.
+
+Spritzee may also be based on a few different birds. Its pink coloration, as well as its diet-sensitive characteristics, may be based on {{wp|flamingo|flamingos}}. It also seems similar to small birds, sharing some traits with {{wp|hummingbird}}s and smaller types of {{wp|owl}}s. 
+
+Its bird-like face may also be based on {{wp|plague doctor}}'s mask, referencing the Pokémon's healing abilities, as well as the fact that plague doctors filled their masks with perfumed concoctions. Alternatively, the bird-like traits, healing abilities, and aromatic themes may reference the {{wp|nest protection hypothesis}}, which theorizes certain bird species add aromatic plant materials to nests to ward off or kill parasites and pathogens. The association between aromas and healing may also involve {{wp|aromatherapy}}.
+
+====Name origin====
+Spritzee may be a corruption of {{wp|Sprite (folklore)|''sprite''}} or derived words. It may also be a combination of ''spritz'' (a spray of liquid) and ''Fee'' (fairy in German and Dutch).
+
+Shushupu may be derived from プシュー ''pushū'' (onomatopoeia for spraying).
+
+==In other languages==
+{{Other languages|type=Fairy|type2=Fairy
+|ja=シュシュプ ''Shushupu''|jameaning=From プシュー ''pushū'' (onomatopoeia for spraying)
+|fr=Fluvetin|frmeaning=From ''effluve'' (whiff) and ''{{wp|lutin}}''
+|es=Spritzee|esmeaning=Same as English name
+|de=Parfi|demeaning=From ''parfum'' (French for "perfume") and ''Fee'' (fairy)
+|it=Spritzee|itmeaning=Same as English name
+|ko=슈쁘 ''Syuppeu''|komeaning=Partial transcription of Japanese name
+|zh_cmn=粉香香 ''Fěnxiāngxiāng''|zh_cmnmeaning=From 粉撲 ''fěn'' (powder puff), 粉紅 / 粉红 ''fěnhóng'' (pink), and 香 ''xiāng'' (fragrant)
+|zh_yue=粉香香 ''Fánhēunghēung''|zh_yuemeaning=From 粉撲 ''fánpok'' (powder puff), 粉紅 ''fánhùhng'' (pink), and 香 ''hēung'' (fragrant)
+|pt_br=Spritzee|pt_brmeaning=Same as English name
+|hi=फ़िसीफ़िस ''Fissyfiss''|himeaning=From ''fizz''
+|ru=Спритци ''Sprittsi''|rumeaning=Transcription of English name
+|he=ספריטזי ''Spritsi''|hemeaning=Transcription of English name
+|th=ชูชูป ''Chuchup''|thmeaning=Transcription of Japanese name
+}}
+
+==External links==
+{{Links/6|ndex=0682|name=Spritzee|url=spritzee}}
+
+{{PokémonPrevNext/Head|type=Fairy}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=0681|prev=Aegislash|nextnum=0683|next=Aromatisse}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon that evolve through trading]]
+[[Category:Pokémon that evolve through held items]]
+[[Category:Pokémon that evolve by trading with a held item]]
+[[Category:Pokémon that evolve by trading holding Sachet]]
+
+[[de:Parfi]]
+[[es:Spritzee]]
+[[fr:Fluvetin]]
+[[it:Spritzee]]
+[[ja:シュシュプ]]
+[[zh:粉香香]]

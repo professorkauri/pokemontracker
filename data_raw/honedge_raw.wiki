@@ -1,0 +1,415 @@
+{{PokémonPrevNext/Head|type=Steel|type2=Ghost}}
+{{PokémonPrevNext/GO|species=Honedge}}
+{{PokémonPrevNext/Pokémon|type=Steel|prevnum=0678|prev=Meowstic|nextnum=0680|next=Doublade|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Honedge
+|jname=ヒトツキ
+|tmname=Hitotsuki
+|category=Sword
+|type1=Steel
+|type2=Ghost
+|abilitylayout=1
+|ability1=No Guard
+|ndex=0679
+|height-ftin=2'07"
+|height-m=0.8
+|weight-lbs=4.4
+|weight-kg=2.0
+|egggroupn=1
+|egggroup1=Mineral
+|eggcycles=20
+|evtotal=1
+|evde=1
+|expyield=65
+|lv100exp=1,000,000
+|gendercode=127
+|color=Brown
+|catchrate=180
+|body=05
+|generation=6
+|friendship=70
+}}
+'''Honedge''' ([[List of Japanese Pokémon names|Japanese]]: '''ヒトツキ''' ''Hitotsuki'') is a dual-type {{2t|Steel|Ghost}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] into {{p|Doublade}} starting at [[level]] 35, which evolves into {{p|Aegislash}} when exposed to a [[Dusk Stone]].
+
+==Biology==
+Honedge is a {{OBP|Pokémon|species}} that resembles a sword from medieval times. Its body is a silver sword with a light gray hilt. Embedded in the hilt is a blue gem with a dark center that appears to be its eye. Attached to the pommel is a long, dark blue cloth with a swirl design in lighter blue at the tip; the tip of the sash splits into four tassels. Honedge's sheath is dark brown with curved lines resembling a {{wp|triquetra}} across its surface. Near the top of the sheath are two rings and a hole that in conjunction with the shape of Honedge's blade create the illusion of a face, with eyes and a mouth. A third ring extends onto the hilt and encircles its actual eye.
+
+Honedge is said to have been born when the departed spirit of a person inhabits the sword that killed them a long time ago. Its old cloth is prehensile, and it holds its sheath with it when battling. Honedge is known to attach itself to people and wrap its sash around their arm to suck their life energy completely if they dare to grab it by the hilt. The eye on its handguard is actually its true body. Honedge is a nocturnal species and typically resides in grassy plains.
+
+<gallery>
+XY Prerelease Honedge unsheathed.png|Honedge with its sheath removed
+Shauna wielding a Honedge.png|A Honedge wielded by {{adv|Shauna}}
+</gallery>
+===Evolution===
+Honedge evolves into {{p|Doublade}}, which evolves into {{p|Aegislash}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|pictype=sprite
+|type1=steel
+|type2=ghost
+|no1=0679Honedge
+|name1=Honedge
+|type1-1=Steel
+|type2-1=Ghost
+|evo1=
+|no2=0680Doublade
+|name2=Doublade
+|type1-2=Steel
+|type2-2=Ghost
+|evo2=
+|no3=0681Aegislash-Shield
+|name3=Aegislash
+|type1-3=Steel
+|type2-3=Ghost}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Steel|type2=Ghost}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=117|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Apparently this Pokémon is born when a departed spirit inhabits a sword. It attaches itself to people and drinks their life force.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=If anyone dares to grab its hilt, it wraps a blue cloth around that person's arm and drains that person's life energy completely.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Apparently this Pokémon is born when a departed spirit inhabits a sword. It attaches itself to people and drinks their life force.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=If anyone dares to grab its hilt, it wraps a blue cloth around that person's arm and drains that person's life energy completely.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=330|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Honedge's soul once belonged to a person who was killed a long time ago by the sword that makes up Honedge's body.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=The blue eye on the sword's handguard is the true body of Honedge. With its old cloth, it drains people's lives away.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=071|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Apparently Honedge was born when a departed spirit began inhabiting an ancient sword. It attaches itself to people and drinks their life force.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=steel|type2=ghost}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|6|Kalos}}}}
+{{Availability/Entry2/None||v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Akala Outskirts]] ({{DL|QR Scanner|Island Scan}}){{dotw|We}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Akala Outskirts]] ({{DL|QR Scanner|Island Scan}}){{dotw|We}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Hammerlocke Hills]]<br>[[Watchtower Ruins/Dens|Watchtower Ruins]], [[Stony Wilderness/Dens|Stony Wilderness]]{{sup/8|Sh}}, [[Giant's Seat/Dens|Giant's Seat]], [[Dusty Bowl/Dens|Dusty Bowl]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Magenta District]]:''' [[Lysandre Labs]]<br>'''[[Rouge District]]:''' [[Wild Zone 4]]{{Sup/t|N}}}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (2★ & 3★ [[List of Steel-type hyperspace wild zones|Steel-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Steel|type2=Ghost}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Blade-and-Shield Path#Stage 4|Blade-and-Shield Path: Stage 4]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dark Land#Royal Armory|Dark Land: Royal Armory]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Aegislash Sea]], [[Greninja Sea]], [[Zygarde Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Wacky Workshop|Wacky Workshop: Stage 167]]<br>[[Marron Trail|Marron Trail: Stage 672]]}}
+|}
+|}
+{{Availability/Footer}}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Steel
+|type2=Ghost
+|HP=45
+|Attack=80
+|Defense=100
+|SpAtk=35
+|SpDef=37
+|Speed=28
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Steel
+|type2=Ghost
+|Normal=0
+|Fighting=0
+|Flying=50
+|Poison=0
+|Ground=200
+|Rock=50
+|Bug=25
+|Ghost=200
+|Steel=50
+|Fire=200
+|Water=100
+|Grass=50
+|Electric=100
+|Psychic=50
+|Ice=50
+|Dragon=50
+|Dark=200
+|Fairy=50
+|notes=yes
+|ghost=yes
+|newfighting=2
+|newnormal=½
+|steel=yes
+|newpoison=½
+}}
+
+===Learnset===
+Honedge is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Honedge|Steel|Ghost|6}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}{{tt|*|Version 2.0.0 onwards}}|10|Sacred Sword|Fighting|Physical|90|8}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Screech|Normal|Status|—|10}}
+{{learnlist/levelZA|4|7|Shadow Sneak|Ghost|Physical|40|3||'''}}
+{{learnlist/levelZA|12|15|Aerial Ace|Flying|Physical|60|9}}
+{{learnlist/levelZA|16|19|Metal Sound|Steel|Status|—|10}}
+{{learnlist/levelZA|20|23|Slash|Normal|Physical|70|7}}
+{{learnlist/levelZA|22|25|Psycho Cut|Psychic|Physical|70|7}}
+{{learnlist/levelZA|24|27|Shadow Claw|Ghost|Physical|70|7||'''}}
+{{learnlist/levelZA|32|35|Iron Defense|Steel|Status|—|9}}
+{{learnlist/levelZA|38|41|Iron Head|Steel|Physical|80|8||'''}}
+{{learnlist/levelZA|44|47|Swords Dance|Normal|Status|—|15}}
+{{learnlist/levelf/9|Honedge|Steel|Ghost|6}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Honedge|Steel|Ghost|6}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM010|Brick Break|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM022|Aerial Ace|Flying|Physical|60|9}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM034|Night Slash|Dark|Physical|70|7}}
+{{learnlist/tmZA|TM058|Iron Head|Steel|Physical|80|8||'''}}
+{{learnlist/tmZA|TM061|Shadow Claw|Ghost|Physical|70|7||'''}}
+{{learnlist/tmZA|TM080|Iron Defense|Steel|Status|—|9}}
+{{learnlist/tmZA|TM084|Flash Cannon|Steel|Special|80|8||'''}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM107|Close Combat|Fighting|Physical|120|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM122|False Swipe|Normal|Physical|40|6}}
+{{learnlist/tmZA|TM152|Solar Blade|Grass|Physical|125|12}}
+{{learnlist/tmZA|TM157|Steel Beam|Steel|Special|140|20||'''}}
+{{learnlist/tmf/9|Honedge|Steel|Ghost|6}}
+
+===Side game data===
+{{Spindata/Head|type=Steel|type2=Ghost}}
+{{Spindata/PSMD|col=6|type=Steel|ndex=679
+|coset=28
+|conto={{p|Gothita}}, {{p|Gothorita}}, {{p|Gothitelle}}, {{p|Golurk}}
+|recruitment=Introduced by {{p|Golurk}}
+|P1=I, Honedge, pledge to wedge an edge into a hedge on the ledge!
+|P2=Augh… One strike, and I'd be… Yep, I'm in no mood for jokes right now…
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Steel|ndex=679
+|walk=1.67
+|hp=46
+|attack=70
+|defense=53
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Steel|ndex=679
+|power=1
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Steel|ndex=679|num=203
+|min=50
+|max=120
+|raisemaxlevel=15
+|skill=Steely Resolve
+|skilldesc=Increases damage when things are looking desperate.
+|swapper={{sk|Risk-Taker}}
+|amelia=1
+|psb=[[Marron Trail|Main stage 672]]
+}}
+|-
+{{Spindata/GO|col=6|type=Steel|ndex=679
+|hatch=N/A
+|buddy=5
+|candy=Honedge
+|evocandy=25
+|stamina=128
+|attack=135
+|defense=139
+|fast= {{m|Tackle}}, {{m|Psycho Cut}}
+|special= {{m|Gyro Ball}}, {{m|Iron Head}}
+}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|pictype=sprite
+|type1=steel
+|type2=ghost
+|no1=0679Honedge
+|name1=Honedge
+|type1-1=Steel
+|type2-1=Ghost
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 35}}
+|no2=0680Doublade
+|name2=Doublade
+|type1-2=Steel
+|type2-2=Ghost
+|evo2={{Bag/s|Dusk Stone|SV}}<br>{{color2|000|Dusk Stone}}
+|no3=0681Aegislash-Shield
+|name3=Aegislash
+|type1-3=Steel
+|type2-3=Ghost
+}}
+
+===Sprites===
+{{Spritebox/Header|type=steel|ghost}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6|ndex=679|crop=80}}
+{{Spritebox/7|ndex=679|crop=73}}
+{{Spritebox/8|ndex=679}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0679}}
+{{Spritebox/Footer|679|Honedge}}
+
+==In animation==
+===Main series===
+[[File:Wikstrom Honedge.png|thumb|250px|Honedge in {{aniseries|JN}}]]
+====Major appearances====
+Honedge debuted in ''[[Diancie — Princess of the Diamond Domain]]'', under the ownership of [[Argus Steel]]. It is his main Pokémon. Honedge reappeared in ''[[M17|Diancie and the Cocoon of Destruction]]''.
+
+A Honedge appeared in ''[[XY106|A Meeting of Two Journeys!]]'', under the ownership of [[Sawyer]]. It was used in his {{pkmn|battle}} against {{Ash}}, but was defeated by {{AP|Pikachu}}. It [[Evolution|evolved]] into Doublade sometime before ''[[XY119|A Full-Strength Battle Surprise!]]'', and it evolved again into Aegislash sometime before ''[[XY126|Valuable Experience for All!]]''.
+
+A Honedge appeared in ''[[JN056|Searching for Chivalry!]]'', under the ownership of [[Wikstrom]].
+
+In ''[[HZ028|The Stolen Treasure]]'', a Honedge appeared under the ownership of [[Tepen]].
+
+====Minor appearances====
+Honedge made its animated series debut in ''[[XY080|Performing with Fiery Charm!]]'', under the ownership of a {{pkmn|Performer}}. She used it during the Rookie Class [[Pokémon Showcase]] in [[Dendemille Town]]. It appeared again in ''[[XY112|Master Class is in Session!]]'', being used by its {{pkmn|Trainer}} in the Master Class Showcase in [[Gloire City]].
+
+A Trainer's Honedge appeared in ''[[JN004|Settling the Scorbunny!]]''.
+
+A Student's Honedge appeared in [[HZ154]].
+
+A Trainer's Honedge appeared in [[HZ155]].
+
+====Pokédex entries====
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY106|Honedge|Ash's Pokédex|Honedge, the Sword Pokémon. It is said that Honedge is actually a spirit living inside a sword.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===Pokémon Generations===
+[[File:Honedge Lunatone Gyarados Talonflame Salamence PG.png|thumb|250px|Honedge in [[Pokémon Generations]]]]
+Two soldiers' Honedge appeared in ''[[PG18|The Redemption]]'', during a fantasy of a story from the past. They were some of the many Pokémon fighting in the great war of [[Kalos]] 3,000 years previously.
+{{-}}
+
+==In the manga==
+[[File:Celosia Honedge Adventures.png|thumb|250px|Honedge in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+[[Celosia]] owns a Honedge, which she used in conjunction with her {{p|Aegislash}} to possess {{adv|Shauna}}. It first appeared in ''[[PS554|Kangaskhan...Kangascan't]]''.
+{{-}}
+
+==In the TCG==
+{{main|Honedge (TCG)}}
+
+==Other appearances==
+===[[Super Smash Bros. for Nintendo 3DS/Wii U|Super Smash Bros. for Wii U]]===
+Honedge makes a cameo appearance in the {{st|Kalos Pokémon League}} stage. When the stage transitions to the {{DL|Pokémon League (Kalos)|Ironworks Chamber}}, it can be seen in the background along with {{p|Steelix}}, {{p|Scizor}}, and {{p|Klinklang}}. Its body is still visible through its scabbard even though it's not wearing it as it's possible to see its eye and parts of the blade through what should be holes. This is fixed in [[Super Smash Bros. Ultimate]].
+
+====Trophy information====
+'''NA:''' ''The origin of this Pokémon is a great ghost tale: it's said that Honedge are ancient swords possessed by a departed spirit. Should people try to grab the sword, Honedge will attack them or wrap its sash around their arm, slowly draining the life energy from their body. Moral of the story: be careful around ancient swords.''
+
+'''PAL:''' ''There's a rather spooky tale behind this Pokémon's origins: apparently, it's an ancient sword possessed by a departed spirit. Honedge won't let anyone grip its hilt. If they try, it will attack them or wrap its sash around their arm and drain the life energy from their body! Yikes!''
+
+==Trivia==
+* Discounting forms, Honedge and its evolved forms Doublade and Aegislash were the last [[Generation VI]] to debut in [[Pokémon GO]], debuting on July 22, 2025.
+
+===Concept and development===
+Honedge and its evolved forms were designed by [[Hitoshi Ariga]].<ref>[http://hitoshiariga.deviantart.com/art/Pocket-Monsters-XY-413536751 Pocket Monsters XY by HitoshiAriga on deviantART]</ref>
+
+===Origin===
+Honedge appears to be based conceptually on a fully sentient, possessed {{wp|magic sword|magical sword}}. The fact that it starts off as an ordinary sword may mean it could be based on the {{wp|bushido}} mythos behind {{wp|katana}} use; katanas possessed the user {{wp|samurai}}'s soul and attacked of its own free will. In Japanese legends, any object left behind or forgotten by its owner can and will after a while become a {{wp|tsukumogami}}, and most commonly in legends, swords or umbrellas were the ones to attack humans. Considering it drains the life of those who wield it, it may have also been based on {{wp|Tyrfing}}, a cursed sword from Norse mythology. Visually, considering its build and hilt, Honedge seems to be based on either a {{wp|spatha}}, {{wp|claymore}}, or possibly {{wp|jian}} sword, with its own {{wp|scabbard}} and {{wp|Hilt#Sword_knot|tassel}}-like prehensile limb. The design on both Honedge and Doublade's sheath resembles that of a {{wp|triquetra}}, clearly depicted on Honedge and more ornately designed on Doublade's. Its shiny form resembles a blood-soaked sword.
+
+====Name origin====
+Honedge may be a combination of ''hone'', ''one'', and ''edge''.
+
+Hitotsuki may be a combination of 一つ ''hitotsu'' (one) and 突き ''tsuki'' (stab, lunge, or thrust) or 憑き ''tsuki'' ({{wp|spirit possession}}).
+
+==In other languages==
+{{Other languages|type=Steel|type2=Ghost
+|ja=ヒトツキ ''Hitotsuki''|jameaning=From 一つ ''hitotsu'' (one) and 突き ''tsuki'' (stab, lung, or thrust) or 憑き ''tsuki'' (spirit possession)
+|fr=Monorpale|frmeaning=From {{wp|numeral prefix}} ''mono-'' (one), ''empaler'' (to impale), and ''{{wp|wiktionary:vorpal|vorpal}}'' (a word coined by {{wp|Lewis Carroll}} in the poem {{wp|Jabberwocky}} to describe a sword)
+|es=Honedge|esmeaning=Same as English name
+|de=Gramokles|demeaning=From ''{{wp|Gram (mythology)|Gram}}'' (mythical sword in Norse legend) and ''Damoklesschwert'' ({{wp|Sword of Damocles}})
+|it=Honedge|itmeaning=Same as English name
+|ko=단칼빙 ''Dankalbing''|komeaning=From 단 (單) ''dan'' (single), 칼 ''kal'' (sword, dagger), and 빙의 (憑依) ''bing-ui'' (spirit possession)
+|zh_cmn=獨劍鞘 / 独剑鞘 ''Dújiànqiào''|zh_cmnmeaning=From 獨 / 独 ''dú'' (single), 劍 / 剑 ''jiàn'' (sword), and 鞘 ''qiào'' (sheath)
+|zh_yue=獨劍鞘 ''Duhkgimchiu''|zh_yuemeaning=From 獨 ''duhk'' (single), 劍 ''gim'' (sword), and 鞘 ''chiu'' (sheath)
+|pt_br=Honedge|pt_brmeaning=Same as English name
+|hi=ब्लेडेक ''Bladeck''|himeaning=From ''blade'' and एक ''ek'' (one)
+|ru=Хонедж ''Khonedzh''|rumeaning=Transcription of English name
+|th=ฮิโตทซึกิ ''Hitotsueki''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Aegislash (UNITE)]]
+* [[Pokémon fusion]]
+* [[Weaponry in the Pokémon world]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/6|ndex=0679|name=Honedge|url=honedge}}
+
+{{PokémonPrevNext/Head|type=Steel|type2=Ghost}}
+{{PokémonPrevNext/Pokémon|type=Steel|prevnum=0678|prev=Meowstic|nextnum=0680|next=Doublade}}
+|}
+{{Project Pokédex notice}}
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Gramokles]]
+[[es:Honedge]]
+[[fr:Monorpale]]
+[[it:Honedge]]
+[[ja:ヒトツキ]]
+[[zh:独剑鞘]]

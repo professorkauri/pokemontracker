@@ -1,0 +1,488 @@
+{{PokémonPrevNext/Head|type=Water|type2=Ground}}
+{{PokémonPrevNext/GO|species=Palpitoad}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0535|prev=Tympole|nextnum=0537|next=Seismitoad|round=none}}
+{{PokémonPrevNext/Disambig|species=Palpitoad}}
+|}
+{{Pokémon Infobox
+|name=Palpitoad
+|jname=ガマガル
+|tmname=Gamagaru
+|category=Vibration
+|typebox=1
+|type1=Water
+|type2=Ground
+|abilityn=d
+|ability1=Swift Swim
+|ability2=Hydration
+|abilityd=Water Absorb
+|ndex=0536
+|height-ftin=2'07"
+|height-m=0.8
+|weight-lbs=37.5
+|weight-kg=17.0
+|egggroupn=1
+|egggroup1=Water 1
+|eggcycles=20
+|expyield=134
+|lv100exp=1,059,860
+|gendercode=127
+|color=Blue
+|catchrate=120
+|evtotal=2
+|evhp=2
+|body=06
+|generation=5
+|friendship=70
+}}
+'''Palpitoad''' ([[List of Japanese Pokémon names|Japanese]]: '''ガマガル''' ''Gamagaru'') is a dual-type {{2t|Water|Ground}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It [[Evolution|evolves]] from {{p|Tympole}} starting at [[level]] 25 and evolves into {{p|Seismitoad}} starting at level 36.
+
+==Biology==
+[[File:PalpitoadObsidianFlames51.jpg|thumb|left|200px|Palpitoad sticking out its long tongue]]
+Palpitoad is an amphibious, bipedal {{OBP|Pokémon|species}} with an ovoid body. It is mostly blue, with a light tan oval marking lined with black stretching from the bottom of its belly to its forehead. Its black eyes are round. Its upper lip is round as well and curves down sharply at the corners. Inside its mouth is a long, sticky tongue used to immobilize and capture prey. Its feet are small with three toes each, and its tail is oval and white. Three large half-spheres encircle its head, each one light turquoise with a black base. There are four round, light blue bumps starting on either side of its lower body and stretching across its back. The bumps on its head can be vibrated to create waves and earthquakes, as well as intense sounds to weaken its prey. The larger a Palpitoad's lumps are, the wider the range of sounds it can make.
+
+===Evolution===
+Palpitoad evolves from {{p|Tympole}} and evolves into {{p|Seismitoad}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">{{evobox-3
+|pictype=art
+|type=Water
+|no1=0535
+|name1=Tympole
+|type1-1=Water
+|evo1=
+|no2=0536
+|name2=Palpitoad
+|type1-2=Water
+|type2-2=Ground
+|evo2=
+|no3=0537
+|name3=Seismitoad
+|type1-3=Water
+|type2-3=Ground}}</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Water|type2=Ground}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/2|gen=V|reg1=Unova|num1=042|label1={{gameIcon|Bl}}{{gameIcon|W}}:|reg2=Unova|num2=229|label2={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry1|v=Black|t=FFF|entry=When they vibrate the bumps on their heads, they can make waves in water or earthquake-like vibrations on land.}}
+{{Dex/Entry1|v=White|entry=It lives in the water and on land. It uses its long, sticky tongue to capture prey.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It lives in the water and on land. It uses its long, sticky tongue to immobilize its opponents.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=When they vibrate the bumps on their heads, they can make waves in water or earthquake-like vibrations on land.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It lives in the water and on land. It uses its long, sticky tongue to immobilize its opponents.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=When they vibrate the bumps on their heads, they can make waves in water or earthquake-like vibrations on land.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It lives in the water and on land. It uses its long, sticky tongue to immobilize its opponents.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=133|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It weakens its prey with sound waves intense enough to cause headaches, then entangles them with its sticky tongue.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=On occasion, their cries are sublimely pleasing to the ear. Palpitoad with larger lumps on their bodies can sing with a wider range of sounds.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Water|type2=Ground}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area={{rt|8|Unova}}, [[Icirrus City]], [[Moor of Icirrus]]{{sup/s|Sp}}{{sup/s|Su}}{{sup/s|A}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[Pinwheel Forest]] (outer)<br>{{rt|8|Unova}}, [[Icirrus City]], [[Moor of Icirrus]]{{sup/s|Sp}}{{sup/s|Su}}{{sup/s|A}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Ground-type Safari|Ground]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Tympole}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[North Lake Miloch]], [[Giant's Seat]], [[Giant's Mirror]], [[Giant's Cap]], [[Bridge Field]], [[Dusty Bowl]], [[Hammerlocke Hills]]<br>[[Rolling Fields/Dens|Rolling Fields]], [[West Lake Axewell/Dens|West Lake Axewell]], [[South Lake Miloch/Dens|South Lake Miloch]], [[North Lake Miloch/Dens|North Lake Miloch]], [[Dusty Bowl/Dens|Dusty Bowl]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Water|type2=Ground}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Lake: [[Sun-Dappled Bank]], [[Shimmering Lake]], [[World Axle - B2F]]}}
+{{Availability/Entry1|1|v=MD GTI|link=Pokémon Mystery Dungeon: Gates to Infinity|color={{silver color}}|area=[[Glacier Palace]] (1F-13F), [[Kilionea Road]] (B1-B10), [[Silent Tundra]] (Uncharted Road, Gilded Hall), [[Dreamy Island]] (Uncharted Road, Gilded Hall), [[Moonlit Forest]] (Gilded Hall)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Toy Collection#The Sword for Justice|Toy Collection: The Sword for Justice]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Wednesday Stage 2|Safari Jungle: Stage 2]]{{dotw|We}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Gold Plateau#Purifying Pond|Gold Plateau: Purifying Pond]] <small>(All Areas)</small>, [[Black Realm#Soothing Shore|Black Realm: Soothing Shore]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Zapdos Sea]], [[Castform Sea]], [[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 283]]<br>[[Marron Trail|Marron Trail: Stage 652]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Clay|Palpitoad}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Water|type2=Ground}}
+{{HeldItems/Games2|Black|White|tcolor1=fff|Pokémon Black and White Versions}}
+{{HeldItems/Items1|Persim Berry|50}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=fff|Pokémon Black and White Versions 2}}
+{{HeldItems/Items1|Pecha Berry|50}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Water
+|type2=Ground
+|HP=75
+|Attack=65
+|Defense=55
+|SpAtk=65
+|SpDef=55
+|Speed=69}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Water
+|type2=Ground
+|Normal=100
+|Fighting=100
+|Flying=100
+|Poison=50
+|Ground=100
+|Rock=50
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=100
+|Grass=400
+|Electric=0
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|waterabsorb=maybe
+|ground=yes
+|newelectric=2}}
+
+===Learnset===
+Palpitoad is available in {{pkmn|Sword and Shield}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/8|Palpitoad|Water|Ground|5}}
+{{learnlist/level8|1|Echoed Voice|Normal|Special|40|100|15}}
+{{learnlist/level8|1|Growl|Normal|Status|—|100|40}}
+{{learnlist/level8|1|Acid|Poison|Special|40|100|30}}
+{{learnlist/level8|1|Supersonic|Normal|Status|—|55|20}}
+{{learnlist/level8|12|Mud Shot|Ground|Special|55|95|15||'''}}
+{{learnlist/level8|16|Round|Normal|Special|60|100|15}}
+{{learnlist/level8|20|Bubble Beam|Water|Special|65|100|20||'''}}
+{{learnlist/level8|24|Flail|Normal|Physical|—|100|15}}
+{{learnlist/level8|30|Uproar|Normal|Special|90|100|10}}
+{{learnlist/level8|37|Aqua Ring|Water|Status|—|—|20}}
+{{learnlist/level8|42|Hyper Voice|Normal|Special|90|100|10}}
+{{learnlist/level8|48|Muddy Water|Water|Special|90|85|10||'''}}
+{{learnlist/level8|54|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/level8|60|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/levelf/8|Palpitoad|Water|Ground|5}}
+
+====By [[TM]]/[[TR]]====
+{{learnlist/tmh/8|Palpitoad|Water|Ground|5}}
+{{learnlist/tm8|TM16|Screech|Normal|Status|—|85|40}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM27|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM33|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm8|TM35|Hail|Ice|Status|—|—|10}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM46|Weather Ball|Normal|Special|50|100|10}}
+{{learnlist/tm8|TM52|Bounce|Flying|Physical|85|85|5}}
+{{learnlist/tm8|TM53|Mud Shot|Ground|Special|55|95|15||'''}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tm8|TM81|Bulldoze|Ground|Physical|60|100|20||'''}}
+{{learnlist/tr|TR03|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/tr|TR04|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR22|Sludge Bomb|Poison|Special|90|100|10}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR35|Uproar|Normal|Special|90|100|10}}
+{{learnlist/tr|TR42|Hyper Voice|Normal|Special|90|100|10}}
+{{learnlist/tr|TR45|Muddy Water|Water|Special|90|85|10||'''}}
+{{learnlist/tr|TR67|Earth Power|Ground|Special|90|100|10||'''}}
+{{learnlist/tr|TR72|Power Whip|Grass|Physical|120|85|10}}
+{{learnlist/tr|TR76|Stealth Rock|Rock|Status|—|—|20}}
+{{learnlist/tr|TR78|Sludge Wave|Poison|Special|95|100|10}}
+{{learnlist/tr|TR84|Scald|Water|Special|80|100|15||'''}}
+{{learnlist/tr|TR91|Venom Drench|Poison|Status|—|100|20}}
+{{learnlist/tmf/8|Palpitoad|Water|Ground|5}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/8|Palpitoad|Water|Ground|5}}
+{{learnlist/breed8|{{MSP/8c|131|Lapras}}{{MSP/8c|194|Wooper}}{{MSP/8c|195|Quagsire}}{{MSP/8c|270|Lotad}}{{MSP/8c|271|Lombre}}{{MSP/8c|272|Ludicolo}}{{MSP/8c|278|Wingull}}{{MSP/8c|279|Pelipper}}{{MSP/8c|875|Eiscue}}|Mist|Ice|Status|—|—|30}}
+{{learnlist/breed8|{{MSP/8c|422|Shellos}}{{MSP/8c|423|Gastrodon}}{{MSP/8c|618|Stunfisk}}{{MSP/8c|618G|Stunfisk}}|Mud-Slap|Ground|Special|20|100|10||'''}}
+{{learnlist/breed8|{{MSP/8c|194|Wooper}}{{MSP/8c|195|Quagsire}}{{MSP/8c|690|Skrelp}}{{MSP/8c|691|Dragalge}}{{MSP/8c|747|Mareanie}}{{MSP/8c|748|Toxapex}}{{MSP/8c|771|Pyukumuku}}|Toxic|Poison|Status|—|90|10}}
+{{learnlist/breed8|{{MSP/8c|007|Squirtle}}{{MSP/8c|008|Wartortle}}{{MSP/8c|009|Blastoise}}{{MSP/8c|054|Psyduck}}{{MSP/8c|055|Golduck}}{{MSP/8c|079|Slowpoke}}{{MSP/8c|079G|Slowpoke}}{{MSP/8c|080|Slowbro}}{{MSP/8c|080G|Slowbro}}{{MSP/8c|199|Slowking}}{{MSP/8c|199G|Slowking}}{{MSP/8c|131|Lapras}}{{MSP/8c|223|Remoraid}}{{MSP/8c|224|Octillery}}{{MSP/8c|226|Mantine}}{{MSP/8c|258|Mudkip}}{{MSP/8c|259|Marshtomp}}{{MSP/8c|260|Swampert}}{{MSP/8c|278|Wingull}}{{MSP/8c|279|Pelipper}}{{MSP/8c|350|Milotic}}{{MSP/8c|422|Shellos}}{{MSP/8c|423|Gastrodon}}{{MSP/8c|690|Skrelp}}{{MSP/8c|691|Dragalge}}{{MSP/8c|692|Clauncher}}{{MSP/8c|693|Clawitzer}}{{MSP/8c|816|Sobble}}{{MSP/8c|817|Drizzile}}{{MSP/8c|818|Inteleon}}|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/breedf/8|Palpitoad|Water|Ground|5}}
+
+====By [[Move Tutor|tutoring]]====
+{{learnlist/tutorh/8|Palpitoad|Water|Ground|5}}
+{{learnlist/tutor8null}}
+{{learnlist/tutorf/8|Palpitoad|Water|Ground|5}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/8|Palpitoad|Water|Ground|5}}
+{{Learnlist/prevo8null}}
+{{learnlist/prevof/8|Palpitoad|Water|Ground|5}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Palpitoad|Water|Ground|5}}
+{{learnlist/prevgen8|Palpitoad|5|After You|Normal|Status|—|—|15|VI=yes<!--breed,tutor-->|VII=yes<!--breed,tutor-->}}
+{{learnlist/prevgen8|Palpitoad|5|Bubble|Water|Special|40|100|30||'''|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Palpitoad|5|Confide|Normal|Status|—|—|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Palpitoad|5|Double Team|Normal|Status|—|—|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Palpitoad|5|Endeavor|Normal|Physical|—|100|5|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Palpitoad|5|Focus Punch|Fighting|Physical|150|100|20|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Palpitoad|5|Frustration|Normal|Physical|—|100|20|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Palpitoad|5|Gastro Acid|Poison|Status|—|100|10|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Palpitoad|5|Hidden Power|Normal|Special|60|100|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Palpitoad|5|Infestation|Bug|Special|20|100|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Palpitoad|5|Mud Bomb|Ground|Special|65|85|10||'''|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgen8|Palpitoad|5|Mud Sport|Ground|Status|—|—|15|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgen8|Palpitoad|5|Refresh|Normal|Status|—|—|20|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgen8|Palpitoad|5|Return|Normal|Physical|—|100|20|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Palpitoad|5|Rock Smash|Fighting|Physical|40|100|15|V=yes<!--TM-->|VI=yes<!--TM,TM-->}}
+{{learnlist/prevgen8|Palpitoad|5|Secret Power|Normal|Physical|70|100|20|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Palpitoad|5|Swagger|Normal|Status|—|85|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgenf/8|Palpitoad|Water|Ground|5}}
+
+===Side game data===
+{{Spindata/Head|type=Water|type2=Ground}}
+{{Spindata/PSMD|col=6|type=Water|ndex=536
+|coset=5
+|conto={{p|Stantler}}, {{p|Electrike}}, {{p|Stunky}}
+|recruitment=Talk to in [[Baram Town]]
+|P1=Palpitoad palpated Palpitoad! Palpitoad palpated palpable Palpitoad!
+|P2=Palpebral palpation... by palpitant Palpitoad...
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Water
+|att=2
+|def=2
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Water|ndex=536
+|walk=1.67
+|hp=54
+|attack=73
+|defense=49
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Water|ndex=536
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Water|ndex=536|num=404
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Damage Streak
+|skilldesc=Increases damage when it is triggered in a row.
+|psb=[[Marron Trail|Main stage 652]]
+}}
+|-
+{{Spindata/GO|col=6|type=Water|ndex=536
+|hatch=N/A
+|buddy=3
+|candy=Tympole
+|evocandy=100
+|stamina=181
+|attack=128
+|defense=109
+|fast={{m|Mud Shot}}, {{m|Bubble}}
+|special={{m|Water Pulse}}, {{m|Earth Power}}, {{m|Sludge Wave}}
+}}
+|}
+
+===Evolution data===
+{{evobox-3
+|pictype=art
+|type=Water
+|no1=0535
+|name1=Tympole
+|type1-1=Water
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 25}}
+|no2=0536
+|name2=Palpitoad
+|type1-2=Water
+|type2-2=Ground
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 36}}
+|no3=0537
+|name3=Seismitoad
+|type1-3=Water
+|type2-3=Ground
+}}
+
+===Sprites===
+{{Spritebox/Header|type=Water|type2=Ground}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=536|no_v2=y}}
+{{Spritebox/6|ndex=536|crop=66}}
+{{Spritebox/7|ndex=536|crop=64}}
+{{Spritebox/8|ndex=536}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0536}}
+{{Spritebox/Footer|536|Palpitoad}}
+
+==In animation==
+[[File:Hunter D crew members Palpitoad.png|thumb|250px|Palpitoad in {{aniseries|SM}}]]
+===Major appearances===
+====[[Ash's Palpitoad]]====
+In ''[[BW032|Facing Fear with Eyes Wide Open!]]'', a male Palpitoad commanded a group of {{p|Tympole}} to attack [[Ash's Oshawott]], who was trying to retrieve [[Remeyo weed]] to heal his {{status|poisoned}} friends. After they failed scaring Oshawott away, he fought Oshawott alongside a {{TP|Cilan|Stunfisk}}, only for both to be {{pkmn2|caught}} by {{Ash}} and {{an|Cilan}}, respectively.
+
+====Other====
+In ''[[BW061|Battling the King of the Mines!]]'', [[Clay]]'s male Palpitoad defeated [[Ash's Oshawott]] in a [[Gym]] {{pkmn|battle}}, but was defeated by {{AP|Snivy}} after she used {{m|Attract}} to infatuate him, and {{m|Leaf Storm}} to knock him out.
+
+In ''[[SM120|The One That Didn't Get Away!]]'', [[Hunter D's crew members]] own two Palpitoad. They battled Ash and his Pokémon to prevent him from helping {{an|Lana}} cure a {{p|Kyogre}} of its {{status|poison}}, but were soon defeated.
+
+===Minor appearances===
+Palpitoad debuted in ''[[BW031|Ash and Trip's Third Battle!]]''. [[Trip]] attempted to catch the Vibration Pokémon using his {{p|Vanillite}}, but it managed to escape due to Ash's clumsiness.
+
+Multiple Palpitoad appeared in [[M14|''White—Victini and Zekrom'' and ''Black—Victini and Reshiram'']].
+
+In ''[[M15|Kyurem VS. The Sword of Justice]]'', the {{OBP|Swords of Justice|M15}} legend featured multiple Palpitoad.
+
+In ''[[BW099|A Surface to Air Tag Battle Team!]]'', Cilan thought a Palpitoad could have been a good Pokémon for [[Soren and Rocko]].
+
+A Trainer's Palpitoad appeared in ''[[HZ050|Trending Terastallization! Dance, Dance, Quaxly!]]''.
+
+A Trainer's Palpitoad appeared in ''[[HZ105|Riding the Waves]]''.
+
+A Trainer's Palpitoad appeared in ''[[HZ112|Mega Evolution - Roy]]''.
+
+A Trainer's Palpitoad appeared in [[HZ158]].
+
+===Pokédex entries===
+{{Animedexheader|Unova}}
+{{Animedexbody|BW031|Palpitoad|Ash's Pokédex|Palpitoad, the Vibration Pokémon. Palpitoad can live both underwater and on dry land. It captures prey by using its long sticky tongue.}}
+{{Animedexbody|BW032|Palpitoad|Ash's Pokédex|Palpitoad, the Vibration Pokémon. Palpitoad's long, sticky tongue is used to capture prey. It lives both on land and in the water.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+==In the manga==
+[[File:Clay Palpitoad Adventures.png|thumb|140px|right|Palpitoad in [[Pokémon Adventures]]]]
+===Be the Best! Pokémon B+W===
+A Palpitoad appeared in ''[[PBW4|Challenge the Battle Subway!]]''.
+
+===Pokémon Adventures===
+A {{pkmn|Trainer}}'s Palpitoad appeared in a flashback in ''[[PS463|A Nickname for Tepig]]''.
+
+[[Clay]] has a Palpitoad, which was first seen guarding the [[Dark Stone]] along with Clay's other Pokémon in ''[[PS474|Defeating Stoutland]]''.
+
+A Palpitoad appeared in a flashback in ''[[PS536|Cold Storage Battle]]''.
+
+A Palpitoad appeared in ''[[PS547|The Final Battle]]''.
+
+A [[Dynamax]] Palpitoad appeared in ''[[PASS25|Rumble!! The Horrific Darkest Day]]''.
+{{-}}
+
+==In the TCG==
+{{main|Palpitoad (TCG)}}
+
+==Trivia==
+* Palpitoad and its evolved form share their {{pkmn|category}} with {{p|Vibrava}}. They are all known as the Vibration Pokémon.
+
+===Concept and development===
+Palpitoad and Tympole's designs were worked backwards from Seismitoad's design.<ref name=ND204>''Nintendo Dream'' Vol. 204, April 2011 ([https://web.archive.org/web/20110704155314/http://shellspider.blog101.fc2.com/blog-entry-502.html Shellspider's blog (Japanese)], [http://lavacutcontent.com/ken-sugimori-nintendo-dream-6/ Translation by Dr. Lava])</ref>
+
+===Origin===
+Palpitoad appears to be based on a {{wp|toad}} {{wp|tadpole}}. Its lumps may be inspired by toads' "warts" (known as {{wp|parotoid gland}}s), combined with {{wp|loudspeaker}} {{wp|electrodynamic speaker driver|drivers}}. This connection may stem from the croaking behavior seen with male frogs, which do so to attract mates. It may also be inspired by the {{wp|common Surinam toad}}, an aquatic amphibian whose back is covered in pockets that hold its eggs. Its [[Pokédex]] entry mentions the fact that it creates vibrations underwater, much like how the common Surinam toad is able to sense vibrations underwater.
+
+====Name origin====
+Palpitoad may be a combination of ''palpitation'' (pulsation) and ''toad''.
+
+Gamagaru may be derived from 蝦蟇 ''gamagaeru'' ({{wp|Japanese common toad}}).
+
+==In other languages==
+{{Other languages|type=Water|type2=Ground
+|ja=ガマガル ''Gamagaru''|jameaning=From 蝦蟇 ''gamagaeru'' (Japanese common toad)
+|fr=Batracné|frmeaning=From ''batracien'' (amphibian) and ''acné'' (acne)
+|es=Palpitoad|esmeaning=Same as English name
+|de=Mebrana|demeaning=From ''Membran'' (membrane) and ''{{wp|Rana (genus)|Rana}}
+|it=Palpitoad|itmeaning=Same as English name
+|ko=두까비 ''Dukkabi''|komeaning=From 두꺼비 ''dukkeobi'' (toad)
+|zh_cmn=藍蟾蜍 / 蓝蟾蜍 ''Lánchánchú''|zh_cmnmeaning=From 藍 / 蓝 ''lán'' (blue) and 蟾蜍 ''chánchú'' (toad)
+|zh_yue=藍蟾蜍 ''Làahmsìhmsyùh''|zh_yuemeaning=From 藍 ''làahm'' (blue) and 蟾蜍 ''sìhmsyùh'' (toad)
+|pt_br=Palpitoad|pt_brmeaning=Same as English name
+|hi=मेंटोडर ''Mentoadar''|himeaning=From मेंढक ''mendhak'' (frog/toad) and ''toad''
+|ru=Палпитоут ''Palpitout''|rumeaning=Transcription of English name
+|th=กามาการุ ''Kamakaru''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Ash's Palpitoad]]
+
+==References==
+<references />
+
+==External links==
+{{Links/5|ndex=0536|name=Palpitoad|url=palpitoad}}
+
+{{PokémonPrevNext/Head|type=Water|type2=Ground}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0535|prev=Tympole|nextnum=0537|next=Seismitoad}}
+|}
+{{Project Pokédex notice}}
+
+
+[[de:Mebrana]]
+[[es:Palpitoad]]
+[[fr:Batracné]]
+[[it:Palpitoad]]
+[[ja:ガマガル]]
+[[zh:蓝蟾蜍]]

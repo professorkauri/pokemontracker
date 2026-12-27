@@ -1,0 +1,433 @@
+{{PokémonPrevNext/Head|type=Fire}}
+{{PokémonPrevNext/GO|species=Simisear}}
+{{PokémonPrevNext/Pokémon|type=Fire|prevnum=0513|prev=Pansear|nextnum=0515|next=Panpour|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Simisear
+|jname=バオッキー
+|jtranslit=Baokkī
+|tmname=Baokkie
+|category=Ember
+|ndex=0514
+|typebox=1
+|type1=Fire
+|height-ftin=3'03"
+|height-m=1.0
+|weight-lbs=61.7
+|weight-kg=28.0
+|abilityn=d
+|ability1=Gluttony
+|abilityd=Blaze
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|expyield=174
+|lv100exp=1,000,000
+|gendercode=31
+|color=Red
+|catchrate=75
+|body=06
+|evtotal=2
+|evsp=2
+|generation=5
+|friendship=70
+}}
+'''Simisear''' ([[List of Japanese Pokémon names|Japanese]]: '''バオッキー''' ''Baokkie'') is a {{type|Fire}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It [[Evolution|evolve]]s from {{p|Pansear}} when exposed to a [[Fire Stone]].
+
+Simisear and Pansear are part of the [[elemental monkeys]], along with the {{type|Grass}} {{p|Pansage}} and {{p|Simisage}} and the {{type|Water}} {{p|Panpour}} and {{p|Simipour}}.
+
+==Biology==
+Simisear is a simian {{OBP|Pokémon|species}} that is primarily a bright red color, although its muzzle, chest, upper belly, fingers, and toes are all cream-colored. Its hands have five fingers, and its feet have three toes. Meanwhile, its arms, legs, and lower belly, along with the rest of its head, hands, and feet, are all red. Its upper and lower belly are separated in color at the midsection by a red spike pattern extending upward from its legs. It has large oval eyes and a small black nose, and its ears are broad with orange insides. On its head is a swirled, flame-like red tuft with a smaller tuft on either side; its fluffy, swirled tail resembles a flame as well. Simisear has white, fluffy shoulder ruffs that resemble smoke.
+
+Simisear loves sweet foods and consumes them to fuel the flame burning inside its body. When it becomes excited, its body becomes hot, and embers rise from its tail and head tuft. It is also capable of scattering embers from these areas to attack opponents.
+===Evolution===
+Simisear evolves from {{p|Pansear}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">{{evobox-2
+|pictype=art
+|type1=Fire
+|no1=0513
+|name1=Pansear
+|type1-1=Fire
+|evo1=
+|no2=0514
+|name2=Simisear
+|type1-2=Fire}}</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fire}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/2|gen=V|reg1=Unova|num1=020|label1={{gameIcon|Bl}}{{gameIcon|W}}:|reg2=Unova|num2=040|label2={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry1|v=Black|t=FFF|entry=It loves sweets because they become energy for the fire burning inside its body.}}
+{{Dex/Entry1|v=White|entry=A flame burns inside its body. It scatters embers from its head and tail to sear its opponents.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=When it gets excited, embers rise from its head and tail and it gets hot. For some reason, it loves sweets.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=032|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=A flame burns inside its body. It scatters embers from its head and tail to sear its opponents.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=When it gets excited, embers rise from its head and tail and it gets hot. For some reason, it loves sweets.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=A flame burns inside its body. It scatters embers from its head and tail to sear its opponents.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=When it gets excited, embers rise from its head and tail and it gets hot. For some reason, it loves sweets.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Generation VIII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=080|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=When it gets excited, embers rise from its head and tail and it gets hot. For some reason, it loves sweets.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Fire}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area=[[Evolution|Evolve]] {{p|Pansear}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[Evolution|Evolve]] {{p|Pansear}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Pansear}}}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Centrico Plaza]]:''' [[Wild Zone 20]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ [[List of Fire-type hyperspace wild zones|Fire-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fire}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Cave: [[Echo Valley]], Lava: [[World Axle - B1F]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Evolution|Evolve]] {{p|Pansear}}}}
+{{Availability/Entry1|1|v=MD GTI|link=Pokémon Mystery Dungeon: Gates to Infinity|color={{silver color}}|area=[[Withered Savanna]] (1F-17F), [[Holehills]] (1F-12F), [[Windy Shoreline]] (1F-11F), [[Canyon Foot]] (1F-9F),[[Rusty Mountain]] (Gilded Hall), [[Jaws of the Abyss]] (Uncharted Road, Gilded Hall), [[Smoking Mountain]] (Uncharted Road, Gilded Hall)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Magical Lake#Dual Launchers|Magical Lake: Dual Launchers]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Monday Stage 2|Safari Jungle: Stage 2]]{{dotw|Mo}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Ember Mountains#Shrine of Magic|Ember Mountains: Shrine of Magic]] <small>(All Areas)</small>, [[Silver Isles#Bewildering Cave|Silver Isles: Bewildering Cave]] <small>(Special)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Zapdos Sea]], [[Rayquaza Sea]], [[Rowlet Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Desert Umbra|Desert Umbra: Stage 322]]}}
+{{Availability/Entry1|1|v=GO|color={{GO color}}|t=FFF|area={{wp|Europe}}, {{wp|Middle East}}, and {{wp|Africa}}}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Variety [[sync pair scout]]: {{sync|Chili|Simisear}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Region|type=Fire}}
+{{eventAvail|{{gameabbrev6|XYORAS}}|Pokémon General Election 720 Simisear|All|Japan|5|June 25 to July 15, 2016|link=List of local event Pokémon distributions in Generation VI#Pokémon General Election 720 Simisear}}
+|}
+
+===Held items===
+{{HeldItems
+|type=Fire
+|event1=Air Balloon|event1type=None|event1rar=100}}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Fire
+|HP=75
+|Attack=98
+|Defense=63
+|SpAtk=98
+|SpDef=63
+|Speed=101}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Fire
+|Normal=100
+|Flying=100
+|Fighting=100
+|Ground=200
+|Rock=200
+|Bug=50
+|Poison=100
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=200
+|Grass=50
+|Electric=100
+|Psychic=100
+|Ice=50
+|Dragon=100
+|Dark=100
+|Fairy=50}}
+
+===Learnset===
+Simisear is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Simisear|Fire|Fire|5}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Fire Spin|Fire|Special|20|7||'''}}
+{{learnlist/levelZA|1|10|Work Up|Normal|Status|—|15}}
+{{learnlist/levelZA|4|7|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|7|10|Lick|Ghost|Physical|30|6}}
+{{learnlist/levelZA|10|13|Ember|Fire|Special|40|6||'''}}
+{{learnlist/levelZA|16|19|Flame Wheel|Fire|Physical|60|6||'''}}
+{{learnlist/levelZA|19|22|Bite|Dark|Physical|60|6}}
+{{learnlist/levelZA|25|28|Amnesia|Psychic|Status|—|9}}
+{{learnlist/levelZA|28|31|Headbutt|Normal|Physical|70|7}}
+{{learnlist/levelZA|32|35|Fire Blast|Fire|Special|110|10||'''}}
+{{learnlist/levelZA|36|39|Crunch|Dark|Physical|80|8}}
+{{learnlist/levelZA|43|46|Focus Blast|Fighting|Special|120|12}}
+{{learnlist/levelf/9|Simisear|Fire|Fire|5}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Simisear|Fire|Fire|5}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM010|Brick Break|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM018|Power-Up Punch|Fighting|Physical|40|10}}
+{{learnlist/tmZA|TM025|Crunch|Dark|Physical|80|8}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12}}
+{{learnlist/tmZA|TM029|Fire Punch|Fire|Physical|75|7||'''}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM036|Rock Tomb|Rock|Physical|60|10}}
+{{learnlist/tmZA|TM038|Fire Blast|Fire|Special|110|10||'''}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6}}
+{{learnlist/tmZA|TM050|Overheat|Fire|Special|130|10||'''}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM061|Shadow Claw|Ghost|Physical|70|7}}
+{{learnlist/tmZA|TM062|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM068|Heat Wave|Fire|Special|95|9||'''}}
+{{learnlist/tmZA|TM072|Fire Spin|Fire|Special|20|7||'''}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM087|Iron Tail|Steel|Physical|100|10}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM100|Gunk Shot|Poison|Physical|120|10}}
+{{learnlist/tmZA|TM102|Focus Blast|Fighting|Special|120|12}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM104|Flare Blitz|Fire|Physical|120|8||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM113|Low Sweep|Fighting|Physical|65|6}}
+{{learnlist/tmZA|TM114|Flame Charge|Fire|Physical|50|6||'''}}
+{{learnlist/tmZA|TM133|Blaze Kick|Fire|Physical|85|7||'''}}
+{{learnlist/tmZA|TM136|Scorching Sands|Ground|Special|70|7}}
+{{learnlist/tmZA|TM141|Fake Out|Normal|Physical|40|3}}
+{{learnlist/tmf/9|Simisear|Fire|Fire|5}}
+
+===Side game data===
+{{Spindata/Head|type=Fire}}
+{{Spindata/PSMD|col=6|type=Fire|ndex=514
+|coset=16
+|conto={{p|Exeggutor}}, {{p|Piloswine}}
+|recruitment=Explore the last floor of a dungeon
+|P1=Do I look lazy? Well, as a matter of fact, I AM lazy.
+|P2=I told you I didn't feel like doing anything...
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Fire
+|att=3
+|def=2
+|speed=4
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Fire|ndex=514
+|walk=1.67
+|hp=54
+|attack=79
+|defense=51
+|speed=70
+}}
+|-
+{{Spindata/Conquest|col=6|type=Fire|ndex=514
+|HP=3
+|atk=3
+|def=2
+|spd=4
+|range=3
+|move=Incinerate
+|ability1=Melee
+|ability2=Instinct
+|ability3=Flame Boost
+|evo=Evolves from {{p|Pansear}} after battling while its [[Warrior]] is equipped with a [[Fire Stone]]
+|link=[[Jūzō]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Fire|ndex=514
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Fire|ndex=514|num=435
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Paralyze
+|skilldesc=Leaves the foe paralyzed.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Fire|ndex=514
+|hatch=N/A
+|buddy=3<!--
+|candy=Pansear-->
+|evolution=N/A
+|stamina=181
+|attack=206
+|defense=133
+|fast={{m|Bite}}, {{m|Fire Spin}}
+|special={{m|Flamethrower}}, {{m|Fire Blast}}, {{m|Crunch}}
+}}
+|}
+
+===Evolution data===
+{{evobox-2
+|pictype=art
+|type1=Fire
+|no1=0513
+|name1=Pansear
+|type1-1=Fire
+|evo1={{Bag/s|Fire Stone|SV}}<br>{{color2|000|Fire Stone}}
+|no2=0514
+|name2=Simisear
+|type1-2=Fire}}
+
+===Sprites===
+{{Spritebox/Header|type=Fire}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=514|no_v2=y}}
+{{Spritebox/6|ndex=514|crop=115}}
+{{Spritebox/7|ndex=514|crop=82}}
+{{Spritebox/NA|gen=VIII|is=yes}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0514}}
+{{Spritebox/Footer|514|Simisear}}
+
+==In animation==
+[[File:Simisear anime.png|thumb|250px|Simisear in {{aniseries|BW}}]]
+===Major appearances===
+Simisear debuted in ''[[BW025|Emolga and the New Volt Switch!]]''. It was knocked out of a tree by a group of {{p|Watchog}} protecting an apple tree. As a result, it took its anger out on {{TP|Iris|Emolga}}, {{TP|Iris|Axew}}, and {{AP|Oshawott}}, but eventually calmed down when the former and {{AP|Snivy}} saved it from a falling boulder.
+
+===Minor appearances===
+In ''[[BW071|Search for the Clubultimate!]]'', [[Getty]] used a Simisear in a match against [[Betty]]'s {{p|Simipour}} during the [[Clubsplosion]] tournament. It was soon defeated.
+
+A Simisear appeared in ''[[XY021|A PokéVision of Things to Come!]]''.
+
+A Simisear appeared in ''[[XY026|A Battle by Any Other Name!]]''.
+
+A {{pkmn|Trainer}}'s Simisear appeared in ''[[XY080|Performing with Fiery Charm!]]''.
+
+===Pokédex entries===
+{{Animedexheader|Unova}}
+{{Animedexbody|BW025|Simisear|Ash's Pokédex|Simisear, the Ember Pokémon and the [[Evolution|evolved]] form of {{p|Pansear}}. Simisear loves to eat sweets, which sustain the fire that burns inside its body.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+==In the manga==
+[[File:Chili Simisear Adventures.png|thumb|115px|Simisear in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+{{main|Chili's Simisear}}
+[[Chili]]'s Pansear evolved into Simisear by being exposed to a [[Fire Stone]] during the {{gy|Striaton}} brothers' fight with the [[Shadow Triad]] in ''[[PS519|Something Suspicious]]''.
+
+A Trainer's Simisear appeared in ''[[PS547|The Final Battle]]''.
+{{-}}
+
+==In the TCG==
+{{main|Simisear (TCG)}}
+
+==Trivia==
+* Simisear shares its {{pkmn|category}} with {{p|Fletchinder}}. They are both known as the Ember Pokémon.
+** In Japanese, the two Pokémon also share their category with {{p|Charcadet}}, namely ひのこポケモン ''Hinoko Pokémon'' (Sparks Pokémon).
+* Simisear and its pre-evolved form are the only non-[[first partner Pokémon]] that have {{a|Blaze}} as an Ability.
+* In {{g|GO}}, Simisear is a [[List of Pokémon by availability in Pokémon GO#Region-exclusive Pokémon|region-exclusive]] Pokémon generally found in {{wp|Europe}}, the {{wp|Middle East}}, {{wp|Africa}}, and {{wp|India}}, while Simisage is generally found in the {{wp|Asia-Pacific}} region, and Simipour is generally found in the {{wp|Americas}} and {{wp|Greenland}}.
+
+===Cultural impact===
+Simisear ranked last in the Japanese [https://web.archive.org/web/20161107113814/http://www.pokemon-movie.jp/election/ Pokémon general election 720] (Japanese: '''ポケモン総選挙720''') poll to decide what would be distributed at Japanese showings of ''[[M19|Volcanion and the Mechanical Marvel]]''. It [[List of local event Pokémon distributions in Generation VI#Pokémon General Election 720 Simisear|was distributed]] at [[Pokémon Center (store)|Pokémon Center]]s and [[Pokémon Store]]s to commemorate its loss.
+
+===Origin===
+Simisear appears to be based on a {{wp|monkey}} and a {{wp|flame}}, though its midsection's pattern, cloud- or steam-like shoulder ruffs, and flame-like appendages make it similar in appearance to an {{wp|Volcano#Active|active volcano}}.
+
+It, along with its two contemporaries, seems to be inspired by the {{wp|three wise monkeys}} motif; with its large ears, Simisear represents "hear no evil".
+
+====Name origin====
+Simisear may be a combination of ''{{wp|simian}}'', ''sear'', and ''ear'' (relating to the "{{wp|three wise monkeys}}" motif).
+
+Baokkie may be a combination of 爆 ''bào'' (Chinese for "to burst"; "to explode"), バースト ''bāsuto'' (burst), and ''{{wp|monkey}}''.
+
+==In other languages==
+{{Other languages|type=Fire|type2=Fire
+|ja=バオッキー ''Baokkie''|jameaning=From 爆 ''bào'' (Chinese for to burst; to explode), ''burst'', and ''monkey''
+|fr=Flamoutan|frmeaning=From ''flamme'' (flame) and ''orang-outan'' (orangutan)
+|es=Simisear|esmeaning=Same as English name
+|de=Grillchita|demeaning=From ''Grill'' and ''{{wp|Cheeta}}''
+|it=Simisear|itmeaning=Same as English name
+|ko=바오키 ''Baokkie''|komeaning=Transcription of Japanese name
+|zh_cmn=爆香猿 ''Bàoxiāngyuán''|zh_cmnmeaning=From 爆香 ''bàoxiāng'' ({{wp|Tempering (spices)}}) and 猿 ''yuán'' (ape)
+|zh_yue=爆香猿 ''Baauhēungyùhn''|zh_yuemeaning=From 爆香 ''baauhēung'' ({{wp|Tempering (spices)}}) and 猿 ''yùhn'' (ape)
+|pt_br=Simisear|pt_brmeaning=Same as English name
+|hi=वानरोस्ट ''Vaanroast''|himeaning=From वानर ''{{wp|Vanara|vanar}}'' (monkey/ape) and ''roast''
+|ru=Симисир ''Simisir''|rumeaning=Transcription of English name
+|th=บาอกกี ''Baokki''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+
+==See also==
+*[[Chili's Simisear]]
+*[[Elemental monkeys]]
+
+==External links==
+{{Links/5|ndex=0514|name=Simisear|url=simisear}}
+
+{{PokémonPrevNext/Head|type=Fire}}
+{{PokémonPrevNext/Pokémon|type=Fire|prevnum=0513|prev=Pansear|nextnum=0515|next=Panpour}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Grillchita]]
+[[es:Simisear]]
+[[fr:Flamoutan]]
+[[it:Simisear]]
+[[ja:バオッキー]]
+[[zh:爆香猿]]

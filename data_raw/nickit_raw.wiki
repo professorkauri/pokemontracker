@@ -1,0 +1,298 @@
+{{PokémonPrevNext/Head|type=Dark}}
+{{PokémonPrevNext/GO|species=Nickit}}
+{{PokémonPrevNext/Pokémon|type=Dark|prevnum=0826|prev=Orbeetle|nextnum=0828|next=Thievul|round=none}}
+{{PokémonPrevNext/Disambig|species=Nickit}}
+|}
+{{Pokémon Infobox
+|name=Nickit
+|jname=クスネ
+|tmname=Kusune
+|ndex=0827
+|type1=Dark
+|category=Fox
+|height-ftin=2'00"
+|height-m=0.6
+|weight-lbs=19.6
+|weight-kg=8.9
+|abilityn=d
+|ability1=Run Away
+|ability2=Unburden
+|abilityd=Stakeout
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=15
+|evtotal=1
+|evsd=1
+|expyield=49
+|lv100exp=800,000
+|gendercode=127
+|color=Brown
+|catchrate=255
+|body=08
+|generation=8
+|friendship=50
+}}
+'''Nickit''' ([[List of Japanese Pokémon names|Japanese]]: '''クスネ''' ''Kusune'') is a {{type|Dark}} {{OBP|Pokémon|species}} introduced in [[Generation VIII]].
+
+It [[Evolution|evolves]] into {{p|Thievul}} starting at [[level]] 18.
+
+==Biology==
+Nickit is an orange-maroon fox-like {{OBP|Pokémon|species}} with a slender body and a large head relative to its body size. It has long, black ears, white spots on its head that resemble eyebrows, and small dots around its eyes that gives the appearance of tears and mask-like markings around its yellow eyes. Nickit also has tufts of furs on both sides of its head. It has a white belly and chest, its feet are black, and its tail is long with a black tip resembling a sack.
+
+A cunning thief, Nickit enjoys stealing food from others instead of spending their time finding food on their own. They have incredibly soft pads that compress lightly when in contact with the ground, allowing them to move silently without being noticed. They can use their tails to sweep their paw prints so it can be hard to locate them. It has a fierce rivalry with {{p|Purrloin}}.
+
+===Evolution===
+Nickit evolves into {{p|Thievul}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Dark
+|pictype=art
+|no1=0827
+|name1=Nickit
+|type1-1=Dark
+|evo1=
+|no2=0828
+|name2=Thievul
+|type1-2=Dark}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Dark}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=029|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and {{pkmn|Legends: Arceus}}}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Aided by the soft pads on its feet, it silently raids the food stores of other Pokémon. It survives off its ill-gotten gains.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Cunning and cautious, this Pokémon survives by stealing food from others. It erases its tracks with swipes of its tail as it makes off with its plunder.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=064}}
+{{Dex/NE|{{pkmn|Scarlet and Violet}}}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It filches food from people and Pokémon alike. While fleeing the scene, it wipes its tracks away with its tail to throw off pursuers.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Dark}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Route]]s {{rtn|1|Galar}} and {{rtn|2|Galar}}, [[Dusty Bowl]], [[Giant's Mirror]], [[Stony Wilderness]]<br>[[West Lake Axewell/Dens|West Lake Axewell]], [[Bridge Field/Dens|Bridge Field]], [[Stony Wilderness/Dens|Stony Wilderness]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Dusty Bowl/Dens|Dusty Bowl]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★ & 3★ [[List of Dark-type hyperspace wild zones|Dark-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+<!--
+====In side games====-->
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Dark
+|HP=40
+|Attack=28
+|Defense=28
+|SpAtk=47
+|SpDef=52
+|Speed=50
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Dark
+|Normal=100
+|Fighting=200
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=200
+|Ghost=50
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=0
+|Ice=100
+|Dragon=100
+|Dark=50
+|Fairy=200
+|notes=yes
+|dark=yes
+|newpsychic=1
+}}
+
+===Learnset===
+Nickit is available in {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Nickit|Dark|Dark|8}}
+{{learnlist/levelZA|1|10|Tail Whip|Normal|Status|—|7}}
+{{learnlist/levelZA|1|10|Quick Attack|Normal|Physical|30|3}}
+{{learnlist/levelZA|10|13|Roar|Normal|Status|—|6}}
+{{learnlist/levelZA|12|15|Snarl|Dark|Special|55|9||'''}}
+{{learnlist/levelZA|15|18|Knock Off|Dark|Physical|65|10||'''}}
+{{learnlist/levelZA|17|20|Fake Tears|Dark|Status|—|10}}
+{{learnlist/levelZA|22|25|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/levelZA|26|29|Mimic|Normal|Status|—|6}}
+{{learnlist/levelZA|34|37|Night Slash|Dark|Physical|70|7||'''}}
+{{learnlist/levelZA|38|41|Dark Pulse|Dark|Special|80|8||'''}}
+{{learnlist/levelZA|44|47|Double Team|Normal|Status|—|15}}
+{{learnlist/levelZA|52|55|Parting Shot|Dark|Status|—|12}}
+{{learnlist/levelf/9|Nickit|Dark|Dark|8}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Nickit|Dark|Dark|8}}
+{{learnlist/tmZA|TM005|Roar|Normal|Status|—|6}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM020|Play Rough|Fairy|Physical|90|8}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM034|Night Slash|Dark|Physical|70|7||'''}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10||'''}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM049|Icy Wind|Ice|Special|55|7}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM090|Dark Pulse|Dark|Special|80|8||'''}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM097|Heal Block|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM115|Trailblaze|Grass|Physical|40|6}}
+{{learnlist/tmZA|TM121|Torment|Dark|Status|—|12}}
+{{learnlist/tmZA|TM125|Mimic|Normal|Status|—|6}}
+{{learnlist/tmZA|TM141|Fake Out|Normal|Physical|40|3}}
+{{learnlist/tmZA|TM142|First Impression|Bug|Physical|90|6}}
+{{learnlist/tmZA|TM145|Razor Wind|Normal|Special|40|12}}
+{{learnlist/tmf/9|Nickit|Dark|Dark|8}}
+
+===Side game data===
+{{Spindata/Head|type=Dark}}
+{{Spindata/GO
+| col = 6
+| type = Dark
+| ndex = 0827
+| hatch = N/A
+| buddy = 1
+| candy = Nickit
+| evolution = 50
+| stamina = 120
+| attack = 85
+| defense = 82
+| fast = {{m|Snarl}}, {{m|Quick Attack}}, {{m|Sucker Punch}}{{tt|*|From April 1, 2025 onward}}
+| special = {{m|Night Slash}}, {{m|Play Rough}}
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Dark
+|pictype=art
+|no1=0827
+|name1=Nickit
+|type1-1=Dark
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 18}}
+|no2=0828
+|name2=Thievul
+|type1-2=Dark}}
+
+===Sprites===
+{{Spritebox/Header|type=Dark}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8|ndex=827}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0827}}
+{{Spritebox/Footer|827|Nickit}}
+
+==In animation==
+===Main series===
+[[File:Nickit trio.png|thumb|250px|Nickit in {{aniseries|JN}}]]
+====Major appearances====
+=====[[Nickit trio]]=====
+Nickit debuted in ''[[JN004|Settling the Scorbunny!]]'', where three of them were seen in [[Wyndon]] as friends of a {{TP|Goh|Scorbunny}}. They stole scones from a Wyndon shop, only for {{Ash}} and [[Goh]] to stop them. They later encouraged Scorbunny to go with Goh after it befriended the boy. They briefly reappeared in a flashback in ''[[JN022|Goodbye, Friend!]]''. They reappeared in ''[[JN127|Just a Scone's Throw From Here!]]'', where they were reunited with Cinderace. During a battle against {{TRT}}, they evolved into {{p|Thievul}}.
+
+====Minor appearances====
+
+====Pokédex entries====
+{{Animedexheader|Galar}}
+{{Animedexbody|JN004|Nickit|Goh's Rotom Phone|Nickit, the Fox Pokémon. A {{t|Dark}} type. Nickit likes to steal food that other Pokémon have found. It uses its fluffy tail to erase any [[footprint]]s it leaves behind.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===Pokémon: Twilight Wings===
+A Nickit appeared in ''[[TW08|The Gathering of Stars]]''.
+
+==In the manga==
+[[File:Rampaging Dynamax Pokémon Adventures.png|thumb|250px|Nickit in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+A [[Dynamax]]ed Nickit appeared in ''[[PASS27|Shock!! Chairman Rose's Plan]]'' during the [[Darkest Day]].
+
+===Pokémon Journeys===
+Three Nickit appeared in ''[[JNM02|Being Stalked by a Scorbunny–and Challenging a Snorlax in Dynamax Form?!]]''.
+{{-}}
+
+==In the TCG==
+{{main|Nickit (TCG)}}
+==Trivia==
+* In English, the {{pkmn|category}} "Fox Pokémon" is shared by {{p|Vulpix}}, {{p|Fennekin}}, Nickit, and their [[Evolution]]s.
+** In Japanese, the hiragana category "きつねポケモン" (''Fox Pokémon'') is shared by the evolutionary lines of Vulpix and Nickit, while the katakana version "キツネポケモン" (''Fox Pokémon'') is shared by Fennekin and its Evolutions.
+* Nickit has the lowest base {{stat|Attack}} stat of all {{type|Dark}} Pokémon.
+
+===Origin===
+Nickit appears to be based on a {{wp|red fox}} kit, possibly borrowing patterns from the {{wp|cross fox}}, a variation of the red fox. Its gray shiny coloration resembles that of {{wp|silver fox (animal)|silver foxes}}, another variation of the red fox. The "mask" on its face and "gloves" on its front paws may be inspired by thieves and burglars, and its tail resembles a sack of stolen items and serves as a {{wp|broom}} that covers up its tracks.
+
+====Name origin====
+Nickit may be a combination of ''nick'' (British slang for ''steal'') and ''kit'' (young fox). It may also be a play on ''nick it''. 
+
+Kusune may be a combination of くすねる ''kusuneru'' (to pilfer) and 狐 ''kitsune'' (fox).
+
+==In other languages==
+{{Other languages|type=Dark|type2=Dark
+|ja=クスネ ''Kusune''|jameaning=From くすねる ''kusuneru'' (to pilfer) and 狐 ''kitsune'' (fox)
+|fr=Goupilou|frmeaning=From ''goupil'' (fox) and ''filou'' (scamp, rascal)
+|es=Nickit|esmeaning=Same as English name
+|de=Kleptifux|demeaning=From ''Kleptoman'' (kleptomaniac) and ''Fuchs'' (fox)
+|it=Nickit|itmeaning=Same as English name
+|ko=훔처우 ''Humcheou''|komeaning=From 훔치다 ''humchida'' (to steal) and 여우 ''yeou'' (fox)
+|zh_cmn=偷兒狐 / 偷儿狐 ''Tōu'érhú''{{tt|*|Traditional Chinese, Simplified Chinese (Prior to October 20, 2020)}}<br>狡小狐 ''Jiǎoxiǎohú''{{tt|*|Simplified Chinese (October 20, 2020 - present)}}||zh_cmnmeaning=From 偷 ''tōu'' (to steal), 兒 / 儿 ''ér'' (child), and 狐 ''hú'' (fox)<br>From 狡猾 ''jiǎohuá'' (crafty), 小 ''xiǎo'' (little), and 狐 ''hú'' (fox)
+|zh_yue=偷兒狐 ''Tāuyìhwùh''|zh_yuemeaning=From 偷 ''tāu'' (to steal), 兒 ''yìh'' (child), and 狐 ''wùh'' (fox) 
+|pt_br=Nickit|pt_brmeaning=Same as English name
+|hi=फ़ॉक्सेरा ''Foxera''|himeaning=From ''fox'' and लुटेरा ''luṭerā'' (robber/thief/plunderer)
+|th=คุสุเนะ ''Khusune''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Thievul trio]]
+<!--
+==References==
+<references/>-->
+
+==External links==
+{{Links/8|ndex=0827|name=Nickit|url=nickit}}
+{{PokémonPrevNext/Head|type=Dark}}
+{{PokémonPrevNext/Pokémon|type=Dark|prevnum=0826|prev=Orbeetle|nextnum=0828|next=Thievul}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Kleptifux]]
+[[es:Nickit]]
+[[fr:Goupilou]]
+[[it:Nickit]]
+[[ja:クスネ]]
+[[zh:狡小狐]]

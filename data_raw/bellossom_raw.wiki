@@ -1,0 +1,797 @@
+{{PokémonPrevNext/Head|type=Grass}}
+{{PokémonPrevNext/GO|species=Bellossom}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0181|prev=Ampharos|nextnum=0183|next=Marill|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Bellossom
+|jname=キレイハナ
+|tmname=Kireihana
+|ndex=0182
+|type1=Grass
+|category=Flower
+|height-ftin=1'04"
+|height-m=0.4
+|weight-lbs=12.8
+|weight-kg=5.8
+|abilitylayout=2
+|ability1=Chlorophyll
+|abilityd=Healer
+|egggroupn=1
+|egggroup1=Grass
+|eggcycles=20
+|evtotal=3
+|evsd=3
+|expyield=221<!--216 in Gen V-VI-->
+|oldexp=184
+|lv100exp=1,059,860
+|gendercode=127
+|color=Green
+|catchrate=45
+|body=12
+|generation=2
+|friendship=70
+}}
+'''Bellossom''' ([[List of Japanese Pokémon names|Japanese]]: '''キレイハナ''' ''Kireihana'') is a {{type|Grass}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolves]] from {{p|Gloom}} when exposed to a [[Sun Stone]]. It is one of {{p|Oddish}}'s final forms, the other being {{p|Vileplume}}.
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.)
+
+==Biology==
+Bellossom is a primarily green {{wp|flowering plant}} {{OBP|Pokémon|species}} with circular blue eyes and red markings on its cheeks. It has two bright red Rafflesia-like flowers on its head and green and yellow leaves around its waist that resemble a skirt, all adding to the appearance of a hula dancer. Bellossom's petals are said to be more beautiful the worse the aroma of the {{p|Gloom}} it evolved from. When it rubs the petals on its head together, it creates a pleasing sound. Bellossom does not possess feet; in the ''[[Pokémon the Series]]'' episode ''[[EP122|Flower Power]]'', its center-most leaves bent as it was getting ready to spring, suggesting that it uses its leaves as substitutes for feet or legs. However, the Pokédex does classify it as a biped.
+
+Bellossom is often seen dancing and chanting. In particular, Bellossom dances when cloudy weather persists, or when the heavy rainfall season ends and it is drawn out by the warm sunlight. Being the result of an Evolution via [[Evolution stone]], Bellossom is rarely found in the wild, though they can be found in {{DL|List of Pokémon by habitat|Grassland Pokémon|grassy plains}}, and are more plentiful in the tropics.
+
+===Evolution===
+Bellossom evolves from {{p|Gloom}} and is one of the final forms of {{p|Oddish}}, the other being {{p|Vileplume}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+{{evobox-3
+|type1=Grass
+|no1=0043
+|name1=Oddish
+|type1-1=Grass
+|type2-1=Poison
+|evo1=
+|no2=0044
+|name2=Gloom
+|type1-2=Grass
+|type2-2=Poison
+|evo2=
+|no3=0182
+|name3=Bellossom
+|type1-3=Grass}}
+
+==Game data==
+
+===NPC appearances===
+{{spoilers}}
+* {{g|Mystery Dungeon: Explorers of Sky}}: In the Special Episode [[Here Comes Team Charm!]], a Bellossom appears before the [[Southern Jungle]], attempting to convince [[Team Charm]] that there is no treasure in the [[Boulder Quarry]] ahead, but Team Charm proceed with their exploration anyway. This Bellossom is later revealed to be a disguise of {{p|Ditto}}, the guardian of [[Limestone Cavern]].
+
+===Pokédex entries===
+{{Dex/Header|type=grass}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=086}}
+{{Dex/Entry1|v=Gold|entry=<sc>Bellossom</sc> gather at times and appear to dance. They say that the dance is a ritual to summon the sun.}}
+{{Dex/Entry1|v=Silver|entry=Plentiful in the tropics. When it dances, its petals rub together and make a pleasant ringing sound.}}
+{{Dex/Entry1|v=Crystal|entry=When these dance together, their petals rub against each other, making pretty, relaxing sounds.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=<sc>Bellossom</sc> gather at times and appear to dance. They say that the dance is a ritual to summon the sun. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Plentiful in the tropics. When it dances, its petals rub together and make a pleasant ringing sound. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|num1=091|reg2=Kanto}}
+{{Dex/Entry1|v=Ruby|t=FFF|entry=When <sc>Bellossom</sc> gets exposed to plenty of sunlight, the leaves ringing its body begin to spin around. This {{ScPkmn}}'s dancing is renowned in the southern lands.}}
+{{Dex/Entry1|v=Sapphire|t=FFF|entry=A <sc>Bellossom</sc> grows flowers more beautifully if it has evolved from a smelly <sc>Gloom</sc> - the stinkier the better. At night, this {{ScPkmn}} closes its petals and goes to sleep.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=Its flower petals deepen in color through exposure to sunlight. When cloudy weather persists, it does a dance that is thought to be a ritual for summoning the sun.}}
+{{Dex/Entry1|v=FireRed|entry=Plentiful in the tropics. When it dances, its petals rub together and make a pleasant ringing sound.}}
+{{Dex/Entry1|v=LeafGreen|entry=<sc>Bellossom</sc> gather at times and appear to dance. They say that the dance is a ritual to summon the sun.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=086}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=When the heavy rainfall season ends, it is drawn out by warm sunlight to dance in the open.}}
+{{Dex/Entry1|v=HeartGold|entry=<sc>Bellossom</sc> gather at times and seem to dance. They say that the dance is a ritual to summon the sun.}}
+{{Dex/Entry1|v=SoulSilver|entry=Plentiful in the tropics. When it dances, its petals rub together and make a pleasant ringing sound.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=When the heavy rainfall season ends, it is drawn out by warm sunlight to dance in the open.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=When the heavy rainfall season ends, it is drawn out by warm sunlight to dance in the open.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=108|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn|num4=094}}
+{{Dex/Entry1|v=X|t=FFF|entry=Bellossom gather at times and seem to dance. They say that the dance is a ritual to summon the sun.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=When the heavy rainfall season ends, it is drawn out by warm sunlight to dance in the open.}}
+{{Dex/Entry1|v=Omega Ruby|t=fff|entry=When Bellossom gets exposed to plenty of sunlight, the leaves ringing its body begin to spin around. This Pokémon's dancing is renowned in the southern lands.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=A Bellossom grows flowers more beautifully if it has evolved from a smelly Gloom—the more stinky the better. At night, this Pokémon closes its petals and goes to sleep.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=058|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Plentiful in the tropics. When it dances, its petals rub together and make a pleasant ringing sound.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Bellossom gather at times and appear to dance. They say that the dance is a ritual to summon the sun.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=When the heavy rainfall season ends, it is drawn out by warm sunlight to dance in the open.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=65|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Due to the effects of the Sun Stone, it is now active during the daytime. It likes to dance in pools of sunlight.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=After it grows up, it leaves the forest it was born in to form groups with other Bellossom. It breaks into dance when it gets excited.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=016}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=Plentiful in the tropics. When it dances, its petals rub together and make a pleasant ringing sound.}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{grass color dark}}; background:#{{grass color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{grass color dark}}; background:#{{grass color light}}; {{roundy|5px}};" | [[File:Pokédex Image Bellossom SV Blueberry.png|x200px]]
+|-
+| Bellossom in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=grass}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+{{Availability/Entry1|v=Crystal|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+{{Availability/Entry1|v=Emerald|t=FFF|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+{{Availability/Entry1|v=FireRed|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+{{Availability/Entry1/None|v=LeafGreen}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+{{Availability/Entry1|v=Pal Park|color={{Locationcolor/light|forest}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Forest}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1/None|v=Black}}
+{{Availability/Entry1|v=White|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Giant's Mirror]] ([[Wanderer]])<br>[[Dappled Grove/Dens|Dappled Grove]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 3.0.0+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Coastal Biome]], [[Torchlit Labyrinth]]<br>[[Tera Raid Battle]]s ({{DL|List of 4★ Tera Raid Battles (Blueberry Academy)|Bellossom|4★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Grass}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry1|1|v=Puzzle Challenge|color={{gold color}}|area=Defeat a {{tc|Lass}} after defeating any Trainer in under 25 seconds in Challenge Mode}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Channel|color={{water color}}|area=[[Springleaf Field]]}}
+{{Availability/Entry1|v=Pinball: R&S|link=Pokémon Pinball: Ruby & Sapphire|color={{ruby color}}|t=FFF|area=[[Evolution|Evolve]] {{p|Gloom}} ({{color2|{{sapphire color}}|Sapphire Field}})}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area={{PM|1|Phobos Train}}, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Evolution|Evolve]] {{p|Gloom}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Marine Resort]] (1F-19F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Marine Resort]] (1F-19F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|color={{SoA color}}|link=Pokémon Ranger: Shadows of Almia|area=[[Hippowdon Temple]]}}
+<!--{{Availability/Entry1|v=MD Stormy|link=Pokémon Mystery Dungeon (WiiWare)|color={{water color}}|area=}}-->
+{{Availability/Entry1|v=PokéPark Wii|color={{grass color}}|link=PokéPark Wii: Pikachu's Adventure|area=[[Flower Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Latolato Trail]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Forest: [[Everspring Valley]] (post-ending)}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Crag Area]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Flower Garden#The Garden at the End of Time|Flower Garden: The Garden at the End of Time]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Tuesday Stage 2|Safari Jungle: Stage 2]]{{dotw|Tu}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Leafy Expanse#Royal Garden|Leafy Expanse: Royal Garden]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Automatically added after connecting with {{p|Ludicolo}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Charizard Sea]]<sup>2019</sup>, [[Charizard Sea]]<sup>2020</sup>, [[Charizard Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Joyous Tower]] (30F-38F)<br/>Mystery House: [[Silver Trench]]}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Blushing Beach]]<sup><span style="color:#F05D31;">Day</span>, <span style="color:#3A546B;">Night</span> <span style="color:#067162;">Level 2</span></sup>}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Great Challenge|Bellossom Appears]]''}}
+{{Availability/Entry1|1|v=Café ReMix|color={{café color}}|area=Order #151 (Mix), Complete Poppin' Pachirisu Float recipe (ReMix)}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Grass}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Items1|Absorb Bulb|5}}
+|}
+
+===Stats===
+====Base stats====
+======Generations II-V======
+{{Stats
+|type=Grass
+|HP=75
+|Attack=80
+|Defense=85
+|SpAtk=90
+|SpDef=100
+|Speed=50
+}}
+
+======Generation VI onward======
+{{Stats
+|type=Grass
+|HP=75
+|Attack=80
+|Defense=95
+|SpAtk=90
+|SpDef=100
+|Speed=50
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=grass
+|Speed=3
+|SpeedMax=4
+|Power=2
+|PowerMax=3
+|Technique=4
+|TechniqueMax=5
+|Stamina=3
+|StaminaMax=3
+|Jump=3
+|JumpMax=4
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=grass
+|Normal=100
+|Fighting=100
+|Flying=200
+|Poison=200
+|Ground=50
+|Rock=100
+|Bug=200
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=50
+|Grass=50
+|Electric=50
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100}}
+
+===Learnset===
+Bellossom is available in {{pkmn|Scarlet and Violet}} Version 3.0.0+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Bellossom|Grass|Grass|2}}
+{{learnlist/level9|1|Quiver Dance|Bug|Status|—|—|20}}
+{{learnlist/level9|1|Mega Drain|Grass|Special|40|100|15||'''}}
+{{learnlist/level9|1|Poison Powder|Poison|Status|—|75|35}}
+{{learnlist/level9|1|Stun Spore|Grass|Status|—|75|30}}
+{{learnlist/level9|1|Sleep Powder|Grass|Status|—|75|15}}
+{{learnlist/level9|1|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/level9|1|Toxic|Poison|Status|—|90|10}}
+{{learnlist/level9|1|Moonblast|Fairy|Special|95|100|15}}
+{{learnlist/level9|1|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/level9|1|Moonlight|Fairy|Status|—|—|5}}
+{{learnlist/level9|1|Petal Dance|Grass|Special|120|100|10||'''}}
+{{learnlist/level9|1|Absorb|Grass|Special|20|100|25||'''}}
+{{learnlist/level9|1|Growth|Normal|Status|—|—|20}}
+{{learnlist/level9|1|Acid|Poison|Special|40|100|30}}
+{{learnlist/level9|1|Sweet Scent|Normal|Status|—|100|20}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Petal Blizzard|Grass|Physical|90|100|15||'''}}
+{{learnlist/levelf/9|Bellossom|Grass|Grass|2}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Bellossom|Grass|Grass|2}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM013|Acid Spray|Poison|Special|40|100|20}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM045|Venoshock|Poison|Special|65|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM056|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM073|Drain Punch|Fighting|Physical|75|100|10}}
+{{learnlist/tm9|TM079|Dazzling Gleam|Fairy|Special|80|100|10}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm9|TM122|Encore|Normal|Status|—|100|5}}
+{{learnlist/tm9|TM127|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM131|Pollen Puff|Bug|Special|90|100|15}}
+{{learnlist/tm9|TM132|Baton Pass|Normal|Status|—|—|40}}
+{{learnlist/tm9|TM137|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tm9|TM148|Sludge Bomb|Poison|Special|90|100|10}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM159|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM175|Toxic|Poison|Status|—|90|10}}
+{{learnlist/tm9|TM190|Solar Blade|Grass|Physical|125|100|10||'''}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10}}
+{{learnlist/tm9|TM193|Weather Ball|Normal|Special|50|100|10}}
+{{learnlist/tm9|TM194|Grassy Glide|Grass|Physical|55|100|20||'''}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM206|Petal Blizzard|Grass|Physical|90|100|15||'''}}
+{{learnlist/tm9|TM212|Triple Axel|Ice|Physical|20|90|10}}
+{{learnlist/tmf/9|Bellossom|Grass|Grass|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Bellossom|Grass|Grass|2}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|After You|Normal|Status|—|—|15}}
+{{learnlist/breed9|{{MSP/H|0270|Lotad}}{{MSP/H|0271|Lombre}}{{MSP/H|0272|Ludicolo}}{{MSP/H|0928|Smoliv}}{{MSP/H|0929|Dolliv}}{{MSP/H|0930|Arboliva}}|Flail|Normal|Physical|—|100|15}}
+{{learnlist/breed9|{{MSP/H|0192|Sunflora}}{{MSP/H|0331|Cacnea}}{{MSP/H|0332|Cacturne}}{{MSP/H|0459|Snover}}{{MSP/H|0460|Abomasnow}}{{MSP/H|0590|Foongus}}{{MSP/H|0591|Amoonguss}}{{MSP/H|0708|Phantump}}{{MSP/H|0709|Trevenant}}{{MSP/H|0753|Fomantis}}{{MSP/H|0754|Lurantis}}|Ingrain|Grass|Status|—|—|20}}
+{{learnlist/breed9|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0102|Exeggcute}}{{MSP/H|0103|Exeggutor}}{{MSP/H|0103-Alola|Exeggutor}}{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}{{MSP/H|0187|Hoppip}}{{MSP/H|0188|Skiploom}}{{MSP/H|0189|Jumpluff}}{{MSP/H|0192|Sunflora}}{{MSP/H|0270|Lotad}}{{MSP/H|0271|Lombre}}{{MSP/H|0285|Shroomish}}{{MSP/H|0286|Breloom}}{{MSP/H|0331|Cacnea}}{{MSP/H|0332|Cacturne}}{{MSP/H|0387|Turtwig}}{{MSP/H|0388|Grotle}}{{MSP/H|0389|Torterra}}{{MSP/H|0495|Snivy}}{{MSP/H|0496|Servine}}{{MSP/H|0497|Serperior}}{{MSP/H|0546|Cottonee}}{{MSP/H|0547|Whimsicott}}{{MSP/H|0708|Phantump}}{{MSP/H|0709|Trevenant}}{{MSP/H|0764|Comfey}}{{MSP/H|0841|Flapple}}{{MSP/H|0842|Appletun}}{{MSP/H|0928|Smoliv}}{{MSP/H|0929|Dolliv}}{{MSP/H|0930|Arboliva}}|Leech Seed|Grass|Status|—|90|10}}
+{{learnlist/breed9|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0069|Bellsprout}}{{MSP/H|0070|Weepinbell}}{{MSP/H|0071|Victreebel}}{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}{{MSP/H|0191|Sunkern}}{{MSP/H|0192|Sunflora}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0357|Tropius}}{{MSP/H|0387|Turtwig}}{{MSP/H|0388|Grotle}}{{MSP/H|0389|Torterra}}{{MSP/H|0459|Snover}}{{MSP/H|0460|Abomasnow}}{{MSP/H|0546|Cottonee}}{{MSP/H|0547|Whimsicott}}{{MSP/H|0753|Fomantis}}{{MSP/H|0754|Lurantis}}{{MSP/H|0810|Grookey}}{{MSP/H|0811|Thwackey}}{{MSP/H|0812|Rillaboom}}{{MSP/H|0928|Smoliv}}{{MSP/H|0929|Dolliv}}{{MSP/H|0930|Arboliva}}{{MSP/H|0951|Capsakid}}{{MSP/H|0952|Scovillain}}|Razor Leaf|Grass|Physical|55|95|25||'''}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Strength Sap|Grass|Status|—|100|10}}
+{{learnlist/breed9|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0102|Exeggcute}}{{MSP/H|0103|Exeggutor}}{{MSP/H|0103-Alola|Exeggutor}}{{MSP/H|0152|Chikorita}}{{MSP/H|0153|Bayleef}}{{MSP/H|0154|Meganium}}{{MSP/H|0187|Hoppip}}{{MSP/H|0188|Skiploom}}{{MSP/H|0189|Jumpluff}}{{MSP/H|0191|Sunkern}}{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0357|Tropius}}{{MSP/H|0387|Turtwig}}{{MSP/H|0388|Grotle}}{{MSP/H|0389|Torterra}}{{MSP/H|0590|Foongus}}{{MSP/H|0591|Amoonguss}}{{MSP/H|0753|Fomantis}}{{MSP/H|0754|Lurantis}}{{MSP/H|0764|Comfey}}|Synthesis|Grass|Status|—|—|5}}
+{{learnlist/breed9|{{MSP/H|0271|Lombre}}{{MSP/H|0272|Ludicolo}}|Teeter Dance|Normal|Status|—|100|20}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Tickle|Normal|Status|—|100|20}}
+{{learnlist/breedf/9|Bellossom|Grass|Grass|2}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Bellossom|Grass|Grass|2}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Bellossom|Grass|Grass|2}}
+
+===Side game data===
+{{Spindata/Head|type=Grass}}
+{{Spindata/PinballRS|col=3|type=Grass|ndex=182|acquisition=Evolve|evolved=yes}}
+{{Spindata/Trozei|col=3|type=Grass|ndex=182|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Grass|ndex=182
+|body=1
+|rate=Evolve
+|area=Jungle
+|P1=My dancing soothes everyone!
+|P2=What shall I do? I've lost half my HP.
+|P3=I'm so sorry... I can't dance, I'm so beaten down...
+|PL=Oh, yes! Leveled up! I'll dance more and more!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Grass|ndex=182
+|body=1
+|rate=-4.5
+|IQ=B
+}}
+|-
+{{Spindata/PSMD|col=6|type=Grass|ndex=182
+|coset=10
+|conto={{p|Ludicolo}}, {{p|Vivillon}}
+|recruitment=Introduced by {{p|Ludicolo}}
+|P1=Come on! Let's dance! ♪
+|P2=…It's getting tough…
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Grass
+|group=Grass
+|assist=Grass
+|field=Cut
+|fieldpower=3
+|num=117
+|browser=While protecting itself with leaves, it also scatters them to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Grass
+|group=Grass
+|assist=Grass
+|field=Cut
+|fieldpower=3
+|num=130
+|pastnum=015
+|browser=It creates vines around itself that make Pokémon Slowed.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Grass
+|att=3
+|def=4
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Grass|ndex=182
+|walk=2.08
+|hp=54
+|attack=78
+|defense=59
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Grass|ndex=182
+|Pad=Bellossom lives in the [[Flower Zone]]. She loves flowers! She gave you the Wonderful Watering Can that she found in the [[Beach Zone]]!
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Grass|ndex=182
+|pad=Their dream is to fill the [[Crag Area]] with flowers. They collect various seeds and plant them, but some Pokémon eat them.
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Grass|ndex=182
+|power=3
+}}
+{{Spindata/Shuffle|col=3|type=Grass|ndex=182|num=482
+|min=70
+|max=110
+|raisemaxlevel=5
+|skill=Mind Zap
+|skilldesc=Delays your opponent's disruptions.
+|swapper={{sk|Paralyze+}}
+|amelia=1
+|psb=[[Great Challenge#Week 15|Great Challenge (Week 15)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Grass|ndex=182
+|hatch=N/A
+|buddy=3
+|candy=Oddish
+|evolution=N/A
+|stamina=181
+|attack=169
+|defense=186
+|fast={{m|Razor Leaf}}, {{m|Acid}}, {{m|Bullet Seed}}{{tt|*|From April 2, 2020 onward}}, {{m|Magical Leaf}}{{tt|*|From September 1, 2023 onward}}
+|special={{m|Leaf Blade}}, {{m|Petal Blizzard}}, {{m|Dazzling Gleam}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Grass|ndex=182|pdex=086
+|dex=Bellossom usually hide in vegetation, but when something puts them in a happy mood, they come out of hiding to dance with their friends.}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Grass
+|ndex=0182
+|dex=Default
+|pokodex=016
+|specialty1=Grow
+|specialty2=Hype
+|habitatdex=Default
+|habitat1=034
+|habitat1name=Chansey resting area
+|idealhabitat=Bright
+|flavor=Sour
+|favorite1=Lots of nature
+|favorite2=Pretty flowers
+|favorite3=Play spaces
+|favorite4=Cute stuff
+|favorite5=Noisy stuff
+}}
+|}
+
+===Evolution data===
+Bellossom [[Evolution|evolves]] from {{p|Gloom}} when exposed to a [[Sun Stone]]. Gloom cannot evolve into Bellossom in {{game|FireRed and LeafGreen|s}} before the player obtains the [[National Pokédex]], as its Evolution will be interrupted. Gloom also cannot evolve into Bellossom in {{LGPE}}, as Bellossom is not present in those games.
+{{evobox-3
+|type1=Grass
+|no1=0043
+|name1=Oddish
+|type1-1=Grass
+|type2-1=Poison
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 21}}
+|no2=0044
+|name2=Gloom
+|type1-2=Grass
+|type2-2=Poison
+|evo2={{Bag/s|Sun Stone|SV}}<br>{{color2|000|Sun Stone}}
+|no3=0182
+|name3=Bellossom
+|type1-3=Grass}}
+
+===Sprites===
+{{Spritebox/Header|type=grass}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=182}}
+{{Spritebox/3|ndex=182}}
+{{Spritebox/4|ndex=182}}
+{{Spritebox/5|ndex=182|no_v2=y}}
+{{Spritebox/6|ndex=182|crop=54}}
+{{Spritebox/7|ndex=182|crop=55}}
+{{Spritebox/8|ndex=182}}
+<!--{{Spritebox/9|ndex=0182}}-->
+{{Spritebox/HOME|ndex=0182}}
+{{Spritebox/Footer|0182|Bellossom}}
+
+====Other sprites====
+{| style="margin:auto; text-align:center; font-size: 80%; {{roundy|20px}} border: 2px solid #{{grass color dark}}; background: #{{grass color}};"
+|-
+| style="{{roundy|80px}} border: 2px solid #{{grass color dark}}; background: #{{grass color light}}"| [[File:Spr 2g Bellossom credits.png]]
+|-
+| Gold and Silver credits' sprite
+|}
+
+==In animation==
+[[File:Bellossom anime.png|thumb|250px|Bellossom in {{aniseries|JN}}]]
+===Main series===
+====Major appearances====
+Two Bellossom made their animated series debut in ''[[EP122|Flower Power]]'', under the ownership of [[Bailey]] and the [[nickname]]s of Belle and Bella. Bailey wanted them to be able to perform a dance for the [[Pokémon Exhibition]], but Bella was having trouble performing the somersault that this dance required.
+
+In ''[[EP239|Whichever Way the Wind Blows]]'', multiple Bellossom were living in a meadow in which Gloom evolved by collecting sediments of either [[Leaf Stone]]s or [[Sun Stone]]s that blew in the wind coming from the northeast and northwest, respectively. However, the {{p|Vileplume}} and Bellossom were feuding in that area, as a storm caused the Gloom on both sides to evolve into the opposite of what they desired; the Vileplume wanted to be Bellossom and vice-versa.
+
+In ''[[DP138|Strategy Begins at Home!]]'', [[Noelle]] owns a protective Bellossom. It would team up with [[Brock's Croagunk]] in keeping {{an|Brock}} away from her.
+
+In ''[[XY057|Thawing an Icy Panic!]]'', {{TP|Clemont|Chespin}} wanted to give a female {{pkmn|Trainer}}'s Bellossom a flower, but it rejected its request.
+
+In [[PK20]], a Bellossom was celebrating its birthday.
+
+In ''[[PK27|Pikachu and the Pokémon Music Squad]]'', a Bellossom was living in the forest.
+
+====Minor appearances====
+Bellossom debuted in ''[[PK04|Pikachu's Rescue Adventure]]''.
+
+In ''[[EP146|Tricks of the Trade]]'', a Bellossom was at the [[Pokémon Swap Meet]] in [[Palmpona]].
+
+In ''[[EP178|The Grass Route]]'', [[Ephraim's parents]] own a Bellossom, while another Trainer's Bellossom competed in the [[Grass Tournament]].
+
+In ''[[EP180|Houndoom's Special Delivery]]'', three Bellossom were dancing in a grassy field when {{TP|Misty|Togepi}} joined in.
+
+In ''[[EP193|Sick Daze]]'', three Bellossom were dancing and singing in {{an|Brock}}'s dream.
+
+In ''[[EP200|Turning Over a New Bayleef]]'', [[Haruno]] owns a Bellossom that lived in the garden that [[Ash's Bayleef]] ran off to.
+
+Multiple Bellossom appeared in ''[[M04|Celebi: The Voice of the Forest]]''.
+
+In ''[[EP207|Got Miltank?]]'', three Bellossom were living in the Pokémon-exclusive oasis.
+
+Three Bellossom appeared in ''[[The Legend of Thunder!]]''.
+
+In ''[[EP225|Bulbasaur... the Ambassador!]]'', multiple Bellossom were feuding with other Pokémon at [[Professor Oak's Laboratory]].
+
+In ''[[EP249|I Politoed Ya So!]]'', {{OBP|Tammy|EP249}} uses five Bellossom in her cheerleading squad.
+
+In ''[[EP252|Fangs for Nothin']]'', multiple Bellossom were living in the [[Dragon Holy Land]].
+
+Three {{pkmn2|wild}} Bellossom appeared in ''[[EP258|Hatch Me if You Can]]''.
+
+In ''[[HS04|Showdown at the Oak Corral]]'', multiple Bellossom were living at Professor Oak's Laboratory.
+
+In ''[[AG011|A Bite to Remember]]'', {{OBP|Katrina|AG011}} had an injured Bellossom in her care.
+
+In ''[[AG014|All in a Day's Wurmple]]'', {{an|May}} spotted multiple Bellossom in a field.
+
+In ''[[AG015|Gonna Rule The School!]]'', the [[Pokémon Trainers' School]] lent a Bellossom to the underage students for use in lessons.
+
+In ''[[AG035|Win, Lose or Drew!]]'', a {{pkmn|Coordinator}}'s Bellossom competed in the {{ci|Slateport}} {{pkmn|Contest}}.
+
+Three Bellossom appeared in ''[[AG063|Take the Lombre Home]]''.
+
+In ''[[AG086|Lights, Camerupt, Action!]]'', a Bellossom was working as a film actor.
+
+A Bellossom appeared in [[PK13]].
+
+Multiple Bellossom appeared in ''[[AG124|Island Time]]''.
+
+In ''[[AG151|Weekend Warrior]]'', a Coordinator's Bellossom competed in the {{ka|Silver Town}} Contest.
+
+In ''[[AG154|Reversing the Charges]]'', [[Max]] found a Bellossom that had been defeated by an overcharged {{p|Elekid}}.
+
+A Bellossom appeared in ''[[DP028|Drifloon On the Wind!]]''.
+
+In ''[[DP086|Arriving in Style!]]'', a [[Pokémon Stylist]]'s Bellossom competed in the [[Hearthome Collection]].
+
+Two Bellossom appeared in ''[[M12|Arceus and the Jewel of Life]]''. One of them appeared in the opening sequence, where it was seen in an {{tc|Aroma Lady}}'s field of flowers.
+
+In ''[[DP171|Dawn of a Royal Day!]]'', a Coordinator's Bellossom competed in the {{to|Arrowroot}} Contest.
+
+In ''[[M13|Zoroark: Master of Illusions]]'', a Bellossom was living in [[Crown City]].
+
+In ''[[BW127|The Island of Illusions!]]'', a Bellossom was living on the [[Grand Spectrala Islet]].
+
+In ''[[M16|Genesect and the Legend Awakened]]'', multiple Bellossom were living in [[Pokémon Hills]].
+
+A Bellossom appeared in ''[[XY026|A Battle by Any Other Name!]]''.
+
+Two Bellossom appeared in ''[[XY047|Dreaming a Performer's Dream!]]''.
+
+In ''[[XY057|Thawing an Icy Panic!]]'', multiple Bellossom were living on [[Ramos]]'s ranch.
+
+A Trainer's Bellossom appeared in ''[[XY136|Forming a More Perfect Union!]]''.
+
+In ''[[SM042|Alola, Kanto!]]'', multiple wild Bellossom were seen at Professor Oak's Laboratory.
+
+Two Trainers' Bellossom appeared in ''[[M21|The Power of Us]]''.
+
+A Bellossom appeared in a flashback in ''[[JN032|Time After Time!]]''.
+
+A Trainer's Bellossom appeared in ''[[JN040|A Crackling Raid Battle!]]''.
+
+A Bellossom appeared in ''[[JN079|Night and Day, You are the Ones!]]''.
+
+A Bellossom appeared in ''[[HZ077|Ludlow's Homecoming!]]''.
+
+A Bellossom appeared in ''[[HZ094|The Pokémon Center Lady]]''.
+
+A Trainer's Bellossom appeared in ''[[HZ095|The Strong Sphere]]''.
+
+A Trainer's Bellossom appeared in [[HZ141]].
+
+A Trainer's Bellossom appeared in [[HZ155]].
+
+====Pokédex entries====
+{{Animedexheader|Johto}}
+{{Animedexbody|EP122|Bellossom|Ash's Pokédex|Bellossom, the Flower Pokémon. When these Pokémon move, their delicate petals rub together, creating a pleasant sound. They are also known for their unique acrobatic dancing abilities.}}
+{{Animedexfooter/Pokémon|Johto}}
+
+===POKÉTOON===
+[[File:Bellossom White Flower Flabébé Florges PT.png|thumb|250px|Bellossom in [[POKÉTOON]]]]
+Four Bellossom appeared in ''[[PT12|My Gogoat Journey]]''.
+{{-}}
+
+==In the manga==
+[[File:Erika Bellossom Adventures.png|thumb|200px|Bellossom in [[Pokémon Adventures]]]]
+===Ash & Pikachu===
+A Bellossom appeared in ''[[SP11|Do Your Best Bulbasaur!!]]'', where it was seen at [[Professor Oak's Laboratory]].
+
+===Magical Pokémon Journey===
+{{MPJ|Pikachu}} and {{MPJ|Clefairy}} rescue Princess Bellossom of the Flower Kingdom from Prince Sudowoodo of the Stone Kingdom in ''[[PPP45|Pikachu and Clefairy's Heroic Tales]]''.
+
+===Pokémon Adventures===
+Bellossom debuted in ''[[PS091|Murkrow Row]]'' when {{adv|Gold}} helped [[Joey]] get his bag back; it was one of the Pokémon in the bag.
+
+In ''[[PS163|Bringing up Bellossom]]'', [[Erika]] owns a group of Bellossom who presumably help her in flower arrangement. One of them battled [[Pryce]]'s {{p|Swinub}} during the Gym Leaders' {{wp|exhibition game|exhibition match}}es at [[Indigo Plateau]], but lost.
+
+In ''[[PS422|Interrupting Ivysaur]]'', a Bellossom under the ownership of a {{tc|Veteran}} named Beck appeared during {{adv|Platinum}}'s challenge at the [[Battle Arcade]].
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS163]]|They will sometimes gather and start dancing. It's also known as a ritual dance to worship the sun.{{tt|*|Chuang Yi's translation}}}}
+{{Mangadexfooter}}
+
+===Pokémon: Yeah! I Got Pokémon!===
+A Bellossom appeared in [[GDZ36]].
+
+Multiple Bellossom appeared in [[GDZ37]].
+
+A Bellossom first appeared in [[GDZ39]], under the ownership of [[Mikuri]].
+
+===Pokémon Pocket Monsters===
+A Bellossom appeared in ''[[PM105|Return light to Bellossom!!]]''.
+
+==In the TCG==
+{{main|Bellossom (TCG)}}
+
+==Other appearances==
+[[File:Sleep Powder SSBB.png|220px|thumb|Bellossom in [[Super Smash Bros. Brawl]]]]
+===[[Super Smash Bros. Melee]]===
+When released from a {{i|Poké Ball}}, Bellossom will use its {{m|Sweet Scent}} to put any nearby opponents into a deep sleep. Its animation is based on its same idle animation from [[Pokémon Stadium 2]]. As Bellossom stays on-screen longer than most Pokémon, this gives the player who released it time to power up a smash attack. It is also available as a trophy.
+
+====Trophy information====
+"''From time to time, these beautiful flower Pokémon will gather in numbers and perform an odd sort of dance to call out the sun. While in the midst of this strange exhibition, their petals brush together to create a peaceful and soothing melody. A Gloom will only evolve into a Bellossom if it's exposed to a [[Sun Stone]].''"
+
+===[[Super Smash Bros. Brawl]]===
+Bellossom makes a return appearance in Brawl, once again using its {{m|Sweet Scent}} to put opponents to sleep and leave them vulnerable to attacks.
+
+====Trophy Information====
+''"A Flower Pokémon. After spells of cloudy weather, Bellossom will gather to call out the sun by performing a dance. When exposed long enough to the sun, the leaves on its body will spin around. {{a|Chlorophyll|A Bellossom's Speed is also known to increase with sun exposure}}. Its main specialty is poison attacks. Also, Bellossom will close its flowers when sleeping."''
+
+===[[Super Smash Bros. for Nintendo 3DS/Wii U]]===
+[[File:Bellossom 3DS trophy SSB4.png|thumb|150px|Bellossom trophy in ''Super Smash Bros. for 3DS'']]
+Bellossom returns as a Poké Ball summon, once again using {{m|Sweet Scent}} to put opponents to sleep.
+It also appears as a trophy in both the 3DS and Wii U versions.
+
+====Trophy information====
+'''NA''': ''A Grass-type Pokémon, Bellossom evolves from Gloom, losing its secondary Poison type. It also gets smaller. It's most common to find Bellossom in tropical climates, grouped together and dancing. In Smash Bros., the Sweet Scent from Bellossom can put even the most hardened fighters to sleep.''
+
+'''PAL''': ''Two unusual things happen when Gloom evolves into Bellossom: it gets smaller, and it loses its secondary type, Poison, becoming a purely Grass-type Pokémon. These Pokémon are most commonly found in groups in the tropics. Here, the more damage fighters have taken, the longer Sweet Scent keeps them asleep!''
+
+===[[Super Smash Bros. Ultimate]]===
+Bellossom returns for the fourth time in the series, retaining {{m|Sweet Scent}}, which lulls nearby foes to sleep. Bellossom also appears as a {{sbw|Spirit}}. The corresponding Spirit Battle is against {{OBP|Jigglypuff|Super Smash Bros.}} who starts the battle with {{sbw|Lip's Stick}} equipped. This battle is set on the Battlefield form of the {{sbw|Yoshi's Island (SSBM)|Yoshi's Island}} from ''[[Super Smash Bros. Melee]]''.
+
+==Trivia==
+* Bellossom is the only single-type {{OBP|Pokémon|species}} that evolves from a dual-type Pokémon.
+* Bellossom shares its {{pkmn|category}} with {{p|Vileplume}} and {{p|Bellsprout}}. They are all known as the Flower Pokémon.
+* In [[Generation II]], Bellossom was unable to learn {{m|Sludge Bomb}} via [[TM]], while its pre-Evolutions could. This was fixed starting in [[Generation III]].
+* Despite its apparent connection to {{wp|hula}}, a form of dance that originated in {{wp|Hawaii}}, Bellossom is not native to the [[Alola]] region and must be transferred in from other regions. However, there is a Bellossom on the [[face board]] inside the Alola Tourist Bureau in [[Heahea City]].
+
+===Concept and development===
+[[File:Spr 2d 221.png|thumb|150px|Early design of Bellossom]]
+Bellossom appeared with a different design in the {{game|Gold and Silver|s}} {{pkmn|Gold and Silver Spaceworld '97 demo|Spaceworld '97 demo}}. In the demo, Bellossom was a {{t|Grass}}/{{type|Poison}} Pokémon.
+
+===Design variations===
+In its {{2v2|Gold|Silver}} artwork, Bellossom's body is colored blue instead of its usual green. This color is similar to that of its evolutionary relatives, as well as its {{Shiny}} coloration in [[Generation II]]. This color scheme [[List of unused Pokémon and character designs|remained]] until its artwork was changed in [[Pokémon FireRed and LeafGreen]].
+<gallery>
+182Bellossom GS.png|Bellossom's Gold and Silver artwork
+</gallery>
+
+===Origin===
+Bellossom seems to be based on a stereotypical {{wp|hula|hula dancer}}. The leaves encircling its body resemble a {{wp|grass skirt}}, which was popularized in {{wp|Hawaii}} through tourism. The flowers adorning its head resemble both ''{{wp|plumeria}}'' in concept, which are commonly worn in the hair and used to make {{wp|lei (garland)|leis}}, and ''{{wp|Rafflesia keithii}}'' in shape, which relates to its pre-evolved form {{p|Gloom}}. It is also reminiscent of a {{wp|bell}} due to its body shape and the ringing sound it produces as described in its Pokédex entries.
+
+====Name origin====
+Bellossom may be a combination of ''bell'', ''belle'' or ''bello/bella'' (Spanish and Italian for "beautiful") and ''{{wp|blossom}}''. 
+
+Kireihana may be a combination of 綺麗 ''kirei'' (beautiful), 鈴 ''rei'' (bell), and 花 ''hana'' (flower).
+
+==In other languages==
+{{Other languages|type=grass|type2=grass
+|ja=キレイハナ ''Kireihana''|jameaning=From 綺麗 ''kirei'' (beautiful), 鈴 ''rei'' (bell), and 花 ''hana'' (flower)
+|fr=Joliflor|frmeaning=From ''joli'' (pretty) and ''flore'' (flora)
+|es=Bellossom|esmeaning=Same as English name
+|de=Blubella|demeaning=From ''Blume'' (flower), ''bella'' (Spanish for "beautiful"), and possibly ''{{wp|bluebell}}''
+|it=Bellossom|itmeaning=Same as English name
+|ko=아르코 ''Areuko''|komeaning=From 아름다운 ''areumdaun'' (to be beautiful) and 꽃 ''kkot'' (flower)
+|zh_cmn=美麗花 / 美丽花 ''Měilìhuā''|zh_cmnmeaning=From 美麗 / 美丽 ''měilì'' (beautiful) and 花 ''huā'' (flower)
+|zh_yue=美麗花 ''Méihlaihfā''|zh_yuemeaning=From 美麗 ''méihlaih'' (beautiful) and 花 ''fā'' (flower)
+|pt_br=Bellossom|pt_brmeaning=Same as English name
+|hi=नासूम ''Nasoom''|himeaning=Corruption of मासूम ''masoom'' (innocent)
+|ru=Беллосом ''Bellosom''|rumeaning=Transcription of English name
+|th=คิเรอิฮานะ ''Khireihana''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+<!--==References==
+<references/>
+-->
+==External links==
+{{Links/2|ndex=0182|name=Bellossom|url=bellossom}}
+
+{{Smash Bros.}}
+{{PokémonPrevNext/Head|type=Grass}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0181|prev=Ampharos|nextnum=0183|next=Marill}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Lental Photodex]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Pokémon that appeared in the animated series before their game debut]]
+[[Category:Pokémon whose base stats changed in Generation VI]]
+[[Category:Super Smash Bros. spirits]]
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Blubella]]
+[[es:Bellossom]]
+[[fr:Joliflor]]
+[[it:Bellossom]]
+[[ja:キレイハナ]]
+[[zh:美丽花]]

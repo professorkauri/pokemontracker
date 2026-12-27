@@ -1,0 +1,641 @@
+{{PokémonPrevNext/Head|type=Bug|type2=Flying}}
+{{PokémonPrevNext/GO|species=Ledyba}}
+{{PokémonPrevNext/Pokémon|type=Bug|species=Ledyba|prevnum=0164|prev=Noctowl|nextnum=0166|next=Ledian|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Ledyba
+|jname=レディバ
+|tmname=Rediba
+|ndex=0165
+|type1=Bug
+|type2=Flying
+|category=Five Star
+|height-ftin=3'03"
+|height-m=1.0
+|weight-lbs=23.8
+|weight-kg=10.8
+|ability1=Swarm
+|ability2=Early Bird
+|abilityd=Rattled
+|egggroupn=1
+|egggroup1=Bug
+|eggcycles=15
+|evtotal=1
+|evsd=1
+|expyield=53
+|oldexp=54
+|lv100exp=800,000
+|gendercode=127
+|color=Red
+|catchrate=255
+|body=09
+|generation=2
+|friendship=70
+}}
+'''Ledyba''' ([[List of Japanese Pokémon names|Japanese]]: '''レディバ''' ''Rediba'') is a dual-type {{2t|Bug|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s into {{p|Ledian}} starting at [[level]] 18.
+
+==Biology==
+Ledyba is a {{wp|coleoptera}}n {{wp|insect|insectoid}} {{OBP|Pokémon|species}} that resembles a {{wp|Coccinellidae|ladybug}}. Its elytra are red with five black spots; this pattern differs slightly for each individual. The wings themselves are transparent. Its main body and lower jaw are yellow, while the rest of its head is red. It has large, round white eyes with big black pupils and a pair of black antennae. The antennae are shorter on the female of this Pokémon than on the male. It has six black legs with white hands that resemble {{wp|boxing glove}}s.
+
+Ledyba is a social yet cowardly Pokémon that is active in large groups. If left alone, it becomes timid and afraid to move. It is also very sensitive to cold, so it forms clusters with other Ledyba for warmth, and in warm regions like [[Alola]], Ledyba seems quite lively in nature. An aromatic fluid is secreted from its feet and leg joints, which it uses for communication. The fluid indicates its location and conveys emotion; it will smell sour if Ledyba is angry. In the {{aniseries|GS}} episode ''[[EP128|The Whistle Stop]]'', Ledyba is shown to serve a role in pollinating fruit-producing plants and is usually instructed to do so by means of a special whistle. However, like most Pokémon, it will also respond to regular vocal commands. Ledyba builds its nest on leaves in {{DL|List of Pokémon by habitat|Forest Pokémon|temperate forests and jungles}} and joins with other Ledyba to protect its home via using {{m|Reflect}} when needed. As shown in [[Pokémon Super Mystery Dungeon]] and [[Pokémon Mystery Dungeon: Rescue Team DX]], they sleep in groups of four.
+
+===Evolution===
+Ledyba evolves into {{p|Ledian}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Bug
+|type2=Flying
+|pictype=art
+|no1=0165
+|name1=Ledyba
+|type1-1=Bug
+|type2-1=Flying
+|evo1=
+|no2=0166
+|name2=Ledian
+|type1-2=Bug
+|type2-2=Flying}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Mystery Dungeon: Explorers of Time and Explorers of Darkness}}: Ledyba is a member of Team Glee, along with {{p|Politoed}} and the leader {{p|Togepi}}.
+
+===Pokédex entries===
+{{Dex/Header|type=Bug|type2=Flying}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=030}}
+{{Dex/Entry1|v=Gold|entry=It is very timid. It will be afraid to move if it is alone. But it will be active if it is in a group.}}
+{{Dex/Entry1|v=Silver|entry=When the weather turns cold, lots of <sc>Ledyba</sc> gather from everywhere to cluster and keep each other warm.}}
+{{Dex/Entry1|v=Crystal|entry=It is timid and clusters together with others. The fluid secreted by its feet indicates its location.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=It is very timid. It will be afraid to move if it is alone. But it will be active if it is in a group. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>When the weather turns cold, lots of <sc>Ledyba</sc> gather from everywhere to cluster and keep each other warm. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Ledyba</sc> secretes an aromatic fluid from where its legs join its body. This fluid is used for communicating with others. This {{ScPkmn}} conveys its feelings to others by altering the fluid's scent.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=<sc>Ledyba</sc> communicate using a fluid that they secrete from where the legs join the body. They are said to convey feelings to others by altering the fluid's scent.}}
+{{Dex/Entry1|v=FireRed|entry=When the weather turns cold, numerous <sc>Ledyba</sc> gather from everywhere to cluster and keep each other warm.}}
+{{Dex/Entry1|v=LeafGreen|entry=It is very timid. It will be afraid to move if it is alone. But it will be active if it is in a group.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=030}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=It is so timid, it can't move if it isn't with a swarm of others. It conveys its feelings with scent.}}
+{{Dex/Entry1|v=HeartGold|entry=It is very timid. It will be afraid to move if it is alone. But it will be active if it is in a group.}}
+{{Dex/Entry1|v=SoulSilver|entry=When the weather turns cold, lots of <sc>Ledyba</sc> gather from everywhere to cluster and keep each other warm.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It is so timid, it can't move if it isn't with a swarm of others. It conveys its feelings with scent.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It is so timid, it can't move if it isn't with a swarm of others. It conveys its feelings with scent.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=074|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=When the weather turns cold, lots of Ledyba gather from everywhere to cluster and keep each other warm.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It is timid and clusters together with others. The fluid secreted by its feet indicates its location.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Ledyba secretes an aromatic fluid from where its legs join its body. This fluid is used for communicating with others. This Pokémon conveys its feelings to others by altering the fluid's scent.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|num1=020|reg2=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=They are timid and grow uneasy when not in a swarm with others of their kind. The pattern on their backs differs slightly from one to another.}}
+{{Dex/Entry1|v=Moon|entry=They communicate with one another using bodily fluids that give off odors. When they're angry, their odor smells sour.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=This Pokémon is very sensitive to cold. In the warmth of Alola, it appears quite lively.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=These very cowardly Pokémon join together and use {{m|Reflect}} to protect their nest.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword, Shield]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It's so timid that it can't move unless it's with a swarm. It conveys its feelings through scent.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{flying color dark}}; background:#{{bug color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{flying color dark}}; background:#{{bug color light}}| [[File:Pokédex Image Ledyba SM.png|x200px]]
+|style="{{roundy|20px}} border:2px solid #{{flying color dark}}; background:#{{bug color light}}| [[File:Pokédex Image Ledyba-Female SM.png|x200px]]
+|-
+| Male Ledyba in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Female Ledyba in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Bug|type2=Flying}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry1/None|1|v=Gold}}
+{{Availability/Entry1|1|v=Silver|area=[[Route]]s {{rtn|2|Kanto}}, {{rtn|30|Johto}}, {{rtn|31|Johto}}, and {{rtn|37|Johto}}{{Sup/t|M}}}}
+{{Availability/Entry1|1|v=Crystal|area=[[Route]]s {{rtn|2|Kanto}}, {{rtn|30|Johto}}, {{rtn|31|Johto}}, {{rtn|36|Johto}}, and {{rtn|37|Johto}}, [[National Park]]{{Sup/t|M}}<br>[[Route]]s {{rtn|29|Johto}}, {{rtn|30|Johto}}, {{rtn|31|Johto}}, {{rtn|34|Johto}}, {{rtn|35|Johto}}, {{rtn|36|Johto}}, {{rtn|37|Johto}}, {{rtn|38|Johto}}, and {{rtn|39|Johto}} ([[Headbutt tree]]s)}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1|v=Emerald|t=FFF|area={{safari|Hoenn}} extension}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Pattern Bush]]}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Gateon Port]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area={{pkmn|breeding|Breed}} {{p|Ledian}}}}
+{{Availability/Entry1|v=Platinum|area={{pkmn|breeding|Breed}} {{p|Ledian}}}}
+{{Availability/Entry1/None|v=HeartGold}}
+{{Availability/Entry1|v=SoulSilver|area={{rt|2|Kanto}}{{Sup/t|M}}{{Sup/t|D}}<br>[[Route]]s {{rtn|30|Johto}}, {{rtn|31|Johto}}, and {{rtn|37|Johto}}{{Sup/t|M}}<br>[[Route]]s {{rtn|1|Kanto}}, {{rtn|2|Kanto}}, {{rtn|12|Kanto}}, {{rtn|13|Kanto}}, {{rtn|14|Kanto}}, {{rtn|15|Kanto}}, {{rtn|18|Kanto}}, {{rtn|21|Kanto}}, {{rtn|22|Kanto}}, {{rtn|26|Kanto}}, {{rtn|27|Kanto}}, {{rtn|29|Johto}}, {{rtn|30|Johto}}, {{rtn|31|Johto}}, {{rtn|34|Johto}}, {{rtn|35|Johto}}, {{rtn|36|Johto}}, {{rtn|37|Johto}}, {{rtn|38|Johto}}, {{rtn|39|Johto}}, {{rtn|47|Johto}}, and {{rtn|48|Johto}}, [[New Bark Town]], [[Cherrygrove City]], [[National Park]], [[Safari Zone Gate]], [[Ecruteak City]], [[Pallet Town]], [[Viridian Forest]], [[Viridian City]], [[Fuchsia City]] ([[Headbutt tree]]s)}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|land}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Field}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{pkmn|breeding|Breed}} {{p|Ledian}}}}
+{{Availability/Entry1/None|v=Black 2}}
+{{Availability/Entry1|v=White 2|area={{pkmn|breeding|Breed}} {{p|Ledian}}}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Windswept Sky}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|4|Kalos}}, [[Berry fields (Kalos)|Berry fields]], [[Friend Safari]] ([[Friend Safari#Bug-type Safari|Bug]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area={{rt|1|Alola}}{{sup/t|D}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area={{rt|1|Alola}}{{sup/t|D}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area={{pkmn|breeding|Breed}} {{p|Ledian}}}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Bug|type2=Flying}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Channel|color={{water color}}|area=[[Springleaf Field|Back Yard]]}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Secret Storage 4]], [[Secret Storage 17]], Endless Level 2, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Sinister Woods]] (7F-10F), [[Pitfall Valley]] (1F-6F), [[Joyous Tower]] (22F-25F), [[Remains Island]] (B1-B6)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area={{OBP|Mt. Travail|Explorers of Time, Darkness, and Sky}} (1F-19F), [[Midnight Forest]] (B1F-B21F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area={{OBP|Mt. Travail|Explorers of Time, Darkness, and Sky}} (1F-19F), [[Midnight Forest]] (B1F-B21F)}}
+{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=[[Dubious Forest]] (1F-6F)}}
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Latolato Trail]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Treetops: [[Soothing Shore]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Challenge Battle#The Battle for Sky and Land|Challenge Battle: The Battle for Sky and Land]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Sunday Stage 1|Safari Jungle: Stage 1]]{{dotw|Su}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Distortion Land#Breezy Grasslands|Distortion Land: Breezy Grasslands]] <small>(All Areas)</small>, [[Legend Terrain#Meteorite Parkland|Legend Terrain: Meteorite Parkland]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete Ledyba's [[Connection Orb]] mission}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Pinsir Sea]], [[Entei Sea]], [[Mewtwo Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Entei Sea]]<sup>Final</sup>, [[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Sinister Woods]] (7F-9F), [[Pitfall Valley]] (1F-6F), [[Joyous Tower]] (22F-25F), [[Purity Forest]] (22F-25F), [[Oddity Cave]] (7F-8F), [[Remains Island]] (7F-9F), [[Marvelous Sea]] (7F-9F), [[Fantasy Strait]] (7F-9F)<br/>Fainted Pokémon: [[Uproar Forest]], [[Mt. Faraway]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: [[Pokémon Safari/2015-Feb. 2018#Seventh release|''Pokémon Safari'']] <small>(Seventh release)</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Bug|type2=Flying}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Barrier Ledyba|English|United States|5|February 28 to March 6, 2003|link=List of PCNY event Pokémon distributions in Generation II#Barrier Ledyba}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Bug
+|type2=Flying
+|HP=40
+|Attack=20
+|Defense=30
+|SpAtk=40
+|SpDef=80
+|Speed=55}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Bug
+|type2=Flying
+|Speed=4
+|SpeedMax=5
+|Power=1
+|PowerMax=2
+|Technique=3
+|TechniqueMax=5
+|Stamina=1
+|StaminaMax=3
+|Jump=4
+|JumpMax=5
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Bug
+|type2=Flying
+|Normal=100
+|Fighting=25
+|Flying=200
+|Poison=100
+|Ground=0
+|Rock=400
+|Bug=50
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=100
+|Grass=25
+|Electric=200
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|flying=ironballiv
+|newground=½}}
+
+===Learnset===
+Ledyba is available in {{pkmn|Brilliant Diamond and Shining Pearl}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/8|Ledyba|Bug|Flying|2}}
+{{learnlist/level8|1|Tackle|Normal|Physical|40|100|35||}}
+{{learnlist/level8|5|Supersonic|Normal|Status|&mdash;|55|20||}}
+{{learnlist/level8|8|Swift|Normal|Special|60|&mdash;|20||}}
+{{learnlist/level8|12|Light Screen|Psychic|Status|&mdash;|&mdash;|30||}}
+{{learnlist/level8|12|Reflect|Psychic|Status|&mdash;|&mdash;|20||}}
+{{learnlist/level8|12|Safeguard|Normal|Status|&mdash;|&mdash;|25||}}
+{{learnlist/level8|15|Mach Punch|Fighting|Physical|40|100|30||}}
+{{learnlist/level8|19|Roost|Flying|Status|&mdash;|&mdash;|10||}}
+{{learnlist/level8|22|Struggle Bug|Bug|Special|50|100|20||'''}}
+{{learnlist/level8|26|Baton Pass|Normal|Status|&mdash;|&mdash;|40||}}
+{{learnlist/level8|29|Agility|Psychic|Status|&mdash;|&mdash;|30||}}
+{{learnlist/level8|33|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/level8|36|Air Slash|Flying|Special|75|95|15||'''}}
+{{learnlist/level8|40|Double-Edge|Normal|Physical|120|100|15||}}
+{{learnlist/levelf/8|Ledyba|Bug|Flying|2}}
+
+====By [[TM]]====
+{{learnlist/tmh/8|Ledyba|Bug|Flying|2}}
+{{learnlist/tm8|TM01|Focus Punch|Fighting|Physical|150|100|20||}}
+{{learnlist/tm8|TM11|Sunny Day|Fire|Status|&mdash;|&mdash;|5||}}
+{{learnlist/tm8|TM16|Light Screen|Psychic|Status|&mdash;|&mdash;|30||}}
+{{learnlist/tm8|TM17|Protect|Normal|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM19|Giga Drain|Grass|Special|75|100|10||}}
+{{learnlist/tm8|TM20|Safeguard|Normal|Status|&mdash;|&mdash;|25||}}
+{{learnlist/tm8|TM22|Solar Beam|Grass|Special|120|100|10||}}
+{{learnlist/tm8|TM28|Dig|Ground|Physical|80|100|10||}}
+{{learnlist/tm8|TM31|Brick Break|Fighting|Physical|75|100|15||}}
+{{learnlist/tm8|TM32|Double Team|Normal|Status|&mdash;|&mdash;|15||}}
+{{learnlist/tm8|TM33|Reflect|Psychic|Status|&mdash;|&mdash;|20||}}
+{{learnlist/tm8|TM40|Aerial Ace|Flying|Physical|60|&mdash;|20||'''}}
+{{learnlist/tm8|TM42|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm8|TM44|Rest|Psychic|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM45|Attract|Normal|Status|&mdash;|100|15||}}
+{{learnlist/tm8|TM46|Thief|Dark|Physical|60|100|25||}}
+{{learnlist/tm8|TM51|Roost|Flying|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM56|Fling|Dark|Physical|&mdash;|100|10||}}
+{{learnlist/tm8|TM58|Endure|Normal|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM60|Drain Punch|Fighting|Physical|75|100|10||}}
+{{learnlist/tm8|TM62|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/tm8|TM70|Flash|Normal|Status|&mdash;|100|20||}}
+{{learnlist/tm8|TM75|Swords Dance|Normal|Status|&mdash;|&mdash;|20||}}
+{{learnlist/tm8|TM82|Sleep Talk|Normal|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tm8|TM87|Swagger|Normal|Status|&mdash;|85|15||}}
+{{learnlist/tm8|TM89|U-turn|Bug|Physical|70|100|20||'''}}
+{{learnlist/tm8|TM90|Substitute|Normal|Status|&mdash;|&mdash;|10||}}
+{{learnlist/tmf/8|Ledyba|Bug|Flying|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/8|Ledyba|Bug|Flying|2}}
+{{learnlist/breed8|{{MSP/H|0010|Caterpie}}{{MSP/H|0012|Butterfree}}{{MSP/H|0013|Weedle}}{{MSP/H|0015|Beedrill}}{{MSP/H|0127|Pinsir}}{{MSP/H|0168|Ariados}}{{MSP/H|0204|Pineco}}{{MSP/H|0205|Forretress}}{{MSP/H|0213|Shuckle}}{{MSP/H|0265|Wurmple}}{{MSP/H|0267|Beautifly}}{{MSP/H|0269|Dustox}}{{MSP/H|0291|Ninjask}}{{MSP/H|0401|Kricketot}}{{MSP/H|0402|Kricketune}}{{MSP/H|0412|Burmy}}{{MSP/H|0414|Mothim}}{{MSP/H|0415|Combee}}{{MSP/H|0451|Skorupi}}{{MSP/H|0452|Drapion}}{{MSP/H|0469|Yanmega}}|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/breed8|{{MSP/H|0214|Heracross}}|Counter|Fighting|Physical|&mdash;|100|20||}}
+{{learnlist/breed8|{{MSP/H|0213|Shuckle}}|Encore|Normal|Status|&mdash;|100|5||}}
+{{learnlist/breed8|{{MSP/H|0207|Gligar}}{{MSP/H|0472|Gliscor}}{{MSP/H|0451|Skorupi}}{{MSP/H|0452|Drapion}}|Knock Off|Dark|Physical|65|100|20||}}
+{{learnlist/breed8|{{MSP/H|0012|Butterfree}}{{MSP/H|0048|Venonat}}{{MSP/H|0049|Venomoth}}{{MSP/H|0269|Dustox}}{{MSP/H|0414|Mothim}}|Psybeam|Psychic|Special|65|100|20||}}
+{{learnlist/breed8|{{MSP/H|0193|Yanma}}{{MSP/H|0469|Yanmega}}{{MSP/H|0207|Gligar}}{{MSP/H|0472|Gliscor}}{{MSP/H|0291|Ninjask}}{{MSP/H|0329|Vibrava}}{{MSP/H|0330|Flygon}}{{MSP/H|0402|Kricketune}}|Screech|Normal|Status|&mdash;|85|40||}}
+{{learnlist/breed8|{{MSP/H|0012|Butterfree}}|Tailwind|Flying|Status|&mdash;|&mdash;|15||}}
+{{learnlist/breedf/8|Ledyba|Bug|Flying|2}}
+
+====By [[Move Tutor|tutoring]]====
+{{learnlist/tutorh/8|Ledyba|Bug|Flying|2}}
+{{learnlist/tutor8null}}
+{{learnlist/tutorf/8|Ledyba|Bug|Flying|2}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg grass color}}; border: 3px solid #{{tcg grass color dark}}"
+|-
+! style="background: #{{tcg grass color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg grass color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Slam}}
+| style="background:#fff; {{roundybr|5px}}" | [[Ledyba (Skyridge 73)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Bug|type2=Flying}}
+{{Spindata/Trozei|col=6|type=Bug|ndex=165|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Bug|ndex=165
+|body=1
+|rate=12.1
+|area=Mist-Rise Forest
+|P1=I'm so glad you're on my side!
+|P2=I'm in big trouble! I've lost half my HP.
+|P3=I can't keep up... I have no energy left at all.
+|PL=Yay, I leveled up! I get happy seeing others level, too!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Bug|ndex=165
+|body=1
+|rate=8.2
+|IQ=F
+}}
+|-
+{{Spindata/PSMD|col=6|type=Bug|ndex=165
+|coset=2
+|conto={{p|Mime Jr.}}
+|recruitment=Find Ledyba's precious belonging
+|P1=*punch punch* Look out for Ledyba's punch!
+|P2=I'm about to keel over…
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Bug
+|group=Bug
+|assist=Bug
+|field=Tackle
+|fieldpower=1
+|past=NA
+|num=093
+|browser=It flings gooey blobs that make Pokémon Slowed.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Bug
+|att=1
+|def=2
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Bug|ndex=165 f
+|walk=1.97
+|hp=45
+|attack=65
+|defense=49
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Bug|ndex=165
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Bug|ndex=165|num=674
+|min=30
+|max=85
+|raisemaxlevel=5
+|skill=Crowd Control
+|skilldesc=Increases damage when there are more Ledyba in the puzzle area.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Bug|ndex=165
+|buddy=1
+|candy=Ledyba
+|hatch=N/A
+|evocandy=25
+|stamina=120
+|attack=72
+|defense=118
+|fast={{m|Tackle}}, {{m|Bug Bite}}
+|special={{m|Silver Wind}}, {{m|Swift}}, {{m|Aerial Ace}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Bug
+|type2=Flying
+|pictype=art
+|no1=0165
+|name1=Ledyba
+|type1-1=Bug
+|type2-1=Flying
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 18}}
+|no2=0166
+|name2=Ledian
+|type1-2=Bug
+|type2-2=Flying}}
+
+===Sprites===
+{{Spritebox/Header|type=Bug|type2=Flying}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=165}}
+{{Spritebox/3|ndex=165}}
+{{Spritebox/4/Gender|ndex=165}}
+{{Spritebox/5/Gender|ndex=165|no_v2=y}}
+{{Spritebox/6/Gender|ndex=165|crop=64}}
+{{Spritebox/7/Gender|ndex=165|crop=66}}
+<!--{{Spritebox/8/BDSP/Gender|ndex=165}}-->
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME/Gender|ndex=0165}}
+{{Spritebox/Footer|165|Ledyba}}
+
+==In animation==
+[[File:Ledyba anime.png|thumb|250px|Ledyba in {{aniseries|XY}}]]
+[[File:Ledyba Egg.png|thumb|A Ledyba {{pkmn|Egg}} in {{aniseries|AG}}]]
+===Major appearances===
+Multiple Ledyba debuted in ''[[PK04|Pikachu's Rescue Adventure]]''. [[Misty's Togepi]] saw them and curiously followed them. Later on, [[Ash's Pikachu]] and the other Pokémon were saved by the same group from falling out of a tree stump and down a cliff.
+
+Six Ledyba made their animated series debut in ''[[EP128|The Whistle Stop]]'', under the ownership of [[Arielle]], who controlled them with her whistle. They were targeted in one of {{TRT}}'s schemes.
+
+In ''[[PK27|Pikachu and the Pokémon Music Squad]]'', multiple Ledyba were living in the forest.
+
+===Minor appearances===
+In ''[[EP146|Tricks of the Trade]]'', a Ledyba was at the [[Pokémon Swap Meet]] in [[Palmpona]].
+
+Multiple {{pkmn2|wild}} Ledyba appeared in ''[[EP180|Houndoom's Special Delivery]]''.
+
+Multiple Ledyba appeared in ''[[The Legend of Thunder!]]''.
+
+In ''[[M08|Lucario and the Mystery of Mew]]'', multiple Ledyba were living in the [[Tree of Beginning]].
+
+In ''[[DP030|Some Enchanted Sweetening!]]'', a Ledyba was lured in by the [[Honey]] that [[Cheryl]] had slathered onto a tree. Additional Ledyba also appeared in a [[boss fantasy]] in the same episode, but said boss fantasy was [[DP030#Dub edits|cut]] from the [[dub]] due to it containing suggestive material.
+
+A Ledyba appeared in ''[[DP031|The Grass-Type Is Always Greener!]]''.
+
+Multiple Ledyba appeared in ''[[M11|Giratina and the Sky Warrior]]''.
+
+In ''[[DP099|A Trainer and Child Reunion!]]'', a Ledyba lived in the forest where [[Aaron]]'s training center was located.
+
+Multiple Ledyba appeared in ''[[DP138|Strategy Begins at Home!]]''.
+
+In ''[[M13|Zoroark: Master of Illusions]]'', multiple Ledyba were living in [[Crown City]]. A few of them attacked {{OBP|Zorua|M13}} in surrounding him, angry for what {{OBP|Zoroark|M13}} did to the city. Before a fight could break out, {{OBP|Celebi|M13}} calmed the attackers.
+
+In ''[[M16|Genesect and the Legend Awakened]]'', multiple Ledyba were living in [[Pokémon Hills]].
+
+A Ledyba appeared in [[BWS01]].
+
+In ''[[XY054|Facing the Grand Design!]]'', multiple Ledyba were living near [[Grace Tower]].
+
+In ''[[XY077|A Relay in the Sky!]]'', a Ledyba and a {{p|Hoppip}} competed in the [[Pokémon Sky Relay]].
+
+In ''[[SM008|Lillie's Egg-xhilarating Challenge!]]'', a Ledyba was playing in {{an|Lillie}}'s garden. It reappeared in ''[[SM030|The Ol' Raise and Switch!]]''.
+
+In ''[[SM018|A Seasoned Search!]]'', three Ledyba were attracted by {{TP|Mallow|Bounsweet}}'s {{m|Sweet Scent}}, which was intended to attract an {{p|Oricorio}}.
+
+Two Ledyba appeared in a fantasy in ''[[SM029|Lulled to La-La Land!]]''.
+
+In ''[[M20|I Choose You!]]'', six Ledyba flew over the [[Shamouti Island]] area.
+
+In ''[[SM046|Deceiving Appearances!]]'', two Ledyba were seen at [[Aether Paradise]].
+
+A {{pkmn|Trainer}}'s Ledyba appeared in ''[[SM081|A Young Royal Flame Ignites!]]''.
+
+Two Trainers' Ledyba appeared in ''[[M21|The Power of Us]]''.
+
+Three Ledyba appeared in ''[[SM090|Securing the Future!]]'', with two under the ownership of different Trainers and the third being {{pkmn2|wild}}. They joined the rest of [[Alola]] in showering {{an|Necrozma}} with light so it could return to its {{DL|List of Pokémon with form differences|Necrozma|true form}}.
+
+A Ledyba appeared in a fantasy in ''[[SM096|Don't Ignore the Small Stufful!]]''.
+
+A Trainer's Ledyba appeared in ''[[SM103|Heart of Fire! Heart of Stone!]]''.
+
+In ''[[SM129|Battle Royal 151!]]'', a Trainer's Ledyba competed in the [[Battle Royal]] preliminary round of the [[Manalo Conference]] but ended up losing.
+
+A Trainer's Ledyba appeared in ''[[SM140|Z-Move Showdown!]]''.
+
+A Ledyba appeared in a flashback in ''[[JN032|Time After Time!]]''.
+
+Multiple Ledyba appeared in a fantasy in ''[[JN033|Trade, Borrow, and Steal!]]''.
+
+A Trainer's Ledyba appeared in ''[[JN049|To Train, or Not to Train!]]''. It reappeared in ''[[JN087|Breaking the Ice!]]''.
+
+A Trainer's Ledyba appeared in ''[[HZ094|The Pokémon Center Lady]]''.
+
+===Pokédex entries===
+{{Animedexheader|Johto}}
+{{Animedexbody|EP128|Ledyba|Ash's Pokédex|Ledyba, the Five Star Pokémon. These naturally gentle {{t|Bug}} types gather in groups during cold weather to keep warm.}}
+{{Animedexfooter/Pokémon|Johto}}
+
+==In the manga==
+[[File:Giovanni Ledyba PM.png|thumb|130px|Ledyba in Pokémon Pocket Monsters]]
+===Pokémon Adventures===
+Three Ledyba debuted in ''[[PS090|The Legend]]'', where they were seen flying while {{adv|Green}} finished her message to {{adv|Silver}} in [[Johto]].
+
+{{adv|Professor Oak}} has a Ledyba, [[nickname]]d Bach, which debuted in ''[[PS094|Elekid Incorporated]]''.
+
+A Ledyba is one of the Pokémon {{adv|Crystal}} mentions she {{pkmn2|caught}} for Professor Oak at Elm's Laboratory in ''[[PS118|Three Cheers for Chikorita]]''.
+
+A Ledyba appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+A Ledyba appeared with its {{pkmn|Trainer}} at the Mini-game Corner in ''[[PS553|Sylveon Enchants]]''.
+
+A Trainer's Ledyba appeared in ''[[PASM04|The Decision and the Tournament of Six]]''.
+
+===Pokémon Gold & Silver: The Golden Boys===
+A Ledyba appeared in the intro of ''[[GB01|Let's Go! The Journey Towards The Championship]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+A Ledyba appeared in [[GDZ35]].
+
+Multiple Ledyba appeared in [[GDZ36]].
+
+===Pokémon Pocket Monsters===
+{{PPM|Giovanni}} used a Ledyba in ''[[PM081|Showdown at the Radio Tower!!]]''.
+
+==In the TCG==
+{{main|Ledyba (TCG)}}
+
+==Trivia==
+* Ledyba's {{pkmn|category}} name in Japanese is いつつぼし ''itsutsuboshi'' (five spots); in most other languages, including English, 星 ''hoshi'' is translated literally as "star", despite being the term used to refer to a ladybug's spots.
+* Ledyba is tied with {{p|Mantyke}} for having the lowest base {{stat|Attack}} stat of all {{type|Flying}} Pokémon.
+** In addition, Ledyba is tied with {{p|Spearow}}, {{p|Hoothoot}}, {{p|Taillow}}, {{p|Wingull}}, {{p|Starly}} and {{p|Pikipek}} for the lowest base {{stat|Defense}} of all Flying-type Pokémon.
+* Ledyba could not learn any {{type|Bug}} or {{type|Flying}} moves until Generation III. Therefore, a Ledyba in Generation II could not receive [[same-type attack bonus|STAB]] unless it possessed the appropriate {{m|Hidden Power}}.
+** Its level up learnset contained only {{type|Normal}} and {{type|Psychic}} moves until Generation IV. It did not contain any {{type|Bug}} moves until Generation IV or any {{type|Flying}} moves until Generation VII.
+* Ledyba can be seen as a parallel to {{p|Spinarak}}. Both of them are {{type|Bug}} {{cat|Generation II Pokémon}}. Ledyba is exclusive to [[Pokémon Gold and Silver Versions|Pokémon Silver]] and [[Pokémon HeartGold and SoulSilver Versions|SoulSilver]] while Spinarak is exclusive to [[Pokémon Gold and Silver Versions|Pokémon Gold]] and [[Pokémon HeartGold and SoulSilver Versions|HeartGold]]. Ledyba is [[matutinal]] while Spinarak is [[nocturnal]] in said games. Additionally, their rarity is also reversed, with Ledyba being more common in [[Pokémon FireRed and LeafGreen Versions|Pokémon LeafGreen]], and Spinarak in [[Pokémon FireRed and LeafGreen Versions|Pokémon FireRed]]. Both were also added to the expanded {{safari|Hoenn}} in {{v2|Emerald}}, both can only be obtained by breeding their evolved forms in [[Pokémon Diamond and Pearl Versions|Pokémon Diamond, Pearl]], {{v2|Platinum}}, [[Pokémon Black and White Versions|Black, and White]], and both Pokémon have had their {{pkmn|Egg}} designs revealed. Additionally, in [[Pokémon Black and White Versions 2|White 2]] its evolved form swarms on {{rt|22|Unova}} while Spinarak's evolved form does so in [[Pokémon Black and White Versions 2|Black 2]].
+
+===Concept and development===
+[[File:Spr 2d 202.png|thumb|150px|right|Early design of Ledyba]]
+Ledyba appeared with a green color palette in the {{game|Gold and Silver|s}} {{pkmn|Gold and Silver Spaceworld '97 demo|Spaceworld '97 demo}}
+
+===Merchandise===
+* Ledyba was featured as a French spinning top in the [[2001 McDonald's promotional Pokémon toys]].
+
+===Origin===
+Ledyba seems to be based on a {{wp|Coccinellidae|ladybug}}, particularly the {{wp|Harmonia axyridis|Asian ladybeetle}} or {{wp|Coccinella septempunctata|seven-spot ladybird}} due to its bright red color and black spots. Like Ledyba, many real ladybugs form large swarms during cold weather and secrete fluid from their leg joints as a defense mechanism.
+
+Its {{pkmn|category}}, Five Star Pokémon, may come from the Japanese name for seven-spot ladybird, which is literally called 七星瓢虫 ''seven-star ladybug''.
+
+====Name origin====
+Ledyba and Rediba may come from ''ladybug'' or ''ladybird'' and ''red''.
+
+==In other languages==
+{{Other languages|type=Bug|type2=Flying
+|ja=レディバ ''Rediba''|jameaning=From ''{{wp|Coccinellidae|ladybug}}'' or ''ladybird'' and ''red''
+|fr=Coxy|frmeaning=From ''coccinelle'' (ladybug)
+|es=Ledyba|esmeaning=Same as English name
+|de=Ledyba|demeaning=Same as English name
+|it=Ledyba|itmeaning=Same as English name
+|ko=레디바 ''Ledyba''|komeaning=Transcription of Japanese name 
+|zh_cmn=芭瓢蟲 / 芭瓢虫 ''Bāpiáochóng''|zh_cmnmeaning=From the partial transcription of the Japanese name and 瓢蟲 / 瓢虫 ''piáochóng'' (ladybug)
+|zh_yue=芭瓢蟲 ''Bāpìuhchùhng''|zh_yuemeaning=From the partial transcription of the Japanese name and 瓢蟲 ''pìuhchùhng'' (ladybug)
+|pt_br=Ledyba|pt_brmeaning=Same as English name
+|hi=लेडिबा ''Ledyba''|himeaning=Transcription of English name
+|ru=Ледиба ''Lediba''|rumeaning=Transcription of English name
+|th=เรดิบา ''Rediba''|thmeaning=Transcription of Japanese name
+}}
+<br clear="left">
+
+==External links==
+{{Links/2|ndex=0165|name=Ledyba|url=ledyba}}
+
+{{PokémonPrevNext/Head|type=Bug|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Bug|species=Ledyba|prevnum=0164|prev=Noctowl|nextnum=0166|next=Ledian}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Pokémon that appeared in the animated series before their game debut]]
+[[Category:Shadow Pokémon in Pokémon XD]]
+
+[[de:Ledyba]]
+[[es:Ledyba]]
+[[fr:Coxy]]
+[[it:Ledyba]]
+[[ja:レディバ]]
+[[zh:芭瓢虫]]

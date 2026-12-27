@@ -1,0 +1,721 @@
+{{PokémonPrevNext/Head|type=Fairy}}
+{{PokémonPrevNext/GO|species=Flabébé}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=0668|prev=Pyroar|nextnum=0670|next=Floette|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Flabébé
+|jname=フラベベ
+|jtranslit=Furabebe
+|tmname=Flabebe
+|forme=5
+|form1=Red Flower
+|form2=Yellow Flower
+|form3=Orange Flower
+|form4=Blue Flower
+|form5=White Flower
+|image2=HOME0669Y.png
+|image3=HOME0669O.png
+|image4=HOME0669B.png
+|image5=HOME0669W.png
+|category=Single Bloom
+|typebox=1
+|type1=Fairy
+|abilityn=d
+|ability1=Flower Veil
+|abilityd=Symbiosis
+|ndex=0669
+|height-ftin=0'04"
+|height-m=0.1
+|weight-lbs=0.2
+|weight-kg=0.1
+|egggroupn=1
+|egggroup1=Fairy
+|gendercode=254
+|eggcycles=20
+|evtotal=1
+|evsd=1
+|expyield=61
+|lv100exp=1,000,000
+|color=White
+|catchrate=225
+|body=04
+|generation=6
+|friendship=70
+}}
+'''Flabébé''' ([[List of Japanese Pokémon names|Japanese]]: '''フラベベ''' ''Flabebe'') is a {{type|Fairy}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] into {{p|Floette}} starting at [[level]] 19, which evolves into {{p|Florges}} when exposed to a [[Shiny Stone]]. Flabébé also has five separate [[#Form data|forms]], each named for the color of its flower: '''Red Flower''', '''Yellow Flower''', '''Orange Flower''', '''Blue Flower''', and '''White Flower'''.
+
+==Biology==
+Flabébé is a small, {{wp|fairy}}-like {{OBP|Pokémon|species}}. Its head, upper torso, and stubby arms are white, and its lower body is light green, ending in a {{wp|Peduncle (botany)|peduncle}}-like tail. It has beady eyes, a small, pointed nose, a pink blush mark on each cheek, and heart-shaped ears. It wears a crown made of interwoven yellow pollen balls. Flabébé is a female-only species with no male counterpart, as well as one of the [[List of Pokémon by height|shortest]] and [[List of Pokémon by weight|lightest Pokémon]] in existence.
+
+Notably, Flabébé is usually seen riding a flower, called a "Fairy Flower" in the {{aniseries|XY}} episode ''[[XY027|To Find a Fairy Flower!]]''. The flower has a short, light green peduncle with three small leaves, three {{wp|stamen}}s with rounded, yellow anthers, a yellow {{wp|Gynoecium|pistil}}, and five rounded petals, which can be red, yellow, orange, blue, or white. After birth, it will immediately search around for a flower that has the shape and color it wants; once it finds the one, Flabébé will care for it for the rest of its life. The flower that Flabébé holds is so intrinsically connected to Flabébé that it is thought to be a part of its body. The different forms of Flabébé are described as particularly fond of certain flower colors, except for White Flower Flabébé.
+
+Flabébé is able to draw forth the power hidden within flowers in order to use a variety of [[move]]s and fend for itself; in return, it gives them some of its own energy. From the flower it holds, Flabébé collects a special pollen with healing properties to craft its crown and directs power to float upward in currents of air. As seen in the {{aniseries|JN}} episode ''[[JN066|Under Color of Darkness!]]'', Flabébé becomes unable to properly float around if one of the petals on its flower falls off.
+
+Prior to [[Generation VII]], Flabébé and its evolved forms were the [[Signature Ability|only known Pokémon]] that could have {{a|Flower Veil}} and {{a|Symbiosis}} as {{Abilities}}.
+
+===Forms===
+Flabébé has five separate forms: Red Flower, Yellow Flower, Orange Flower, Blue Flower, and White Flower.
+
+According to [[Professor Oak's Pokémon Holo Caster]] and [[Gurkinn]] in ''[[JN025|A Festival Reunion!]]'', White Flower Flabébé is particularly rare and difficult to find.
+
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{fairy color}}; {{roundy|10px}} border: 3px solid #{{fairy color dark}}"
+|-
+| Red Flower
+|-
+| style="{{roundy|120px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0669.png|100px]]
+|}
+|
+{| style="background: #{{fairy color}}; {{roundy|10px}} border: 3px solid #{{fairy color dark}}"
+|-
+| Yellow Flower
+|-
+| style="{{roundy|120px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0669Y.png|100px]]
+|}
+|
+{| style="background: #{{fairy color}}; {{roundy|10px}} border: 3px solid #{{fairy color dark}}"
+|-
+| Orange Flower
+|-
+| style="{{roundy|120px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0669O.png|100px]]
+|}
+|
+{| style="background: #{{fairy color}}; {{roundy|10px}} border: 3px solid #{{fairy color dark}}"
+|-
+| Blue Flower
+|-
+| style="{{roundy|120px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0669B.png|100px]]
+|}
+|
+{| style="background: #{{fairy color}}; {{roundy|10px}} border: 3px solid #{{fairy color dark}}"
+|-
+| White Flower
+|-
+| style="{{roundy|120px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0669W.png|100px]]
+|}
+|}
+
+===Evolution===
+Flabébé evolves into {{p|Floette}}, which evolves into {{p|Florges}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Fairy
+|pictype=art
+|no1=0669
+|name1=Flabébé
+|type1-1=Fairy
+|evo1=
+|no2=0670
+|name2=Floette
+|type1-2=Fairy
+|evo2=
+|no3=0671
+|name3=Florges
+|type1-3=Fairy}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fairy}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=068|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It draws out and controls the hidden power of flowers. The flower Flabébé holds is most likely part of its body.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=When it finds a flower it likes, it dwells on that flower its whole life long. It floats in the wind's embrace with an untroubled heart.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=It draws out and controls the hidden power of flowers. The flower Flabébé holds is most likely part of its body.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=When it finds a flower it likes, it dwells on that flower its whole life long. It floats in the wind's embrace with an untroubled heart.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|num1=100|label1={{gameIcon|US}}{{gameIcon|UM}}:|reg2=Kanto}}
+{{Dex/NE|[[Pokémon Sun and Moon|Sun, Moon]], {{LGPE|Let's Go, Pikachu!, and Let's Go, Eevee!}}}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It's not safe without the power of a flower, but it will keep traveling around until it finds one with the color and shape it wants.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Flabébé wears a crown made from pollen it's collected from its flower. The crown has hidden healing properties.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Generation VIII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=145|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=038|reg5=Hyperspace}}
+{{Dex/Form|Red Flower}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=This Pokémon can draw forth the power hidden within blooming wild flowers. It is particularly fond of red flowers.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Flabébé rides a red flower. Immediately after birth, this Pokémon begins flying around in search of a flower it likes.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=This Pokémon can draw forth the power hidden within blooming wild flowers. It is particularly fond of red flowers.}}
+{{Dex/Form|Yellow Flower}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=This Flabébé rides a yellow flower. The Pokémon is defenseless and vulnerable before it has found and received power from a flower.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It unleashes a variety of moves by drawing forth the power hidden within flowers. This Pokémon is particularly fond of yellow flowers.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=This Flabébé rides a yellow flower. The Pokémon is defenseless and vulnerable before it has found and received power from a flower.}}
+{{Dex/Form|Orange Flower}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=This Flabébé rides an orange flower. On its head, it wears a crown of pollen that has healing properties.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It receives strength from flowers and gives them some of its energy in return. This Pokémon likes orange flowers best of all.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It receives strength from flowers and gives them some of its energy in return. This Pokémon likes orange flowers best of all.}}
+{{Dex/Form|Blue Flower}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=Once it finds a flower it likes, this Pokémon will spend the rest of its life taking care of its flower. This Flabébé rides a blue flower.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon likes blue flowers best of all. It floats upward using the power emanating from its flower and bobs along lightly through the air.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=This Pokémon likes blue flowers best of all. It floats upward using the power emanating from its flower and bobs along lightly through the air.}}
+{{Dex/Form|White Flower}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=This Flabébé rides a white flower. The wind blows this Pokémon around as it drifts in search of flower gardens.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=When evening falls, it searches out a place blooming with flowers of the same white color as itself, and then it goes to sleep.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=When evening falls, it searches out a place blooming with flowers of the same white color as its own flower, and then it goes to sleep.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{fairy color dark}}; background:#{{fairy color}}; font-size:80%; border-radius: 10px"
+|-
+| style="{{roundy|20px}} border:2px solid #{{fairy color dark}}; background:#{{fairy color light}}| [[File:Pokédex Image Flabébé USUM.png|x200px]]
+| style="{{roundy|20px}} border:2px solid #{{fairy color dark}}; background:#{{fairy color light}}| [[File:Pokédex Image Flabébé-Yellow USUM.png|x200px]]
+| style="{{roundy|20px}} border:2px solid #{{fairy color dark}}; background:#{{fairy color light}}| [[File:Pokédex Image Flabébé-Orange USUM.png|x200px]]
+|-
+| Red Flower Flabébé in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+| Yellow Flower Flabébé in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+| Orange Flower Flabébé in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+|-
+| style="{{roundy|20px}} border:2px solid #{{fairy color dark}}; background:#{{fairy color light}}| [[File:Pokédex Image Flabébé-Blue USUM.png|x200px]]
+| style="{{roundy|20px}} border:2px solid #{{fairy color dark}}; background:#{{fairy color light}}| [[File:Pokédex Image Flabébé-White USUM.png|x200px]]
+|style="border:2px solid #{{fairy color light}}; background:#{{fairy color light}} | [[File:Pokédex Image Flabébé SV.png|x200px]]
+|-
+| Blue Flower Flabébé in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+| White Flower Flabébé in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+| Flabébé in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=fairy}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Route]]s {{rtn|4|Kalos}} and {{rtn|7|kalos}} (yellow flowers) <small>('''Yellow/Orange/White Flowers''')</small><br>{{rt|4|Kalos}} (red flowers) <small>('''Red/Orange/White Flowers''')</small><br>{{rt|7|kalos}} (tall grass) <small>('''Orange/White Flowers''')</small><br>{{rt|7|kalos}} (purple flowers) <small>('''Blue/Orange/White Flowers''')</small>}}
+{{Availability/Entry2/None||v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Melemele Meadow]] <small>('''Yellow Flower''')</small><br>[[Melemele Meadow]] ([[SOS Battle]]) <small>('''Yellow/Orange/White Flowers''')</small><br>{{pkmn|breeding|Breed}} {{p|Floette}} <small>('''Red/Blue Flowers''')</small>}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area One)|Area One]], [[South Province (Area Four)|Area Four]] <small>('''All Flowers''')</small><br>East Province: [[East Paldean Sea]] <small>('''All Flowers''')</small><br>West Province: [[West Province (Area One)|Area One]] <small>('''All Flowers''')</small><br>[[Tera Raid Battle]]s ({{DL|List of 1★ Tera Raid Battles (Paldea)|Flabébé|1★}}) <small>('''Red Flower''')</small>}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area=[[Saison Canal]] <small>('''Red Flower''' & '''Yellow Flower''')</small><br>'''[[Vert District]]:'''<br>[[Vert Street]], [[Vert Sector 4]], [[Vert Sector 7]], [[Vert Sector 8]] <small>('''Red Flower''')</small><br>[[Vert Street]] <small>('''Yellow Flower''')</small><br>[[Vert Sector 6]] <small>('''Blue Flower''')</small><br>[[Vert Sector 3]] <small>('''White Flower''')</small><br>'''[[Bleu District]]:'''<br>[[Bleu Sector 8]] <small>('''Orange Flower''')</small><br>[[Bleu Sector 7]] <small>('''Blue Flower''')</small><br>[[Aymlis Park]], [[Bleu Sector 4]] <small>('''White Flower''')</small><br>'''[[Magenta District]]:'''<br>[[Magenta Sector 4]], [[Magenta Sector 6]] <small>('''Red Flower''')</small><br>[[Magenta Sector 1]] <small>('''Yellow Flower''')</small><br>[[Magenta Sector 8]] <small>('''Orange Flower''')</small><br>[[Magenta Sector 4]] <small>('''White Flower''')</small><br>'''[[Rouge District]]:'''<br>[[North Boulevard]], [[Rouge Sector 5]], [[Rouge Sector 8]], [[Wild Zone 3]] <small>('''Red Flower''')</small><br>[[Rouge Sector 5]] <small>('''Yellow Flower''')</small><br>[[Rouge Sector 6]] <small>('''Blue Flower''')</small><br>'''[[Jaune District]]:'''<br>[[Jaune Sector 2]], [[Jaune Sector 5]] <small>('''Red Flower''')</small><br>[[Jaune Sector 3]], [[Jaune Sector 8]], [[Jaune Sector 9]], [[Jaune Sector 11]] <small>('''Yellow Flower''')</small><br>[[Jaune Sector 2]], [[Jaune Sector 3]], [[Jaune Sector 9]] <small>('''Orange Flower''')</small><br>[[Jaune Sector 2]], [[Jaune Sector 3]], [[Jaune Sector 5]] <small>('''Blue Flower''')</small><br>[[Jaune Sector 2]] <small>('''White Flower''')</small>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (2★ & 3★ [[List of Fairy-type hyperspace wild zones|Fairy-type wild zones]]) <small>('''Colored Flowers''')</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fairy}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Sky-High Ruins#Stage 4|Sky-High Ruins: Stage 4]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Leafy Expanse#Royal Garden|Leafy Expanse: Royal Garden]] <small>(All Areas)</small>, [[Dark Land#Boundless Prairie|Dark Land: Boundless Prairie]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Zygarde Sea]], [[Greninja Sea]], [[Zygarde Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 262]]<br>Event: [[Pokémon Safari/2015-Feb. 2018#24th release|''Pokémon Safari'']] <small>(24th release; Winking)</small>}}
+{{Availability/Entry1|1|v=GO|color={{GO color}}|t=FFF|area={{wp|Europe}}, {{wp|Middle East}}, and {{wp|Africa}} <small>('''Red Flower''')</small><br>{{wp|Americas}} and {{wp|Greenland}} <small>('''Yellow Flower''')</small><br>{{wp|Asia-Pacific}} <small>('''Blue Flower''')</small><br>{{wp|Worldwide}} <small>('''Orange/White Flowers''')</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Region/Language|type=Fairy}}
+{{eventAvail|{{gameabbrev9|SV}}|Pokémon Center Birthday Flabébé|All|Online|5|November 18, 2022 to January 31, 2024|link=List of event Pokémon distributions in Pokémon Scarlet and Violet#Pokémon Center Birthday Flabébé}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Fairy
+|HP=44
+|Attack=38
+|Defense=39
+|SpAtk=61
+|SpDef=79
+|Speed=42}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Fairy
+|Normal=100
+|Flying=100
+|Fighting=50
+|Ground=100
+|Rock=100
+|Bug=50
+|Poison=200
+|Ghost=100
+|Steel=200
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=0
+|Dark=50
+|Fairy=100
+|notes=yes
+|fairy=yes
+|newdragon=1}}
+
+===Learnset===
+Flabébé is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Flabébé|Fairy|Fairy|6}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Vine Whip|Grass|Physical|45|100|25}}
+{{learnlist/level9|6|Fairy Wind|Fairy|Special|40|100|30||'''}}
+{{learnlist/level9|10|Safeguard|Normal|Status|—|—|25}}
+{{learnlist/level9|15|Razor Leaf|Grass|Physical|55|95|25}}
+{{learnlist/level9|20|Wish|Normal|Status|—|—|10}}
+{{learnlist/level9|22|Magical Leaf|Grass|Special|60|—|20}}
+{{learnlist/level9|24|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/level9|28|Petal Blizzard|Grass|Physical|90|100|15}}
+{{learnlist/level9|33|Synthesis|Grass|Status|—|—|5}}
+{{learnlist/level9|37|Misty Terrain|Fairy|Status|—|—|10}}
+{{learnlist/level9|41|Moonblast|Fairy|Special|95|100|15||'''}}
+{{learnlist/level9|45|Petal Dance|Grass|Special|120|100|10}}
+{{learnlist/level9|48|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/levelf/9|Flabébé|Fairy|Fairy|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Flabébé|Fairy|Fairy|6}}
+{{learnlist/levelZA|1|10|Vine Whip|Grass|Physical|45|6}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|6|9|Fairy Wind|Fairy|Special|40|6||'''}}
+{{learnlist/levelZA|10|13|Safeguard|Normal|Status|—|12}}
+{{learnlist/levelZA|15|18|Razor Leaf|Grass|Physical|55|6}}
+{{learnlist/levelZA|18|21|Draining Kiss|Fairy|Special|50|7||'''}}
+{{learnlist/levelZA|20|23|Wish|Normal|Status|—|12}}
+{{learnlist/levelZA|22|25|Magical Leaf|Grass|Special|60|6}}
+{{learnlist/levelZA|26|29|Charm|Fairy|Status|—|10}}
+{{learnlist/levelZA|33|36|Synthesis|Grass|Status|—|15}}
+{{learnlist/levelZA|40|43|Energy Ball|Grass|Special|90|8}}
+{{learnlist/levelZA|54|57|Solar Beam|Grass|Special|120|12}}
+{{learnlist/levelf/9|Flabébé|Fairy|Fairy|6}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Flabébé|Fairy|Fairy|6}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM019|Disarming Voice|Fairy|Special|40|—|15||'''}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20}}
+{{learnlist/tm9|TM037|Draining Kiss|Fairy|Special|50|100|10||'''}}
+{{learnlist/tm9|TM041|Stored Power|Psychic|Special|20|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM079|Dazzling Gleam|Fairy|Special|80|100|10||'''}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM131|Pollen Puff|Bug|Special|90|100|15}}
+{{learnlist/tm9|TM132|Baton Pass|Normal|Status|—|—|40}}
+{{learnlist/tm9|TM137|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tm9|TM139|Misty Terrain|Fairy|Status|—|—|10}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM206|Petal Blizzard|Grass|Physical|90|100|15}}
+{{learnlist/tm9|TM227|Alluring Voice|Fairy|Special|80|100|10||'''}}
+{{learnlist/tmf/9|Flabébé|Fairy|Fairy|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Flabébé|Fairy|Fairy|6}}
+{{learnlist/tmZA|TM006|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM042|Giga Drain|Grass|Special|75|9}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM110|Chilling Water|Water|Special|50|7}}
+{{learnlist/tmZA|TM115|Trailblaze|Grass|Physical|40|6}}
+{{learnlist/tmZA|TM128|Seed Bomb|Grass|Physical|35|7}}
+{{learnlist/tmZA|TM151|Petal Dance|Grass|Special|40|10}}
+{{learnlist/tmf/9|Flabébé|Fairy|Fairy|6}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Flabébé|Fairy|Fairy|6}}
+{{learnlist/breed9|{{MSP/H|0035|Clefairy}}{{MSP/H|0036|Clefable}}{{MSP/H|0039|Jigglypuff}}{{MSP/H|0040|Wigglytuff}}{{MSP/H|0311|Plusle}}{{MSP/H|0312|Minun}}|Copycat|Normal|Status|—|—|20|grid=6}}
+{{learnlist/breed9|{{MSP/H|0546|Cottonee}}{{MSP/H|0547|Whimsicott}}|Endeavor|Normal|Physical|—|100|5|grid=6}}
+{{learnlist/breed9|{{MSP/H|0702|Dedenne}}|Tearful Look|Normal|Status|—|—|20|*|grid=6}}
+{{learnlist/breedf/9|Flabébé|Fairy|Fairy|6}}
+
+====By {{pkmn2|event}}s====
+{{learnlist/eventh/9|Flabébé|Fairy|Fairy|6}}
+{{learnlist/event9|{{DL|List of event Pokémon distributions in Pokémon Scarlet and Violet|Pokémon Center Birthday Flabébé}}|Celebrate|Normal|Status|—|—|40}}
+{{learnlist/eventf/9|Flabébé|Fairy|Fairy|6}}
+
+===Side game data===
+{{Spindata/Head|type=Fairy}}
+{{Spindata/PSMD|col=6|type=Fairy|ndex=669
+|coset=3
+|conto={{p|Swellow}}
+|recruitment=Introduced by {{p|Talonflame}}
+|P1=I draw upon flowers with their hidden powers to follow me and serve me! ♪
+|P2=Ahh… My flower's going to shrivel up…
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Fairy|ndex=669
+|walk=2.08
+|hp=46
+|attack=68
+|defense=50
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Fairy|ndex=669
+|power=1
+}}
+|-
+{{Spindata/Shuffle|col=3|type=Fairy|ndex=669|num=383
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Quirky
+|skilldesc=Sometimes erases one extra matching Pokémon elsewhere.
+}}
+{{Spindata/Shuffle|col=3|type=Fairy|ndex=669Winking|num=383
+|form=Winking
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Mega Boost++
+|skilldesc=Fills the Mega Gauge of same type of Pokémon even more.
+|amelia=2
+}}
+|-
+{{Spindata/GO|col=6|type=Fairy|ndex=669
+|hatch=N/A
+|buddy=3
+|candy=Flabébé
+|evocandy=25
+|stamina=127
+|attack=108
+|defense=120
+|fast= {{m|Vine Whip}}, {{m|Tackle}}
+|special= {{m|Dazzling Gleam}}, {{m|Petal Blizzard}}, {{m|Psychic}}
+}}
+|}
+
+===Form data===
+Flabébé has five separate forms, each with one of five different flower colors: Red Flower, Yellow Flower, Orange Flower, Blue Flower, and White Flower. The flower color is maintained through [[Evolution]] into {{p|Floette}} and then {{p|Florges}}, and cannot be changed. Hatched Flabébé have the same flower color as their mother.
+
+In {{g|Ultra Sun and Ultra Moon}}, Red and Blue Flower Flabébé can only be obtained by {{pkmn|breeding}} Red and Blue Flower Floette, respectively. In all other games in which the Flabébé evolutionary line is present, all forms of Flabébé can be caught in the wild.
+
+In the [[Generation VI]] and {{gen|VII}} games, Flabébé and its evolved forms can only have their [[Hidden Ability]] {{a|Symbiosis}} if caught in the [[Friend Safari]] or through [[SOS Battle]]s, respectively. This means that Orange and White Flower Flabébé, Floette, and Florges cannot have their Hidden Ability in Generation VI, and the same is true for Blue Flower Flabébé, Floette, and Florges caught in Generation VII.
+
+In Pokémon GO, the various forms of Flabébé, and by extension their evolutionary forms, have varied appearances depending on which region the game is at: Yellow Flower Flabébé is found in the Americas, while Red Flower Flabébé is found in Asia-Pacific regions and Blue Flower Flabébé is found in Europe, Africa, and the Middle-East. Orange and White Flower Flabébé are technically found everywhere, but are considered rare spawns.
+
+In {{g|Super Mystery Dungeon}}, only Red Flower Flabébé is available.
+
+{| class="roundy" style="margin:auto; text-align:center; background:#FFF" width="225px"
+|-
+| class="roundy" width="20%" style="background:#{{red color light}}" | Red Flower<br>[[File:HOME669.png|100px]]<br>{{color|000|Flabébé}}
+| class="roundy" width="20%" style="background:#{{yellow color light}}" | Yellow Flower<br>[[File:HOME669Y.png|100px]]<br>{{color|000|Flabébé}}
+| class="roundy" width="20%" style="background:#{{orange color light}}" | Orange Flower<br>[[File:HOME669O.png|100px]]<br>{{color|000|Flabébé}}
+| class="roundy" width="20%" style="background:#{{blue color light}}" | Blue Flower<br>[[File:HOME669B.png|100px]]<br>{{color|000|Flabébé}}
+| class="roundy" width="20%" style="background:#{{white color light}}" | White Flower<br>[[File:HOME669W.png|100px]]<br>{{color|000|Flabébé}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Fairy
+|pictype=art
+|no1=0669
+|name1=Flabébé
+|type1-1=Fairy
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 19}}
+|no2=0670
+|name2=Floette
+|type1-2=Fairy
+|evo2={{Bag/s|Shiny Stone|SV}}<br>{{color2|000|Shiny Stone}}
+|no3=0671
+|name3=Florges
+|type1-3=Fairy
+}}
+
+===Sprites===
+{{Spritebox/Header|type=fairy}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6/5Forms|ndex=669|form1=Y|form2=O|form3=B|form4=W|crop=75|no_v2=y}}
+{{Spritebox/7/5Forms|ndex=669|form1=Y|form2=O|form3=B|form4=W|crop=72}}
+{{Spritebox/NA|gen=VIII|is=yes}}
+<!--{{Spritebox/9/5Forms|ndex=0669|form1=Y|form2=O|form3=B|form4=W}}-->
+{{Spritebox/HOME/5Forms|ndex=0669|form1=Y|form2=O|form3=B|form4=W}}
+{{Spritebox/Footer|669|Flabébé}}
+
+==In animation==
+[[File:Goh Flabébé.png|thumb|250px|Flabébé in {{aniseries|JN}}]]
+===Main series===
+====Major appearances====
+Yellow Flower Flabébé debuted in ''[[XYS01|Mega Evolution Special I]]'', where [[Mairin]] {{pkmn2|caught}} her with the aid of her {{p|Chespin}}, [[Chespie]], and [[nickname]]d her Bébé.
+
+In ''[[XY027|To Find a Fairy Flower!]]'', {{OBP|Grey|XY027}}'s Red Flower Flabébé lost her Fairy Flower, prompting her to attach herself to {{an|Bonnie}}'s hair until she and {{ashfr|her friends}} found a new Fairy Flower.
+
+An Orange Flower Flabébé debuted in ''[[XY039|Summer of Discovery!]]'', under the ownership of {{an|Shauna}}. In ''[[XY060|A Showcase Debut!]]'', she and {{TP|Shauna|Bulbasaur}} competed in the [[Coumarine City]] {{pkmn|Showcase}}.
+
+In ''[[JN025|A Festival Reunion!]]'', [[Goh]] caught one Blue, Yellow, Red, and Orange Flower {{DL|List of Goh's Pokémon|Flabébé}} each in [[Shalour City]]. A White Flower Flabébé also appeared in the episode, marking the form's animated series debut. The episode ended with Goh running after her to catch her, which he was revealed to have succeeded at in ''[[JN031|The Cuteness Quotient!]]''. In ''[[JN066|Under Color of Darkness!]]'', all of the Flabébé evolved into Floette, and Goh released his White Flower Floette in the episode's ending.
+
+====Minor appearances====
+Red Flower and Orange Flower Flabébé debuted in ''[[XY001|Kalos, Where Dreams and Adventures Begin!]]''.
+
+Multiple Orange Flower, Yellow Flower, and Blue Flower Flabébé appeared in the opening sequence of ''[[M17|Diancie and the Cocoon of Destruction]]''. This movie also marked the Blue Flower Flabébé's debut.
+
+In ''[[XY054|Facing the Grand Design!]]'', multiple Red Flower, Orange Flower, Yellow Flower, and Blue Flower Flabébé were living near [[Grace Tower]]. This episode also marked the main series debuts of the Blue Flower and Yellow Flower Flabébé.
+
+A Red Flower Flabébé appeared in a fantasy in ''[[SM006|A Shocking Grocery Run!]]''.
+
+Multiple Flabébé appeared in ''[[M20|I Choose You!]]''.
+
+An Orange Flower Flabébé appeared in ''[[JN046|Getting More Than You Battled For!]]''.
+
+A White Flower Flabébé appeared in ''[[JN066|Under Color of Darkness!]]''.
+
+Two White Flower Flabébé appeared in ''[[HZ044|The Plan to Capture Rayquaza]]''.
+
+A Flabébé appeared in [[HZ142]].
+
+<gallery>
+Grey Flabébé.png|A Red Flower Flabébé in {{aniseries|XY}}
+Mairin Bébé.png|A Yellow Flower Flabébé in {{aniseries|XY}}
+Shauna Flabébé.png|An Orange Flower Flabébé in {{aniseries|XY}}
+Goh Flabébé Blue Flower.png|A Blue Flower Flabébé in {{aniseries|JN}}
+Goh Flabébé White Flower.png|A White Flower Flabébé in {{aniseries|JN}}
+</gallery>
+
+====Pokédex entries====
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY027|Flabébé|Serena's Pokédex|Flabébé, the Single Bloom Pokémon. Flabébé chooses a favorite flower at the beginning of its life and takes care of it from then on.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===POKÉTOON===
+[[File:Red Orange Blue Flower Flabébé PT.png|thumb|250px|Red, Orange, and Blue Flower Flabébé in [[POKÉTOON]]]]
+Multiple Flabébé (two Red and Orange Flower, three Blue Flower, and one White Flower) appeared in ''[[PT12|My Gogoat Journey]]''. One of each, except White Flower, were under the ownership of a Trainer.
+{{-}}
+
+==In the manga==
+[[File:Trevor Flabébé Adventures.png|thumb|100px|A Red Flower Flabébé in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+A Red Flower Flabébé appeared in ''[[PS549|An X-cuse to Come Out and Play]]'', under the ownership of {{adv|Trevor}}. After losing her flower in ''[[PS567|Morphing Manectric]]'', she replaced it with a blue flower by ''[[PS574|Tying Trevenant]]''. She later evolved into a Floette after defeating [[Aliana]]'s {{p|Diggersby}}.
+
+<gallery>
+Trevor Blue Flabébé Adventures.png|A Blue Flower Flabébé in [[Pokémon Adventures]]
+</gallery>
+{{-}}
+
+==In the TCG==
+{{main|Flabébé (TCG)}}
+
+==Other appearances==
+==={{DetPikMov}}===
+Multiple Flabébé appeared in all of its forms in {{DetPikMov}}.
+
+==Trivia==
+* Flabébé is the only Pokémon with a {{wp|Diacritic|diacritical mark}} in its English name.
+* Flabébé is the first original {{type|Fairy}} {{OBP|Pokémon|species}} in the [[National Pokédex]], as {{p|Clefairy}} was not a Fairy type between [[Generation I]] and [[Generation V]].
+* Flabébé is the only Pokémon that [[List of Pokémon that evolve at or above a certain level|evolves starting at]] level 19. 
+* Flabébé is tied with Roaming Form {{p|Gimmighoul}} for being the smallest Pokémon overall: both have a height of 0.1&nbsp;m and a weight of 0.1&nbsp;kg.
+** Flabébé is tied with {{p|Cutiefly}} and {{p|Comfey}} for the [[List of Pokémon by height|shortest]] Fairy-type Pokémon.
+** Flabébé is the [[List of Pokémon by weight|lightest]] {{type|Fairy}} Pokémon.
+* In the [[Battle Chateau]], Baroness Francine's Flabébé uses the [[cry]] of Floette.
+* Excluding [[Mega Evolution]]s, Flabébé and its [[Evolution]]s are the only Fairy-type Pokémon introduced prior to [[Generation VIII]] that cannot be obtained in any Generation VIII game.
+* In {{g|GO}}, most flower colors of Flabébé are [[List of Pokémon by availability in Pokémon GO#Region-exclusive Pokémon|region-exclusive]]: Red Flower Flabébé is generally found in {{wp|Europe}}, the {{wp|Middle East}}, and {{wp|Africa}}, Blue Flower Flabébé in the {{wp|Asia-Pacific}} region, and Yellow Flower Flabébé in the {{wp|Americas}} and {{wp|Greenland}}. White Flower Flabébé and Orange Flower Flabébé are generally found worldwide.
+
+===Origin===
+Flabébé appears to be based on {{wp|fairy|fairies}} and {{wp|nymph}}s, in particular {{wp|Antheia}} due to its flower {{wp|Wreath (attire)|wreath}}-like "crown" upon its head, as well as possibly {{wp|Chloris (nymph)|Chloris}}. It may have also been inspired by the concept of insect {{wp|pollination}}, considering its small stature and grasp upon the flower's female organ, the {{wp|Stigma (botany)|stigma}} — its wreath also resembles the clumps of {{wp|pollen}} that gathers on the bodies of pollinator insects.
+
+====Name origin====
+Flabébé may be a combination of フラワー ''furawā'' (flower) and ''bébé'' (French for "baby").
+
+==In other languages==
+{{Other languages|type=fairy|type2=fairy
+|ja=フラベベ ''Flabebe''|jameaning=From ''flower'' and ''bébé'' (French for "baby")
+|fr=Flabébé|frmeaning=Same as English/Japanese name
+|es=Flabébé|esmeaning=Same as English/Japanese name
+|de=Flabébé|demeaning=Same as English/Japanese name
+|it=Flabébé|itmeaning=Same as English/Japanese name
+|ko=플라베베 ''Flabebe''|komeaning=Transcription of English/Japanese name
+|zh_cmn=花蓓蓓 ''Huābèibèi''|zh_cmnmeaning=From 花 ''huā'' (flower), 蓓 ''bèi'' (bud), and similar to the Japanese name
+|zh_yue=花蓓蓓 ''Fāpúihpúih''|zh_yuemeaning=From 花 ''fā'' (flower), 蓓 ''púih'' (bud), and similar to the Japanese name
+|pt_br=Flabébé|pt_brmeaning=Same as English/Japanese name
+|hi=फ़्लबेबे ''Flabébé''|himeaning=Transcription of English/Japanese name
+|ru=Флабебе ''Flabebe''|rumeaning=Transcription of English name
+|th=ฟลาเบเบ ''Flabebe''|thmeaning=Transcription of Japanese name
+}}
+
+<div style="display:inline-block">
+''Red Flower''
+{{langtable
+| color = {{fairy color}}
+| bordercolor = {{red color}}
+| ja = あかいはな ''{{tt|Akai Hana|Red Flower}}''
+| zh_yue = 紅花 ''{{tt|Hùhng Fā|Red Flower}}''
+| zh_cmn = 紅花 / 红花 ''{{tt|Hóng Huā|Red Flower}}''
+| fi = Punakukka
+| fr = Fleur Rouge
+| de = Rotblütler
+| hi = रेड फ़्लावर ''Red Flower''
+| id = Bunga Merah
+| it = Fiore Rosso
+| ko = 빨간 꽃 ''{{tt|Ppalgan Kkot|Red Flower}}''
+| pl = Czerwony Kwiat
+| pt_br = Flor Vermelha
+| es = Flor Roja
+| tr = Kırmızı Çiçek
+| vi = Bông hoa màu đỏ
+| ca = Flor Vermella
+}}
+</div>
+<div style="display:inline-block">
+''Yellow Flower''
+{{langtable
+|color={{fairy color}}|bordercolor={{yellow color}}
+|ja=きいろのはな ''{{tt|Ki-iro no Hana|Yellow Flower}}''
+|zh_yue=黃花 ''{{tt|Wòhng Fā|Yellow Flower}}''
+|zh_cmn=黃花 / 黄花 ''{{tt|Huáng Huā|Yellow Flower}}''
+|fr=Fleur Jaune
+|de=Gelbblütler
+|hi=येलो फ़्लावर ''Yellow Flower''
+|id=Bunga Kuning
+|it=Fiore Giallo
+|ko=노란 꽃 ''{{tt|Noran Kkot|Yellow Flower}}''
+|pl=Żółty Kwiat
+|pt_br=Flor Amarela
+|es=Flor Amarilla
+|tr=Sarı Çiçek
+|vi = Bông hoa màu vàng
+}}
+</div>
+<div style="display:inline-block">
+''Orange Flower''
+{{langtable
+|color={{fairy color}}|bordercolor={{orange color}}
+|ja=オレンジいろのはな ''{{tt|Orenji-iro no Hana|Orange Flower}}''
+|zh_yue=橙花 ''{{tt|Cháang Fā|Orange Flower}}''
+|zh_cmn=橙花 ''{{tt|Chéng Huā|Orange Flower}}''
+|fi=Oranssi kukka
+|fr=Fleur Orange
+|de=Orangeblütler
+|hi=ऑरेंज फ़्लावर ''Orange Flower''
+|id=Bunga Oranye
+|it=Fiore Arancione
+|ko=오렌지색 꽃 ''{{tt|Orenji-saek Kkot|Orange Flower}}''
+|pl=Pomarańczowy Kwiat
+|pt_br=Flor Laranja
+|es=Flor Naranja
+|tr=Turuncu Çiçek
+|vi = Bông hoa màu cam
+|ca = Flor Taronja
+}}
+</div>
+<div style="display:inline-block">
+''Blue Flower''
+{{langtable
+|color={{fairy color}}|bordercolor={{blue color}}
+|ja=あおいはな ''{{tt|Aoi Hana|Blue Flower}}''
+|zh_yue=藍花 ''{{tt|Làahm Fā|Blue Flower}}''
+|zh_cmn=藍花 / 蓝花 ''{{tt|Lán Huā|Blue Flower}}''
+|fr=Fleur Bleue
+|de=Blaublütler
+|hi=ब्लू फ़्लावर ''Blue Flower''
+|id=Bunga Biru
+|it=Fiore Blu
+|ko=파란 꽃 ''{{tt|Paran Kkot|Blue Flower}}''
+|pl=Niebieski Kwiat
+|pt_br=Flor Azul
+|es=Flor Azul
+|tr=Mavi Çiçek
+|vi = Bông hoa màu xanh
+}}
+</div>
+<div style="display:inline-block">
+''White Flower''
+{{langtable
+|color={{fairy color}}|bordercolor={{white color}}
+|ja=しろいはな ''{{tt|Shiroi Hana|White Flower}}''
+|zh_yue=白花 ''{{tt|Baahk Fā|White Flower}}''
+|zh_cmn=白花 ''{{tt|Bái Huā|White Flower}}''
+|fi=Valkokukka
+|fr=Fleur Blanche
+|de=Weißblütler
+|hi=व्हाइट फ़्लावर ''White Flower''
+|id=Bunga Putih
+|it=Fiore Bianco
+|ko=하얀 꽃 ''{{tt|Hayan Kkot|White Flower}}''
+|pl=Biały Kwiat
+|pt_br=Flor Branca
+|es=Flor Blanca
+|ca = Flor Blanca
+|tr=Beyaz Çiçek
+|vi = Bông hoa màu trắng
+}}
+</div>
+<!--==References==
+{{reflist}}-->
+
+==Related articles==
+* [[List of Pokémon with form differences]]
+
+==External links==
+{{Links/6|ndex=0669|name=Flabébé|url=flabebe}}
+
+{{PokémonPrevNext/Head|type=Fairy}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=0668|prev=Pyroar|nextnum=0670|next=Floette}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category: Pokémon in the Poni Pokédex]]
+
+[[de:Flabébé]]
+[[es:Flabébé]]
+[[fr:Flabébé]]
+[[it:Flabébé]]
+[[ja:フラベベ]]
+[[zh:花蓓蓓]]

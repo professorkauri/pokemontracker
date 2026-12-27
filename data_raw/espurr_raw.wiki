@@ -1,0 +1,505 @@
+{{PokémonPrevNext/Head|type=Psychic}}
+{{PokémonPrevNext/GO|species=Espurr}}
+{{PokémonPrevNext/Pokémon|type=Psychic|prevnum=0676|prev=Furfrou|nextnum=0678|next=Meowstic|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Espurr
+|jname=ニャスパー
+|jtranslit=Nyasupā
+|tmname=Nyasper
+|category=Restraint
+|typebox=1
+|type1=Psychic
+|abilityn=d
+|ability1=Keen Eye
+|ability2=Infiltrator
+|abilityd=Own Tempo
+|ndex=0677
+|height-ftin=1'00"
+|height-m=0.3
+|weight-lbs=7.7
+|weight-kg=3.5
+|egggroupn=1
+|egggroup1=Field
+|gendercode=127
+|eggcycles=20
+|evtotal=1
+|evsp=1
+|expyield=71
+|lv100exp=1,000,000
+|color=Gray
+|catchrate=190
+|body=06
+|generation=6
+|friendship=70
+}}
+'''Espurr''' ([[List of Japanese Pokémon names|Japanese]]: '''ニャスパー''' ''Nyasper'') is a {{type|Psychic}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] into {{p|Meowstic}} starting at level 25. The [[Meowstic (Pokémon)#Form data|form]] it evolves into depends on its [[gender]].
+
+==Biology==
+[[File:Espurr XY concept art.png|thumb|left|200px|[[:a:Category:Concept art from Pokémon X and Y|Concept art]] featuring Espurr from {{g|X and Y|}}]]
+Espurr is a bipedal, feline {{OBP|Pokémon|species}}. Its fur is a pale gray with white tips on its ears and white paws. There are tousled tufts of fur on its head, cheeks, shoulders, chest, and hips. It has wide, pale purple eyes with darker purple pupils, a tiny nose, and a small mouth. When its mouth is open, two pointed teeth can be seen on its upper jaw. Its tail is fluffy and slightly curled.
+
+Espurr's ears are quite large in proportion to its body and folded. Beneath its ears are two ring-shaped yellow organs. These organs emit Espurr's intense psychic powers. It has no control over its power, and it would leak out if the ears were not sheltering the organs. It has enough psychic energy to create a blast radius of 300 feet (90 meters). This psychic energy can send even a wrestler flying. While its blank expression barely changes, beneath it is an intense struggle, trying so hard to control its psychic powers. Espurr can fall unconscious if its psychic power builds up too much.
+{{left clear}}
+
+===Evolution===
+Espurr evolves into {{p|Meowstic}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox/1branch2
+|type1=Psychic
+|no1=0677
+|name1=Espurr
+|type1-1=Psychic
+|evo1a=[[File:Male icon HOME.png|link=Gender|x20px]]<br><small>{{color2|000|Gender|Male}}</small>
+|no2a=0678
+|name2a=Meowstic
+|form2a=Male
+|art2a=0678Meowstic-Male
+|type1-2a=Psychic
+|evo1b=[[File:Female icon HOME.png|link=Gender|x20px]]<br><small>{{color2|000|Gender|Female}}</small>
+|no2b=0678
+|name2b=Meowstic
+|form2b=Female
+|art2b=0678Meowstic-Female
+|type1-2b=Psychic}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|X and Y}}: [[Emma]]'s closest friend is an Espurr she named Mimi (Japanese: '''もこお''' ''Mokō''). It helps Emma, [[Looker]], and the {{player}} several times during the [[Looker Bureau]] post-game plot.
+* {{g|Legends: Z-A}}: Mimi reappears with Emma, set five years after the events of X and Y. Due to being mildly sick, it can't use its psychic powers to the fullest at the time.
+* {{g|Super Mystery Dungeon}}: Espurr is one of the {{mdc|students|smd}} who live in [[Serene Village]]. She is clever, reliable, and able to use her telepathy to communicate with others through long distances throughout the game. Unlike the rest of the students, she doesn't have a family and lives alone.
+
+===Pokédex entries===
+{{Dex/Header|type=Psychic}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=114|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=The organ that emits its intense psychic power is sheltered by its ears to keep power from leaking out.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It has enough psychic energy to blast everything within {{tt|300 feet|90 meters}} of itself, but it has no control over its power.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=The organ that emits its intense psychic power is sheltered by its ears to keep power from leaking out.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It has enough psychic energy to blast everything within {{tt|300 feet|90 meters}} of itself, but it has no control over its power.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=208|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and {{pkmn|Legends: Arceus}}}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Though Espurr's expression never changes, behind that blank stare is an intense struggle to contain its devastating psychic power.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=There's enough psychic power in Espurr to send a wrestler flying, but because this power can't be controlled, Espurr finds it troublesome.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=104|reg4=Lumiose|num4=043|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It keeps its ears covered to prevent the intense psychic power in its body from escaping, but it falls unconscious if this power builds too much.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Behind an Espurr’s expressionless face is a frantic struggle to contain psychic power.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It keeps its intense psychic power from leaking out by using its ears to cover the organs emitting that power.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{psychic color dark}}; background:#{{psychic color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{psychic color light}}; background:#{{psychic color light}} | [[File:Pokédex Image Espurr SV Blueberry.png|x200px]]
+|-
+| Espurr in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=psychic}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=fff|t2=FFF|area={{rt|6|Kalos}}, [[Friend Safari]] ([[Friend Safari#Psychic-type Safari|Psychic]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area={{rt|5|Galar}}, [[Hammerlocke Hills]], [[Motostoke Riverbank]]<br>[[Watchtower Ruins/Dens|Watchtower Ruins]], [[Stony Wilderness/Dens|Stony Wilderness]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 3.0.0+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Coastal Biome]], [[Canyon Biome]]<br>[[Tera Raid Battle]]s ({{DL|List of 1★ Tera Raid Battles (Blueberry Academy)|Espurr|1★}})}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Vert District]]:''' [[Vert Sector 8]]<br>'''[[Bleu District]]:''' [[Bleu Sector 4]]<br>'''[[Magenta District]]:''' [[Wild Zone 9]]<br>'''[[Rouge District]]:''' [[Rouge Sector 4]], [[Rouge Sector 6]], [[Rouge Sector 7]], [[Wild Zone 3]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★ & 4★ [[List of Psychic-type hyperspace wild zones|Psychic-type wild zones]], 5★ unknown hyperspace wild zones via [[Mega Dimension#Special scans|special scan]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Psychic}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Mountain of Order#Stage 2|Mountain of Order: Stage 2]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Fairy Land#Flowery Wooded Dell|Fairy Land: Flowery Wooded Dell]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 11|Area 11: Stage 05]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Mimikyu Sea]], [[Greninja Sea]], [[Mimikyu Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Elsewhere Forest]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Puerto Blanco|Puerto Blanco: Stage 1]]<br>[[Blau Salon|Blau Salon: Stage 418]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[PML arc]] (''{{DL|PML arc|Chapter 20: Shifting Shadows}}''): {{sync|Calem|Espurr}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Psychic
+|HP=62
+|Attack=48
+|Defense=54
+|SpAtk=63
+|SpDef=60
+|Speed=68
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=psychic
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=200
+|Ghost=200
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=50
+|Ice=100
+|Dragon=100
+|Dark=200
+|Fairy=100
+}}
+
+===Learnset===
+Espurr is available in {{pkmn|Scarlet and Violet}} Version 3.0.0+ and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Espurr|Psychic|Psychic|6}}
+{{learnlist/level9|1|Scratch|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|3|Fake Out|Normal|Physical|40|100|10}}
+{{learnlist/level9|6|Disarming Voice|Fairy|Special|40|—|15}}
+{{learnlist/level9|9|Confusion|Psychic|Special|50|100|25||'''}}
+{{learnlist/level9|18|Covet|Normal|Physical|60|100|25}}
+{{learnlist/level9|21|Psybeam|Psychic|Special|65|100|20||'''}}
+{{learnlist/level9|30|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/level9|30|Reflect|Psychic|Status|—|—|20}}
+{{learnlist/level9|33|Psyshock|Psychic|Special|80|100|10||'''}}
+{{learnlist/levelf/9|Espurr|Psychic|Psychic|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Espurr|Psychic|Psychic|6}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|1{{tt|*|Version 2.0.0 onwards}}|10|Teleport|Psychic|Status|—|7}}
+{{learnlist/levelZA|6|9|Disarming Voice|Fairy|Special|40|6}}
+{{learnlist/levelZA|9|12|Confusion|Psychic|Special|50|6||'''}}
+{{learnlist/levelZA|13|16|Fake Tears|Dark|Status|—|10}}
+{{learnlist/levelZA|15|18|Swift|Normal|Special|60|5}}
+{{learnlist/levelZA|21|24|Psybeam|Psychic|Special|65|6||'''}}
+{{learnlist/levelZA|30|33|Light Screen|Psychic|Status|—|12}}
+{{learnlist/levelZA|30|33|Reflect|Psychic|Status|—|12}}
+{{learnlist/levelZA|36|39|Psyshock|Psychic|Special|80|8||'''}}
+{{learnlist/levelf/9|Espurr|Psychic|Psychic|6}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Espurr|Psychic|Psychic|6}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20}}
+{{learnlist/tm9|TM003|Fake Tears|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM016|Psybeam|Psychic|Special|65|100|20||'''}}
+{{learnlist/tm9|TM019|Disarming Voice|Fairy|Special|40|—|15}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM054|Psyshock|Psychic|Special|80|100|10||'''}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM074|Reflect|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM094|Dark Pulse|Dark|Special|80|100|15}}
+{{learnlist/tm9|TM098|Skill Swap|Psychic|Status|—|—|10}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM109|Trick|Psychic|Status|—|100|10}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10||'''}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15}}
+{{learnlist/tm9|TM127|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM140|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/tm9|TM161|Trick Room|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM178|Gravity|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM218|Expanding Force|Psychic|Special|80|100|10||'''}}
+{{learnlist/tm9|TM228|Psychic Noise|Psychic|Special|75|100|10||'''}}
+{{learnlist/tmf/9|Espurr|Psychic|Psychic|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Espurr|Psychic|Psychic|6}}
+{{learnlist/tmZA|TM003|Psyshock|Psychic|Special|80|8||'''}}
+{{learnlist/tmZA|TM006|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/tmZA|TM008|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM020|Play Rough|Fairy|Physical|90|8}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8||'''}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8||'''}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM090|Dark Pulse|Dark|Special|80|8}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM130|Charge Beam|Electric|Special|50|6}}
+{{learnlist/tmZA|TM141|Fake Out|Normal|Physical|40|3}}
+{{learnlist/tmf/9|Espurr|Psychic|Psychic|6}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Espurr|Psychic|Psychic|6}}
+{{learnlist/breed9|{{MSP/H|0190|Aipom}}{{MSP/H|0424|Ambipom}}{{MSP/H|0572|Minccino}}{{MSP/H|0573|Cinccino}}|Tickle|Normal|Status|—|100|20|grid=7}}
+{{learnlist/breed9|{{MSP/H|0194|Wooper}}{{MSP/H|0194-Paldea|Wooper}}{{MSP/H|0195|Quagsire}}{{MSP/H|0980|Clodsire}}{{MSP/H|0206|Dunsparce}}{{MSP/H|0982|Dudunsparce}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0287|Slakoth}}{{MSP/H|0289|Slaking}}{{MSP/H|0323|Camerupt}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}{{MSP/H|0734|Yungoos}}{{MSP/H|0735|Gumshoos}}{{MSP/H|0775|Komala}}{{MSP/H|0909|Fuecoco}}{{MSP/H|0910|Crocalor}}{{MSP/H|0911|Skeledirge}}{{MSP/H|0915|Lechonk}}{{MSP/H|0916|Oinkologne}}{{tt|*|Skeledirge learns Yawn on its own only Version 2.0.1 onwards}}|Yawn|Normal|Status|—|—|10|grid=7}}
+{{learnlist/breedf/9|Espurr|Psychic|Psychic|6}}
+
+===Side game data===
+{{Spindata/Head|type=Psychic}}
+{{Spindata/PSMD|col=6|type=Psychic|ndex=677
+|coset=3
+|conto={{p|Deerling}}, {{p|Meowstic}} (♂), {{p|Goomy}}
+|recruitment=Visit a dungeon with a student after clearing the [[Ancient Barrow]]
+|P1=Try not to aim too high, or you'll get hurt. Relax and be yourself.
+|P2=Uhhh... I just want to close my eyes...
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Psychic|ndex=677
+|walk=2.08
+|hp=51
+|attack=71
+|defense=50
+|speed=60
+}}
+|-
+{{Spindata/Picross|col=6|type=Psychic|pokemon=Espurr
+|skill=Freeze Time
+|maxsize=10
+|rank=Normal
+|activation=Anytime
+|recovery=00:30
+|effect=It makes the time stop for a while.
+|uses=2
+|duration=10 sec
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Psychic|ndex=677
+|power=1
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Psychic|ndex=677|num=013
+|min=40
+|max=90
+|raisemaxlevel=5
+|skill=Opportunist
+|skilldesc=Rarely increases damage.
+|swapper={{sk|Sleep Charm}}
+|psb=[[Blau Salon|Main stage 418]]
+}}
+|-
+{{Spindata/GO|col=6|type=Psychic|ndex=677
+|hatch=10 km
+|buddy=3
+|candy=Espurr
+|evocandy=50
+|stamina=158
+|attack=120
+|defense=114
+|fast= {{m|Confusion}}, {{m|Scratch}}
+|special= {{m|Psyshock}}, {{m|Energy Ball}}, {{m|Psychic}}
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Psychic|ndex=677|pdex=062
+|dex=If you happened upon a floating boulder in [[Elsewhere Forest|the forest]], that was likely the work of Espurr training to get better control over their {{t|psychic}} powers!}}
+|}
+
+===Evolution data===
+{{Evobox/1branch2
+|type1=Psychic
+|no1=0677
+|name1=Espurr
+|type1-1=Psychic
+|evo1a={{Bag/s|Rare Candy|SV}} + [[File:Male icon HOME.png|link=Gender|32px]]<br>{{color2|000|Level|Level 25}}<br><small>({{color2|000|Gender|male}})</small>
+|no2a=0678
+|name2a=Meowstic
+|form2a=Male
+|art2a=0678Meowstic-Male
+|type1-2a=Psychic
+|evo1b={{Bag/s|Rare Candy|SV}} + [[File:Female icon HOME.png|link=Gender|32px]]<br>{{color2|000|Level|Level 25}}<br><small>({{color2|000|Gender|female}})</small>
+|no2b=0678
+|name2b=Meowstic
+|form2b=Female
+|art2b=0678Meowstic-Female
+|type1-2b=Psychic}}
+
+===Sprites===
+{{Spritebox/Header|type=psychic}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6|ndex=677|crop=59}}
+{{Spritebox/7|ndex=677|crop=59}}
+{{Spritebox/8|ndex=677}}
+<!--{{Spritebox/9|ndex=0677}}-->
+{{Spritebox/HOME|ndex=0677}}
+{{Spritebox/Footer|677|Espurr}}
+
+==In animation==
+[[File:Mimi Horizons.png|thumb|250px|Espurr in {{aniseries|HZ}}]]
+===Main series===
+====Major appearances====
+Espurr debuted in ''[[XY014|Seeking Shelter from the Storm!]]'', where it was the sole resident of an abandoned mansion belonging to its deceased owner {{OBP|Lacy|XY014}}.
+
+[[Emma]] has an Espurr [[nickname]]d Mimi, which first appeared in ''[[HZ113|Mega Evolution - Ult]]''. It uses its psychic powers to help her around the [[Looker Bureau]].
+
+====Minor appearances====
+A {{pkmn|Trainer}}'s Espurr appeared in ''[[XY039|Summer of Discovery!]]'' and ''[[XY041|Foggy Pokémon Orienteering!]]'', and in a picture in ''[[XY042|Battling Into the Hall of Fame!]]''. It was one of the Pokémon that participated in the [[Pokémon Summer Camp]].
+
+An Espurr appeared in ''[[XY040|Day Three Blockbusters!]]''.
+
+Two Espurr appeared in a flashback in ''[[XY045|Splitting Heirs!]]'', under the ownership of two brothers, {{OBP|Blake|XY045}} and {{OBP|Heath|XY045}}.
+
+An Espurr appeared in ''[[XY062|The Future Is Now, Thanks to Determination!]]''.
+
+A Trainer's Espurr appeared in ''[[XY091|A Performance Pop Quiz!]]''.
+
+Two Espurr appeared in ''[[XY092|Cloudy Fate, Bright Future!]]''. One was under the ownership of a {{tc|Psychic}}, while the other was owned by a Trainer.
+
+An Espurr appeared in ''[[XY105|Party Dancecapades!]]'', under the ownership of a [[Pokémon Performer]] participating in [[Monsieur Pierre]]'s dance party.
+
+Three Espurr appeared in ''[[M19|Volcanion and the Mechanical Marvel]]'' as residents of the [[Nebel Plateau]].
+
+A Trainer with three Espurr appeared in ''[[XY129|Kalos League Passion with a Certain Flare!]]''.
+
+A Trainer's Espurr appeared in ''[[XY138|The First Day of the Rest of Your Life!]]''.
+
+Two Espurr appeared in ''[[HZ040|Farewell, Sprigatito?]]'' at [[Marnya's house]].
+
+A Trainer's Espurr appeared in ''[[HZ056|Liko vs. Rika! Towards the Battle's End]]''.
+
+A Trainer's Espurr appeared in [[HZ147]].
+
+====Pokédex entries====
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY014|Espurr|Ash's Pokédex|Espurr, the Restraint Pokémon. Espurr's {{t|Psychic}} energy can travel hundreds of feet, blasting everything around it.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===Pokémon Generations===
+[[File:Mimi PG.png|thumb|250px|Espurr in [[Pokémon Generations]]]]
+[[Emma]]'s Espurr, [[nickname]]d {{DL|Emma|Pokémon|Mimi}}, appeared in ''[[PG17|The Investigation]]''. It accompanied [[Looker]] on a search of [[Lumiose City]] as he was searching for Essentia. Mimi's affection towards Essentia provided the proof for Looker that she was Emma in disguise, and Mimi later led him towards her. Mimi later damaged the Expansion Suit, freeing Emma.
+
+===POKÉTOON===
+An Espurr appeared in ''[[PT12|My Gogoat Journey]]'', under the ownership of a Trainer.
+
+An Espurr appeared in ''[[PT19|Another Day with Gardevoir]]''.
+{{-}}
+
+==In the manga==
+[[File:Emma Mimi Adventures.png|thumb|150px|Espurr in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Espurr debuted in ''[[PS558|What Does Charmander Do When It Dozes]]'', where it appeared by a café and clothing shop in [[Lumiose City]] seemingly alone.
+
+A {{tc|Team Flare Grunt}} used four Espurr with different expressions to stall {{adv|Y}}, {{adv|Tierno}}, and {{adv|Shauna}} in ''[[PS566|Overthrowing a Tyrunt]]''. In ''[[PS567|Morphing Manectric]]'', [[Cassius]] arrived and helped the three Trainers with his {{p|Gourgeist}}, catching three of the Espurr in its arms. Later, [[Emma]] was shown to have found the last Espurr after it had gotten {{status|confusion|confused}}, adopting it and [[nickname|nicknaming]] it Mimi.
+
+An Espurr appeared in ''[[PS588|Chesnaught Protects]]'' as a resident of the [[Pokémon Village]].
+{{-}}
+
+==In the TCG==
+{{main|Espurr (TCG)}}
+
+==Trivia==
+* The stock image used in the battle animations of {{m|Baby-Doll Eyes}} ([[Generation VII]] onwards), {{m|Tearful Look}}, and {{m|Mean Look}} (Generation VII onwards) appear to be based on Espurr's eyes. Despite this, Espurr is unable to learn any of these moves.
+
+===Origin===
+Espurr appears to be based on a kitten, particularly the {{wp|Scottish Fold}} breed due to its curled ears and lilac coloring. It may also be inspired by {{wp|nekomata}}, who were inspired by cats who live many years until their tail splits and they gain supernatural powers, much like when Espurr evolves into {{p|Meowstic}}.
+
+====Name origin====
+Espurr may be a combination of ''{{wp|Extrasensory perception|ESP}}'', ''{{wp|esper}}'', and ''purr''.
+
+Nyasper may be a combination of ニャー ''nyā'' (onomatopoeia of the sound cats make), and ''esper''.
+
+==In other languages==
+{{Other languages|type=psychic|type2=psychic
+|ja=ニャスパー ''Nyasper''|jameaning=From ニャー ''nyā'' (meow) and ''{{wp|esper}}''
+|fr=Psystigri|frmeaning=From ''psy'' (psychic) and ''mistigri'' (archaic term for cat)
+|es=Espurr|esmeaning=Same as English name
+|de=Psiau|demeaning=From ''Psycho'' (Psychic) and ''Miau'' (meow)
+|it=Espurr|itmeaning=Same as English name
+|ko=냐스퍼 ''Nyasper''|komeaning=Transcription of Japanese name
+|zh_cmn=妙喵 ''Miàomiāo''|zh_cmnmeaning=From 妙 ''miào'' (mysterious) and 喵 ''miāo'' (meow)
+|zh_yue=妙喵 ''Miuhmīu''|zh_yuemeaning=From 妙 ''miuh'' (mysterious) and 喵 ''mīu'' (meow)
+|pt_br=Espurr|pt_brmeaning=Same as English name
+|hi=साइकिटी ''Psykitty''|himeaning=From ''psychic'' and ''kitty''
+|ru=Эспурр ''Espurr''|rumeaning=Transcription of English name
+|th=เนียสเปอร์ ''Niatpoe''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Students (Super Mystery Dungeon)]]
+
+==External links==
+{{Links/6|ndex=0677|name=Espurr|url=espurr}}
+
+{{PokémonPrevNext/Head|type=Psychic}}
+{{PokémonPrevNext/Pokémon|type=Psychic|prevnum=0676|prev=Furfrou|nextnum=0678|next=Meowstic}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Lental Photodex]]
+
+[[de:Psiau]]
+[[es:Espurr]]
+[[fr:Psystigri]]
+[[it:Espurr]]
+[[ja:ニャスパー]]
+[[zh:妙喵]]

@@ -1,0 +1,1024 @@
+{{PokémonPrevNext/Head|type=Dark|type2=Ice}}
+{{PokémonPrevNext/GO|species=Sneasel}}
+{{PokémonPrevNext/Pokémon|type=Dark|prevnum=0214|prev=Heracross|nextnum=0216|next=Teddiursa|round=none}}
+{{PokémonPrevNext/Disambig|species=Sneasel}}
+|}
+{{Pokémon Infobox
+|name=Sneasel
+|jname=ニューラ
+|jtranslit=Nyūra
+|tmname=Nyula
+|category=Sharp Claw
+|ndex=0215
+|forme=2
+|form2=Hisuian Form
+|image2=0215Sneasel-Hisui.png
+|type1=Dark
+|type2=Ice
+|form2type1=Fighting
+|form2type2=Poison
+|height-ftin=2'11"
+|height-m=0.9
+|weight-lbs=61.7
+|weight-kg=28.0
+|weight-lbs2=59.5
+|weight-kg2=27.0
+|abilityn=d
+|ability1=Inner Focus
+|ability2=Keen Eye
+|abilityd=Pickpocket
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|evtotal=1
+|evsp=1
+|expyield=86
+|oldexp=132
+|lv100exp=1,059,860
+|gendercode=127
+|color=Black
+|formcolors=yes
+|catchrate=60
+|body=06
+|generation=2
+|friendship=35
+}}
+'''Sneasel''' ([[List of Japanese Pokémon names|Japanese]]: '''ニューラ''' ''Nyula'') is a dual-type {{2t|Dark|Ice}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s into {{p|Weavile}} when [[level]]ed up while holding a [[Razor Claw]] during the [[Time-based Evolution|night]].
+
+In [[Hisui]], Sneasel has a dual-type {{2t|Fighting|Poison}} [[regional form]], '''{{rf|Hisuian}} Sneasel'''. It evolves into {{p|Sneasler}} when [[level]]ed up while holding a Razor Claw during the day.
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for more details.)
+
+==Biology==
+Sneasel is a bipedal {{OBP|Pokémon|species}} that resembles both a cat and a weasel. It is primarily dark teal with three bright red feathers for its tail and a single one on its left ear. The ear feather is shorter on the female than on the male. The other ear is short and pointed, and it has narrow red eyes. On its forehead and chest are oval, yellow gem-like protrusions. It has red eyes with black eyelash-like markings on the edges. It has long limbs with two large, white retractable claws on its hands and feet. It is perfectly capable of using its claws to do substantial damage. Its claws are also used for climbing trees in {{DL|List of Pokémon by habitat|Forest Pokémon|boreal or sub-alpine forests}} where it lives. It can also bring out its claws to startle foes that attacked it.
+
+Sneasel is a smart, sneaky, and notoriously vicious Pokémon, and blends well into the night in order to ambush their prey. Sneasel feeds on {{pkmn|Egg}}s, such as those of {{p|Pidgey}}, that it steals from unattended nests. It uses its claws to poke a hole in the egg before slurping the contents out. It has been known to form pairs to hunt: one Sneasel will lure the parents away from their nest, while the other steals their eggs. Although the Sneasel pair works together, they will also fight over their hunt among themselves. As a result of its egg-based diet, Sneasel are despised by [[Pokémon Breeder (Trainer class)|Breeders]] to the point where they try to drive away or even outright eradicate them. Sneasel also preys on {{rf|Alolan}} {{p|Sandshrew}}, but the Sandshrew's skin is so hard that it can cause Sneasel's claws to snap off. As mentioned in [[Pokémon Sleep]], Sneasel has been observed sleeping peacefully on very rare occasions despite its savage personality. Additionally, it has been seen sleeping with its belly out and languidly washing its face.
+
+Prior to [[Generation IV]], {{m|Beat Up}} was its [[signature move]], but other Pokémon could still inherit it via {{pkmn|breeding}}.
+
+===Forms===
+Sneasel has a [[regional form]]: {{rf|Hisuian}} Sneasel.
+
+In [[Hisui]], Sneasel has a similar appearance to its [[Johto]]nian counterpart. It has a lavender body with purple colorations on its face, chest, shoulders, and forelimbs. The feathers on its tail and ear are light purple; like Johtonian Sneasel, the ear feather is shorter on the female than on the male. It has rounder eyes than its Johtonian form, although it shares the latter's gem-like protrusions, as well as the large claws on its hands and feet. The claws are tipped with poison, and are purple on its forelimbs and white on its feet.
+
+Hisuian Sneasel's sturdy and curved claws allow it to climb and travel through the walls of precipitous cliffs where it lives. The venom from the tips of its claws is capable of invading the nervous system of any prey it scratches. It has been observed that Hisuian Sneasel lacks the spitefulness of its Johtonian counterpart, and it has been theorized that differences in their environments account for the differing personalities. As a result, Hisuian Sneasel evolves into {{p|Sneasler}} instead of {{p|Weavile}}.
+
+===Evolution===
+Sneasel evolves into {{p|Weavile}}.
+
+{{rf|Hisuian}} Sneasel evolves into {{p|Sneasler}}.
+<div style="display: flex; flex-wrap: wrap; justify-content: space-evenly">
+
+<div style="max-width:100%; text-align:center;">
+'''Sneasel'''
+{{Evobox-2
+|type1=Dark
+|type2=Ice
+|pictype=art
+|no1=0215
+|name1=Sneasel
+|type1-1=Dark
+|type2-1=Ice
+|evo1=
+|no2=0461
+|name2=Weavile
+|type1-2=Dark
+|type2-2=Ice}}
+</div>
+
+<div style="max-width:100%; text-align:center;">
+'''Hisuian Sneasel'''
+{{Evobox-2
+|type1=Fighting
+|type2=Poison
+|pictype=sprite
+|no1=0215Sneasel-Hisui
+|name1=Sneasel
+|form1=Hisuian Form
+|type1-1=Fighting
+|type2-1=Poison
+|evo1=
+|no2=0903Sneasler
+|name2=Sneasler
+|type1-2=Fighting
+|type2-2=Poison}}
+</div>
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Dark|type2=Ice}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=213}}
+{{Dex/Entry1|v=Gold|entry=Its paws conceal sharp claws. If attacked, it suddenly extends the claws and startles its enemy.}}
+{{Dex/Entry1|v=Silver|entry=Vicious in nature, it drives <sc>Pidgey</sc> from their nests and feasts on the eggs that are left behind.}}
+{{Dex/Entry1|v=Crystal|entry=This cunning {{ScPkmn}} hides under the cover of darkness, waiting to attack its prey.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=Its paws conceal sharp claws. If attacked, it suddenly extends the claws and startles its enemy. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Vicious in nature, it drives <sc>Pidgey</sc> from their nests and feasts on the eggs that are left behind. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Sneasel</sc> scales trees by punching its hooked claws into the bark. This {{ScPkmn}} seeks out unguarded nests and steals eggs for food while the parents are away.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=A <sc>Sneasel</sc> scales trees by punching its hooked claws into the bark. It seeks out unguarded nests and steals eggs for food while the parents are away.}}
+{{Dex/Entry1|v=FireRed|entry=Vicious in nature, it drives <sc>Pidgey</sc> from their nests and feasts on the eggs that are left behind.}}
+{{Dex/Entry1|v=LeafGreen|entry=Its paws conceal sharp claws. If attacked, it suddenly extends the claws and startles its enemy.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=144|reg2=Johto|num2=218}}
+{{Dex/Entry1|v=Diamond|entry=It feeds on eggs stolen from nests. Its sharply hooked claws rip vulnerable spots on prey.}}
+{{Dex/Entry1|v=Pearl|entry=It is extremely vicious and will not stop attacking until its foe is incapable of moving.}}
+{{Dex/Entry1|v=Platinum|entry=A smart and sneaky Pokémon. A pair may work together to steal eggs by having one lure the parents away.}}
+{{Dex/Entry1|v=HeartGold|entry=Its paws conceal sharp claws. If attacked, it suddenly extends the claws and startles its enemy.}}
+{{Dex/Entry1|v=SoulSilver|entry=Vicious in nature, it drives <sc>Pidgey</sc> from their nests and scavenges any leftovers it can find.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=252|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=A smart and sneaky Pokémon. A pair may work together to steal eggs by having one lure the parents away.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=A smart and sneaky Pokémon, it makes its opponents flinch by suddenly showing the claws hidden in its paws.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=091|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It feeds on eggs stolen from nests. Its sharply hooked claws rip vulnerable spots on prey.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Its paws conceal sharp claws. If attacked, it suddenly extends the claws and startles its enemy.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=fff|entry=Sneasel scales trees by punching its hooked claws into the bark. This Pokémon seeks out unguarded nests and steals eggs for food while the parents are away.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=249|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=326|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=It has a cunning yet savage disposition. It waits for parents to leave their nests, and then it sneaks in to steal their eggs.}}
+{{Dex/Entry1|v=Moon|entry=It uses its claws to poke holes in eggs so it can slurp out the insides. Breeders consider it a scourge and will drive it away or eradicate it.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=They will cooperate to steal eggs from the nests of bird Pokémon, but fights break out to determine which one gets to eat the eggs.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=It blends into the dark of night to ambush its prey. Sneasel will attack Sandshrew, but its hard skin can cause Sneasel's claws to snap off.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=292|reg2=Isle of Armor|reg3=Crown Tundra|num3=028|reg4=Sinnoh|num4=144|reg5=Hisui|num5=202}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Its paws conceal sharp claws. If attacked, it suddenly extends the claws and startles its enemy.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It has a cunning yet savage disposition. It waits for parents to leave their nests, and then it sneaks in to steal their eggs.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=It feeds on eggs stolen from nests. Its sharply hooked claws rip vulnerable spots on prey.}}
+{{Dex/Entry1|v=Shining Pearl|entry=It is extremely vicious and will not stop attacking until its foe is incapable of moving.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=This Pokémon shares roots with the Sneasel of Hisui, but unlike that species, this one is spiteful in personality. [[Professor Laventon|I]] hypothesize that water and earth can affect Sneasel's mind and body.}}
+{{Dex/Form|Hisuian Form}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Its sturdy, curved claws are ideal for traversing precipitous cliffs. From the tips of these claws drips a venom that infiltrates the nerves of any prey caught in Sneasel's grasp.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=230|reg2=Kitakami|num2=170|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=This cunning Pokémon hides under the cover of darkness, waiting to attack its prey.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This is a smart and sneaky Pokémon. A pair may work together to steal eggs by having one lure the parents away.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{ice color dark}}; background:#{{dark color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="{{roundy|20px}} border:2px solid #{{ice color dark}}; background:#{{dark color light}};" | [[File:Pokédex Image Sneasel SM.png|x200px]]
+| style="{{roundy|20px}} border:2px solid #{{ice color dark}}; background:#{{dark color light}};" | [[File:Pokédex Image Sneasel-Female SM.png|x200px]]
+|-
+| Male Sneasel in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Female Sneasel in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|-
+| style="border:2px solid #{{ice color dark}}; background:#{{dark color light}}; {{roundy|5px}};" | [[File:Pokédex Image Sneasel SV.png|x200px]]
+| style="border:2px solid #{{ice color dark}}; background:#{{dark color light}}; {{roundy|5px}};" | [[File:Pokédex Image Sneasel SV Kitakami.png|x200px]]
+|-
+| Sneasel in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Sneasel in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Dark|type2=Ice}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area={{rt|28|Kanto}}, [[Mt. Silver]]{{sup/t|N}}}}
+{{Availability/Entry1|v=Crystal|area=[[Ice Path]]{{sup/t|N}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1/None|v=Emerald|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1/None|v=FireRed|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|v=LeafGreen|area=[[Icefall Cave]]}}
+{{Availability/Entry1|v=Colosseum|area=[[The Under Subway]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Route]]s {{rtn|216|Sinnoh}} and {{rtn|217|Sinnoh}}, [[Acuity Lakefront]], [[Lake Acuity]], [[Snowpoint Temple]]}}
+{{Availability/Entry1|v=Platinum|area=[[Route]]s {{rtn|216|Sinnoh}} and {{rtn|217|Sinnoh}}, [[Acuity Lakefront]], [[Lake Acuity]], [[Snowpoint Temple]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{rt|28|Kanto}}, [[Mt. Silver]]{{sup/t|N}}<br>[[Mt. Silver Cave]]}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+{{Availability/Entry1|v=Pokéwalker|color=FF3333|link=Pokéwalker|area={{pw|Icy Mountain Rd.}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area=[[Giant Chasm]]}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Giant Chasm]]<br>[[Giant Chasm]] ([[Hidden Grotto]])}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Icy Cave}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|17|Kalos}}, [[Friend Safari]] ([[Friend Safari#Ice-type Safari|Ice]] and [[Friend Safari#Dark-type Safari|Dark]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Mount Lanakila]]}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Mount Lanakila]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Route]]s {{rtn|8|Galar}} and {{rtn|10|Galar}}, [[Motostoke Riverbank]], [[Bridge Field]], [[Stony Wilderness]], [[Dusty Bowl]], [[Giant's Cap]], [[Hammerlocke Hills]]<br>[[Bridge Field/Dens|Bridge Field]], [[Giant's Cap/Dens|Giant's Cap]], [[Hammerlocke Hills/Dens|Hammerlocke Hills]], [[Stony Wilderness/Dens|Stony Wilderness]], [[West Lake Axewell/Dens|West Lake Axewell]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Slippery Slope]], [[Frostpoint Field]], [[Snowslide Slope]], [[Frigid Sea]]<br>[[Frostpoint Field/Dens|Frostpoint Field]], [[Giant's Bed/Dens|Giant's Bed]], [[Snowslide Slope/Dens|Snowslide Slope]], [[Giant's Foot/Dens|Giant's Foot]], [[Frigid Sea/Dens|Frigid Sea]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Route]]s {{rtn|216|Sinnoh}} and {{rtn|217|Sinnoh}}, [[Acuity Lakefront]], [[Lake Acuity]], [[Snowpoint Temple]]<br>[[Grand Underground]] - [[Whiteout Cave]], [[Icy Cave]], [[Glacial Cavern]] (After defeating [[Candice]])}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' [[Space-time distortion]]s <small>('''Johtonian Form''')</small><br>'''[[Coronet Highlands]]:''' near [[Celestica Trail]], near [[Primeval Grotto]], massive [[mass outbreak]]s <small>('''Hisuian Form''')</small><br>'''[[Alabaster Icelands]]:''' near [[Avalugg's Legacy]] (additional&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]), [[Glacier Terrace]], near [[Pearl Settlement]] <small>('''Hisuian Form''')}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=North Province: [[Dalizapa Passage]], [[Glaseado Mountain]] <small>('''Johtonian Form''')</small><br>North Province: [[Dalizapa Passage]] ({{t|Fighting}} {{Tera}} [[Type]]) <small>('''Johtonian Form''')</small><br>[[Area Zero]] <small>('''Johtonian Form''')</small><br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Paldea)|Sneasel|3★}}) <small>('''Johtonian Form''')</small><br>{{g|HOME}} <small>('''Hisuian Form''')</small>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Oni Mountain]], [[Chilling Waterhead]], [[Timeless Woods]] <small>('''Johtonian Form''')</small>}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Dark|type2=Ice}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 53, Endless Level 66, Forever Level 3, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Buried Relic]] (1F-4F)}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Panula Cave]], [[Sekra Range]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Blizzard Island]] (1F-20F), [[Crevice Cave]] (B1F-B10F, Lower Crevice Cave B1F-B4F), [[Mt. Avalanche]] (1F-19F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Blizzard Island]] (1F-20F), [[Crevice Cave]] (B1F-B10F, Lower Crevice Cave B1F-B4F), [[Mt. Avalanche]] (1F-19F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|color={{SoA color}}|link=Pokémon Ranger: Shadows of Almia|area=[[Almia Castle]]}}
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Iceberg Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Mt. Sorbet]], [[Ice Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Glacier: [[World Axle - B2F]] (post ending)}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Tech Area]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Yaksha]] (special), [[Nixtorm]] (special)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Wonder Area#Pokémon Outbreak!|Wonder Area: Pokémon Outbreak!]], [[Challenge Battle#The Battle for Sky and Land|Challenge Battle: The Battle for Sky and Land]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Mysterious Fountain#Stage 1|Mysterious Fountain: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Starlight Islands#Wishing Star Tower|Starlight Islands: Wishing Star Tower]] <small>(All Areas, Entrance Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Jirachi Sea]], [[Aegislash Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Arceus Sea]], [[Greninja Sea]], [[Jirachi Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Buried Relic]] (30F-34F, 36F-37F)<br/>Mystery House: [[Howling Forest]], [[Stormy Sea]], [[Silver Trench]], [[Buried Relic]], [[Solar Cave]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Ultra 1)<br>[[Snowdrop Tundra]], [[Greengrass Isle]]<sup>Expert</sup> (from Great 1) <small>('''Johtonian Form''')</small>}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Pedra Valley|Pedra Valley: Stage 181]]<br>[[Zaffiro Coast|Zaffiro Coast: Stage 626]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Poké Fair [[sync pair scout]]: {{sync|Silver|Sneasel|sygna=1}} <small>('''Johtonian Form''')</small>}}
+{{Availability/Entry1|1|v=Café ReMix|color={{café color}}|area=Complete Miltank Mix au Lait recipe <small>('''Johtonian Form''')</small><br>Delivery Event <small>(Stylish Server; '''Johtonian Form''')</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Dark|type2=Ice}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Moonlight Sneasel|English|United States|5|December 27, 2002 to January 2, 2003|link=List of PCNY event Pokémon distributions in Generation II#Moonlight Sneasel}}
+{{eventAvail|{{gameabbrev3|RSEFRLG}}|Gather More Pokémon! Third Campaign Sneasel|Japanese|Japan|10|January 14 to 29, 2006|link=List of Gather More Pokémon! Campaign event Pokémon#Sneasel}}
+|}
+
+===Held items===
+====Sneasel====
+{{HeldItems/header|type=Dark|type2=Ice}}
+{{HeldItems/Games2|Gold|Silver|Pokémon Gold and Silver Versions}}
+{{HeldItems/Items1|Quick Claw|2|rows=2}}
+{{HeldItems/Games1|Crystal|Pokémon Crystal Version}}
+{{HeldItems/Games2|Diamond|Pearl|Pokémon Diamond and Pearl Versions}}
+{{HeldItems/Items2|Grip Claw|50|Quick Claw|5|rows=6}}
+{{HeldItems/Games1|Platinum|Pokémon Platinum Version}}
+{{HeldItems/Games2|HeartGold|SoulSilver|Pokémon HeartGold and SoulSilver Versions}}
+{{HeldItems/Games2|Black|White|tcolor1=FFF|Pokémon Black and White Versions}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=FFF|Pokémon Black and White Versions 2}}
+{{HeldItems/Games2|X|Y|tcolor1=fff|Pokémon X and Y}}
+{{HeldItems/Games2|Sun|Moon|Pokémon Sun and Moon}}
+{{HeldItems/Items1|Quick Claw|5|rows=4}}
+{{HeldItems/Games2|Ultra Sun|Ultra Moon|tcolor1=FFF|tcolor2=FFF|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Games2|Brilliant Diamond|Shining Pearl|Pokémon Brilliant Diamond and Shining Pearl}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Pep-Up Plant|35|Razor Claw|8|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+====Hisuian Sneasel====
+{{HeldItems/header|type=Fighting|type2=Poison}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Pep-Up Plant|35|Razor Claw|8|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+Sneasel and Hisuian Sneasel have the same base stats.
+{{BaseStats
+|type=Dark
+|type2=Ice
+|HP=55
+|Attack=95
+|Defense=55
+|SpAtk=35
+|SpDef=75
+|Speed= 115}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Dark
+|type2=Ice
+|Speed=5
+|SpeedMax=5
+|Power=2
+|PowerMax=3
+|Technique=4
+|TechniqueMax=5
+|Stamina=1
+|StaminaMax=1
+|Jump=3
+|JumpMax=4
+}}
+
+===Type effectiveness===
+====Sneasel====
+{{TypeEffectiveness
+|type1=Dark
+|type2=Ice
+|Normal=  100
+|Fighting=400
+|Flying=  100
+|Poison=  100
+|Ground=  100
+|Rock=    200
+|Bug=     200
+|Ghost=    50
+|Steel=   200
+|Fire=    200
+|Water=   100
+|Grass=   100
+|Electric=100
+|Psychic=   0
+|Ice=      50
+|Dragon=  100
+|Dark=     50
+|Fairy=   200
+|notes=yes
+|dark=yes
+|newpsychic=1}}
+
+====Hisuian Sneasel====
+{{TypeEffectiveness
+|type1=Fighting
+|type2=Poison
+|Normal=  100
+|Fighting= 50
+|Flying=  200
+|Poison=   50
+|Ground=  200
+|Rock=     50
+|Bug=      25
+|Ghost=   100
+|Steel=   100
+|Fire=    100
+|Water=   100
+|Grass=    50
+|Electric=100
+|Psychic= 400
+|Ice=     100
+|Dragon=  100
+|Dark=     50
+|Fairy=   100
+}}
+
+===Learnset===
+Sneasel and Hisuian Sneasel are available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+=====Sneasel=====
+{{learnlist/levelh/9|Sneasel|Dark|Ice|2}}
+{{learnlist/level9|1|Scratch|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|6|Taunt|Dark|Status|—|100|20}}
+{{learnlist/level9|12|Quick Attack|Normal|Physical|40|100|30}}
+{{learnlist/level9|18|Metal Claw|Steel|Physical|50|95|35}}
+{{learnlist/level9|24|Icy Wind|Ice|Special|55|95|15||'''}}
+{{learnlist/level9|30|Fury Swipes|Normal|Physical|18|80|15}}
+{{learnlist/level9|36|Hone Claws|Dark|Status|—|—|15}}
+{{learnlist/level9|42|Beat Up|Dark|Physical|—|100|10||'''}}
+{{learnlist/level9|48|Agility|Psychic|Status|—|—|30}}
+{{learnlist/level9|54|Screech|Normal|Status|—|85|40}}
+{{learnlist/level9|60|Slash|Normal|Physical|70|100|20}}
+{{learnlist/levelf/9|Sneasel|Dark|Ice|2}}
+
+=====Hisuian Sneasel=====
+{{learnlist/levelh/9|Sneasel|Fighting|Poison|8}}
+{{learnlist/level9|1|Scratch|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Rock Smash|Fighting|Physical|40|100|15||'''}}
+{{learnlist/level9|6|Taunt|Dark|Status|—|100|20}}
+{{learnlist/level9|12|Quick Attack|Normal|Physical|40|100|30}}
+{{learnlist/level9|18|Metal Claw|Steel|Physical|50|95|35}}
+{{learnlist/level9|24|Poison Jab|Poison|Physical|80|100|20||'''}}
+{{learnlist/level9|30|Brick Break|Fighting|Physical|75|100|15||'''}}
+{{learnlist/level9|36|Hone Claws|Dark|Status|—|—|15}}
+{{learnlist/level9|42|Slash|Normal|Physical|70|100|20}}
+{{learnlist/level9|48|Agility|Psychic|Status|—|—|30}}
+{{learnlist/level9|54|Screech|Normal|Status|—|85|40}}
+{{learnlist/level9|60|Close Combat|Fighting|Physical|120|100|5||'''}}
+{{learnlist/levelf/9|Sneasel|Fighting|Poison|8}}
+
+====By [[TM]]====
+=====Sneasel=====
+{{learnlist/tmh/9|Sneasel|Dark|Ice|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM003|Fake Tears|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM011|Water Pulse|Water|Special|60|100|20}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||'''}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/tm9|TM030|Snarl|Dark|Special|55|95|15||'''}}
+{{learnlist/tm9|TM031|Metal Claw|Steel|Physical|50|95|35}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15||'''}}
+{{learnlist/tm9|TM039|Low Sweep|Fighting|Physical|65|100|20}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM046|Avalanche|Ice|Physical|60|100|10||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM052|Snowscape|Ice|Status|—|—|10}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10}}
+{{learnlist/tm9|TM057|False Swipe|Normal|Physical|40|100|40}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm9|TM061|Shadow Claw|Ghost|Physical|70|100|15}}
+{{learnlist/tm9|TM062|Foul Play|Dark|Physical|95|100|15||'''}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM094|Dark Pulse|Dark|Special|80|100|15||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM105|X-Scissor|Bug|Physical|80|100|15}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10||'''}}
+{{learnlist/tm9|TM140|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM177|Spite|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20||'''}}
+{{learnlist/tm9|TM187|Icicle Spear|Ice|Physical|25|100|30||'''}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20}}
+{{learnlist/tm9|TM199|Lash Out|Dark|Physical|75|100|5||'''}}
+{{learnlist/tm9|TM212|Triple Axel|Ice|Physical|20|90|10||'''}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM229|Upper Hand|Fighting|Physical|65|100|15}}
+{{learnlist/tmf/9|Sneasel|Dark|Ice|2}}
+
+=====Hisuian Sneasel=====
+{{learnlist/tmh/9|Sneasel|Fighting|Poison|8}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20||'''}}
+{{learnlist/tm9|TM013|Acid Spray|Poison|Special|40|100|20||'''}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM026|Poison Tail|Poison|Physical|50|100|25||'''}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/tm9|TM031|Metal Claw|Steel|Physical|50|95|35}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM039|Low Sweep|Fighting|Physical|65|100|20||'''}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM045|Venoshock|Poison|Special|65|100|10||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10}}
+{{learnlist/tm9|TM057|False Swipe|Normal|Physical|40|100|40}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM061|Shadow Claw|Ghost|Physical|70|100|15}}
+{{learnlist/tm9|TM064|Bulk Up|Fighting|Status|—|—|20}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM091|Toxic Spikes|Poison|Status|—|—|20}}
+{{learnlist/tm9|TM102|Gunk Shot|Poison|Physical|120|80|5||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM105|X-Scissor|Bug|Physical|80|100|15}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15||'''}}
+{{learnlist/tm9|TM140|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/tm9|TM148|Sludge Bomb|Poison|Special|90|100|10||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5||'''}}
+{{learnlist/tm9|TM167|Close Combat|Fighting|Physical|120|100|5||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM175|Toxic|Poison|Status|—|90|10}}
+{{learnlist/tm9|TM177|Spite|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM184|Vacuum Wave|Fighting|Special|40|100|30||'''}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20||'''}}
+{{learnlist/tm9|TM199|Lash Out|Dark|Physical|75|100|5}}
+{{learnlist/tm9|TM213|Coaching|Fighting|Status|—|—|10}}
+{{learnlist/tm9|TM214|Sludge Wave|Poison|Special|95|100|10||'''}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tmf/9|Sneasel|Fighting|Poison|8}}
+
+====By {{pkmn|breeding}}====
+=====Sneasel=====
+{{learnlist/breedh/9|Sneasel|Dark|Ice|2}}
+{{learnlist/breed9|{{MSP/H|0023|Ekans}}{{MSP/H|0024|Arbok}}{{MSP/H|0052|Meowth}}{{MSP/H|0052|Meowth|form=-Alola}}{{MSP/H|0053|Persian}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0058|Growlithe}}{{MSP/H|0058|Growlithe|form=-Hisui}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059|Arcanine|form=-Hisui}}{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0209|Snubbull}}{{MSP/H|0210|Granbull}}{{MSP/H|0228|Houndour}}{{MSP/H|0229|Houndoom}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0336|Seviper}}{{MSP/H|0403|Shinx}}{{MSP/H|0404|Luxio}}{{MSP/H|0405|Luxray}}{{MSP/H|0418|Buizel}}{{MSP/H|0419|Floatzel}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}{{MSP/H|0551|Sandile}}{{MSP/H|0552|Krokorok}}{{MSP/H|0553|Krookodile}}{{MSP/H|0650|Chespin}}{{MSP/H|0651|Quilladin}}{{MSP/H|0652|Chesnaught}}{{MSP/H|0725|Litten}}{{MSP/H|0726|Torracat}}{{MSP/H|0727|Incineroar}}{{MSP/H|0734|Yungoos}}{{MSP/H|0735|Gumshoos}}{{MSP/H|0744|Rockruff}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745|Lycanroc|form=-Midnight}}{{MSP/H|0745|Lycanroc|form=-Dusk}}{{MSP/H|0819|Skwovet}}{{MSP/H|0820|Greedent}}{{MSP/H|0877|Morpeko}}{{MSP/H|0906|Sprigatito}}{{MSP/H|0907|Floragato}}{{MSP/H|0908|Meowscarada}}{{MSP/H|0909|Fuecoco}}{{MSP/H|0910|Crocalor}}{{MSP/H|0911|Skeledirge}}{{MSP/H|0921|Pawmi}}{{MSP/H|0922|Pawmo}}{{MSP/H|0923|Pawmot}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}{{MSP/H|0942|Maschiff}}{{MSP/H|0943|Mabosstiff}}{{MSP/H|0967|Cyclizar}}{{MSP/H|0971|Greavard}}{{MSP/H|0972|Houndstone}}|Bite|Dark|Physical|60|100|25||'''}}
+{{learnlist/breed9|{{MSP/H|0287|Slakoth}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0289|Slaking}}{{MSP/H|0335|Zangoose}}{{MSP/H|0448|Lucario}}{{MSP/H|0745|Lycanroc|form=-Midnight}}{{MSP/H|0745|Lycanroc|form=-Dusk}}{{MSP/H|0749|Mudbray}}{{MSP/H|0750|Mudsdale}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}{{MSP/H|0819|Skwovet}}{{MSP/H|0820|Greedent}}{{MSP/H|0979|Annihilape}}|Counter|Fighting|Physical|—|100|20}}
+{{learnlist/breed9|{{MSP/H|0190|Aipom}}{{MSP/H|0424|Ambipom}}{{MSP/H|0203|Girafarig}}{{MSP/H|0981|Farigiraf}}{{MSP/H|0335|Zangoose}}{{MSP/H|0418|Buizel}}{{MSP/H|0419|Floatzel}}{{MSP/H|0473|Mamoswine}}{{MSP/H|0811|Thwackey}}{{MSP/H|0812|Rillaboom}}{{MSP/H|0963|Finizen}}{{MSP/H|0964|Palafin}}|Double Hit|Normal|Physical|35|90|10}}
+{{learnlist/breed9|{{MSP/H|0052|Meowth}}{{MSP/H|0052|Meowth|form=-Alola}}{{MSP/H|0052|Meowth|form=-Galar}}{{MSP/H|0053|Persian}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0863|Perrserker}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0619|Mienfoo}}{{MSP/H|0620|Mienshao}}{{MSP/H|0677|Espurr}}{{MSP/H|0678|Meowstic}}|Fake Out|Normal|Physical|40|100|10}}
+{{learnlist/breed9|{{MSP/H|0025|Pikachu}}{{MSP/H|0026|Raichu}}{{MSP/H|0026|Raichu|form=-Alola}}{{MSP/H|0052|Meowth}}{{MSP/H|0052|Meowth|form=-Alola}}{{MSP/H|0053|Persian}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0335|Zangoose}}{{MSP/H|0336|Seviper}}{{MSP/H|0391|Monferno}}{{MSP/H|0392|Infernape}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0448|Lucario}}{{MSP/H|0652|Chesnaught}}{{MSP/H|0815|Cinderace}}|Feint|Normal|Physical|30|100|10}}
+{{learnlist/breed9|{{MSP/H|0037-Alola|Vulpix}}{{MSP/H|0038-Alola|Ninetales}}{{MSP/H|0086|Seel}}{{MSP/H|0087|Dewgong}}{{MSP/H|0220|Swinub}}{{MSP/H|0221|Piloswine}}{{MSP/H|0473|Mamoswine}}{{MSP/H|0461|Weavile}}{{MSP/H|0471|Glaceon}}{{MSP/H|0974|Cetoddle}}{{MSP/H|0975|Cetitan}}|Ice Shard|Ice|Physical|40|100|30||'''}}
+{{learnlist/breed9|{{MSP/H|0028-Alola|Sandslash}}{{MSP/H|0614|Beartic}}|Icicle Crash|Ice|Physical|85|90|10||'''}}
+{{learnlist/breed9|{{MSP/H|0037|Vulpix}}{{MSP/H|0037-Alola|Vulpix}}{{MSP/H|0038|Ninetales}}{{MSP/H|0038-Alola|Ninetales}}{{MSP/H|0570|Zorua|form=-Hisui}}{{MSP/H|0571|Zoroark|form=-Hisui}}{{tt|*|Hisuian Zorua learned Spite via level-up prior to Version 2.0.1; it can still learn Spite via TM177}}|Spite|Ghost|Status|—|100|10}}
+{{learnlist/breedf/9|Sneasel|Dark|Ice|2}}
+
+=====Hisuian Sneasel=====
+{{learnlist/breedh/9|Sneasel|Fighting|Poison|8}}
+{{learnlist/breed9|{{MSP/H|0287|Slakoth}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0289|Slaking}}{{MSP/H|0335|Zangoose}}{{MSP/H|0448|Lucario}}{{MSP/H|0745|Lycanroc|form=-Midnight}}{{MSP/H|0745|Lycanroc|form=-Dusk}}{{MSP/H|0749|Mudbray}}{{MSP/H|0750|Mudsdale}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}{{MSP/H|0819|Skwovet}}{{MSP/H|0820|Greedent}}{{MSP/H|0979|Annihilape}}|Counter|Fighting|Physical|—|100|20|grid=8}}
+{{learnlist/breed9|{{MSP/H|0190|Aipom}}{{MSP/H|0424|Ambipom}}{{MSP/H|0203|Girafarig}}{{MSP/H|0981|Farigiraf}}{{MSP/H|0335|Zangoose}}{{MSP/H|0418|Buizel}}{{MSP/H|0419|Floatzel}}{{MSP/H|0473|Mamoswine}}{{MSP/H|0811|Thwackey}}{{MSP/H|0812|Rillaboom}}{{MSP/H|0963|Finizen}}{{MSP/H|0964|Palafin}}|Double Hit|Normal|Physical|35|90|10|grid=8}}
+{{learnlist/breed9|{{MSP/H|0052|Meowth}}{{MSP/H|0052|Meowth|form=-Alola}}{{MSP/H|0052|Meowth|form=-Galar}}{{MSP/H|0053|Persian}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0863|Perrserker}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0619|Mienfoo}}{{MSP/H|0620|Mienshao}}{{MSP/H|0677|Espurr}}{{MSP/H|0678|Meowstic}}|Fake Out|Normal|Physical|40|100|10|grid=8}}
+{{learnlist/breed9|{{MSP/H|0025|Pikachu}}{{MSP/H|0026|Raichu}}{{MSP/H|0026|Raichu|form=-Alola}}{{MSP/H|0052|Meowth}}{{MSP/H|0052|Meowth|form=-Alola}}{{MSP/H|0053|Persian}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0335|Zangoose}}{{MSP/H|0336|Seviper}}{{MSP/H|0391|Monferno}}{{MSP/H|0392|Infernape}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0448|Lucario}}{{MSP/H|0652|Chesnaught}}{{MSP/H|0815|Cinderace}}|Feint|Normal|Physical|30|100|10|grid=8}}
+{{learnlist/breed9|{{MSP/H|0051|Dugtrio}}{{MSP/H|0051|Dugtrio|form=-Alola}}{{MSP/H|0052|Meowth|form=-Alola}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0335|Zangoose}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0461|Weavile}}{{MSP/H|0571|Zoroark}}{{MSP/H|0908|Meowscarada}}|Night Slash|Dark|Physical|70|100|15|grid=8}}
+{{learnlist/breed9|{{MSP/H|0335|Zangoose}}{{MSP/H|0448|Lucario}}{{MSP/H|0619|Mienfoo}}{{MSP/H|0620|Mienshao}}{{MSP/H|0678|Meowstic}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745|Lycanroc|form=-Dusk}}|Quick Guard|Fighting|Status|—|—|15|grid=8}}
+{{learnlist/breed9|{{MSP/H|0053|Persian}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0335|Zangoose}}{{MSP/H|0655|Delphox}}{{MSP/H|0944|Shroodle}}{{MSP/H|0945|Grafaiai}}|Switcheroo|Dark|Status|—|100|10|grid=8}}
+{{learnlist/breedf/9|Sneasel|Fighting|Poison|8}}
+
+====Special moves====
+=====Sneasel=====
+{{learnlist/eventh/9|Sneasel|Dark|Ice|2}}
+{{learnlist/event9|[[Dalizapa Passage|Wild Tera Pokémon]]|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/event9|[[Dalizapa Passage|Wild Tera Pokémon]]|Ice Shard|Ice|Physical|40|100|30||'''}}
+{{learnlist/eventf/9|Sneasel|Dark|Ice|2}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg darkness color}}; border: 3px solid #{{tcg darkness color dark}}"
+|-
+! style="background: #{{tcg darkness color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg darkness color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Double Slap}}
+| style="background:#fff; {{roundybr|5px}}" | [[Sneasel (Diamond & Pearl 100)]]
+|}
+
+===Side game data===
+====Sneasel====
+{{Spindata/Head|type=Dark|type2=Ice}}
+{{Spindata/Trozei|col=6|type=Dark|ndex=215|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Dark|ndex=215
+|body=1
+|rate=7.7
+|area=Darkness Ridge
+|P1=Never let your guard down. That's for your own benefit.
+|P2=Tch. My HP's down halfway already?
+|P3=The jig is up... I can't put any power behind my claws...
+|PL=Yes! I leveled up. Watch me claw with authority!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Dark|ndex=215
+|body=1
+|rate=6.4
+|IQ=F
+}}
+|-
+{{Spindata/PSMD|col=6|type=Dark|ndex=215
+|coset=3
+|conto={{p|Dragonite}}, {{p|Duskull}}, {{p|Pansear}}
+|recruitment=Rescue
+|P1=Don't make me mad if you don't want to taste my claws!
+|P2=I won't give up...
+}}
+|-
+{{Spindata/Ranger|col=6|type=Dark
+|group=Dark
+|assist=Dark
+|fieldpower=2
+|field=Cut
+|loop=3
+|MinEXP=42
+|MaxEXP=52
+|num=199
+|browser=Sneasel dashes about to slash with its claws. They have amazing cutting power!
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Dark
+|group=Dark
+|assist=Dark
+|field=None
+|fieldpower=-
+|num=244
+|browser=It hurls blocks of ice and sends gusts of dark wind to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Dark
+|group=Dark
+|assist=Dark
+|field=Cut
+|fieldpower=2
+|num=202
+|pastnum=130
+|browser=It sends gusts of dark wind to attack.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Dark
+|att=3
+|def=3
+|speed=4
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Dark|ndex=215 f
+|walk=1.75
+|hp=49
+|attack=76
+|defense=52
+|speed=70
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Dark|ndex=215
+|Pad=A pair of naughty Sneasel came to the [[Iceberg Zone]] to see the Ice Tree. Their favorite Attraction is {{DL|Attraction (PokéPark)|Tangrowth's Swing-Along}}.
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Dark|ndex=215
+|strong=[[File:Tepig icon.png|link=Tepig (Pokémon)]]
+|pad=He came to explore the warehouse. He is wandering around to find something interesting but hasn't found anything yet.
+}}
+|-
+{{Spindata/Conquest|col=6|type=Dark|ndex=215
+|HP=2
+|atk=3
+|def=2
+|spd=5
+|range=3
+|move=Faint Attack
+|ability1=Inner Focus
+|ability2=High-rise
+|ability3=Melee
+|evo=Evolves into {{p|Weavile}} when its Speed is 175 or higher, and its [[link]] is improved while its [[Warrior]] is equipped with a [[Razor Claw]]
+|link='''[[Kunoichi]]''' and [[Toshimitsu]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Dark|ndex=215
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Dark|ndex=215|num=234
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Prank
+|skilldesc=Sometimes changes when a foe will next disrupt your play.
+|swapper={{sk|Flash Mob}}
+|psb=[[Zaffiro Coast|Main stage 626]]
+}}
+|-
+{{Spindata/GO|col=6|type=Dark|ndex=215
+|hatch=N/A
+|buddy=3
+|candy=Sneasel
+|evocandy=100 + {{bag/GO|Sinnoh Stone}}1
+|stamina=146|attack=189|defense=146
+|fast={{m|Ice Shard}}, {{m|Feint Attack}}
+|special={{m|Avalanche}}, {{m|Ice Punch}}, {{m|Foul Play}}, {{m|Triple Axel}}{{tt|*|From September 1, 2023 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0215
+|sleeptype=Dozing
+|type=Dark
+|dexentry=Through known for its savage disposition, Sneasel can be seen sleeping peacefully on very rare occasions. It's been spotted with its belly out, languidly washing its face in its sleep.{{sic}}
+|sleepstyle1=Curled-Up Sleep
+|sleepstyle2=Upright Sleep
+|sleepstyle3=Belly-Up Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=16
+|specialty=Berries
+|candyNum=80
+|pokemon=Sneasel
+|evolution=[[File:Sleep Razor Claw.png|30px]]{{color2|000|Razor Claw}} ×1, [[File:Sleep icon night.png|30px]]Nighttime (18:00 - 05:59)
+|berry=Wiki
+|ingredient1=Bean Sausage
+|ingredient2=Fancy Egg
+|ingredient3=Greengrass Soybeans
+|carrylimit=17
+|skillname=Tasty Chance S
+|skilldesc=Raises your Extra Tasty rate by 4%. The effect lasts until you cook an Extra Tasty dish or change sites.
+}}
+|}
+
+====Hisuian Sneasel====
+{{Spindata/Head|type=Fighting|type2=Poison}}
+{{Spindata/GO|col=6|type=Fighting|ndex=215H
+|hatch=7 km
+|buddy=3
+|candy=Sneasel
+|evocandy=100 + [[File:Sunny icon GO.png|20px|Day mode|link=Time]]<br>+ [[File:GO Buddy icon.png|20px|link=Buddy Pokémon]] 7&nbsp;km
+|stamina=146
+|attack=189
+|defense=146
+|fast={{m|Poison Jab}}, {{m|Rock Smash}}
+|special={{m|Aerial Ace}}, {{m|Close Combat}}, {{m|X-Scissor}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+====Sneasel====
+Sneasel [[Evolution|evolve]]s into {{p|Weavile}} when [[level]]ed up while holding a [[Razor Claw]] during the [[Time-based Evolution|night]]. In {{g|Legends: Arceus}}, it evolves into Weavile when exposed to a Razor Claw during the night.
+{{Evobox-2
+|type1=Dark
+|type2=Ice
+|pictype=art
+|no1=0215
+|name1=Sneasel
+|type1-1=Dark
+|type2-1=Ice
+|evo1={{bag/s|Rare Candy|SV}} + {{Bag/s|Razor Claw|SV}} + [[File:Night Icon SV.png|40px|link=Time]]<br>{{color2|000|Level|Level up}}<br>holding {{color2|000|Razor Claw}}<br><small>at {{color2|000|Time|night}}</small>
+|no2=0461
+|name2=Weavile
+|type1-2=Dark
+|type2-2=Ice
+}}
+
+====Hisuian Sneasel====
+{{rf|Hisuian}} Sneasel evolves into {{p|Sneasler}} when [[level]]ed up while holding a Razor Claw during the day. In {{g|Legends: Arceus}}, it evolves into Sneasler when exposed to a Razor Claw during the day.
+{{Evobox-2
+|type1=Fighting
+|type2=Poison
+|pictype=sprite
+|no1=0215Sneasel-Hisui
+|name1=Sneasel
+|form1=Hisuian Form
+|type1-1=Fighting
+|type2-1=Poison
+|evo1={{bag/s|Rare Candy|SV}} + {{Bag/s|Razor Claw|SV}} + [[File:Day Icon SV.png|40px|link=Time]]<br>{{color2|000|Level|Level up}}<br>holding {{color2|000|Razor Claw}}<br><small>during the {{color2|000|Time|day}}</small>
+|no2=0903Sneasler
+|name2=Sneasler
+|type1-2=Fighting
+|type2-2=Poison}}
+
+===Sprites===
+{{Spritebox/Header|type=Dark|type2=Ice}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2/JP|ndex=215}}
+{{Spritebox/3|ndex=215}}
+{{Spritebox/4/Gender|ndex=215}}
+{{Spritebox/5/Gender|ndex=215}}
+{{Spritebox/6/Gender|ndex=215|crop=73}}
+{{Spritebox/7/Gender|ndex=215|crop=73}}
+{{Spritebox/8/2Forms2Gender|ndex=215|form1=H|LAcrop=160}}
+<!--{{Spritebox/9/2Forms2Gender|ndex=0215|form1=H}}-->
+{{Spritebox/HOME/2Forms2Gender|ndex=0215|form1=H}}
+{{Spritebox/Footer|215|Sneasel}}
+
+==In animation==
+[[File:Male Sneasel anime.png|thumb|250px|Male Sneasel in {{aniseries|SM}}]]
+[[File:Female Sneasel anime.png|thumb|250px|Female Sneasel in {{aniseries|AG}}]]
+===Major appearances===
+====[[Harrison's Sneasel]]====
+Sneasel made its animated series debut in ''[[EP265|Pop Goes The Sneasel]]'', where one was blocking access to the Flame of {{p|Ho-Oh}}. {{jo|Harrison}} {{pkmn2|caught}} it and later used it in his [[Silver Conference]] {{pkmn|battle}} against {{Ash}}. It defeated {{AP|Pikachu}} and then lost to {{AP|Totodile}}.
+
+====Other====
+Sneasel debuted in ''[[M04|Celebi: The Voice of the Forest]]'', under the ownership of the [[Iron-Masked Marauder]]. He used it, along with a {{p|Scizor}}, to retrieve {{OBP|Celebi|M04}}.
+
+In ''[[AG141|Hail to the Chef]]'', [[Rhoda]]'s Sneasel is her sous-chef. It took a dislike to {{MTR}} and deliberately made his food taste terrible.
+
+In ''[[AG185|Duels of the Jungle]]'', a female Sneasel tried to stop a feud between two {{p|Weavile}}.
+
+In ''[[DP127|Sliding Into Seventh!]]'', [[Candice]] used a Sneasel in her [[Gym]] battle against Ash. It battled {{AP|Grotle}} and lost despite being at a type advantage.
+
+{{tc|Team Flare Grunt}}s used multiple Sneasel in ''[[XY094|From A to Z!]]'', ''[[XY107|An Explosive Operation!]]'', and ''[[XY134|The Right Hero for the Right Job!]]''.
+
+In ''[[SM060|Getting a Jump on the Competition!]]'', a Sneasel battled and lost to [[Hala]]'s {{p|Crabrawler}}. Its defeat triggered Crabrawler's Evolution into a {{p|Crabominable}}.
+
+In ''[[M21|The Power of Us]]'', a [[Pokémon hunters (M21)|Pokémon hunter]]'s Sneasel and another hunter's {{p|Houndoom}} searched for {{OBP|Zeraora|M21}}, but targeted a {{p|Teddiursa}} and {{p|Ditto}} instead. This forced Zeraora and soon {{OBP|Ash Ketchum|M20|Ash}} and his friends to intervene, eventually leaving Sneasel defeated.
+
+===Minor appearances===
+In ''[[AG015|Gonna Rule The School!]]'', the [[Pokémon Trainers' School]] lent a Sneasel to the school's underage students for use in lessons.
+
+In ''[[AG159|Off the Unbeaten Path]]'', a Trainer's Sneasel participated in the [[Pokémon Orienteering]] competition.
+
+A {{pkmn|Coordinator}}'s Sneasel appeared in ''[[DP027|Settling a Not-So-Old Score!]]''.
+
+A Sneasel appeared in ''[[DP091|One Team, Two Team, Red Team, Blue Team!]]''.
+
+In ''[[XY041|Foggy Pokémon Orienteering!]]'' and ''[[XY042|Battling Into the Hall of Fame!]]'', a Trainer's Sneasel attended the [[Pokémon Summer Camp]].
+
+In ''[[XY080|Performing with Fiery Charm!]]'', a {{pkmn|Performer}}'s Sneasel competed in the {{to|Dendemille}} {{pkmn|Showcase}}. In ''[[XY091|A Performance Pop Quiz!]]'', it competed in the {{ci|Anistar}} Showcase. In ''[[XY105|Party Dancecapades!]]'' it attended [[Monsieur Pierre]]'s dance party. In ''[[XY112|Master Class is in Session!]]'', it competed in the [[Gloire City]] Master Class Showcase but was eliminated. Afterwards, Sneasel spectated the rest of the Showcase in ''[[XY113|Performing a Pathway to the Future!]]''.
+
+A Trainer's Sneasel appeared in ''[[SM060|Getting a Jump on the Competition!]]''.
+
+In ''[[SM129|Battle Royal 151!]]'', a Trainer's Sneasel competed in the [[Battle Royal]] preliminary round of the [[Manalo Conference]] but ended up losing.
+
+A Sneasel appeared in ''[[JN004|Settling the Scorbunny!]]''.
+
+A Trainer's Sneasel appeared in ''[[JN008|The Sinnoh Iceberg Race!]]''.
+
+A Trainer's Sneasel appeared in ''[[M23|Secrets of the Jungle]]''.
+
+A Sneasel appeared in ''[[HZ040|Farewell, Sprigatito?]]'' at [[Marnya's house]].
+
+A Trainer's Sneasel appeared in ''[[HZ058|Food Fit for a Kingambit!]]''.
+
+===Pokédex entries===
+{{Animedexheader|Johto}}
+{{Animedexbody|EP265|Sneasel|Ash's Pokédex|Sneasel, the Sharp Claw Pokémon. Sneasel can extend or retract its claws instantly during attack.}}
+{{Animedexfooter/Pokémon|Johto}}
+
+==In the manga==
+[[File:Silver Sneasel.png|thumb|200px|Sneasel in [[Pokémon Adventures]]]]
+[[File:Black Sneasel Golden Boys.png|thumb|left|200px|Sneasel in [[Pokémon Gold & Silver: The Golden Boys]]]]
+===Movie adaptations===
+Two Sneasel appeared in [[ICYR2]].
+
+===Pokémon + Nobunaga's Ambition ~ Ranse's Color Picture Scroll ~===
+[[Kunoichi]] was seen with a Sneasel.
+
+===Pokémon Adventures===
+{{main|Silver's Sneasel}}
+Sneasel's most predominant role is as one of {{adv|Silver}}'s Pokémon. He first appeared in ''[[PS092|Who Gives a Hoothoot?]]''. It is his first Pokémon as he was the Pokémon that he used during his {{pkmn|training}} under the [[Masked Man]], and the only one seen with him in flashbacks of his childhood prior to being kidnapped. He is a dexterous and crafty fighter that fully utilizes his speed and attacks of both the {{t|Dark}} type and the {{t|Ice}} type. After many years, he evolved into a {{p|Weavile}} in [[Lance]]'s hidden [[Whirl Islands]] chamber.
+
+In ''[[PS276|My, My, My Mimic]]'', a Sneasel was captured by [[Carr]], who wanted to ambush {{adv|Red}} and {{adv|Blue}}. However, it is frozen and beaten by the newly arrived [[Lorelei]].
+
+Two Sneasel appeared in ''[[PS386|Disagreeable Graveler]]''.
+
+In ''[[PS387|Striking Out Snover]]'', three {{pkmn2|wild}} Sneasel were near [[Snowpoint City]], with some of them being cared by [[Candice]].
+
+A Sneasel appeared in ''[[PS388|To and Fro with Froslass]]''.
+
+Multiple Sneasel appeared in ''[[PS484|All About Arceus III]]''.
+
+A {{tc|Team Plasma Grunt}}'s Sneasel appeared in ''[[PS547|The Final Battle]]''.
+
+Two Sneasel belonging to {{tc|Worker}}s appeared in [[PS611]]. They reappeared in a flashback in [[PS615]].
+
+Multiple Sneasel appeared in ''[[PASM32|Shock!! Father in the Pendant!]]'', where it was seen on [[Mount Lanakila]].
+
+Multiple {{tc|Team Star Grunt}}'s Sneasel appeared in ''[[PASV04|Raid! The Dark Crew Base!!]]''.
+
+===Pokémon Battrio: Aim to be Battrio Master!===
+[[Ryū Tendō|Ryū]] owns a Sneasel.
+
+===Pokémon Gold & Silver: The Golden Boys===
+Sneasel is {{GnB|Black}}'s main Pokémon in [[Pokémon Gold & Silver: The Golden Boys]].
+
+===Pokémon: Yeah! I Got Pokémon!===
+A Sneasel appeared in [[GDZ47]], under the ownership of a {{OBP|thief|GDZ47}}.
+
+[[Asuka and Maya|Asuka]] is revealed to have a Sneasel, which first appeared in [[GDZ59]].
+
+A Sneasel appeared in [[GDZ67]], under the ownership of a {{OBP|monk|GDZ}}.
+
+[[Shu]] {{pkmn2|caught}} a Sneasel, as seen in [[GDZ73]].
+
+===Pokémon + Nobunaga's Ambition ~ Ranse's Color Picture Scroll ~===
+A Sneasel appeared in [[PNA4]], under the ownership of [[Kunoichi]].
+
+==In the TCG==
+{{main|Sneasel (TCG)}}
+
+==Other appearances==
+==={{DetPikMov}}===
+Multiple Sneasel appeared in {{DetPikMov}}.
+
+==Trivia==
+[[File:Cats by Kino Takahashi.png|right|thumb|Sneasel in Galarian Meowth merchandise by [[Kino Takahashi]].]]
+* Sneasel is the only dual-type Pokémon to have a dual-type regional form that doesn't share either of its types.
+* Sneasel is the only Pokémon to have a [[gender difference]] in both its standard form and [[regional form]].
+** Furthermore, Hisuian Sneasel is the only regional form to have gender differences.
+* Johtonian Sneasel and its evolved form, Weavile, are the only {{DL|List of Pokémon by color|black}} {{type|Ice}} Pokémon.
+* Sneasel is the only Pokémon with a Hisuian form to have its original form available in any capacity in [[Pokémon Legends: Arceus]].
+* Sneasel has the highest base {{stat|Speed}} stat of all Pokémon that are capable of evolving.
+* Sneasel can be seen as a parallel to {{p|Gligar}}.
+** They are both dual-type [[Generation II]] Pokémon.
+** They share the same Medium Slow [[experience]] growth rate.
+** They have the same [[Base stats|base stat]] total of 430.
+*** They also have the same base {{stat|Special Attack}} stat, at 35.
+** They both evolve into Pokémon introduced in [[Generation IV]]: {{p|Weavile}} and {{p|Gliscor}}, respectively.
+** They both evolve by leveling up at night while holding an [[Evolution item]] whose name includes the word ''razor'': [[Razor Claw]] and [[Razor Fang]], respectively.
+*** In [[Pokémon Legends: Arceus]], they can each be found holding their respective Evolution item.
+** Both are available as [[Shadow Pokémon]] in [[Pokémon Colosseum]].
+** Both can be found in [[The Under Subway]].
+* Despite Sneasel being possibly based on the ''kamaitachi'', which has the same Japanese name as {{m|Razor Wind}}, Sneasel cannot learn this move.
+* Sneasel is one of fourteen {{OBP|Pokémon|species}} that one could collect [[foreign Pokédex entries]] for in {{game|Diamond and Pearl|s}}.
+* In [[Pokémon Legends: Arceus]]'s internal code, Hisuian Sneasel's Hidden Ability is {{a|Poison Touch}} instead of {{a|Pickpocket}}.
+
+===Concept and development===
+{{rf|Hisuian}} Sneasel and {{p|Sneasler|its Evolution}} were designed by [[Hitoshi Ariga]].<ref>[https://twitter.com/ariga_megamix/status/1493600999038021632 Tweet by ありがひとし/ArigaHitoshi (@ariga_megamix).] Posted on February 16, 2022.</ref>
+
+[[File:Spr 2d 246.png|thumb|150px|right|Early design of Sneasel]]
+Sneasel appeared with a drastically different design in the {{game|Gold and Silver|s}} {{pkmn|Gold and Silver Spaceworld '97 demo|Spaceworld '97 demo}}. In the demo, Sneasel was a pure {{type|Dark}} Pokémon and had a design closer to a weasel.
+
+===Design variations===
+Sneasel's coloration has had several variations across the earlier games. 
+* In its {{game|Gold and Silver|s}} [[#Sprites|sprites]], Sneasel had a brown or bronze coloration for its body and white gemstones on its head and chest, while its tail feathers were a dull cyan.
+* In its {{g|Crystal}} sprite, Sneasel has a dark blue coloration, pink gemstones, and pink tail feathers.
+* In its [[Pokémon Stadium 2]] model, which was reused for [[Pokémon Colosseum]] and [[Pokémon XD: Gale of Darkness]], Sneasel has a slate blue body, yellow gemstones, and magenta feathers. 
+* From [[Generation III]] onwards, Sneasel has a dark teal color, yellow gems, and red feathers.
+<gallery widths=56 heights=56>
+Spr 2g 215.png|{{v2|Gold and Silver|s}} sprite
+Spr 2c 215.png|{{v2|Crystal}} sprite
+</gallery>
+<gallery>
+Stadium215.png|[[Pokémon Stadium 2]] model
+0215Sneasel.png|[[Ken Sugimori]] art
+</gallery>
+
+===Origin===
+Sneasel's design appears to be based on a cross between a ''{{wp|kamaitachi}}'' and a {{wp|cat}}. More specifically, its feline aspect may have been inspired by {{wp|cat-sìth}}, black cat fae often depicted in {{wp|swashbuckler|swashbuckling}} {{wp|Puss in Boots}} fashion in Japanese media. This may also play on 構太刀 ''kamae tachi'' ("stance sword"), thought to be the origin of ''kamaitachi'', with the Japanese-flavored fairy's sword swapped for ''kamaitachi'' claws.
+
+Hisuian Sneasel might be based on versions of the ''kamaitachi'' that are said to inflict diseases on those who encounter it instead of cuts, which could explain its Poison type. One of these version is called ''yama-misaki'', spirits of people who had accidental deaths that can be found deep into the mountains and in some versions are associated with cliffs, reflecting Hisuian Sneasel's usual habitat.
+
+====Name origin====
+Sneasel may be a combination of ''sneaky'' and ''weasel''. It may also derive from ''sneeze'', an action associated with having a cold or being cold, or ''sneesl'' (Scots for ''to begin to rain or snow''), both in reference to its Ice type.
+
+Nyula may be a combination of 潜入 ''sennyū'' (sneaking), にゅー ''nyu'' (cat's purr), 鼬 ''yū'' (alternate reading of ''itachi'', weasel), and 氷柱 ''tsurara'' (icicle). It may also involve 野良 ''nora'' (stray or feral).
+
+==In other languages==
+{{Other languages|type=Dark|type2=Ice
+|ja=ニューラ ''Nyula''|jameaning=From にゃー ''nyu'' (cat's purr), 鼬 ''yū'' (weasel), and 氷柱 ''tsurara'' (icicle), possibly 野良 ''nora'' (stray)
+|fr=Farfuret|frmeaning=From ''{{wp|Farfadet|farfadet}}'' and ''furet'' (ferret)
+|es=Sneasel|esmeaning=Same as English name
+|de=Sniebel|demeaning=From its English name and ''Dieb'' (thief)
+|it=Sneasel|itmeaning=Same as English name
+|ko=포푸니 ''Popuni''|komeaning=From 폭풍  (暴風) ''pokpung'' (storm) and 스라소니 ''seurasoni'' (lynx)
+|zh_cmn=狃拉 ''Niǔlā''|zh_cmnmeaning=Transcription of Japanese name. Contains 狃 ''niǔ'' (to covet) and 拉 ''lā'' (to cut or slash)
+|zh_yue=狃拉 ''Náulāai''|zh_yuemeaning=Mandarin-based transcription of Japanese name.
+|pt_br=Sneasel|pt_brmeaning=Same as English name
+|he=סניזל ''Snizel''|hemeaning=Transcription of English name
+|hi=चोरीला ''Chorila''|himeaning=From चोरी ''chori'' (theft) and नेवला ''nevlā'' (weasel)
+|ru=Снизел ''Snizel''|rumeaning=Transcription of English name
+|th=นิวลา ''Niola''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Silver's Sneasel]]
+* [[Harrison's Sneasel]]
+* [[Regional form]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/2|ndex=0215|name=Sneasel|url=sneasel}}
+{{Hisuian forms}}
+{{PokémonPrevNext/Head|type=Dark|type2=Ice}}
+{{PokémonPrevNext/Pokémon|type=Dark|prevnum=0214|prev=Heracross|nextnum=0216|next=Teddiursa}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Pokémon that evolve based on time]]
+[[Category:Pokémon that evolve by leveling up with a held item]]
+[[Category:Pokémon that evolve only at night]]
+[[Category:Pokémon that evolve through held items]]
+[[Category:Ranger Partner Pokémon]]
+[[Category:Shadow Pokémon in Pokémon Colosseum]]
+
+[[de:Sniebel]]
+[[es:Sneasel]]
+[[fr:Farfuret]]
+[[it:Sneasel]]
+[[ja:ニューラ]]
+[[zh:狃拉]]

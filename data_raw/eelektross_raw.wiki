@@ -1,0 +1,689 @@
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/GO|species=Eelektross}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0603|prev=Eelektrik|nextnum=0605|next=Elgyem|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Eelektross
+|jname=シビルドン
+|tmname=Shibirudon
+|forme=2
+|form2=Mega Eelektross
+|image2=0604Eelektross-Mega.png
+|mega=Eelektrossite
+|ndex=0604
+|type1=Electric
+|category=EleFish
+|height-ftin=6'11"
+|height-m=2.1
+|weight-lbs=177.5
+|weight-kg=80.5
+|height-ftin2=9'10"
+|height-m2=3.0
+|weight-lbs2=396.8
+|weight-kg2=180.0
+|abilitylayout=2
+|ability1=Levitate
+|abilitym=Eelevate
+|egggroupn=1
+|egggroup1=Amorphous
+|eggcycles=20
+|expyield=232
+|lv100exp=1,250,000
+|evtotal=3
+|evat=3
+|gendercode=127
+|color=Blue
+|catchrate=30
+|body=03
+|generation=5
+|friendship=70
+}}
+'''Eelektross''' ([[List of Japanese Pokémon names|Japanese]]: '''シビルドン''' ''Shibirudon'') is an {{type|Electric}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It [[Evolution|evolves]] from {{p|Eelektrik}} when exposed to a [[Thunder Stone]]. It is the final form of {{p|Tynamo}}.
+
+Eelektross can [[Mega Evolution|Mega Evolve]] into '''Mega Eelektross''' using the [[Eelektrossite]]. Mega Eelektross was introduced in [[Pokémon Legends: Z-A]].
+
+==Biology==
+Eelektross is an {{wp|eel}}-like {{OBP|Pokémon|species}} that resembles a lamprey, having a prominent red, jawless sucker for a mouth with four equidistant fangs. Its body is mostly dark blue, with only its underside and fins being beige. From its head extends a long, tentacle-like limb with a sail-like fin, which tapers into an oval-shaped point. A similar sail-like fin is also present on the upper portion of its tail, and it has a pair of smaller fins on its underside. Its eyes are red with black pupils, surrounded by yellow markings that resemble a large sclera. Its arms are long and rounded, ending with three claws surrounding a yellow and red target-like pattern on its "palms". Eelektross has a pair of yellow spots on its torso and on each of its arms, which are its electricity-generating organs.
+
+Eelektross lives in the ocean, but crawls ashore in order to hunt. It latches onto prey with its sucker mouth and shocks them with its fangs before returning to the water, dragging its victim with it. Despite lacking proper legs, it is able to walk on land with the fins on its underside.
+
+===Forms===
+Eelektross can [[Mega Evolution|Mega Evolve]] into Mega Eelektross.
+[[File:Mega Eelektross E Pose.jpg|250px|thumb|left|Mega Eelektross turning sideways when attacking]]
+As a result of Mega Evolution, the electricity-generating organs on Mega Eelektross's torso and arms have become stronger and secrete electrified mucus which fully coats its rear end and arms, extending their length and changing their color to a milky white. Particularly, the end of Mega Eelektross's arms have changed in shape, now morphologically resembling gelatinous {{p|Eelektrik}}; these have been referred to by scholars as "false Eelektrik" (Japanese: '''偽シビビール''' ''false Shibibeel''), and comprise "Eeleftrik" (Japanese: '''サビビール''' ''Sabibeel'') on the left arm and "Eerightrik" (Japanese: '''ウビビール''' ''Ubibeel'') on the right arm.<ref name=ZAsite>[https://legends.pokemon.com/en-us/story-world/pokemon/mega-eelektross Mega Eelektross | Pokémon Legends: Z-A]</ref> While mostly white, each of the false Eelektrik have a red eye-like spot surrounded by yellow markings in a similar disposition to those in the main body and a thick, circular red lip surrounding a bright yellow mouth. The false Eelektrik's mouthparts constantly open and close, alternating between a plus or minus symbol. Mega Eelektross has a more intricate yellow pattern around its eyes, even more yellow spots dotting its body, and yellow ridges on its fins. Its eyes also have a white semilunar fold and a black contour under them.
+
+Mega Eelektross generates ten times the electricity it did before Mega Evolving and directs most of it to the false Eelektrik, from where it can discharge it to stun even massive Pokémon such as {{p|Wailord}}. The false Eelektrik also grant it better stability while swimming, enabling it to move almost twice as fast than a regular Eelektross. The power of Mega Eelektross's charged-up electricity allows it to levitate continuously above the ground. Once Mega Evolution wears off, the mucus on Mega Eelektross's body melts away, but can still be preserved through freezing. Some people use the preserved mucus for beauty regimens or strength training, although the extent of its benefits remains unknown.<ref name=ZAsite/>
+
+Mega Eelektross is the [[Signature Ability|only known Pokémon]] that can have {{a|Eelevate}} as an [[Ability]].
+
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background:#{{electric color}}; {{roundy|10px}} border:3px solid #{{electric color dark}}"
+|-
+| {{color2|000|Mega Evolution|Mega}} Eelektross
+|-
+| style="{{roundy|96px}} border:2px solid #{{electric color dark}}; background:#{{electric color light}}; width:96px; height:96px"| [[File:0604Eelektross-Mega.png|100px]]
+|}
+|}
+
+===Evolution===
+Eelektross evolves from {{p|Eelektrik}} and is the final form of {{p|Tynamo}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">{{evobox-3
+|type1=Electric
+|no1=0602
+|name1=Tynamo
+|type1-1=Electric
+|evo1=
+|no2=0603
+|name2=Eelektrik
+|type1-2=Electric
+|evo2=
+|no3=0604
+|name3=Eelektross
+|type1-3=Electric}}</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Electric}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/2|gen=V|reg1=Unova|num1=110|label1={{gameIcon|Bl}}{{gameIcon|W}}:|reg2=Unova|num2=179|label2={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry1|v=Black|t=FFF|entry=They crawl out of the ocean using their arms. They will attack prey on shore and immediately drag it into the ocean.}}
+{{Dex/Entry1|v=White|entry=With their sucker mouths, they suck in prey. Then they use their fangs to shock the prey with electricity.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It latches on to prey with its sucker mouth, sinking in its fangs and shocking the prey with powerful electricity.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=With their sucker mouths, they suck in prey. Then they use their fangs to shock the prey with electricity.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=They crawl out of the ocean using their arms. They will attack prey on shore and immediately drag it into the ocean.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=With their sucker mouths, they suck in prey. Then they use their fangs to shock the prey with electricity.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=They crawl out of the ocean using their arms. They will attack prey on shore and immediately drag it into the ocean.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Generation VIII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=343|reg2=Kitakami|num2=177|reg3=Blueberry|num3=136|reg4=Lumiose|num4=144|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=They crawl out of the ocean using their arms. They will attack prey on shore and immediately drag it into the ocean.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It latches on to prey with its sucker mouth, sinking in its fangs and shocking the prey with powerful electricity.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=With their sucker mouths, they latch on to prey. Then they use their fangs to shock the prey with electricity.}}
+{{Dex/Form|Mega Eelektross}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It now generates 10 times the electricity it did before Mega Evolving. It discharges this electricity from its false Eelektrik, which are made of mucus.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{electric color dark}}; background:#{{electric color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{electric color light}}; background:#{{electric color light}} | [[File:Pokédex Image Eelektross SV.png|x180px]]
+|style="border:2px solid #{{electric color light}}; background:#{{electric color light}} | [[File:Pokédex Image Eelektross SV Kitakami.png|x180px]]
+|style="border:2px solid #{{electric color light}}; background:#{{electric color light}} | [[File:Pokédex Image Eelektross SV Blueberry.png|x180px]]
+|-
+| Eelektross in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Eelektross in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+| Eelektross in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Electric}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area=[[Evolution|Evolve]] {{p|Eelektrik}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Evolution|Evolve]] {{p|Eelektrik}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2/None|v=X|v2=Y}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Eelektrik}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Poni Grove]] ({{DL|QR Scanner|Island Scan}}){{dotw|Su}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Poni Grove]] ({{DL|QR Scanner|Island Scan}}){{dotw|Su}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=North Province: [[North Province (Area One)|Area One]] ({{t|Dragon}} {{Tera}} [[Type]])<br>[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Paldea)|Eelektross|5★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Canyon Biome]], [[Chargestone Cavern]], [[Polar Biome]]}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Centrico Plaza]]:''' [[Wild Zone 20]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ [[List of Electric-type hyperspace wild zones|Electric-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Electric}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Cave: [[Shimmering Lake]] (post ending)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Vehicle Gallery#Slithering Trains|Vehicle Gallery: Slithering Trains]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Dragon Hill#Stage 3|Dragon Hill: Stage 3]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Gold Plateau#Tricky Factory|Gold Plateau: Tricky Factory]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Jirachi Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Blau Salon|Blau Salon: Stage 410]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Poké Fair [[sync pair scout]]: {{sync|Emmet|Eelektross|sygna=1}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Language/Region|type=Electric}}
+{{eventAvail|{{gameabbrevss|Champ}}|Season M-3 Battle Pass Eelektross|All|Online|—|June 17 to July 8, 2026|link=List of event distributions in Pokémon Champions#Season M-3 Battle Pass Pokémon}}
+|}
+
+===Held items===
+
+===Stats===
+====Base stats====
+=====Eelektross=====
+{{BaseStats
+|type=Electric
+|HP=85
+|Attack=115
+|Defense=80
+|SpAtk=105
+|SpDef=80
+|Speed=50}}
+
+=====Mega Eelektross=====
+{{BaseStats
+|type=Electric
+|HP=85
+|Attack=145
+|Defense=80
+|SpAtk=135
+|SpDef=90
+|Speed=80}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Electric
+|Normal=100
+|Fighting=100
+|Flying=50
+|Poison=100
+|Ground=0
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=50
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|levitate=yes
+|newground=2}}
+
+===Learnset===
+Eelektross is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Eelektross|Electric|Electric|5}}
+{{learnlist/level9|1|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/level9|1|Thrash|Normal|Physical|120|100|10}}
+{{learnlist/level9|1|Zap Cannon|Electric|Special|120|50|5||'''}}
+{{learnlist/level9|1|Gastro Acid|Poison|Status|—|100|10}}
+{{learnlist/level9|1|Coil|Poison|Status|—|—|20}}
+{{learnlist/level9|1|Crush Claw|Normal|Physical|75|95|10}}
+{{learnlist/level9|1|Headbutt|Normal|Physical|70|100|15}}
+{{learnlist/level9|1|Acid|Poison|Special|40|100|30}}
+{{learnlist/level9|1|Discharge|Electric|Special|80|100|15||'''}}
+{{learnlist/level9|5|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/levelf/9|Eelektross|Electric|Electric|5}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Eelektross|Electric|Electric|5}}
+{{learnlist/levelZA|1|10|Headbutt|Normal|Physical|70|7}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Spark|Electric|Physical|65|6||'''}}
+{{learnlist/levelZA|1|10|Crunch|Dark|Physical|80|8}}
+{{learnlist/levelZA|18|21|Take Down|Normal|Physical|90|8}}
+{{learnlist/levelZA|21|24|Confuse Ray|Ghost|Status|—|6}}
+{{learnlist/levelZA|29|32|Discharge|Electric|Special|80|8||'''}}
+{{learnlist/levelZA|33|36|Eerie Impulse|Electric|Status|—|10}}
+{{learnlist/levelZA|36|39|Liquidation|Water|Physical|85|8}}
+{{learnlist/levelZA|39|42|Charge|Electric|Status|—|10}}
+{{learnlist/levelZA|44|47|Thunderbolt|Electric|Special|90|8||'''}}
+{{learnlist/levelZA|46|49|Wild Charge|Electric|Physical|90|8||'''}}
+{{learnlist/levelZA|48|51|Zap Cannon|Electric|Special|120|15||'''}}
+{{learnlist/levelZA|50|53|Super Fang|Normal|Physical|—|9}}
+{{learnlist/levelf/9|Eelektross|Electric|Electric|5}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Eelektross|Electric|Electric|5}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM009|Thunder Fang|Electric|Physical|65|95|15||'''}}
+{{learnlist/tm9|TM013|Acid Spray|Poison|Special|40|100|20}}
+{{learnlist/tm9|TM014|Acrobatics|Flying|Physical|55|100|15}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20}}
+{{learnlist/tm9|TM029|Hex|Ghost|Special|65|100|10}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15}}
+{{learnlist/tm9|TM044|Dragon Tail|Dragon|Physical|60|90|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM048|Volt Switch|Electric|Special|70|100|20||'''}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM060|U-turn|Bug|Physical|70|100|20}}
+{{learnlist/tm9|TM064|Bulk Up|Fighting|Status|—|—|20}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM072|Electro Ball|Electric|Special|—|100|10||'''}}
+{{learnlist/tm9|TM073|Drain Punch|Fighting|Physical|75|100|10}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM078|Dragon Claw|Dragon|Physical|80|100|15}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10}}
+{{learnlist/tm9|TM089|Body Press|Fighting|Physical|80|100|10}}
+{{learnlist/tm9|TM093|Flash Cannon|Steel|Special|80|100|10}}
+{{learnlist/tm9|TM096|Eerie Impulse|Electric|Status|—|100|15}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10}}
+{{learnlist/tm9|TM115|Dragon Pulse|Dragon|Special|85|100|10}}
+{{learnlist/tm9|TM121|Heavy Slam|Steel|Physical|—|100|10}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||'''}}
+{{learnlist/tm9|TM136|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/tm9|TM147|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM156|Outrage|Dragon|Physical|120|100|10}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||'''}}
+{{learnlist/tm9|TM167|Close Combat|Fighting|Physical|120|100|5}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM173|Charge|Electric|Status|—|—|20}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20}}
+{{learnlist/tm9|TM183|Super Fang|Normal|Physical|—|90|10}}
+{{learnlist/tm9|TM185|Lunge|Bug|Physical|80|100|15}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20}}
+{{learnlist/tm9|TM210|Supercell Slam|Electric|Physical|100|95|15||'''}}
+{{learnlist/tm9|TM211|Electroweb|Electric|Special|55|95|15||'''}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tmf/9|Eelektross|Electric|Electric|5}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Eelektross|Electric|Electric|5}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM002|Dragon Claw|Dragon|Physical|80|8}}
+{{learnlist/tmZA|TM008|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/tmZA|TM011|Bulk Up|Fighting|Status|—|18}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM021|Thunder Fang|Electric|Physical|65|6||'''}}
+{{learnlist/tmZA|TM023|Thunder Punch|Electric|Physical|75|7||'''}}
+{{learnlist/tmZA|TM025|Crunch|Dark|Physical|80|8}}
+{{learnlist/tmZA|TM029|Fire Punch|Fire|Physical|75|7}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM036|Rock Tomb|Rock|Physical|60|10}}
+{{learnlist/tmZA|TM039|Discharge|Electric|Special|80|8||'''}}
+{{learnlist/tmZA|TM042|Giga Drain|Grass|Special|75|9}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/tmZA|TM062|Flamethrower|Fire|Special|90|8}}
+{{learnlist/tmZA|TM066|Volt Switch|Electric|Special|70|12||'''}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8||'''}}
+{{learnlist/tmZA|TM075|Dragon Pulse|Dragon|Special|85|8}}
+{{learnlist/tmZA|TM076|Liquidation|Water|Physical|85|8}}
+{{learnlist/tmZA|TM078|Bulldoze|Ground|Physical|60|6}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12}}
+{{learnlist/tmZA|TM084|Flash Cannon|Steel|Special|80|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM086|Wild Charge|Electric|Physical|90|8||'''}}
+{{learnlist/tmZA|TM093|Outrage|Dragon|Physical|120|15}}
+{{learnlist/tmZA|TM098|Waterfall|Water|Physical|80|8}}
+{{learnlist/tmZA|TM101|Electroweb|Electric|Special|55|7||'''}}
+{{learnlist/tmZA|TM106|Thunder|Electric|Special|110|10||'''}}
+{{learnlist/tmZA|TM107|Close Combat|Fighting|Physical|120|12}}
+{{learnlist/tmZA|TM108|Comet Punch|Normal|Physical|30|6}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM112|Acid Spray|Poison|Special|40|7}}
+{{learnlist/tmZA|TM123|Poison Fang|Poison|Physical|50|6}}
+{{learnlist/tmZA|TM124|Psychic Fangs|Psychic|Physical|85|8}}
+{{learnlist/tmZA|TM130|Charge Beam|Electric|Special|50|6||'''}}
+{{learnlist/tmZA|TM131|Drain Punch|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM140|Muddy Water|Water|Special|90|8}}
+{{learnlist/tmf/9|Eelektross|Electric|Electric|5}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Eelektross|Electric|Electric|5}}
+{{learnlist/breed9null}}
+{{learnlist/breedf/9|Eelektross|Electric|Electric|5}}
+
+====By a prior [[Evolution]]====
+{{gameabbrev9|SV}}
+{{learnlist/prevoh/9|Eelektross|Electric|Electric|5}}
+{{learnlist/prevo9|0602|Tynamo|||||Tackle|Normal|Physical|40|100|35}}
+{{learnlist/prevo9|0602|Tynamo||0603|Eelektrik||Spark|Electric|Physical|65|100|20|'''}}
+{{learnlist/prevo9|0603|Eelektrik|||||Bind|Normal|Physical|15|85|20}}
+{{learnlist/prevof/9|Eelektross|Electric|Electric|5}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/prevoh/9|Eelektross|Electric|Electric|5}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Eelektross|Electric|Electric|5}}
+
+====Special moves====
+{{learnlist/eventh/9|Eelektross|Electric|Electric|5}}
+{{learnlist/event9|[[North Paldean Sea|Wild Tera Pokémon]]|Dragon Claw|Dragon|Physical|80|100|15}}
+{{learnlist/event9|[[North Paldean Sea|Wild Tera Pokémon]]|Eerie Impulse|Electric|Status|—|100|15}}
+{{learnlist/event9|[[North Paldean Sea|Wild Tera Pokémon]]|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/eventf/9|Eelektross|Electric|Electric|5}}
+
+===Side game data===
+<!--====Eelektross====-->
+{{Spindata/Head|type=Electric}}
+{{Spindata/PSMD|col=6|type=Electric|ndex=604
+|coset=13
+|conto={{p|Tynamo}}
+|recruitment=Introduced by {{p|Tynamo}}
+|P1=I latch on to the foe with my sucker mouth, and then… *zzzzap*
+|P2=These are my last words… Who da boss? Eelektross!
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Electric
+|att=3
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Electric|ndex=604
+|walk=1.42
+|hp=56
+|attack=80
+|defense=55
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Electric|ndex=604
+|power=3
+}}
+{{Spindata/Shuffle|col=3|type=Electric|ndex=604|num=607
+|min=70
+|max=110
+|raisemaxlevel=5
+|skill=Hyper Punch
+|skilldesc=Sometimes deals even more damage.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Electric|ndex=0604
+|hatch=N/A
+|buddy=1
+|evolution=N/A<!--{{Mega Energy|Eelektross}}{{tt||First time}}/{{tt||1st Mega Level}}/{{tt||2nd Mega Level}}/{{tt||3rd Mega Level}}-->
+|stamina=198
+|attack=217
+|defense=152
+|fast={{m|Acid}}, {{m|Spark}}, {{m|Volt Switch}}{{tt|†|Event-exclusive from Tynamo Community Day}}
+|special={{m|Crunch}}, {{m|Thunderbolt}}, {{m|Acid Spray}}, {{m|Dragon Claw}}, {{m|Liquidation}}{{tt|*|From June 1, 2023 onward}}
+}}
+|}<!--
+
+====Mega Eelektross====
+{{Spindata/Head|type=Electric}}
+{{Spindata/GO|col=6|type=Electric|ndex=0604M
+|hatch=N/A
+|buddy=1
+|evolution=N/A
+|stamina=198
+|attack=291
+|defense=175
+|fast={{m|Acid}}, {{m|Spark}}, {{m|Volt Switch}}{{tt|†|Event-exclusive from Tynamo Community Day}}
+|special={{m|Crunch}}, {{m|Thunderbolt}}, {{m|Acid Spray}}, {{m|Dragon Claw}}, {{m|Liquidation}}
+}}
+|}-->
+
+===Form data===
+====Mega Evolution====
+{{Evobox/Formes
+|sprite1=0604Eelektross
+|name1=Eelektross
+|type1-1=Electric
+|forme1=Eelektross
+|loc1=Default
+|item1=Eelektrossite
+|itemfile1=Bag Eelektrossite Champs Sprite.png
+|itemsize1=40px
+|sprite2=0604Eelektross-Mega
+|forme2=Mega Eelektross
+|loc2={{color2|000|Held item|Held}} Eelektrossite
+}}
+
+===Evolution data===
+{{evobox-3
+|type1=Electric
+|no1=0602
+|name1=Tynamo
+|type1-1=Electric
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 39}}
+|no2=0603
+|name2=Eelektrik
+|type1-2=Electric
+|evo2={{Bag/s|Thunder Stone|SV}}<br>{{color2|000|Thunder Stone}}
+|no3=0604
+|name3=Eelektross
+|type1-3=Electric}}
+
+===Sprites===
+{{Spritebox/Header|type=Electric}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=604}}
+{{Spritebox/6|ndex=604|crop=108}}
+{{Spritebox/7|ndex=604|crop=116}}
+{{Spritebox/NA|gen=VIII|is=yes}}
+<!--{{Spritebox/9|ndex=0604}}-->
+{{Spritebox/HOME/2Forms|ndex=0604|form1=M}}
+{{Spritebox/Footer|604|Eelektross}}
+
+==In animation==
+[[File:Kendrick Eelektross.png|thumb|250px|Eelektross in {{aniseries|BW}}]]
+===Major appearances===
+Eelektross made its animated series debut in ''[[BW048|Battle For The Underground!]]'', under the ownership of [[Emmet]]. It was first seen super-charging a maintenance car that Emmet and [[Ingo]] were using to catch up to Team Rocket. Eelektross was later used in a [[Multi Battle|Tag Battle]] against {{an|Cilan}} and {{Ash}} in ''[[BW051|Lost at the Stamp Rally!]]'', where it battled {{AP|Tepig}} and {{TP|Cilan|Pansage}} alongside Ingo's {{p|Chandelure}}, and won. Eelektross reappeared in a fantasy in ''[[BW099|A Surface to Air Tag Battle Team!]]'', and in a flashback in ''[[BW140|Survival of the Striaton Gym!]]''.
+
+In ''[[BW103|Curtain Up, Unova League!]]'' and ''[[BW104|Mission: Defeat Your Rival!]]'', [[Kendrick]]'s Eelektross battled {{un|Cameron}}'s {{p|Ferrothorn}} in the [[Vertress Conference]]. It was defeated after its opponent launched a {{m|Pin Missile}} attack into its mouth.
+
+In [[XYS06]], an Eelektross was trapped in [[Lumiose City]]'s subway system and caused its trains to go haywire with {{m|Ion Deluge}}.
+
+===Minor appearances===
+Eelektross debuted in [[M14|''White—Victini and Zekrom'' and ''Black—Victini and Reshiram'']]. One appeared in the opening sequence of the former movie.
+
+In ''[[BW106|Strong Strategy Steals the Show!]]'', [[Russet]]'s Eelektross battled [[Manning]]'s {{p|Jellicent}} during the Vertress Conference and won.
+
+An Eelektross appeared in a fantasy in ''[[XY009|Clemont's Got a Secret!]]''.
+
+An Eelektross appeared in ''[[JN080|Trial on a Golden Scale!]]'' under the ownership of one of [[Nito]]'s henchmen.
+
+An Eelektross appeared in ''[[HZ118|Liko and Hattrem, Bonded by Happiness!]]''.
+
+===Pokédex entries===
+{{Animedexheader|Unova}}
+{{Animedexbody|BW048|Eelektross|Ash's Pokédex|Eelektross, the EleFish Pokémon. Eelektross's mouth locks onto its opponents, whereupon it delivers an electric shock.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+==In the manga==
+[[File:Ghetsis Eelektross Adventures.png|200px|thumb|Eelektross in [[Pokémon Adventures]]]]
+===Pocket Monsters B2 W2 ~ A New Legend ~===
+An Eelektross appeared in [[ANL1]], under the ownership of a {{tc|Team Plasma Grunt}}.
+
+===Pokémon Adventures===
+[[Ghetsis]] owns an Eelektross, which debuted in ''[[PS497|Finding Truth]]''.
+
+[[Hugh]]'s {{p|Tynamo}} was revealed to have evolved into an Eelektross prior to ''[[PS543|Abyssal Ruins]]''.
+
+===Pokémon RéBURST===
+An Eelektross appeared as a [[Burst]] form of [[Toga]].
+
+==In the TCG==
+{{main|Eelektross (TCG)}}
+
+==Trivia==
+* Eelektross and its pre-evolved forms are the only {{OBP|Pokémon|species}} with no [[type]] weaknesses under normal battle conditions<!--meaning moves/Ability that nullify Levitate or Terastalized Pokémon with Levitate do not count-->, as of current type mechanics.
+** Mega Eelektross is the only Mega-Evolved Pokémon with no type weaknesses under normal battle conditions.
+* Eelektross's White, Black 2, White 2, X and Omega Ruby Pokédex entries mention that Eelektross can use its fangs to shock its prey with electricity. Despite this, Eelektross did not learn {{m|Thunder Fang}} until [[Generation IX]].
+* Along with {{p|Oricorio}}, Eelektross and its pre-evolved forms are the only Pokémon included in all three of {{g|Scarlet and Violet}}'s [[Pokédex]]es.
+** The [[Hyperspace Pokédex]] is the only [[Generation IX]] [[Regional Pokédex]] to not include Eelektross and its pre-evolved forms.
+* Eelektross, {{p|Breloom}}, {{p|Camerupt}} and {{rf|Hisuian}} {{p|Electrode}} are the only Pokémon not compatible with {{g|Sword and Shield}} that are capable of [[Dynamax]]ing, being able to do so in {{g|Masters EX}}.
+
+===Concept and development===
+Eelektross and its pre-evolved forms were designed by [[Yusuke Ohmura]].<ref name=ND205>''Nintendo Dream'' Vol. 205, May 2011 ([https://web.archive.org/web/20110402003550/http://shellspider.blog101.fc2.com/blog-entry-562.html Shellspider's blog (Japanese)], [http://lavacutcontent.com/ken-sugimori-nintendo-dream/ Translation by Dr. Lava])</ref>
+
+Eelektross and its evolutionary relatives are based on eels. It was inspired by a large eel Ohmura fished from a river — the Pokémon was designed to evoke the "strong but disgusting" quality of said eel.<ref name="ND205" />
+
+===Origin===
+Eelektross is based on an eel, but more specifically, it may be based on the {{wp|electric eel}}, which is actually a type of {{wp|knifefish}} despite the name.
+It may also be based on {{wp|lamprey}}s, known as 八目鰻 ''yatsume unagi'' (literally "eight-eyed eel") in Japanese. Eelektross's four-toothed mouth may be based on the oral disc of a lamprey, and the spots on its sides may be an allusion to a lamprey's gill slits. It may also be based on {{wp|leeches}}. Its blue and yellow color scheme greatly resembles that of the {{wp|ribbon eel}}. Additionally, its manner of moving in the air with an open mouth may be inspired by {{wp|windsock}}s, perhaps specifically {{Wp|Koinobori}}, a type of fish-shaped windsock flown to celebrate Children's Day in Japan. 
+
+Its {{t|Electric}} typing may be an allusion to {{wp|bioelectrogenesis}}. 
+
+Mega Eelektross and the false Eelektrik it produces out of mucus may take inspiration from the {{wp|hagfish}} (also known as slime eels), close relatives of lampreys known to produce copious amounts of viscous white mucus when agitated for self-defense. The alternating formations of fangs on its Eelektrik decoys, a plus and minus, may represent a state of flowing electrical charges between positive and negative.
+
+====Name origin====
+Eelektross may be a combination of ''eel'', ''electric'', and ''boss'' or ''groß'' (German for "large").
+
+Shibirudon may be a combination of 痺れ ''shibire'' (numbness) or 痺鰻 ''shibire-unagi'' (electric eel) and ''don'' (Spanish for "lord") or ''{{wp|wiktionary:-don|-don}}'' (common suffix in taxonomic names of prehistoric animals derived from the Ancient Greek word for "tooth").
+
+==In other languages==
+{{Other languages|type=Electric|type2=Electric
+|ja=シビルドン ''Shibirudon''|jameaning=From 痺れ ''shibire'' (numbness) or 痺鰻 ''shibire-unagi'' (electric eel) and ''don'' (Spanish for "lord; common suffix in extinct animal names derived from the Ancient Greek word for tooth")
+|fr=Ohmassacre|frmeaning=From ''{{wp|Ohm}}'' and ''massacre''
+|es=Eelektross|esmeaning=Same as English name
+|de=Zapplarang|demeaning=From ''zappeln'' (to flounce), ''zap'', ''Lamprete'' (lamprey), and ''Rang'' (rank)
+|it=Eelektross|itmeaning=Same as English name
+|ko=저리더프 ''Jeorideof''|komeaning=From 저리다 ''jeorida'' (to be numb) and possibly ''tough''
+|zh_cmn=麻麻鰻魚王 / 麻麻鳗鱼王 ''Mámámányúwáng''|zh_cmnmeaning=From 麻 ''má'' (numb), 鰻魚 / 鳗鱼 ''mányú'' (eel), and 王 ''wáng'' (king)
+|zh_yue=麻麻鰻魚王 ''Màhmàhmàahnyùhwòhng''|zh_yuemeaning=From 麻 ''màh'' (numb), 鰻魚 ''màahnyùh'' (eel), and 王 ''wòhng'' (king)
+|pt_br=Eelektross|pt_brmeaning=Same as English name
+|hi=ईलेक्वाडर ''Eelekvadar''|himeaning=From ''eel'' or ''electric'' and डर ''dar'' (fear)
+|ru=Электросс ''Elektross''|rumeaning=Transcription of English name
+|th=ชิบิรูดอน ''Chibirudon''|thmeaning=Transcription of Japanese name
+}}
+{{-}}
+<div style="display:inline-block; vertical-align:top">
+''False Eelektrik''
+{{langtable
+|color={{Electric color}}|bordercolor={{Electric color dark}}
+|ja=偽シビビール ''Nise Shibibeel''
+|zh_yue=假麻麻鰻 ''Gá Màhmàhmàahn''
+|zh_cmn=假麻麻鰻 / 假麻麻鳗 ''Jiǎ Mámámán''
+|fr=Faux Lampéroie
+|de=Zapplalek-Imitate
+|it=Falsi Eelektrik
+|ko=가짜 저리릴 ''Gajja Jeoriril''
+|pt_br=Eelektrik falsos
+|es_la=Falsos Eelektrik
+|es_eu=Falsos Eelektrik
+|th=
+}}
+</div>
+<div style="display:inline-block; vertical-align:top">
+''Eeleftrik''
+{{langtable
+|color={{Electric color}}|bordercolor={{Electric color dark}}
+|ja=サビビール ''Sabibeel''
+|zh_yue=左麻鰻 ''Jómàhmàahn''
+|zh_cmn=左麻鰻 / 左麻鳗 ''Zuǒmámán''
+|fr=Lampégauche
+|de=Zapplalinks
+|it=<!--none-->
+|ko=좌저리릴 ''Jwajeoriril''
+|pt_br=Esquertrik
+|es_la=Izquieeletrik
+|es_eu=Izquieeletrik
+|th=
+}}
+</div>
+<div style="display:inline-block; vertical-align:top">
+''Eerightrik''
+{{langtable
+|color={{Electric color}}|bordercolor={{Electric color dark}}
+|ja=ウビビール ''Ubibeel''
+|zh_yue=右麻鰻 ''Yauhmàhmàahn''
+|zh_cmn=右麻鰻 / 右麻鳗 ''Yòumámán''
+|fr=Lampédroit
+|de=Zapplarechts
+|it=<!--none-->
+|ko=우저리릴 ''Ujeoriril''
+|pt_br=Direitrik
+|es_la=Derektrik
+|es_eu=Derektrik
+|th=
+}}
+</div>
+{{-}}
+
+==Related articles==
+* [[Mega Evolution]]
+
+==References==
+<references />
+
+==External links==
+{{Links/5|ndex=0604|name=Eelektross|url=eelektross}}
+{{Mega Evolution}}
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0603|prev=Eelektrik|nextnum=0605|next=Elgyem}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Mega Evolution Pokédex]]
+[[de:Zapplarang]]
+[[es:Eelektross]]
+[[fr:Ohmassacre]]
+[[it:Eelektross]]
+[[ja:シビルドン]]
+[[zh:麻麻鳗鱼王]]

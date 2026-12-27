@@ -1,0 +1,810 @@
+{{PokémonPrevNext/Head|type=Poison|type2=Flying}}
+{{PokémonPrevNext/GO|species=Golbat}}
+{{PokémonPrevNext/Pokémon|type=Poison|prevnum=0041|prev=Zubat|nextnum=0043|next=Oddish|round=none}}
+{{PokémonPrevNext/Disambig|species=Golbat}}
+|}
+{{Pokémon Infobox
+|name=Golbat
+|jname=ゴルバット
+|jtranslit=Gorubatto
+|tmname=Golbat
+|ndex=0042
+|typebox=1
+|type1=Poison
+|type2=Flying
+|category=Bat
+|height-ftin=5'03"
+|height-m=1.6
+|weight-lbs=121.3
+|weight-kg=55.0
+|abilityn=d
+|ability1=Inner Focus
+|abilityd=Infiltrator
+|egggroupn=1
+|egggroup1=Flying
+|eggcycles=15
+|evtotal=2
+|evsp=2
+|expyield=159
+|oldexp=171
+|lv100exp=1,000,000
+|gendercode=127
+|color=Purple
+|catchrate=90
+|body=09
+|generation=1
+|friendship=70
+}}
+'''Golbat''' ([[List of Japanese Pokémon names|Japanese]]: '''ゴルバット''' ''Golbat'') is a dual-type {{2t|Poison|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+It [[Evolution|evolves]] from {{p|Zubat}} starting at [[level]] 22 and evolves into {{p|Crobat}} when [[friendship Evolution|leveled up with high friendship]].
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.)
+
+==Biology==
+Golbat is a large, blue, {{wp|bat|chiropteran}} {{OBP|Pokémon|species}} with purple wing membranes. It has small eyes with slit-like pupils, along with tiny triangular ears with purple insides, and a massive mouth with two fangs in each jaw. The fangs are smaller on a female Golbat. While its mouth seems to be otherwise empty, Golbat occasionally displays a long, purple tongue. It has short legs with long, tiny feet. Despite this, Golbat can walk skillfully on the ground.
+
+Golbat's fangs have hollow tubes (similar to straws) specialized for sucking blood. The sharp fangs of Golbat are capable of piercing even the hardest of hides. While they are strong enough to pierce thick hide, they are also unexpectedly fragile. There are some Golbat that have missing fangs as a result of their hunger-fueled attempt to try drinking blood from {{type|Steel}} Pokémon. Golbat feeds on the blood of both Pokémon and humans and is capable of drinking over 10 ounces (300 milliliters) of blood in one sitting. It is gluttonous, and drinks so much blood that its blood type will change to that of its victim following a feed. It occasionally gorges itself to the extent that it becomes too heavy to fly, leaving itself vulnerable in turn. However, it is also willing to share gathered blood with other members of its kind that are hungry. [[Koga's Golbat|One particular Golbat]] could utilize {{m|Supersonic}} to produce a magic mirror in its mouth for scrying to see things from a distance, even if walls or land are in the way. Golbat is nocturnal and can be found quite easily in {{DL|List of Pokémon by habitat|Cave Pokémon|caves}}.
+
+<gallery>
+Art Life 20240402 Kricketune.jpg|Golbat hanging upside-down
+Golbat closed mouth EP191.png|Golbat with its mouth closed
+</gallery>
+
+===Evolution===
+Golbat evolves from {{p|Zubat}} and evolves into {{p|Crobat}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Poison
+|type2=Flying
+|pictype=art
+|no1=0041
+|name1=Zubat
+|type1-1=Poison
+|type2-1=Flying
+|evo1=
+|no2=0042
+|name2=Golbat
+|type1-2=Poison
+|type2-2=Flying
+|evo2=
+|no3=0169
+|name3=Crobat
+|type1-3=Poison
+|type2-3=Flying
+}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Stadium 2}}: Golbat stars in the mini-game "Gutsy Golbat." The object is to fly around and collect as many hearts as can be collected; the player with the most hearts at the end of the cave is the winner.
+* [[Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team]]: Golbat is part of an unnamed rescue team that gathers at [[Pokémon Square]] just before the player and partner are able to access [[Magma Cavern]].
+
+===Pokédex entries===
+{{Dex/Header|type=Poison|type2=Flying}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=042}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=Once it strikes, it will not stop draining energy from the victim even if it gets too heavy to fly.}}
+{{Dex/Entry1|v=Yellow|entry=It attacks in a stealthy manner, without warning. Its sharp fangs are used to bite and suck blood.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=Bites its prey and feeds on the victim's energy. Its own blood type changes to that of its victim.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=038}}
+{{Dex/Entry1|v=Gold|entry=However hard its victim's hide may be, it punctures with sharp fangs and gorges itself with blood.}}
+{{Dex/Entry1|v=Silver|entry=It can drink more than {{tt|10 ounces|300 cubic centimeters (millilitres)}} of blood at once. If it has too much, it gets heavy and flies clumsily.}}
+{{Dex/Entry1|v=Crystal|entry=When it plunges its fangs into its prey, it instantly draws and gulps down more than {{tt|ten ounces|300 cubic centimeters (millilitres)}} of blood.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=However hard its victim's hide may be, it punctures with sharp fangs and gorges itself with blood. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>It can drink more than 10 ounces of blood at once. If it has too much, it gets heavy and flies clumsily. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|num1=064|reg2=Kanto|num2=042}}
+{{Dex/Entry1|v=Ruby|t=FFF|entry=<sc>Golbat</sc> loves to drink the blood of living things. It is particularly active in the pitch black of night. This {{ScPkmn}} flits around in the night skies, seeking fresh blood.}}
+{{Dex/Entry1|v=Sapphire|t=FFF|entry=<sc>Golbat</sc> bites down on prey with its four fangs and drinks the victim's blood. It becomes active on inky dark moonless nights, flying around to attack people and {{ScPkmn}}.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=Its fangs easily puncture even thick animal hide. It loves to feast on the blood of people and {{ScPkmn}}. It flits about in darkness and strikes from behind.}}
+{{Dex/Entry1|v=FireRed|entry=It clamps down on its prey with needle-sharp fangs and drains over {{tt|10 ounces|300 cubic centimeters (millilitres)}} of blood in one gulp.}}
+{{Dex/Entry1|v=LeafGreen|entry=Once it bites, it will not stop draining energy from the victim even if it gets too heavy to fly.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=029|reg2=Johto|num2=038}}
+{{Dex/Entry1|v=Diamond|entry=It loves the blood of humans and Pokémon. It flies around at night in search of neck veins.}}
+{{Dex/Entry1|v=Pearl|entry=Once it starts sucking blood, it does not stop until it is full. It flies at night in search of prey.}}
+{{Dex/Entry1|v=Platinum|entry=Its sharp fangs puncture the toughest of hides and have small holes for greedily sucking blood.}}
+{{Dex/Entry1|v=HeartGold|entry=However hard its victim's hide may be, it punctures with sharp fangs and gorges itself with blood.}}
+{{Dex/Entry1|v=SoulSilver|entry=It can drink more than {{tt|10 ounces|300 cubic centimeters (millilitres)}} of blood at once. If it has too much, it gets heavy and flies clumsily.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=062|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=Its sharp fangs puncture the toughest of hides and have small holes for greedily sucking blood.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Flitting around in the dead of night, it sinks its fangs into its prey and drains a nearly fatal amount of blood.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=146|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn|num4=066}}
+{{Dex/Entry1|v=X|t=FFF|entry=Once it bites, it will not stop draining energy from the victim even if it gets too heavy to fly.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Once it starts sucking blood, it does not stop until it is full. It flies at night in search of prey.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Golbat loves to drink the blood of living things. It is particularly active in the pitch black of night. This Pokémon flits around in the night skies, seeking fresh blood.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Golbat bites down on prey with its four fangs and drinks the victim's blood. It becomes active on inky dark moonless nights, flying around to attack people and Pokémon.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=069|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=081|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto|num3=042}}
+{{Dex/Entry1|v=Sun|entry=Its thick fangs are hollow like straws, making them unexpectedly fragile. These fangs are specialized for sucking blood.}}
+{{Dex/Entry1|v=Moon|entry=Sometimes they drink so much blood, they can't fly anymore. Then they fall to the ground and become food for other Pokémon.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Every once in a while, you'll see a Golbat that's missing some fangs. This happens when hunger drives it to try biting a Steel-type Pokémon.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=They can suck down over 10 ounces of blood in one go. They have been known to drink so much blood that they can no longer fly.}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=It attacks in a stealthy manner, without warning. Its sharp fangs are used to bite and to suck blood.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|num3=145|reg4=Sinnoh|num4=029|reg5=Hisui|num5=035}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It loves to drink other creatures' blood. It's said that if it finds others of its kind going hungry, it sometimes shares the blood it's gathered.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Its feet are tiny, but this Pokémon walks skillfully. It sneaks up on sleeping prey before sinking in its fangs and slurping up blood.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=It loves the blood of humans and Pokémon. It flies around at night in search of neck veins.}}
+{{Dex/Entry1|v=Shining Pearl|entry=Once it starts sucking blood, it does not stop until it is full. It flies at night in search of prey.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=It sinks its sharp fangs into other creatures and slurps up their blood. A closer look at the fangs reveals that they are hollow and akin to straws.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=095}}
+{{Dex/NE|{{pkmn|Scarlet and Violet}}}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Golbat punctures even the hardest of hides with its sharp fangs, then gorges itself on its victims' blood.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=082}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=Its feet are tiny, but this Pokémon walks skillfully. It sneaks up on sleeping prey before sinking in its fangs and slurping up blood.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{flying color dark}}; background:#{{poison color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{flying color dark}}; background:#{{poison color light}}| [[File:Pokédex Image Golbat SM.png|x200px]]
+|style="{{roundy|20px}} border:2px solid #{{flying color dark}}; background:#{{poison color light}}| [[File:Pokédex Image Golbat-Female SM.png|x200px]]
+|style="{{roundy|20px}} border:2px solid #{{flying color dark}}; background:#{{poison color light}}| [[File:Pokédex Image Golbat USUM.png|x200px]]
+|style="{{roundy|20px}} border:2px solid #{{flying color dark}}; background:#{{poison color light}}| [[File:Pokédex Image Golbat-Female USUM.png|x200px]]
+|-
+| Male Golbat in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|SM}}</span>
+| Female Golbat in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|SM}}</span>
+| Male Golbat in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+| Female Golbat in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=poison|type2=flying}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry2|v=Red|v2=Blue|t2=fff|area=[[Seafoam Islands]], {{ka|Victory Road}}, [[Cerulean Cave]]}}
+{{Availability/Entry1|v=Blue|ex=(Japan)|t=fff|link=Pokémon Blue Version (Japanese)|area=[[Seafoam Islands]], {{ka|Victory Road}}, [[Cerulean Cave]]}}
+{{Availability/Entry1|v=Yellow|area=[[Seafoam Islands]], {{ka|Victory Road}}, [[Cerulean Cave]]}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Dark Cave]] ([[Blackthorn City]] side), [[Union Cave]], [[Slowpoke Well]], [[Mt. Mortar]], [[Whirl Islands]], [[Ice Path]], [[Mt. Silver Cave]], {{ka|Victory Road}}, [[Tohjo Falls]]}}
+{{Availability/Entry1|v=Crystal|area=[[Dark Cave]] ([[Blackthorn City]] side), [[Union Cave]], [[Slowpoke Well]], [[Mt. Mortar]], [[Whirl Islands]], [[Ice Path]], [[Mt. Silver Cave]], {{ka|Victory Road}}, [[Tohjo Falls]] (all times)<br>[[Route]]s {{rtn|28|Kanto}} and {{rtn|42|Johto}}, [[Rock Tunnel]], [[Mt. Silver]]{{sup/t|N}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|area=[[Cave of Origin]], [[Shoal Cave]], [[Sky Pillar]]<br>[[Meteor Falls]], [[Seafloor Cavern]], {{ho|Victory Road}} ({{m|Surf}}ing and walking)}}
+{{Availability/Entry1|v=Emerald|t=FFF|area=[[Cave of Origin]], [[Shoal Cave]], [[Sky Pillar]]<br>[[Meteor Falls]], [[Seafloor Cavern]], {{ho|Victory Road}} ({{m|Surf}}ing and walking)}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Cerulean Cave]], [[Icefall Cave]], [[Lost Cave]], [[Seafoam Islands]], {{ka|Victory Road}}}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Evolution|Evolve]] {{p|Zubat}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Ravaged Path]], [[Oreburgh Gate]], {{si|Victory Road}}, [[Mt. Coronet]] ({{m|Surf}}ing, all times)<br>[[Stark Mountain]], [[Mt. Coronet]], {{si|Victory Road}}, [[Iron Island]], [[Snowpoint Temple]], [[Lost Tower]], [[Turnback Cave]] (all times)<br>{{rt|227|Sinnoh}}{{sup/t|N}}}}
+{{Availability/Entry1|v=Platinum|area=[[Ravaged Path]], [[Oreburgh Gate]], {{si|Victory Road}}, [[Mt. Coronet]] ({{m|Surf}}ing, all times)<br>[[Stark Mountain]], [[Oreburgh Gate]], [[Mt. Coronet]], {{si|Victory Road}}, [[Iron Island]], [[Snowpoint Temple]], [[Lost Tower]], [[Turnback Cave]] (all times)<br>{{rt|227|Sinnoh}}, [[Sendoff Spring]]{{sup/t|N}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Cliff Cave]], [[Dark Cave]], [[Ice Path]], [[Mt. Mortar]], [[Mt. Silver Cave]], [[Slowpoke Well]], [[Union Cave]], [[Cerulean Cave]], [[Seafoam Islands]], [[Tohjo Falls]], [[Whirl Islands]], {{ka|Victory Road}}<br>{{safari|Johto}}{{sup/t|N}} (Mountain and Savannah, default)}}
+{{Availability/Entry1|v=Pal Park|color={{Locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+{{Availability/Entry1|v=Pokéwalker|link=Pokéwalker|color=FF3333|area={{pw|Scary Cave}}, {{pw|Quiet Cave}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area={{rt|13|Unova}}, [[Giant Chasm]]}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Dreamyard]], [[Celestial Tower]], [[Strange House]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Zubat}}}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[Meteor Falls]], [[Cave of Origin]], [[Seafloor Cavern]], [[Shoal Cave]], [[Scorched Slab]], {{ho|Victory Road}}, [[Sky Pillar]], [[Sealed Chamber]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Thrifty Megamart (Abandoned Site)]], [[Mount Lanakila]], [[Vast Poni Canyon]], [[Resolution Cave]]}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Thrifty Megamart (Abandoned Site)]], [[Mount Lanakila]], [[Vast Poni Canyon]], [[Resolution Cave]]<br>[[Lush Jungle]] (Cave), [[Diglett's Tunnel]], [[Memorial Hill]] ([[SOS Battle]])}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area=[[Rock Tunnel]], [[Pokémon Tower]], [[Seafoam Islands]], {{ka|Victory Road}}, [[Cerulean Cave]]}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.3.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Tunnel to the Top]], [[Roaring-Sea Caves]] ([[Wanderer]])<br>[[Frostpoint Field/Dens|Frostpoint Field]], [[Dyna Tree Hill/Dens|Dyna Tree Hill]], [[Giant's Bed/Dens|Giant's Bed]], [[Frigid Sea/Dens|Frigid Sea]], [[Ballimere Lake/Dens|Ballimere Lake]] ([[Max Raid Battle]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Ravaged Path]], [[Oreburgh Gate]], {{si|Victory Road}}, [[Mt. Coronet]] ({{m|Surf}}ing, all times)<br>[[Stark Mountain]], [[Mt. Coronet]], {{si|Victory Road}}, [[Iron Island]], [[Snowpoint Temple]], [[Lost Tower]], [[Turnback Cave]] (all times)<br>{{rt|227|Sinnoh}}{{sup/t|N}}<br>[[Grand Underground]] - [[Grassland Cave]], [[Spacious Cave]], [[Swampy Cave]], [[Sunlit Cavern]], [[Bogsunk Cavern]] (After obtaining {{TM|96|Strength}})}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' [[Deertrack Heights]]{{Sup/t|N}}, [[Windswept Run]]{{Sup/t|N}}, [[Nature's Pantry]]{{Sup/t|N}}, [[Tidewater Dam]]{{Sup/t|N}}, [[The Heartwood]]{{Sup/t|N}}, [[Oreburrow Tunnel]]{{Sup/t|N}} and nearby (additional&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]{{Sup/t|D}}{{Sup/t|N}}), near [[Obsidian Falls]]{{Sup/t|N}}, massive [[mass outbreak]]s<br>'''[[Crimson Mirelands]]:''' [[Cloudpool Ridge]]{{Sup/t|N}}, near [[Diamond Settlement]]{{Sup/t|N}}, [[Diamond Heath]]{{Sup/t|N}}, [[Bolderoll Slope]]{{Sup/t|N}}<br>'''[[Coronet Highlands]]:''' [[Heavenward Lookout]]{{Sup/t|N}}, [[Wayward Wood]]{{Sup/t|N}}, [[Wayward Cave]], near [[Ancient Quarry]]{{Sup/t|N}}<br>'''[[Alabaster Icelands]]:''' [[Snowpoint Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ [[List of Poison-type hyperspace wild zones|Poison-type wild zones]], 3★ [[List of Flying-type hyperspace wild zones|Flying-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=poison|type2=flying}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Evolution|Evolve]] {{p|Zubat}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|2|v=Channel|color={{water color}}|area=Inside [[Mt. Snowfall|Ruins of Truth]]}}
+{{Availability/Entry1|2|v=Pinball: R&S|link=Pokémon Pinball: Ruby & Sapphire|color={{ruby color}}|t=fff|area=[[Evolution|Evolve]] {{p|Zubat}}}}
+{{Availability/Entry1|2|v=Trozei!|color={{yellow color}}|area=[[Secret Storage 5]], [[Mr. Who's Den]]}}
+{{Availability/Entry2|1|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Lapis Cave]] (B11F-B14F), [[Buried Relic]] (B1F-B4F), [[Wish Cave]] (B46F-B50F), [[Murky Cave]] (B6F-B10F)}}
+{{Availability/Entry1|2|v=Ranger|link=Pokémon Ranger (video game)|area=[[Panula Cave]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|1|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Aegis Cave]] (Ice B1F-B3F, Rock B1F-B3F, Steel B1F-B3F, Pit B1F-B3F, B5F), [[Labyrinth Cave]] (B1F-B9F)}}
+{{Availability/Entry1|2|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Aegis Cave]] (Ice B1F-B3F, Rock B1F-B3F, Steel B1F-B3F, Pit B1F-B3F, B5F), [[Labyrinth Cave]] (B1F-B9F)}}
+{{Availability/Entry1|2|v=Ranger: SoA|t=FFF|color={{SoA color}}|link=Pokémon Ranger: Shadows of Almia|area=[[Crysta Cave]]}}
+{{Availability/Entry1|2|v=Rumble|color={{fire color}}|area={{OBP|Rocky Cave|Rumble}} <small>(Normal Mode B & S)</small>}}
+{{Availability/Entry1|2|v=PokéPark Wii|color={{grass color}}|link=PokéPark Wii: Pikachu's Adventure|area=[[Cavern Zone]]}}
+{{Availability/Entry1|2|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Old Mansion]], [[Fire Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Cave: [[Everspring Valley]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Viperia]], [[Avia]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Flower Garden#Festival on Mount Moon|Flower Garden: Festival on Mount Moon]], [[Toy Collection#Guided by Pichu|Toy Collection: Guided by Pichu]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Dragon Hill#Stage 5|Dragon Hill: Stage 5]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Silver Isles#Bewildering Cave|Silver Isles: Bewildering Cave]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete {{p|Noivern}}'s [[Connection Orb]] mission}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Charizard Sea]]<sup>2019</sup>, [[Dragonite Sea]], [[Mimikyu Sea]], [[Rowlet Sea]], [[Lugia Sea]], [[Bulbasaur Sea]], [[Charizard Sea]]<sup>Final</sup>, [[Mimikyu Sea]]<sup>Final</sup>, [[Rowlet Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Lapis Cave]] (9F-14F), [[Buried Relic]] (50F-51F, 70F-76F), [[Wish Cave]] (46F-50F), [[Purity Forest]] (47F-50F)<br/>Fainted Pokémon: [[Far-Off Sea]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Marron Trail|Marron Trail: Stage 659]]<br>Event: [[Pokémon Safari/2015-Feb. 2018#Fourth release|''Pokémon Safari'']] <small>(Fourth release)</small><br>Event: [[Pokémon Safari/2015-Feb. 2018#12th release|''Pokémon Safari'']] <small>(12th release)</small>}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Variety [[sync pair scout]]: {{sync|Proton|Golbat}}<br>[[Trainer Lodge]] Friendship Level 100: {{sync|Gladion|Golbat}}<br>[[Evolution]]: {{sync/player|egg|Zubat}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=Poison|type2=Flying}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Berry (item){{!}}Berry|100|rows=2|image=None.png}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Chesto Berry|35|Spoiled Apricorn|15|Exp. Candy M|100|Seed of Mastery|20}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Poison
+|type2=Flying
+|HP=75
+|Attack=80
+|Defense=70
+|SpAtk=65
+|SpDef=75
+|Speed=90
+|Special=75
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Poison
+|type2=Flying
+|Speed=4
+|SpeedMax=5
+|Power=2
+|PowerMax=3
+|Technique=1
+|TechniqueMax=3
+|Stamina=3
+|StaminaMax=4
+|Jump=5
+|JumpMax=5
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=poison
+|type2=flying
+|Normal=100
+|Fighting=25
+|Flying=100
+|Poison=50
+|Ground=0
+|Rock=200
+|Bug=25
+|Ghost=100
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=25
+|Electric=200
+|Psychic=200
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=50
+|notes=yes
+|gen1poison=yes
+|oldbug=1
+|flying=ironballiv
+|newground=2
+}}
+
+===Learnset===
+Golbat is available in {{pkmn|Legends: Z-A}} Version 2.0.0+.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Golbat|Poison|Flying|1}}
+{{learnlist/levelZA|1|10|Supersonic|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Absorb|Grass|Special|20|7}}
+{{learnlist/levelZA|1|10|Screech|Normal|Status|—|10}}
+{{learnlist/levelZA|5|8|Gust|Flying|Special|40|6||'''}}
+{{learnlist/levelZA|8|11|Bite|Dark|Physical|60|6}}
+{{learnlist/levelZA|12|15|Wing Attack|Flying|Physical|60|6||'''}}
+{{learnlist/levelZA|15|18|Quick Attack|Normal|Physical|30|3}}
+{{learnlist/levelZA|18|21|Whirlwind|Normal|Status|—|7}}
+{{learnlist/levelZA|22|25|Hypnosis|Psychic|Status|—|10}}
+{{learnlist/levelZA|26|29|Haze|Ice|Status|—|15}}
+{{learnlist/levelZA|30|33|Confuse Ray|Ghost|Status|—|6}}
+{{learnlist/levelZA|34|37|Poison Fang|Poison|Physical|50|6||'''}}
+{{learnlist/levelZA|42|45|Air Slash|Flying|Special|75|7||'''}}
+{{learnlist/levelZA|50|53|Leech Life|Bug|Physical|80|9}}
+{{learnlist/levelf/9|Golbat|Poison|Flying|1}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Golbat|Poison|Flying|1}}
+{{learnlist/tmZA|TM007|Toxic|Poison|Status|—|10}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM022|Aerial Ace|Flying|Physical|60|9||'''}}
+{{learnlist/tmZA|TM025|Crunch|Dark|Physical|80|8}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM042|Giga Drain|Grass|Special|75|9}}
+{{learnlist/tmZA|TM043|Fly|Flying|Physical|90|12||'''}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM053|Sludge Bomb|Poison|Special|90|7||'''}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/tmZA|TM068|Heat Wave|Fire|Special|95|9}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM081|X-Scissor|Bug|Physical|80|8}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM091|Curse|Ghost|Status|—|15}}
+{{learnlist/tmZA|TM094|Whirlwind|Normal|Status|—|7}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM119|Ominous Wind|Ghost|Special|60|6}}
+{{learnlist/tmZA|TM123|Poison Fang|Poison|Physical|50|6||'''}}
+{{learnlist/tmZA|TM134|Dual Wingbeat|Flying|Physical|45|6||'''}}
+{{learnlist/tmZA|TM139|Swagger|Normal|Status|—|10}}
+{{learnlist/tmZA|TM145|Razor Wind|Normal|Special|40|12}}
+{{learnlist/tmZA|TM153|Sky Attack|Flying|Physical|140|10||'''}}
+{{learnlist/tmf/9|Golbat|Poison|Flying|1}}
+
+===Side game data===
+{{Spindata/Head|type=Poison|type2=Flying}}
+{{Spindata/Pinball|col=2|type=Poison|ndex=042|acquisition=Evolve|evolved=yes}}
+{{Spindata/PinballRS|col=2|type=Poison|ndex=042|acquisition=Evolve|evolved=yes}}
+{{Spindata/Trozei|col=2|type=Poison|ndex=042|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Poison|ndex=042
+|body=1
+|rate=-19
+|area=Echo Cave
+|P1=I don't let go when I chomp down!
+|P2=Bad trouble! My health is down to half.
+|P3=No... I feel faint... I need a transfusion...
+|PL=I have leveled up! I demand more blood!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Poison|ndex=042
+|body=1
+|rate=-4.5
+|IQ=D
+}}
+|-
+{{Spindata/PSMD|col=6|type=Poison|ndex=042
+|coset=9
+|conto={{p|Noivern}}
+|recruitment=Introduced by {{p|Noivern}}
+|P1=I feel like sinking my teeth into something… You know what I'm talking about?
+|P2=I need to sink my teeth into something… Quick!
+}}
+|-
+{{Spindata/Ranger|col=6|type=Poison
+|group=Poison
+|assist=Poison
+|fieldpower=2
+|field=Gust
+|loop=7
+|MinEXP=32
+|MaxEXP=49
+|num=059
+|browser=With large wings that can cloak its body, Golbat can whip up gusting winds.
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Flying
+|group=Flying
+|assist=Flying
+|field=Crush
+|fieldpower=2
+|num=015
+|browser=It lets loose supersonic waves and spits poison to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Poison
+|group=Poison
+|assist=Poison
+|field=Cut
+|fieldpower=3
+|num=043
+|pastnum=065
+|browser=It attacks by scattering poison gas that makes Pokémon Tired.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Poison
+|att=3
+|def=3
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Poison
+|att=3
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Poison|ndex=042 f
+|walk=1.05
+|hp=54
+|attack=76
+|defense=54
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Poison|ndex=042
+|Pad=Golbat love the [[Cavern Zone]]. They agree that their favorite Attraction is {{DL|Attraction (PokéPark)|Salamence's Air Ace}}.
+}}
+|-
+{{Spindata/Conquest|col=6|type=Poison|ndex=042
+|HP=3
+|atk=2
+|def=3
+|spd=4
+|range=4
+|move=Poison Fang
+|ability1=Interference
+|ability2=Inner Focus
+|ability3=Sponge
+|evo=Evolves from {{p|Zubat}} when its Speed is 55 or higher<br>Evolves into {{p|Crobat}} when it has a link of 65% or higher
+|link='''[[Nene]]''', [[Sandayū]], and [[Yoshi]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Poison|ndex=042
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Poison|ndex=042|num=318
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Power of 4
+|skilldesc=Increases damage when you make a match of four.
+|amelia=1
+|psb=[[Marron Trail|Main stage 659]]
+}}
+|-
+{{Spindata/GO|col=6|type=Poison|ndex=0042
+|hatch=N/A
+|buddy=1
+|candy=Zubat
+|evocandy=100
+|stamina=181
+|attack=161
+|defense=150
+|fast={{m|Wing Attack}}, {{m|Bite}}
+|special={{m|Shadow Ball}}{{tt|*|From February 16, 2017 onward}}, {{m|Air Cutter}}, {{m|Poison Fang}}, {{m|Ominous Wind}}{{tt|†|Prior to February 16, 2017}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Poison
+|type2=Flying
+|ndex=0042
+|dex=Default
+|pokodex=082
+|specialty1=Search
+|habitatdex=Default
+|habitat1=051
+|habitat1name=Tree-shaded yellow tall grass
+|idealhabitat=Dark
+|flavor=Spicy
+|favorite1=Spooky stuff
+|favorite2=Nice breezes
+|favorite3=Wooden stuff
+|favorite4=Noisy stuff
+|favorite5=Complicated stuff
+}}
+|}
+
+===Evolution data===
+Golbat [[Evolution|evolves]] from {{p|Zubat}} starting at [[level]] 22 and evolves into {{p|Crobat}} when [[friendship Evolution|leveled up with high friendship]]. Golbat cannot evolve into Crobat in {{game|FireRed and LeafGreen|s}} until the player obtains the [[National Pokédex]], as its Evolution will be interrupted. Golbat also cannot evolve into Crobat in {{LGPE}}, as Crobat is not present in those games.
+{{Evobox-3
+|type1=Poison
+|type2=Flying
+|pictype=art
+|no1=0041
+|name1=Zubat
+|type1-1=Poison
+|type2-1=Flying
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 22}}
+|no2=0042
+|name2=Golbat
+|type1-2=Poison
+|type2-2=Flying
+|evo2={{Bag/s|Rare Candy|SV}} + {{Bag/s|Soothe Bell|SV}}<br>{{color2|000|Level|Level up}} with<br>high {{color2|000|friendship}}
+|no3=0169
+|name3=Crobat
+|type1-3=Poison
+|type2-3=Flying
+}}
+
+===Sprites===
+{{Spritebox/Header|type=Poison|type2=Flying}}
+{{Spritebox/1|ndex=042}}
+{{Spritebox/2|ndex=042}}
+{{Spritebox/3|ndex=042}}
+{{Spritebox/4/Gender|ndex=042}}
+{{Spritebox/5/Gender|ndex=042|no_v2=y}}
+{{Spritebox/6/Gender|ndex=042|crop=141}}
+{{Spritebox/7/Gender/PE|ndex=042|crop=148|PEcrop=151}}
+{{Spritebox/8/GenderLA|ndex=042|LAcrop=178}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME/Gender|ndex=0042}}
+{{Spritebox/Footer|042|Golbat}}
+
+==In animation==
+===Main series===
+[[File:Goh Golbat.png|250px|thumb|Golbat in {{aniseries|JN}}]]
+====Major appearances====
+=====[[Koga's Golbat]]=====
+Golbat debuted in ''[[EP032|The Ninja Poké-Showdown]]'', where [[Koga]]'s Golbat went up against {{AP|Charmander}} in his [[Gym]] {{pkmn|battle}} against {{Ash}}, and it was eventually defeated. It later reappeared in a flashback during ''[[BW116|The Fires of a Red-Hot Reunion!]]''.
+
+=====[[Brock's Golbat]]=====
+{{an|Brock}}'s Golbat evolved from his {{p|Zubat}} in ''[[EP165|Hassle in the Castle]]''. It eventually evolved into a {{p|Crobat}} in ''[[EP196|Control Freak!]]''.
+
+=====Other=====
+In ''[[EP075|Round One - Begin!]]'', a Golbat was the third Pokémon that [[Mandi]] used against {{Ash}} during the first round of the [[Indigo Plateau Conference]]. It was defeated by {{AP|Kingler}}. It reappeared in a flashback in ''[[EP080|Friends to the End]]''.
+
+A Golbat appeared in ''[[AG054|Fight for the Meteorite]]'' under the ownership of multiple {{tc|Team Magma Grunt}}s.
+
+In ''[[AG119|The Ribbon Cup Caper]]'', [[Brodie]] used a Golbat to escape with {{m|Haze}} after stealing a golden [[Poké Ball]].
+
+In ''[[AG132|The Scheme Team]]'', [[Agatha]] used a Golbat to save [[Ash's Pikachu]] from the hands of {{TRT}}. Afterward, it worked together with Pikachu to send them blasting off.
+
+Starting in ''[[DP069|Enter Galactic!]]'', {{tc|Team Galactic Grunt}}s used multiple Golbat in several episodes of {{aniseries|DP}}.
+
+A Golbat appeared in ''[[DP020|Mutiny in the Bounty]]'' and ''[[DP045|Ill-Will Hunting!]]'', under the ownership of [[J's henchmen]].
+
+A Golbat appeared in ''[[BW112|Team Plasma's Pokémon Power Plot!]]'', ''[[BW119|Meowth, Colress and Team Rivalry!]]'', and ''[[BW120|Ash and N: A Clash of Ideals!]]'', under the ownership of {{tc|Team Plasma Grunt}}s.
+
+A Golbat appeared in ''[[SM065|Turning Heads and Training Hard!]]'', under the ownership of a {{tc|Team Skull Grunt}}.
+
+A Golbat appeared in [[PK15]].
+
+In ''[[JN102|Battling in the Freezing Raid!]]'', [[Goh]] caught a {{DL|List of Goh's Pokémon|Golbat}} whilst exploring the [[Seafoam Islands]].
+
+In ''[[JN120|Infinite Possibilities!]]'', a swarm of Golbat threatened to disrupt an [[Evolution]] ritual held by a group of {{p|Clefairy}}, but they were driven off by a wild {{p|Clefable}} and [[Chloe's Eevee]].
+
+====Minor appearances====
+In ''[[EP128|The Whistle Stop]]'', Brock's Zubat accidentally lured multiple Golbat with supersonic waves.
+
+In ''[[M02|The Power of One]]'', multiple Golbat sensed the disturbance caused by [[Lawrence III]].
+
+A Golbat appeared in the Japanese credits of ''[[PK04|Pikachu's Rescue Adventure]]''.
+
+In ''[[EP157|The Fortune Hunters]]'', a Golbat was stolen by [[Butch]] and [[Cassidy]].
+
+In ''[[AG074|Hokey Poké Balls!]]'', a Golbat was stolen by Team Rocket.
+
+In ''[[AG080|That's Just Swellow]]'', a Golbat participated in the [[Crossgate PokéRinger]] competition.
+
+In ''[[AG084|Who's Flying Now?]]'', a Golbat was featured in the [[Fortree City]] Feather Festival.
+
+Multiple Golbat appeared in ''[[M07|Destiny Deoxys]]''.
+
+Multiple Golbat appeared in a cave in ''[[Pokémon Mystery Dungeon: Team Go-Getters Out of the Gate!]]'' and ''[[Pokémon Mystery Dungeon: Explorers of Time & Darkness]]''.
+
+In ''[[XY052|A Stealthy Challenge!]]'', multiple Golbat ended up separating {{Ash}}, {{ashfr}}, and [[Sanpei]].
+
+In ''[[SM009|To Top a Totem!]]'', multiple Golbat flying in the air just as a {{p|Psyduck}} fell from the sky.
+
+Multiple Golbat appeared in ''[[SM018|A Seasoned Search!]]''.
+
+A Golbat appeared in a flashback in ''[[SM029|Lulled to La-La Land!]]''.
+
+In ''[[M20|I Choose You!]]'', a Golbat was under the control of {{OBP|Marshadow|M20}}.
+
+A Golbat appeared in ''[[M21|The Power of Us]]''.
+
+Multiple Golbat appeared in ''[[SM106|Evolving Research!]]''.
+
+In ''[[SM131|The Battlefield of Truth and Love!]]'', a Golbat was watching {{an|Bewear}} and {{an|Stufful}} put on a performance in their hot springs.
+
+A Golbat appeared in ''[[JN136|This Could be the Start of Something Big!]]''.
+
+A Golbat appeared in ''[[HZ124|Operation Infiltration!]]'', under the ownership of the [[Explorers]]. Another Golbat appeared in ''[[HZ133|The Final Battle Is Near]]'', ''[[HZ134|One Step Closer]]'', and ''[[HZ136|Stellar Finale]]''.
+
+====Pokédex entries====
+{{Animedexheader|Kanto}}
+{{Animedexbody|EP032|Golbat|Ash's Pokédex|Golbat. Attacking with its sharp fangs, this Pokémon can drain {{tt|three hundred cubic centimeters|10 ounces}} of blood per bite.}}
+{{Animedexfooter/Pokémon|Kanto}}
+{{Animedexheader|Johto}}
+{{Animedexbody|EP165|Golbat|Ash's Pokédex|Golbat, the Bat Pokémon. The evolved form of {{p|Zubat}}. It has four sharp fangs and emits {{m|supersonic}} waves more powerful than Zubat's.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP069|Golbat|Dawn's Pokédex|Golbat, the Bat Pokémon and the evolved form of Zubat. Being nocturnal, Golbat fly at night in search of prey.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+
+===Pokémon Generations===
+[[File:Team Rocket Golbat PG.png|thumb|250px|Golbat in [[Pokémon Generations]]]]
+A Golbat appeared in ''[[PG04|The Lake of Rage]]'', under the ownership of a {{tc|Team Rocket Grunt}}. Along with {{p|Grimer}}, {{p|Magnemite}}, {{p|Raticate}}, and {{p|Houndoom}}, it was defeated by [[Lance's Dragonite]] during [[Lance]] and {{ga|Ethan}}'s infiltration of the [[Team Rocket HQ]].
+
+In ''[[PG07|The Vision]]'', a {{tc|Team Magma Grunt}}'s Golbat was defeated by {{ga|Brendan}}'s {{p|Sceptile}} during the pair's intrusion of the [[Team Magma Hideout]].
+
+Multiple Golbat appeared in ''[[PG11|The New World]]''.
+{{-}}
+
+==In the manga==
+[[File:Koga Golbat Adventures.png|thumb|250px|Golbat in [[Pokémon Adventures]]]]
+===Ash & Pikachu===
+Two Golbat appeared in ''[[SP23|Two Groups Attacking! Magma VS. Aqua]]'', one under the ownership of [[Tabitha]] and the other under the ownership of a {{tc|Team Magma Grunt}}.
+
+===Magical Pokémon Journey===
+In ''[[PPP07|Adventuring the Stone]]'', {{MPJ|Pikachu}} defeated a flock of Golbat so that he and the others could reach the legendary Stone of Adventure found deep within a cave.
+
+===Pocket Monsters HGSS Jō's Big Adventure===
+A Golbat appeared in [[JBA4]], under the ownership of a {{tc|Team Rocket Grunt}}.
+
+===Pokémon Adventures===
+{{main|Koga's Golbat}}
+[[Koga]] has a {{TP|Koga|Golbat}} as one of his team members, which first appeared in ''[[PS014|That Awful Arbok!]]''. It is special in that it is able to use {{m|Supersonic}} in order to project a clear visual of the locations of others, using its gaping mouth as a screen. [[Agatha]] also possesses a Golbat, which fought Koga's Golbat in ''[[PS071|Muk Raking]]''.
+
+Multiple Golbat appeared in ''[[PS150|Chinchou in Charge]]'', where they attacked [[Misty]], [[Brock]], and [[Erika]] in the [[Tohjo Falls]] alongside multiple Zubat and Crobat.
+
+A Golbat appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+Multiple Golbat made cameo appearances in ''[[PS194|Guile from Mawile]]'' and ''[[PS195|Mashing Makuhita]]''.
+
+Much later, in ''[[PS276|My, My, My Mimic]]'', a Golbat was {{pkmn2|caught}} by [[Carr]] to try to ambush {{adv|Red}} and {{adv|Blue}}. However, it was frozen and beaten by the newly arrived [[Lorelei]].
+
+Multiple Golbat appeared in ''[[PS379|Lucky Lucario I]]''.
+
+A Golbat appeared in ''[[PS442|Out-Odding Oddish]]'', under the ownership of a [[Pokéathlon]] participant.
+
+[[Team Rocket]] {{tc|Executive|General}} [[Petrel]] owns a Golbat as a means of aerial transportation. It first appeared in ''[[PS447|Fortunately for Feraligatr]]''.
+
+A {{tc|Team Plasma Grunt}}'s Golbat was seen in ''[[PS547|The Final Battle]]''.
+
+A Golbat appeared in ''[[PASM16|A Photoshoot and the Abandoned Thrifty Megamart]]'', where it was seen inside the abandoned {{OBP|Thrifty Megamart|Abandoned Site}}.
+
+[[Plumeria]]'s Golbat first appeared in ''[[PASM24|Play the Melody That Echoes in the Altar]]'', where it was seen chasing after [[Faba]].
+
+===Pokémon Diamond and Pearl Adventure!===
+[[Jupiter]] owns a Golbat that first appeared in ''[[DPA08|Team Galactic's Conspiracy, Revealed!!]]''.
+
+[[Saturn]] also has a Golbat. It first appeared in ''[[DPA09|Challenge! The Fortress Of Steel!!]]''.
+
+Golbat is commonly owned by {{tc|Team Galactic Grunt}}s. One first appeared in ''[[DPA11|The Legendary Pokémon, Captured]]''.
+
+===Pokémon Gold & Silver: The Golden Boys===
+{{GnB|Black}} owns a Golbat, which first appeared in ''[[GB11|Gold and Black VS. Team Rocket]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+A Golbat appeared in [[GDZ23]].
+
+===Pokémon + Nobunaga's Ambition ~ Ranse's Color Picture Scroll ~===
+A Golbat appeared in [[PNA5]], under the ownership of [[Nene]].
+
+===Pokémon Pocket Monsters===
+{{PPM|Green}} {{pkmn2|caught}} a Golbat in ''[[PM002|The Big Battle In The Viridian Forest!!]]''.
+
+Green caught a second Golbat in ''[[PM004|Receive the Moon Stone!!]]'' after it evolved from a Zubat.
+
+A Golbat appeared in ''[[PM013|The Legendary Pokémon Appears!!]]''.
+
+A Golbat appeared in ''[[PM021|Fierce Competition at the Pokémon Baseball Tournament!]]'', where it was one of the Pokémon that took part in a baseball match.
+
+A Golbat appeared in ''[[PM035|Panic on the Luxury Liner?!]]'', under the ownership of [[Agatha]].
+
+{{PPM|Giovanni}} sent out a Golbat in ''[[PM059|Good-Bye, Pikachu?!]]'' to force Red into surrendering {{p|Dratini}} over.
+
+A Golbat appeared in ''[[PM069|Demanding Tests at the Pokémon School!]]''.
+
+==In the TCG==
+{{main|Golbat (TCG)}}
+
+==Merchandise==
+Golbat was featured as:
+* a Poké Beanbag in the [[1999 Burger King promotional Pokémon toys]].
+
+==Trivia==
+* Golbat and its evolutionary line share their {{pkmn|category}} with {{p|Woobat}}. They are all known as the Bat Pokémon.
+* No other Pokémon has the same [[List of Pokémon with unique type combinations|type combination]] as Golbat and its evolutionary line.
+** Golbat and Zubat are the only Pokémon introduced in [[Generation I]] and, alongside Crobat, the only {{type|Flying}} Pokémon to currently have a unique type combination.
+** Golbat and its evolutionary line are the only {{type|Poison}} Pokémon in the {{egg3|Flying}}.
+
+===Design variations===
+The depiction of Golbat's large tongue has been sporadic, having not appeared in any game in over a decade. The only [[core series]] games to depict its tongue were {{game|Red and Blue|s}}. The last game to ever depict its tongue was [[Pokémon Battle Revolution]].
+
+===Origin===
+Golbat seems to be based on a {{wp|bat}}, particularly {{wp|vampire bat}}s, which bite other animals to {{wp|Hematophagy|feed on their blood}}. Its {{t|Poison}} type may be inspired by either the {{wp|anticoagulant}} properties of vampire bat saliva or the fact that bats are infamous for spreading deadly diseases such as {{wp|rabies}}. Its gaping maw could be a caricature of mythological {{wp|vampire}}s.
+
+====Name origin====
+Golbat may be a combination of ''[[wiktionary:gore#English|gore]]'', ''{{wp|ghoul}}'', or ''[[wiktionary:gulp#English|gulp]]'', and ''{{wp|bat}}''.
+
+==In other languages==
+{{Other languages|type=poison|type2=flying
+|ja=ゴルバット ''Golbat''|jameaning=From ''gore'', ''ghoul'', and ''{{wp|bat}}''
+|fr=Nosferalto|frmeaning=From ''{{wp|Nosferatu (word)|Nosferatu}}'' and ''alto'' (Italian for "high")
+|es=Golbat|esmeaning=Same as English/Japanese name
+|de=Golbat|demeaning=Same as English/Japanese name
+|it=Golbat|itmeaning=Same as English/Japanese name
+|ko=골뱃 ''Golbat''|komeaning=Transcription of Japanese name
+|zh_cmn=大嘴蝠 ''Dàzuǐfú''|zh_cmnmeaning=From 大嘴 ''dà zuǐ'' (big mouth) and 蝠 ''fú'' (bat)
+|zh_yue=大嘴蝠 ''Daaihjéuifūk''{{tt|*|Games}}<br>大口蝠 ''Daaihháufūk''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 大嘴 ''daaih jéui'' (big mouth) and 蝠 ''fūk'' (bat)<br>From 大口 ''daaihháu'' (open mouth; big mouthful) and 蝠 ''fūk'' (bat)
+|pt_br=Golbat|pt_brmeaning=Same as English/Japanese name
+|hi=गोलबैट ''Golbat''|himeaning=Transcription of English name
+|lt=Golbatas|ltmeaning=From the English name
+|ru=Голбат ''Golbat''|rumeaning=Transcription of English name
+|th=โกลแบท ''Konbaet''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Brock's Golbat]]
+* [[Koga's Golbat]]
+==References==
+<references/>
+==External links==
+{{Links/1|ndex=0042|name=Golbat|url=golbat}}
+
+{{PokémonPrevNext/Head|type=Poison|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Poison|prevnum=0041|prev=Zubat|nextnum=0043|next=Oddish}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category: Pokémon in the Poni Pokédex]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Pokémon that evolve by friendship]]
+
+[[de:Golbat]]
+[[es:Golbat]]
+[[fr:Nosferalto]]
+[[it:Golbat]]
+[[ja:ゴルバット]]
+[[zh:大嘴蝠]]

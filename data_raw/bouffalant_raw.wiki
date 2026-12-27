@@ -1,0 +1,476 @@
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/GO|species=Bouffalant}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0625|prev=Bisharp|nextnum=0627|next=Rufflet|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Bouffalant
+|jname=バッフロン
+|jtranslit=Baffuron
+|tmname=Buffron
+|category=Bash Buffalo
+|typebox=1
+|type1=Normal
+|abilityn=d
+|ability1=Reckless
+|ability2=Sap Sipper
+|abilityd=Soundproof
+|ndex=0626
+|height-ftin=5'03"
+|height-m=1.6
+|weight-lbs=208.6
+|weight-kg=94.6
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|expyield=172
+|lv100exp=1,000,000
+|gendercode=127
+|color=Brown
+|catchrate=45
+|evtotal=2
+|evat=2
+|body=08
+|generation=5
+|friendship=70
+}}
+'''Bouffalant''' ([[List of Japanese Pokémon names|Japanese]]: '''バッフロン''' ''Buffron'') is a {{type|Normal}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It is not known to [[Evolution|evolve]] into or from any other Pokémon.
+
+==Biology==
+Bouffalant is a bovine {{OBP|Pokémon|species}} with a large, dark {{wp|afro}} on its head. Two large, curving horns, each with two golden growths resembling rings, protrude from the afro. It has a shaggy brown hide that ends at its knees and does not cover its face. A large, gray nose sits at the end of its short, beige snout, and its yellow eyes are partly hidden by its hair. There are black tear markings directly below its eyes. It has a large hump on its back. Each of its beige legs has a single, gray hoof and its tail ends in a stubby tuft of fur. 
+
+A territorial Pokémon, it will headbutt anyone that attempts to invade its territory. However, in the {{aniseries|BW}} episode ''[[BW066|Baffling the Bouffalant!]]'', it is shown not to attack those with an afro hairstyle. Protected by its afro, which absorbs damage, its headbutts are strong enough to derail a train and send it flying. It can also destroy a car with just a {{m|Headbutt}}. The more hair a Bouffalant has on its head, the higher positions it has in the herd. A herd of Bouffalant consists of 20 individuals. For unclear reasons, a Bouffalant loses its hair from its head should it ever betray its herd.
+
+Bouffalant is the [[signature move|only known Pokémon]] capable of learning the move {{m|Head Charge}}.
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Normal}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/2|gen=V|reg1=Unova|num1=132|label1={{gameIcon|Bl}}{{gameIcon|W}}:|reg2=Unova|num2=269|label2={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry1|v=Black|t=FFF|entry=Their fluffy fur absorbs damage, even if they strike foes with a fierce headbutt.}}
+{{Dex/Entry1|v=White|entry=They charge wildly and headbutt everything. Their headbutts have enough destructive force to derail a train.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=They are known to charge so wildly that if a train were to enter their territory, they would send it flying.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=They charge wildly and headbutt everything. Their headbutts have enough destructive force to derail a train.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Their fluffy fur absorbs damage, even if they strike foes with a fierce headbutt.}}
+{{Dex/Entry1|v=Omega Ruby|t=fff|entry=They charge wildly and headbutt everything. Their headbutts have enough destructive force to derail a train.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=fff|entry=Their fluffy fur absorbs damage, even if they strike foes with a fierce headbutt.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=053|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=These Pokémon can crush a car with no more than a headbutt. Bouffalant with more hair on their heads hold higher positions within the herd.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=These Pokémon live in herds of about 20 individuals. Bouffalant that betray the herd will lose the hair on their heads for some reason.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=normal}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{rt|10|Unova}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area={{rt|23|Unova}}<br/>{{rt|9|Unova}} ([[Hidden Grotto]])}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2/None|v=X|v2=Y}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area={{rt|113|Hoenn}} ({{DL|DexNav|hidden Pokémon}}{{tt|*|After capturing or defeating Groudon/Kyogre}})}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Soothing Wetlands]]<br>[[Soothing Wetlands]] ([[Wanderer]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Meadow: [[World Axle - B1F]]}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Arcane Area]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Chill Battle#Fever!|Chill Battle: Fever!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Dragon Hill#Stage 1|Dragon Hill: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Starlight Islands#Time-Leap Plains|Starlight Islands: Time-Leap Plains]] <small>(Center Boss, Back, Special)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Buzzwole Sea]], [[Buzzwole Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Florio Nature Park]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Albens Town|Albens Town: Stage 233]]}}
+{{Availability/Entry1|1|v=GO|color={{GO color}}|t=FFF|area={{wp|New York metropolitan}} area and surrounding regions.}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Hugh|Bouffalant}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Region|type=normal}}
+{{eventAvail|{{gameabbrev6|AS}}|Shigeki Morimoto's Bouffalant|PAL region|Online|50|August 5, 2015 to January 22, 2016|link=List of PAL region serial code event Pokémon distributions in Generation VI#Bouffalant}}
+|}
+
+===Held items===
+{{HeldItems
+|type=normal
+|event1=Choice Band|event1type=None|event1rar=100}}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Normal
+|HP=95
+|Attack=110
+|Defense=95
+|SpAtk=40
+|SpDef=95
+|Speed=55}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Normal
+|Normal=100
+|Fighting=200
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=100
+|Ghost=0
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|normal=yes
+|newghost=1
+|sapsipper=maybe
+}}
+
+===Learnset===
+Bouffalant is available in {{pkmn|Sword and Shield}} Version 1.2.0+.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/8|Bouffalant|Normal|Normal|5}}
+{{learnlist/level8|1|Tackle|Normal|Physical|40|100|35||'''}}
+{{learnlist/level8|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level8|5|Focus Energy|Normal|Status|—|—|30}}
+{{learnlist/level8|10|Fury Attack|Normal|Physical|15|85|20||'''}}
+{{learnlist/level8|15|Revenge|Fighting|Physical|60|100|10}}
+{{learnlist/level8|20|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/level8|25|Horn Attack|Normal|Physical|65|100|25||'''}}
+{{learnlist/level8|30|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/level8|35|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/level8|40|Head Charge|Normal|Physical|120|100|15||'''}}
+{{learnlist/level8|45|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/level8|50|Megahorn|Bug|Physical|120|85|10}}
+{{learnlist/level8|55|Giga Impact|Normal|Physical|150|90|5||'''}}
+{{learnlist/levelf/8|Bouffalant|Normal|Normal|5}}
+
+====By [[TM]]/[[TR]]====
+{{learnlist/tmh/8|Bouffalant|Normal|Normal|5}}
+{{learnlist/tm8|TM09|Giga Impact|Normal|Physical|150|90|5||'''}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM22|Rock Slide|Rock|Physical|75|90|10}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15||'''}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM26|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM33|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm8|TM34|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20||'''}}
+{{learnlist/tm8|TM42|Revenge|Fighting|Physical|60|100|10}}
+{{learnlist/tm8|TM48|Rock Tomb|Rock|Physical|60|95|15}}
+{{learnlist/tm8|TM53|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm8|TM57|Payback|Dark|Physical|50|100|10}}
+{{learnlist/tm8|TM58|Assurance|Dark|Physical|60|100|10}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15||'''}}
+{{learnlist/tm8|TM79|Retaliate|Normal|Physical|70|100|5||'''}}
+{{learnlist/tm8|TM81|Bulldoze|Ground|Physical|60|100|20}}
+{{learnlist/tm8|TM96|Smart Strike|Steel|Physical|70|—|10}}
+{{learnlist/tm8|TM98|Stomping Tantrum|Ground|Physical|75|100|10}}
+{{learnlist/tr|TR00|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tr|TR01|Body Slam|Normal|Physical|85|100|15||'''}}
+{{learnlist/tr|TR04|Surf|Water|Special|90|100|15}}
+{{learnlist/tr|TR10|Earthquake|Ground|Physical|100|100|10}}
+{{learnlist/tr|TR13|Focus Energy|Normal|Status|—|—|30}}
+{{learnlist/tr|TR17|Amnesia|Psychic|Status|—|—|20}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR21|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/tr|TR24|Outrage|Dragon|Physical|120|100|10}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR28|Megahorn|Bug|Physical|120|85|10}}
+{{learnlist/tr|TR35|Uproar|Normal|Special|90|100|10||'''}}
+{{learnlist/tr|TR37|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tr|TR39|Superpower|Fighting|Physical|120|100|5}}
+{{learnlist/tr|TR53|Close Combat|Fighting|Physical|120|100|5}}
+{{learnlist/tr|TR57|Poison Jab|Poison|Physical|80|100|20}}
+{{learnlist/tr|TR69|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tr|TR74|Iron Head|Steel|Physical|80|100|15}}
+{{learnlist/tr|TR75|Stone Edge|Rock|Physical|100|80|5}}
+{{learnlist/tr|TR85|Work Up|Normal|Status|—|—|30}}
+{{learnlist/tr|TR86|Wild Charge|Electric|Physical|90|100|15}}
+{{learnlist/tr|TR94|High Horsepower|Ground|Physical|95|95|10}}
+{{learnlist/tr|TR95|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tmf/8|Bouffalant|Normal|Normal|5}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/8|Bouffalant|Normal|Normal|5}}
+{{learnlist/breed8|{{MSP/8c|434|Stunky}}{{MSP/8c|435|Skuntank}}{{MSP/8c|819|Skwovet}}{{MSP/8c|820|Greedent}}|Belch|Poison|Special|120|90|10|grid=7}}
+{{learnlist/breed8|{{MSP/8c|831|Wooloo}}{{MSP/8c|832|Dubwool}}|Cotton Guard|Grass|Status|—|—|10|grid=7}}
+{{learnlist/breed8|{{MSP/8c|206|Dunsparce}}{{MSP/8c|527|Woobat}}{{MSP/8c|528|Swoobat}}{{MSP/8c|810|Grookey}}{{MSP/8c|811|Thwackey}}{{MSP/8c|812|Rillaboom}}|Endeavor|Normal|Physical|—|100|5|grid=7}}
+{{learnlist/breed8|{{MSP/8c|263|Zigzagoon}}{{MSP/8c|263G|Zigzagoon}}{{MSP/8c|264|Linoone}}{{MSP/8c|264G|Linoone}}{{MSP/8c|862|Obstagoon}}{{MSP/8c|427|Buneary}}{{MSP/8c|428|Lopunny}}{{MSP/8c|554|Darumaka}}{{MSP/8c|554G|Darumaka}}{{MSP/8c|555|Darmanitan}}{{MSP/8c|555G|Darmanitan}}{{MSP/8c|559|Scraggy}}{{MSP/8c|560|Scrafty}}{{MSP/8c|813|Scorbunny}}{{MSP/8c|814|Raboot}}{{MSP/8c|815|Cinderace}}{{MSP/8c|831|Wooloo}}{{MSP/8c|832|Dubwool}}{{MSP/8c|843|Silicobra}}{{MSP/8c|844|Sandaconda}}{{MSP/8c|875|Eiscue}}|Headbutt|Normal|Physical|70|100|15||'''|grid=7}}
+{{learnlist/breed8|{{MSP/8c|050|Diglett}}{{MSP/8c|050A|Diglett}}{{MSP/8c|051|Dugtrio}}{{MSP/8c|051A|Dugtrio}}{{MSP/8c|206|Dunsparce}}{{MSP/8c|220|Swinub}}{{MSP/8c|221|Piloswine}}{{MSP/8c|473|Mamoswine}}{{MSP/8c|529|Drilbur}}{{MSP/8c|530|Excadrill}}{{MSP/8c|659|Bunnelby}}{{MSP/8c|660|Diggersby}}{{MSP/8c|749|Mudbray}}{{MSP/8c|750|Mudsdale}}|Mud-Slap|Ground|Special|20|100|10|grid=7}}
+{{learnlist/breed8|{{MSP/8c|844|Sandaconda}}|Skull Bash|Normal|Physical|130|100|10||'''|grid=7}}
+{{learnlist/breed8|{{MSP/8c|077|Ponyta}}{{MSP/8c|077G|Ponyta}}{{MSP/8c|078|Rapidash}}{{MSP/8c|078G|Rapidash}}{{MSP/8c|111|Rhyhorn}}{{MSP/8c|112|Rhydon}}{{MSP/8c|464|Rhyperior}}{{MSP/8c|293|Whismur}}{{MSP/8c|294|Loudred}}{{MSP/8c|295|Exploud}}{{MSP/8c|749|Mudbray}}{{MSP/8c|750|Mudsdale}}{{MSP/8c|878|Cufant}}{{MSP/8c|879|Copperajah}}|Stomp|Normal|Physical|65|100|20||'''|grid=7}}
+{{learnlist/breedf/8|Bouffalant|Normal|Normal|5}}
+
+====By [[Move Tutor|tutoring]]====
+{{learnlist/tutorh/8|Bouffalant|Normal|Normal|5}}
+{{learnlist/tutor8|Lash Out|Dark|Physical|75|100|5|||no|yes}}
+{{learnlist/tutorf/8|Bouffalant|Normal|Normal|5}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Bouffalant|Normal|Normal|5}}
+{{learnlist/prevgen8|Bouffalant|5|Aerial Ace|Flying|Physical|60|—|20|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Bouffalant|5|Confide|Normal|Status|—|—|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Bouffalant|5|Cut|Normal|Physical|50|95|30||'''|V=yes<!--TM-->|VI=yes<!--TM-->}}
+{{learnlist/prevgen8|Bouffalant|5|Double Team|Normal|Status|—|—|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Bouffalant|5|Frustration|Normal|Physical|—|100|20||'''|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Bouffalant|5|Hidden Power|Normal|Special|60|100|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Bouffalant|5|Pursuit|Dark|Physical|40|100|20|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Bouffalant|5|Rage|Normal|Physical|20|100|20||'''|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Bouffalant|5|Return|Normal|Physical|—|100|20||'''|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Bouffalant|5|Rock Climb|Normal|Physical|90|85|20||'''|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgen8|Bouffalant|5|Rock Smash|Fighting|Physical|40|100|15|V=yes<!--TM-->|VI=yes<!--TM,TM-->}}
+{{learnlist/prevgen8|Bouffalant|5|Secret Power|Normal|Physical|70|100|20||'''|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Bouffalant|5|Strength|Normal|Physical|80|100|15||'''|V=yes<!--TM-->|VI=yes<!--TM-->}}
+{{learnlist/prevgen8|Bouffalant|5|Swagger|Normal|Status|—|85|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Bouffalant|5|Thrash|Normal|Physical|120|100|10||'''|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->}}
+{{learnlist/prevgen8|Bouffalant|5|Toxic|Poison|Status|—|90|10|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgenf/8|Bouffalant|Normal|Normal|5}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg colorless color}}; border: 3px solid #{{tcg colorless color dark}}"
+|-
+! style="background: #{{tcg colorless color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg colorless color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Double Hit}}
+| style="background:#fff; {{roundybr|5px}}" | [[Bouffalant (Black & White 90)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Normal}}
+{{Spindata/PSMD|col=6|type=Normal|ndex=626
+|coset=3
+|conto={{p|Machop}}
+|recruitment=Introduced by {{p|Machop}}
+|P1=My fur protects me when I strike with a headbutt. It doesn't hurt even a tiny bit! Ahaha! Ahahahahahahaha…
+|P2=Ugh… My fur's all messed up!
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Normal
+|att=3
+|def=4
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Normal|ndex=626
+|walk=1.11
+|hp=58
+|attack=79
+|defense=58
+|speed=60
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Normal|ndex=626
+|strong=
+|weak=
+|pad=Bouffalant are {{p|Sawsbuck}}'s friends. They are a little rough, but they care about their friends. They are also fairly popular, because they can be counted on in a pinch.
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Normal|ndex=626
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Normal|ndex=626|num=329
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Rock Break
+|skilldesc=Destroys one breakable-rock disruption without fail.
+}}
+|-
+{{Spindata/GO|col=6|type=Normal|ndex=626
+|hatch=N/A
+|buddy=3
+|evolution=N/A
+|stamina=216
+|attack=195
+|defense=182
+|fast={{m|Zen Headbutt}}, {{m|Mud Shot}}
+|special={{m|Megahorn}}, {{m|Stomp}}, {{m|Skull Bash}}, {{m|Earthquake}}
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Normal|ndex=626|pdex=005
+|dex=A charging Bouffalant can pulverize a huge boulder with a single headbutt! Even if a fierce fight breaks out within the herd, the fluffy fur on their heads absorbs impacts, preventing injuries.}}
+|}
+
+===Evolution data===
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-1
+|type1=Normal
+|pictype=art
+|no1=0626
+|name1=Bouffalant
+|type1-1=Normal}}
+</div>
+
+===Sprites===
+{{Spritebox/Header|type=normal}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=626|no_v2=y}}
+{{Spritebox/6|ndex=626|crop=112}}
+{{Spritebox/7|ndex=626|crop=113}}
+{{Spritebox/8|ndex=626}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0626}}
+{{Spritebox/Footer|626|Bouffalant}}
+
+==In animation==
+[[File:Alder Bouffalant.png|thumb|250px|Bouffalant in {{aniseries|BW}}]]
+===Major appearances===
+In ''[[BW031|Ash and Trip's Third Battle!]]'', Trip remembered seeing [[Alder]]'s Bouffalant as a child, which inspired him to become a [[Pokémon Trainer]]. Bouffalant physically debuted in ''[[BW052|Ash Versus the Champion!]]'', where it faced {{AP|Pikachu}} in a battle with {{Ash}}. Alder fell asleep during the battle, resulting in no one winning. Following the [[Pokémon World Tournament Junior Cup]], Alder used Bouffalant in a battle against Trip and his {{TP|Trip|Serperior}}, and won easily.
+
+In ''[[BW066|Baffling the Bouffalant!]]'', multiple Bouffalant attacked anyone in their territory who wasn't wearing an afro.
+
+===Minor appearances===
+In the prologue of ''[[M14|White—Victini and Zekrom]]'', multiple Bouffalant were startled by the arrival of a dust storm and began to stampede towards [[Luisa]]'s village. However, the nearby [[Damon]] summoned {{OBP|Reshiram|M14}} to easily destroy the dust storm, thus placating the Bouffalant in time. In ''[[M14|Black—Victini and Reshiram]]'', this flashback instead occurred midway through the movie and involved Damon using {{OBP|Zekrom|M14}} to destroy the dust storm and stop the stampeding Bouffalant.
+
+In ''[[BW053|A Maractus Musical!]]'', a Bouffalant participated in the [[Pokémon Performance Competition]] alongside an {{p|Elgyem}}.
+
+Multiple Bouffalant appeared in ''[[M15|Kyurem VS. The Sword of Justice]]''.
+
+In ''[[BW102|Team Eevee and the Pokémon Rescue Squad!]]'', multiple Bouffalant were living in a ranch at [[Virgil]]'s house.
+
+===Pokédex entries===
+{{Animedexheader|Unova}}
+{{Animedexbody|BW052|Bouffalant|Ash's Pokédex|Bouffalant, the Bash Buffalo Pokémon. Bouffalant is powerful and destructive, wildly charging and {{m|Headbutt|headbutting}} everything in its path.}}
+{{Animedexbody|BW066|Bouffalant|Ash's Pokédex|Bouffalant, the Bash Buffalo Pokémon. While aggressively defending its territory, Bouffalant will charge anything and everything in its way.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+==In the manga==
+[[File:Alder Bouffalant Adventures.png|thumb|200px|Bouffalant in [[Pokémon Adventures]]]]
+===Be the Best! Pokémon B+W===
+{{tc|Rich Boy|Dol}} has a Bouffalant, which battled alongside his {{p|Swoobat}} in a Double Battle against [[Monta]].
+
+===Pokémon Adventures===
+[[Alder]] has a Bouffalant, which was first seen carrying him over the water in order to take him to [[Nimbasa City]] in ''[[PS485|Gigi's Choice]]''.
+
+===Pokémon RéBURST===
+A Bouffalant appears as the [[Burst]] form of Afron.
+{{-}}
+
+==In the TCG==
+{{main|Bouffalant (TCG)}}
+
+==Other appearances==
+==={{DetPikMov}}===
+A Bouffalant appeared in {{DetPikMov}}.
+
+==Trivia==
+* Bouffalant represents {{wp|May}} in the [[Unova]] [[horoscope]].
+* In {{g|GO}}, Bouffalant is a [[List of Pokémon by availability in Pokémon GO#Region-exclusive Pokémon|region-exclusive]] Pokémon generally found in the {{wp|New York metropolitan area}} and surrounding regions.
+
+===Concept and development===
+Bouffalant was designed by [[Takao Unno]].<ref name=GFYouTube-GFIllust2>[https://www.youtube.com/watch?v=8c1X6A2Tyh0 GAME FREAK Illustration Demonstration: Episode Two [James Turner x HarmoKnight<nowiki>]</nowiki> - YouTube]</ref>
+
+===Origin===
+Bouffalant is based on a {{wp|buffalo}}, particularly an {{wp|American bison}}. However, the horns more closely resemble those of the {{wp|African buffalo}} or ''{{wp|Bison latifrons}}''. The fur on its head is made to resemble an {{wp|afro}}, inspired by the shaggy hairs on top of bison heads.<ref name=GFYouTube-GFIllust2/> The golden rings on its horns may be inspired by {{wp|Nose ring (animal)|rings put on cattle}}.
+
+====Name origin====
+Bouffalant may be a combination of ''{{wp|bouffant}}'' (puffy, round hairstyle) and ''buffalo''.
+
+Buffron may be a combination of ''buffalo'', ''afro'', and ''bison''.
+
+==In other languages==
+{{Other languages|type=normal|type2=normal
+|ja=バッフロン ''Buffron''|jameaning=From ''buffalo'', ''afro'', and ''bison''
+|fr=Frison|frmeaning=From ''frisé'' (curly) and ''bison''
+|es=Bouffalant|esmeaning=Same as English name
+|de=Bisofank|demeaning=From ''Bison'' and ''Funk''
+|it=Bouffalant|itmeaning=Same as English name
+|ko=버프론 ''Buffron''|komeaning=Transcription of Japanese name
+|zh_cmn=爆炸頭水牛 / 爆炸头水牛 ''Bàozhàtóushuǐniú''{{tt|*|Games}}<br>爆爆頭水牛 / 爆爆头水牛 ''Bàobàotóushuǐniú''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 爆炸頭 / 爆炸头 ''bàozhàtóu'' (afro) and 水牛 ''shuǐniú'' (water buffalo)
+|zh_yue=爆炸頭水牛 ''Baaujatàuhséuingàuh''{{tt|*|Games}}<br>爆爆頭水牛 ''Bàobàotóushuǐniú''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 爆炸頭 ''baaujatàuh'' (afro) and 水牛 ''séuingàuh'' (water buffalo)
+|pt_br=Bouffalant|pt_brmeaning=Same as English name
+|hi=घुंगरेलो ''Ghungrelo''
+|ru=Буффалант ''Buffalant''|rumeaning=Transcription of English name
+|th=บัฟฟรอน ''Baffron''|thmeaning=Transcription of Japanese name
+}}
+<br clear="left">
+
+==References==
+<references/>
+
+==External links==
+{{Links/5|ndex=0626|name=Bouffalant|url=bouffalant}}
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0625|prev=Bisharp|nextnum=0627|next=Rufflet}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Lental Photodex]]
+
+[[de:Bisofank]]
+[[es:Bouffalant]]
+[[fr:Frison]]
+[[it:Bouffalant]]
+[[ja:バッフロン]]
+[[zh:爆炸头水牛]]

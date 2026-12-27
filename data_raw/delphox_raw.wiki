@@ -1,0 +1,714 @@
+{{PokémonPrevNext/Head|type=Fire|type2=Psychic}}
+{{PokémonPrevNext/GO|species=Delphox}}
+{{PokémonPrevNext/Pokémon|type=Fire|prevnum=0654|prev=Braixen|nextnum=0656|next=Froakie|round=none}}
+{{PokémonPrevNext/Disambig|species=Delphox}}
+|}
+{{Pokémon Infobox
+|name=Delphox
+|jname=マフォクシー
+|jtranslit=Mafokushī
+|tmname=Mahoxy
+|forme=2
+|form2=Mega Delphox
+|image2=0655Delphox-Mega.png
+|mega=Delphoxite
+|category=Fox
+|typebox=1
+|type1=Fire
+|type2=Psychic
+|ndex=0655
+|height-ftin=4'11"
+|height-m=1.5
+|height-ftin2=4'11"
+|height-m2=1.5
+|weight-lbs=86.0
+|weight-kg2=39.0
+|weight-lbs2=86.0
+|weight-kg=39.0
+|abilityn=dm
+|abilitylayout=2+1
+|abilitycolm=2
+|ability1=Blaze
+|abilitym=Levitate
+|abilityd=Magician
+|egggroupn=1
+|egggroup1=Field
+|gendercode=31
+|eggcycles=20
+|expyield=240
+|lv100exp=1,059,860
+|evtotal=3
+|evsa=3
+|color=Red
+|catchrate=45
+|body=06
+|generation=6
+|friendship=70
+}}
+'''Delphox''' ([[List of Japanese Pokémon names|Japanese]]: '''マフォクシー''' ''Mahoxy'') is a dual-type {{2t|Fire|Psychic}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] from {{p|Braixen}} starting at [[level]] 36. It is the final form of {{p|Fennekin}}.
+
+Delphox can [[Mega Evolution|Mega Evolve]] into '''Mega Delphox''' using the [[Delphoxite]]. Mega Delphox was introduced in [[Pokémon Legends: Z-A]].
+
+==Biology==
+Delphox is a bipedal, fox-like {{OBP|Pokémon|species}}. It is covered in a coat of long fur that resembles a robe. This "robe" is primarily dark red with red-orange, flame-like markings near its knees. There is also a thin tuft of white fur on its torso, which is flanked by yellow fur draping down from its shoulders. Its forearms feature long red fur resembling sleeves, and its hands and feet are dark gray with three clawed fingers and toes, respectively. A tail covered in yellow fur protrudes from its "robe". Its head is yellow with longer white fur on its cheeks. It has red eyes and a slender snout with a pinkish nose. Three tufts of red-orange fur protrude out of each ear. When its mouth is open, two pointed teeth can be seen on its upper jaw.
+
+Delphox carries a stick that it uses like a magic wand. When in use, the tip is set alight, and when not in use, the stick is hidden away in its sleeve-like fur. Delphox gazes into the flame at the tip of its wand to achieve a focused state of mind that allows it to see into the future. It can use its psychic power to ensnare its enemies in a fiery vortex capable of reaching 5,400 degrees Fahrenheit (3,000 degrees Celsius).<ref>[https://web.archive.org/web/20160224014849/http://www.pokemonxy.com/en-us/pokemon/starters/ Starter Pokémon (Archived)]</ref> Delphox uses the stick to leave burn marks on the ground. In ancient times, people used the shapes of Delphox's burn marks for divination.
+
+===Forms===
+Delphox can [[Mega Evolution|Mega Evolve]] into Mega Delphox.
+
+As Mega Delphox, it more closely resembles a stereotypical witch on a broomstick. The ends of the flame-like fur in its ears have become darker, in addition to two long strips of black fur extending from the back of its head. The red fur of its "robe" and "sleeves" also take on a black gradient. The white fur on its chest and underside of its face have lengthened, resembling a long beard, while the yellow fur flanking its chest has receded. It sports a patch of flame-shaped red-orange fur on its forehead. Mega Delphox rides a large "broomstick", with a mass of flames serving as the broom's "head". It is flanked by two smaller flame-ended broomsticks that resemble a regular Delphox's fiery wand.
+
+[[Mega Evolution]] has enhanced Mega Delphox's psychic abilities. Its fighting style consists of disorienting onlookers with its magic all the while remaining calm and collected, enabling it to deliver precise blows to dazzled opponents. The two lit branches that float beside it move by their own as if they were alive, but can be skillfully controlled by Mega Delphox, allowing it to coordinate moves with them and even combine their flames to the ones it spits from its mouth into a massive, all-consuming fireball.<ref>[https://legends.pokemon.com/en-us/story-world/pokemon/mega-delphox Mega Delphox – Pokémon Legends: Z-A]</ref>
+
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background:#{{fire color}}; {{roundy|10px}} border:3px solid #{{psychic color dark}}"
+|-
+| {{color2|000|Mega Evolution|Mega}} Delphox
+|-
+| style="{{roundy|96px}} border:2px solid #{{psychic color dark}}; background:#{{fire color light}}; width:96px; height:96px"| [[File:0655Delphox-Mega.png|100px]]
+|}
+|}
+
+===Evolution===
+Delphox evolves from {{p|Braixen}} and is the final form of {{p|Fennekin}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=fire
+|type2=psychic
+|pictype=art
+|no1=0653
+|name1=Fennekin
+|type1-1=Fire
+|evo1=
+|no2=0654
+|name2=Braixen
+|type1-2=Fire
+|evo2=
+|no3=0655
+|name3=Delphox
+|type1-3=Fire
+|type2-3=Psychic}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fire|type2=Psychic}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=006|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It gazes into the flame at the tip of its branch to achieve a focused state, which allows it to see into the future.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Using psychic power, it generates a fiery vortex of {{tt|5,400 degrees Fahrenheit|3,000 degrees Celsius}}, incinerating foes swept into this whirl of flame.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=It gazes into the flame at the tip of its branch to achieve a focused state, which allows it to see into the future.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Using psychic power, it generates a fiery vortex of {{tt|5,400 degrees Fahrenheit|3,000 degrees Celsius}}, incinerating foes swept into this whirl of flame.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Generation VIII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=214|reg4=Lumiose|num4=219|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It leaves burn marks in the ground with the flame at the tip of its wand. Long ago, people used the shapes of these burn marks for divination.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It controls flames telekinetically, trapping its foes in a fiery vortex surpassing {{tt|5,400 degrees Fahrenheit|3,000 degrees Celsius}} and burning them to a crisp.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Using psychic power, it generates a fiery vortex of {{tt|5,400 degrees Fahrenheit|3,000 degrees Celsius}}, incinerating foes swept into this whirl of flame.}}
+{{Dex/Form|Mega Delphox}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It wields flaming branches to dazzle its opponents before incinerating them with a huge fireball.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia (Dazzling)|num1=017}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=It gazes into the flame at the tip of its branch to achieve a focused state, which allows it to see into the future.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{psychic color dark}}; background:#{{fire color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{fire color light}}; background:#{{fire color light}} | [[File:Pokédex Image Delphox SV Blueberry.png|x200px]]
+|-
+| Delphox in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=fire|type2=psychic}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Braixen}}}}
+{{Availability/Entry2/None||v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Ancient Poni Path]] ({{DL|QR Scanner|Island Scan}}){{dotw|Sa}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]], [[#Poké Portal News|Poké Portal News]]}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Evolution|Evolve]] {{p|Braixen}}}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area=[[Evolution|Evolve]] {{p|Braixen}}}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ & 5★ [[List of Fire-type hyperspace wild zones|Fire-type wild zones]], 4★ [[List of Fire-type hyperspace wild zones|Psychic-type wild zones]]) <small>(5★ wild zones require [[Mega Dimension#Special scans|special scan]])</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fire|type2=Psychic}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Renegade Meadow#Stage 5|Renegade Meadow: Stage 5]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Ember Mountains#Shrine of Magic|Ember Mountains: Shrine of Magic]] <small>(Back Boss)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 28|Area 28: Stage 12]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Castform Sea]], [[Greninja Sea]], [[Zygarde Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Expert Stages|Expert Stage: Stage EX23]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Evolution]]: {{sync|Serena|Braixen}}<br>EX Master Fair sync pair scout: {{sync|Calem|Delphox|sygna=1}} <small>('''{{me|Delphox}}''')</small>}}
+{{Availability/Entry1|1|v=UNITE|t=FFF|color={{violet color}}|area=Obtain from License Journey for 980 License Points<br>Purchase for 575 Aeos Gems}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Poké Portal News]]=====
+{{eventAvail/h|Tera Type|type=Fire|type2=Psychic|lochide=yes}}
+{{eventAvail|{{gameabbrev9|SV}}|Delphox the Unrivaled|Fairy|hide|100|July 7 to July 9, 2023<br>July 14 to 16, 2023<br>May 1 to 7, 2026|link=Poké Portal News/2023#July 7 to July 9, & July 14 to 16, 2023}}
+|}
+
+===Stats===
+====Base stats====
+=====Delphox=====
+{{BaseStats
+|type=Fire
+|type2=Psychic
+|HP=75
+|Attack=69
+|Defense=72
+|SpAtk=114
+|SpDef=100
+|Speed=104}}
+
+=====Mega Delphox=====
+{{BaseStats
+|type=Fire
+|type2=Psychic
+|HP=75
+|Attack=69
+|Defense=72
+|SpAtk=159
+|SpDef=125
+|Speed=134
+}}
+
+===Type effectiveness===
+====Delphox====
+{{TypeEffectiveness
+|type1=Fire
+|type2=Psychic
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=100
+|Ground=200
+|Rock=200
+|Bug=100
+|Ghost=200
+|Steel=50
+|Fire=50
+|Water=200
+|Grass=50
+|Electric=100
+|Psychic=50
+|Ice=50
+|Dragon=100
+|Dark=200
+|Fairy=50
+}}
+====Mega Delphox====
+{{TypeEffectiveness
+|type1=Fire
+|type2=Psychic
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=100
+|Ground=0
+|Rock=200
+|Bug=100
+|Ghost=200
+|Steel=50
+|Fire=50
+|Water=200
+|Grass=50
+|Electric=100
+|Psychic=50
+|Ice=50
+|Dragon=100
+|Dark=200
+|Fairy=50
+|notes=yes
+|levitate=yes
+|newground=2
+}}
+
+===Learnset===
+Delphox is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Delphox|Fire|Psychic|6}}
+{{learnlist/level9|1|Future Sight|Psychic|Special|120|100|10||'''}}
+{{learnlist/level9|1|Role Play|Psychic|Status|—|—|10}}
+{{learnlist/level9|1|Switcheroo|Dark|Status|—|100|10}}
+{{learnlist/level9|1|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/level9|1|Scratch|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Tail Whip|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Ember|Fire|Special|40|100|25||'''}}
+{{learnlist/level9|1|Howl|Normal|Status|—|—|40}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Mystical Fire|Fire|Special|75|100|10||'''}}
+{{learnlist/level9|14|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/level9|18|Psybeam|Psychic|Special|65|100|20||'''}}
+{{learnlist/level9|22|Fire Spin|Fire|Special|35|85|15||'''}}
+{{learnlist/level9|28|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/level9|38|Psyshock|Psychic|Special|80|100|10||'''}}
+{{learnlist/level9|45|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/level9|51|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/level9|57|Psychic|Psychic|Special|90|100|10||'''}}
+{{learnlist/level9|62|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/level9|68|Magic Room|Psychic|Status|—|—|10}}
+{{learnlist/level9|74|Fire Blast|Fire|Special|110|85|5||'''}}
+{{learnlist/levelf/9|Delphox|Fire|Psychic|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Delphox|Fire|Psychic|6}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|39|Mystical Fire|Fire|Special|75|8||'''}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}|10|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}|10|Future Sight|Psychic|Special|120|10||'''}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Tail Whip|Normal|Status|—|7}}
+{{learnlist/levelZA|5|8|Ember|Fire|Special|40|6||'''}}
+{{learnlist/levelZA|14|17|Charm|Fairy|Status|—|10}}
+{{learnlist/levelZA|17|20|Psybeam|Psychic|Special|65|6||'''}}
+{{learnlist/levelZA|20|23|Fire Spin|Fire|Special|20|7||'''}}
+{{learnlist/levelZA|25|28|Light Screen|Psychic|Status|—|12}}
+{{learnlist/levelZA|31|34|Psyshock|Psychic|Special|80|8||'''}}
+{{learnlist/levelZA|35|38|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/levelZA|38|41|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/levelZA|41|44|Psychic|Psychic|Special|90|8||'''}}
+{{learnlist/levelZA|46|49|Agility|Psychic|Status|—|12}}
+{{learnlist/levelZA|54|57|Fire Blast|Fire|Special|110|10||'''}}
+{{learnlist/levelf/9|Delphox|Fire|Psychic|6}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Delphox|Fire|Psychic|6}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20}}
+{{learnlist/tm9|TM016|Psybeam|Psychic|Special|65|100|20||'''}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM024|Fire Spin|Fire|Special|35|85|15||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM029|Hex|Ghost|Special|65|100|10}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm9|TM038|Flame Charge|Fire|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM041|Stored Power|Psychic|Special|20|100|10||'''}}
+{{learnlist/tm9|TM042|Night Shade|Ghost|Special|—|100|15}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM054|Psyshock|Psychic|Special|80|100|10||'''}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15||'''}}
+{{learnlist/tm9|TM062|Foul Play|Dark|Physical|95|100|15}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM074|Reflect|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM079|Dazzling Gleam|Fairy|Special|80|100|10}}
+{{learnlist/tm9|TM080|Metronome|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM092|Imprison|Psychic|Status|—|—|10}}
+{{learnlist/tm9|TM098|Skill Swap|Psychic|Status|—|—|10}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM107|Will-O-Wisp|Fire|Status|—|85|15}}
+{{learnlist/tm9|TM109|Trick|Psychic|Status|—|100|10}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tm9|TM117|Hyper Voice|Normal|Special|90|100|10}}
+{{learnlist/tm9|TM118|Heat Wave|Fire|Special|95|90|10||'''}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10||'''}}
+{{learnlist/tm9|TM122|Encore|Normal|Status|—|100|5}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15||'''}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM138|Psychic Terrain|Psychic|Status|—|—|10}}
+{{learnlist/tm9|TM140|Nasty Plot|Dark|Status|—|—|20}}
+{{learnlist/tm9|TM141|Fire Blast|Fire|Special|110|85|5||'''}}
+{{learnlist/tm9|TM144|Fire Pledge|Fire|Special|80|100|10||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM153|Blast Burn|Fire|Special|150|90|5||'''}}
+{{learnlist/tm9|TM157|Overheat|Fire|Special|130|90|5||'''}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5}}
+{{learnlist/tm9|TM161|Trick Room|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM165|Flare Blitz|Fire|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM195|Burning Jealousy|Fire|Special|70|100|5||'''}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM215|Scorching Sands|Ground|Special|70|100|10}}
+{{learnlist/tm9|TM217|Future Sight|Psychic|Special|120|100|10||'''}}
+{{learnlist/tm9|TM218|Expanding Force|Psychic|Special|80|100|10||'''}}
+{{learnlist/tm9|TM228|Psychic Noise|Psychic|Special|75|100|10||'''}}
+{{learnlist/tmf/9|Delphox|Fire|Psychic|6}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Delphox|Fire|Psychic|6}}
+{{learnlist/tmZA|TM003|Psyshock|Psychic|Special|80|8||'''}}
+{{learnlist/tmZA|TM006|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM023|Thunder Punch|Electric|Physical|75|7}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM029|Fire Punch|Fire|Physical|75|7||'''}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM038|Fire Blast|Fire|Special|110|10||'''}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM050|Overheat|Fire|Special|130|10||'''}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM057|Will-O-Wisp|Fire|Status|—|10}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8||'''}}
+{{learnlist/tmZA|TM060|Future Sight|Psychic|Special|120|10||'''}}
+{{learnlist/tmZA|TM062|Flamethrower|Fire|Special|90|8||'''}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8||'''}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM068|Heat Wave|Fire|Special|95|9||'''}}
+{{learnlist/tmZA|TM071|Hyper Voice|Normal|Special|90|8}}
+{{learnlist/tmZA|TM072|Fire Spin|Fire|Special|20|7||'''}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8}}
+{{learnlist/tmZA|TM097|Heal Block|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM099|Metronome|Normal|Status|—|4}}
+{{learnlist/tmZA|TM102|Focus Blast|Fighting|Special|120|12}}
+{{learnlist/tmZA|TM104|Flare Blitz|Fire|Physical|120|8||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM114|Flame Charge|Fire|Physical|50|6||'''}}
+{{learnlist/tmZA|TM117|Silver Wind|Bug|Special|60|6}}
+{{learnlist/tmZA|TM119|Ominous Wind|Ghost|Special|60|6}}
+{{learnlist/tmZA|TM127|Dream Eater|Psychic|Special|100|7||'''}}
+{{learnlist/tmZA|TM130|Charge Beam|Electric|Special|50|6}}
+{{learnlist/tmZA|TM136|Scorching Sands|Ground|Special|70|7}}
+{{learnlist/tmZA|TM145|Razor Wind|Normal|Special|40|12}}
+{{learnlist/tmZA|TM158|Blast Burn|Fire|Special|150|20||'''}}
+{{learnlist/tmf/9|Delphox|Fire|Psychic|6}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Delphox|Fire|Psychic|6}}
+{{learnlist/breed9|{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0448|Lucario}}|Copycat|Normal|Status|—|—|20|grid=5}}
+{{learnlist/breed9|{{MSP/H|0324|Torkoal}}|Heat Wave|Fire|Special|95|90|10||'''|grid=5}}
+{{learnlist/breed9|{{MSP/H|0234|Stantler}}{{MSP/H|0899|Wyrdeer}}|Hypnosis|Psychic|Status|—|60|20|grid=5}}
+{{learnlist/breed9|{{MSP/H|0654|Braixen}}{{MSP/H|0655|Delphox}}|Magic Room|Psychic|Status|—|—|10|grid=5}}
+{{learnlist/breed9|{{MSP/H|0134|Vaporeon}}{{MSP/H|0470|Leafeon}}{{tt|*|A wild Terastallized Vaporeon in Casseroya Lake and a wild Terastallized Leafeon in South Province (Area Four) know this move.}}|Wish|Normal|Status|—|—|10|grid=5}}
+{{learnlist/breedf/9|Delphox|Fire|Psychic|6}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Delphox|Fire|Psychic|6}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Delphox|Fire|Psychic|6}}
+
+===Side game data===
+====Delphox====
+{{Spindata/Head|type=Fire|type2=Psychic}}
+{{Spindata/PSMD|col=6|type=Fire|ndex=655
+|coset=25
+|conto={{p|Delcatty}}
+|recruitment=Introduced by {{p|Delcatty}}
+|P1=I can manipulate flames… elegantly and mysteriously.
+|P2=Wuff… My fire hasn't gone out yet!
+|protag=1
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Fire|ndex=655
+|walk=1.42
+|hp=54
+|attack=81
+|defense=57
+|speed=70
+}}
+|-
+{{Spindata/Picross|col=6|type=Fire|pokemon=Delphox
+|skill=Cross Reveal
+|maxsize=20
+|rank=Hyper
+|activation=At Start
+|recovery=03:00
+|effect=It reveals squares in a cross shape, centering around the activation square.
+|uses=1
+|activationsquare=Random
+|size=3 squares wide
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Fire|ndex=655
+|power=3
+|skill=Power of Five
+|skilldesc=Increases the damage dealt by matching five Pokémon.
+}}
+{{Spindata/Shuffle|col=3|type=Fire|ndex=655|num=174
+|min=70
+|max=130
+|raisemaxlevel=15
+|skill=Pyre
+|skilldesc=Increases damage done by any Fire types in the combo.
+|amelia=1
+}}
+|-
+{{Spindata/GO
+| col = 6
+| type = Fire
+| ndex = 0655
+| hatch = N/A
+| buddy = 3
+| evolution = {{Mega Energy|Delphox}}{{tt|300|First time}}/{{tt|60|1st Mega Level}}/{{tt|30|2nd Mega Level}}/{{tt|15|3rd Mega Level}}/{{tt|5|4th Mega Level}}
+| stamina = 181
+| attack = 230
+| defense = 189
+| fast = {{m|Fire Spin}}, {{m|Zen Headbutt}}, {{m|Scratch}}
+| special = {{m|Psychic}}, {{m|Flamethrower}}, {{m|Flame Charge}}, {{m|Fire Blast}}, {{m|Blast Burn}}{{tt|†|Event-exclusive from Fennekin Community Day}}, {{m|Mystical Fire}}{{tt|*|From May 21, 2023 onward}}, {{m|Psyshock}}{{tt|*|From September 2, 2025 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+| candy = 
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Fire
+|type2=Psychic
+|ndex=0655
+|dex=Dazzling
+|pokodex=017
+|specialty1=Burn
+|specialty2=Gather
+|habitatdex=Dazzling
+|habitat1=015
+|habitat1name=Mysterious magic show
+|idealhabitat=Warm
+|flavor=Bitter
+|favorite1=Lots of fire
+|favorite2=Strange stuff
+|favorite3=Slender objects
+|favorite4=Wooden stuff
+|favorite5=Complicated stuff
+}}
+|}
+
+====Mega Delphox====
+{{Spindata/Head|type=Fire|type2=Psychic}}
+{{Spindata/GO
+| col = 6
+| type = Fire
+| ndex = 0655M
+| hatch = N/A
+| buddy = 3
+| evolution = N/A
+| stamina = 181
+| attack = 331
+| defense = 235
+| fast = {{m|Fire Spin}}, {{m|Zen Headbutt}}, {{m|Scratch}}
+| special = {{m|Psychic}}, {{m|Flamethrower}}, {{m|Flame Charge}}, {{m|Fire Blast}}, {{m|Blast Burn}}{{tt|†|Event-exclusive from Fennekin Community Day}}, {{m|Mystical Fire}}, {{m|Psyshock}}, {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]], {{m|Mystical Fire|Mystical Fire+}}[[File:GO Mega icon.png|24px|link=Mega Evolution (GO)|Mega Evolution Attack]]
+| candy = 
+}}
+|}
+
+===Form data===
+====Mega Evolution====
+{{Evobox/Formes
+|sprite1=0655Delphox
+|name1=Delphox
+|type1-1=Fire
+|type2-1=Psychic
+|forme1=Delphox
+|loc1=Default
+|item1=Delphoxite
+|itemfile1=Bag Delphoxite Champs Sprite.png
+|itemsize1=40px
+|sprite2=0655Delphox-Mega
+|forme2=Mega Delphox
+|loc2={{color2|000|Held item|Held}} Delphoxite
+}}
+
+===Evolution data===
+{{Evobox-3
+|type1=fire
+|type2=psychic
+|pictype=art
+|no1=0653
+|name1=Fennekin
+|type1-1=Fire
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 16}}
+|no2=0654
+|name2=Braixen
+|type1-2=Fire
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 36}}
+|no3=0655
+|name3=Delphox
+|type1-3=Fire
+|type2-3=Psychic}}
+
+===Sprites===
+{{Spritebox/Header|type=fire|type2=psychic}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6|ndex=655|crop=116}}
+{{Spritebox/7|ndex=655|crop=116}}
+{{Spritebox/NA|gen=VIII|is=yes}}
+<!--{{Spritebox/9|ndex=0655}}-->
+{{Spritebox/HOME/2Forms|ndex=0655|form1=M}}
+{{Spritebox/Footer|655|Delphox}}
+
+==In animation==
+[[File:Aria Delphox.png|thumb|250px|Delphox in {{aniseries|XY}}]]
+===Major appearances===
+====[[Aria's Delphox]]====
+{{an|Aria}}'s Braixen was revealed to have evolved into a Delphox sometime before ''[[XY064|Battling with Elegance and a Big Smile!]]''. She is her main Pokémon, and she helped her keep the title of {{DL|Pokémon Performer|Kalos Queen}} with her performance in the {{ci|Gloire}} {{pkmn|Showcase}} Master Class.
+
+====[[Serena's Delphox]]====
+Serena's Braixen was revealed to have evolved into a Delphox in ''[[JN105|Reuniting for the First Time!]]''.
+
+====Other====
+Delphox debuted in ''[[XY015|An Appetite for Battle!]]'', under the ownership of [[Wylie]]. It was sent out to battle {{TP|Clemont|Chespin}} in order to settle a quarrel with {{OBP|Carrie|XY015}}, but the {{pkmn|battle}} ultimately ended in a draw.
+
+A Delphox appeared in ''[[M17|Diancie and the Cocoon of Destruction]]'', under the ownership of [[Merilyn]]. It is her main Pokémon, used to assist her in her thievery.
+
+[[Serena's Braixen]] appeared as Delphox in a dream in ''[[XY098|Dream a Little Dream from Me!]]''.
+
+===Minor appearances===
+A Delphox appeared in the opening sequence of ''[[M19|Volcanion and the Mechanical Marvel]]'', when it evolved from Fennekin and Braixen.
+{{-}}
+
+===Pokédex entries===
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY015|Delphox|Serena's Pokédex|Delphox, the Fox Pokémon, and the final evolved form of Fennekin. When Delphox stares into the flame on the tip of its branch to achieve a focused state, it creates a white-hot spiral of fire with its psychic power.}}
+{{Animedexbody|XY064|Delphox|Serena's Pokédex|Delphox, the Fox Pokémon and Fennekin's final evolved form. By focusing on the flame at the tip of its branch, Delphox can see into the future.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+==In the manga==
+[[File:Whitley Delphox Adventures.png|thumb|180px|Delphox in [[Pokémon Adventures]]]]
+===Movie adaptations===
+[[Merilyn]] owns a Delphox in ''{{ma|Diancie and the Cocoon of Destruction}}'', serving the same role as in the eponymous {{pkmn|movie}}.
+
+===Pokémon Adventures===
+{{main|Whitley's Delphox}}
+After {{adv|Trevor}} lost the {{p|Fennekin}} he was given from [[Professor Sycamore]], she was taken by [[Malva]] after finding her Poké Ball put into box filled with other Pokémon gathered from [[Vaniville Town]]. After some time, she evolved into a {{p|Braixen}}. Prior to ''[[PS589|Charizard Transforms]]'', she evolved into a Delphox. Following [[Team Flare]]'s defeat, {{adv|Trevor}} took Delphox under his care. She was later given to {{adv|Whitley}}. Due to the absence of a third [[Kalos]]-centered [[core series]] game, Delphox became the first fully evolved first partner Pokémon to be owned by an antagonist in [[Pokémon Adventures]].
+
+A Delphox appeared in a fantasy in ''[[PASS01|Wow!! That's One Big Pokémon]]''.
+{{-}}
+
+==In the TCG==
+{{main|Delphox (TCG)}}
+
+==Other appearances==
+[[File:UNITE Delphox.png|200px|thumb|Delphox in Pokémon UNITE]]
+===[[Pokémon UNITE]]===
+{{main|Delphox (UNITE)}}
+Delphox is playable through obtaining a Unite License. It is a ranged attacker that starts as Fennekin and evolves into Braixen at level 4, which evolves into Delphox at level 6.
+{{-}}
+
+==Trivia==
+* In English, the {{pkmn|category}} "Fox Pokémon" is shared by {{p|Vulpix}}, {{p|Fennekin}}, {{p|Nickit}}, and their [[Evolution]]s.
+** In Japanese, the hiragana category "きつねポケモン" (''Fox Pokémon'') is shared by the evolutionary lines of Vulpix and Nickit, while the katakana version "キツネポケモン" (''Fox Pokémon'') is shared by Fennekin and its Evolutions.
+* Delphox is currently the only fully evolved {{type|Psychic}} [[first partner Pokémon]].
+* Mega Delphox, Mega {{p|Chesnaught}}, and Mega {{p|Greninja}} were the last [[Mega Evolution]]s revealed before the release of {{g|Legends: Z-A}}, along with Mega {{p|Raichu}} X and Mega Raichu Y.
+* Delphox is the only [[Kalos first partner Pokémon]] whose [[Ability]] upon Mega Evolving doesn't become the same as its [[Hidden Ability]], likely because {{a|Magician}} would be useless on a Mega Evolved Pokémon.
+
+===Concept and development===
+Delphox's [[List of Pokémon by evolutionary line|evolutionary line]] is based on a {{wp|fox}}. Like the other [[Generation VI]] starter’s final evolved forms, Delphox was designed with "creatures that might appear in a European {{wp|role-playing game}}" in mind.<ref>[https://web.archive.org/web/20141007232727/http://www.officialnintendomagazine.co.uk/55933/features/interview-game-freak-on-the-origins-of-pokmon-x-y/ Official Nintendo Magazine - Interview: Game Freak on the origins of Pokémon X & Y (archived)]</ref>
+
+<gallery>
+Delphox Tumblr concept art.png|[[:a:Category:Concept art from Pokémon X and Y|Concept art]] featuring Delphox from {{g|X and Y}}
+</gallery>
+
+===Origin===
+Delphox specifically resembles the {{wp|fennec fox}}. It also shares characteristics with {{wp|kitsune}} and {{wp|Asian witchcraft#Japan|kitsune-mochi}}, {{wp|Witchcraft|witches}} in Japanese folklore that inherit their powers from foxes. Additionally, the wand-like branch it utilizes for battles is likely a reference to {{wp|European witchcraft}} and robe-like fur and 'sleeves' derived from {{wp|Magic (supernatural)#Magicians|mages}}, while its prophetic abilities may be based on {{wp|oracles}}. Delphox and its pre-Evolutions may also draw inspiration from the mage {{wp|character class}} in {{wp|role-playing game}}s, which uses various powerful magical spells to attack their opponents, while sacrificing brute physical strength.
+
+Its witch-like characteristics and appearance, along with its {{t|Fire}} typing, are possible references to common {{wp|witch-hunt}}s that involved burning a victim for the accused practice of witchcraft.
+
+Besides witches, Mega Delphox also appears to take inspiration from the general imagery of wizards with its long beard. The fire branch it rides upon is reminiscent of a {{wp|Besom#Besoms and flying ointments in early modern witchcraft|flying broomstick}}.
+
+====Name origin====
+Delphox may be a combination of ''{{wp|Pythia|Delphic oracle}}'' and ''fox''.
+
+Mahoxy may be a combination of 魔導師 ''madōshi'' (mage), 魔法 ''mahō'' (magic), ''fox'', and ''foxy''.
+
+==In other languages==
+{{Other languages|type=Fire|type2=Psychic
+|ja=マフォクシー ''Mahoxy''|jameaning=From 魔法 ''mahō'' (magic), 魔導師 ''madōshi'' (mage), ''fox'', and ''foxy''
+|fr=Goupelin|frmeaning=From ''goupil'' (fox) and ''gobelin (goblin)'' or ''{{wp|Merlin}}''
+|es=Delphox|esmeaning=Same as English name
+|de=Fennexis|demeaning=From ''Fennek'' (fennec fox) and ''Hexe'' (witch)
+|it=Delphox|itmeaning=Same as English name
+|ko=마폭시 ''Mafoxy''|komeaning=From 마법 (魔法) ''mabeop'' (magic) and ''foxy''
+|zh_cmn=妖火紅狐 / 妖火红狐 ''Yāohuǒhónghú''|zh_cmnmeaning=From 妖狐 ''yāohú'' ({{wp|fox spirit}}) and 火紅 / 火红 ''huǒhóng'' (fiery red)
+|zh_yue=妖火紅狐 ''Yīufóhùhngwùh''|zh_yuemeaning=From 妖狐 ''yīuwùh'' (fox spirit) and 火紅 ''fóhùhng'' (fiery red)
+|pt_br=Delphox|pt_brmeaning=Same as English name
+|hi=मैजिलोम्री ''Magilomree''|himeaning=From ''magic'' and लोमड़ी ''lomṛī'' (fox)
+|ru=Делфокс ''Delfoks''|rumeaning=Transcription of English name
+|th=มาฟ็อกซี ''Mafoksi''|thmeaning=Transcription of Japanese name
+}}
+
+==See also==
+* [[Aria's Delphox]]
+* [[Whitley's Delphox]]
+* [[Serena's Delphox]]
+* [[Delphox (UNITE)]]
+* [[First partner Pokémon]]
+* [[Mega Evolution]]
+
+==References==
+<references />
+
+==External links==
+{{Links/6|ndex=0655|name=Delphox|url=delphox}}
+
+{{Mega Evolution}}
+{{EventExclusive}}{{PokémonPrevNext/Head|type=Fire|type2=Psychic}}
+{{PokémonPrevNext/Pokémon|type=Fire|prevnum=0654|prev=Braixen|nextnum=0656|next=Froakie}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Mega Evolution Pokédex]]
+[[Category:Event-exclusive Pokémon]]<!--Mega Evolution-->
+
+[[de:Fennexis]]
+[[es:Delphox]]
+[[fr:Goupelin]]
+[[it:Delphox]]
+[[ja:マフォクシー]]
+[[zh:妖火红狐]]

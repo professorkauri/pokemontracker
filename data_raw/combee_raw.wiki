@@ -1,0 +1,597 @@
+{{PokémonPrevNext/Head|type=Bug|type2=Flying}}
+{{PokémonPrevNext/GO|species=Combee}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0414|prev=Mothim|nextnum=0416|next=Vespiquen|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Combee
+|jname=ミツハニー
+|jtranslit=Mitsuhanī
+|tmname=Mitsuhoney
+|ndex=0415
+|typebox=1
+|type1=Bug
+|type2=Flying
+|category=Tiny Bee
+|height-ftin=1'00"
+|height-m=0.3
+|weight-lbs=12.1
+|weight-kg=5.5
+|abilityn=d
+|ability1=Honey Gather
+|abilityd=Hustle
+|egggroupn=1
+|egggroup1=Bug
+|eggcycles=15
+|evtotal=1
+|evsp=1
+|expyield=49
+|oldexp=63
+|lv100exp=1,059,860
+|gendercode=31
+|color=Yellow
+|catchrate=120
+|body=11
+|generation=4
+|friendship=70
+}}
+'''Combee''' ([[List of Japanese Pokémon names|Japanese]]: '''ミツハニー''' ''Mitsuhoney'') is a dual-type {{2t|Bug|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation IV]].
+
+[[Gender|Female]] Combee [[Evolution|evolve]] into {{p|Vespiquen}} starting at [[level]] 21. Male Combee are not known to evolve into or from any other Pokémon.
+
+==Biology==
+[[File:Combee wall.png|thumb|left|250px|A wall of Combee]]
+Combee is a small, flying, insectoid {{OBP|Pokémon|species}}. Its body consists of three orange, hexagonal sections that resemble honeycomb cells, arranged with two hexagons on top and the remaining hexagon between and below them. Each hexagon has a round, yellow face with two black, oval eyes and a black, curved mouth. In the middle of their foreheads, the upper two faces each have a single whisker-thin, black antenna with black, oval tips approximately the size of their eyes. They also each have a translucent, rounded-triangle-shaped wing connected to an orange, domed joint on their sides. The backsides of the upper faces are yellow and rounded, as the sides of a sphere. The bottom face is the main thinker of the three, and it is also the only one to have a full, insectoid abdomen. This abdomen is yellow near the tip with a thick, black stripe close to its hexagonal frame. Female Combee have red, wedge-shaped spots on the foreheads of their lower faces, just below the point where all three faces meet; male Combee have no distinct markings in this area.
+
+Similar to other Pokémon with multiple heads, such as {{p|Dugtrio}} and {{p|Dodrio}}, Combee's trio of faces each have their own consciousness. For example, each face has a different taste in nectar, and Combee can fly only when the top two faces coordinate the flapping of their wings. Each Combee's trio of faces has been together since birth.
+
+Unlike bees in real life, the vast majority of Combee are male. However, Combee are otherwise similar to bees in their social behavior. They are mostly sociable among their own kind, and form groups of about a hundred individuals. They are generally harmless to others, as they tend to flee when threatened. From sunrise to sunset, Combee will collect nectar to create [[Honey]] wherever they can. {{p|Beautifly}} often provides trouble by driving away any Combee that tries to collect near it. Though Combee produce Honey for multiple purposes, they usually consume it. Each swarm of Combee makes a different flavor of honey. When not gathering nectar, Combee will protect their queen {{p|Vespiquen}}. They are very suggestible and will never defy the orders of their queen. When a Vespiquen feels threatened, its Combee will not think twice about risking their lives to protect their queen, to the point of aggressively attacking or even killing the threat. Combee commonly live in caves and hollow trees of forests and other natural, secluded areas with their queen. Combee sleep by creating a hive with other Combee, locking together into a tessellated wall to feel safe in larger numbers. {{p|Teddiursa}} and {{p|Mothim}} regularly raid Combee nests for the Honey they collected.
+
+Prior to [[Generation V]], {{a|Honey Gather}} was Combee's [[Signature Ability|signature]] [[Ability]].
+
+===Evolution===
+Female Combee evolve into {{p|Vespiquen}}. Male Combee are not known to evolve.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Bug
+|type2=Flying
+|pictype=art
+|no1=0415
+|name1=Combee
+|type1-1=Bug
+|type2-1=Flying
+|evo1=[[File:Female icon HOME.png|link=Gender|x20px]]<br><small>{{color2|000|Gender|Female}}</small>
+|no2=0416
+|name2=Vespiquen
+|type1-2=Bug
+|type2-2=Flying}}</div>
+
+==Game data==
+===NPC appearances===
+*{{g|Super Mystery Dungeon}}: Three female Combee and two {{p|Beedrill}} act as [[Nectar Meadow]]'s bosses, attacking the player, the partner, and {{p|Budew}}, thinking the trio to be a group of [[Honey]] thieves.
+
+===Pokédex entries===
+{{Dex/Header|type=Bug|type2=Flying}}
+{{Dex/NA|gen=IV}}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=053|reg2=Johto}}
+{{Dex/Entry1|v=Diamond|entry=A Pokémon formed by three others. It busily carries sweet floral honey to <sc>Vespiquen</sc>.}}
+{{Dex/Entry1|v=Pearl|entry=It collects and delivers honey to its colony. At night, they cluster to form a beehive and sleep.}}
+{{Dex/Entry1|v=Platinum|entry=The trio is together from birth. It constantly gathers honey from flowers to please <sc>Vespiquen</sc>.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=At night, <sc>Combee</sc> sleep in a group of about a thousand, packed closely together in a lump.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=142|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=The trio is together from birth. It constantly gathers honey from flowers to please Vespiquen.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=This Pokémon is a set of three. When they sleep, they gather up and form a giant hive of 100 Combee.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=076|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=The trio is together from birth. It constantly gathers honey from flowers to please Vespiquen.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It collects and delivers honey to its colony. At night, they cluster to form a beehive and sleep.}}
+{{Dex/Entry1|v=Omega Ruby|t=fff|entry=The trio is together from birth. It constantly gathers honey from flowers to please Vespiquen.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It collects and delivers honey to its colony. At night, they cluster to form a beehive and sleep.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=116|reg2=Isle of Armor|num2=203|reg3=Crown Tundra|reg4=Sinnoh|num4=053|reg5=Hisui|num5=070}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=The members of the trio spend all their time together. Each one has a slightly different taste in nectar.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It ceaselessly gathers nectar from sunrise to sundown, all for the sake of Vespiquen and the swarm.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=Three Pokémon joined to become one. It busily carries sweet nectar to Vespiquen.}}
+{{Dex/Entry1|v=Shining Pearl|entry=They collect and deliver honey to their colony. At night, they cluster to form a beehive and sleep.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=They swear fealty to a queen Pokémon and work diligently to gather nectar. Each swarm produces a different flavor of honey.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=38|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=At night, Combee sleep in a group of about a hundred, packed closely together in a lump.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=The trio is together from birth. It constantly gathers nectar from flowers to please Vespiquen.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=057}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=The trio is together from birth. It constantly gathers nectar from flowers to please Vespiquen.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{flying color dark}}; background:#{{bug color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{bug color light}}; background:#{{bug color light}} | [[File:Pokédex Image Combee SV.png|x200px]]
+|-
+| Combee in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Bug|type2=Flying}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Route]]s {{rtn|205|Sinnoh}}, {{rtn|206|Sinnoh}}, {{rtn|207|Sinnoh}}, {{rtn|208|Sinnoh}}, {{rtn|209|Sinnoh}}, {{rtn|210|Sinnoh}}, {{rtn|211|Sinnoh}}, {{rtn|212|Sinnoh}}, {{rtn|213|Sinnoh}}, {{rtn|214|Sinnoh}}, {{rtn|215|Sinnoh}}, {{rtn|218|Sinnoh}}, {{rtn|221|Sinnoh}}, {{rtn|222|Sinnoh}}, [[Eterna Forest]], [[Floaroma Meadow]], [[Fuego Ironworks]], [[Valley Windworks]] ([[Honey Tree]]s)}}
+{{Availability/Entry1|v=Platinum|area=[[Route]]s {{rtn|205|Sinnoh}}, {{rtn|206|Sinnoh}}, {{rtn|207|Sinnoh}}, {{rtn|208|Sinnoh}}, {{rtn|209|Sinnoh}}, {{rtn|210|Sinnoh}}, {{rtn|211|Sinnoh}}, {{rtn|212|Sinnoh}}, {{rtn|213|Sinnoh}}, {{rtn|214|Sinnoh}}, {{rtn|215|Sinnoh}}, {{rtn|218|Sinnoh}}, {{rtn|221|Sinnoh}}, {{rtn|222|Sinnoh}}, [[Eterna Forest]], [[Floaroma Meadow]], [[Fuego Ironworks]], [[Valley Windworks]] ([[Honey Tree]]s)}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Route]]s {{rtn|5|Kanto}}, {{rtn|6|Kanto}}, {{rtn|7|Kanto}}, {{rtn|8|Kanto}}, {{rtn|11|Kanto}}, {{rtn|16|Kanto}}, {{rtn|25|Kanto}}, [[Vermilion City]], [[Celadon City]], [[Cerulean City]] ([[Headbutt tree]]s)<br>[[National Park]] ([[Bug-Catching Contest]]){{dotw|Th}}{{dotw|Sa}}}}
+{{Availability/Entry1|v=Pokéwalker|color=F33|link=Pokéwalker|area={{pw|Sinnoh Field}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{rt|12|Unova}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area={{rt|12|Unova}} and [[Lostlorn Forest]]<br>[[Lostlorn Forest]] ([[Hidden Grotto]])}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Dream Park}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|4|Kalos}}, {{kal|Berry fields}}, [[Friend Safari]] ([[Friend Safari#Bug-type Safari|Bug]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Rolling Fields]]<br>[[Bridge Field/Dens|Bridge Field]], [[South Lake Miloch/Dens|South Lake Miloch]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Honeycalm Island]]<br>[[Honeycalm Island]] ([[Max Raid Battle]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Route]]s {{rtn|205|Sinnoh}}, {{rtn|206|Sinnoh}}, {{rtn|207|Sinnoh}}, {{rtn|208|Sinnoh}}, {{rtn|209|Sinnoh}}, {{rtn|210|Sinnoh}}, {{rtn|211|Sinnoh}}, {{rtn|212|Sinnoh}}, {{rtn|213|Sinnoh}}, {{rtn|214|Sinnoh}}, {{rtn|215|Sinnoh}}, {{rtn|218|Sinnoh}}, {{rtn|221|Sinnoh}}, {{rtn|222|Sinnoh}}, [[Eterna Forest]], [[Floaroma Meadow]], [[Fuego Ironworks]], [[Valley Windworks]] ([[Honey Tree]]s)<br>[[Grand Underground]] - [[Grassland Cave]], [[Sunlit Cavern]]}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' [[Grueling Grove]], near [[The Heartwood]], near [[Oreburrow Tunnel]]<br>'''[[Crimson Mirelands]]:''' [[Cloudpool Ridge]], near [[Cottonsedge Prairie]], near [[Droning Meadow]], near [[Lake Valor]]<br>'''[[Cobalt Coastlands]]:''' [[Aipom Hill]]
+<div style="border-bottom: 1px solid black;"></div>
+'''Obsidian Fieldlands:''' The Heartwood, near [[Grandtree Arena]], near Oreburrow Tunnel, [[Ramanas Island]]<sup>Shaking trees</sup><br>'''Crimson Mirelands:''' Cottonsedge Prairie, Droning Meadow<sup>Shaking trees</sup><br>'''Cobalt Coastlands:''' Aipom Hill<sup>Shaking trees</sup>}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area One)|Area One]], [[South Province (Area Two)|Area Two]], [[South Province (Area Four)|Area Four]]<br>East Province: [[East Paldean Sea]]<br>West Province: [[West Province (Area One)|Area One]]<br>[[Tera Raid Battle]]s ({{DL|List of 1★ Tera Raid Battles (Paldea)|Combee|1★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Bug|type2=Flying}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry1|1|v=MD Time|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Apple Woods]] (6F-12F)}}
+{{Availability/Entry1/None|1|v=MD Darkness|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Wonder Mail]] code}}
+{{Availability/Entry1|1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Apple Woods]] (6F-12F)}}
+{{Availability/Entry1|1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Vien Forest]], [[Chroma Road]]}}
+{{Availability/Entry1|1|v=Ranch|link=My Pokémon Ranch|color={{diamond color}}|area=[[Hayley's trades]]}}
+{{Availability/Entry1|1|v=Rumble|color={{fire color}}|area=[[Silent Forest]]}}
+<!--{{Availability/Entry1|1|v=MD Light|link=Pokémon Mystery Du geon (WiiWare)|color={{electric color}}|area=}}-->
+{{Availability/Entry1|1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Dangerous Cliff]], [[Dark Temple]], [[Light Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Treetops: [[Soothing Shore]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Adventure Area#Unexpected Land|Adventure Area: Unexpected Land]], [[Flower Garden#Guardians of the Flower Patch|Flower Garden: Guardians of the Flower Patch]], [[Entranceway#A Fateful Showdown!|Entranceway: A Fateful Showdown!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Sunday Stage 2|Safari Jungle: Stage 2]]{{dotw|Su}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Silver Isles#Fragrant Tree|Silver Isles: Fragrant Tree]] <small>(All Areas)</small>, [[Starlight Islands#Time-Leap Plains|Starlight Islands: Time-Leap Plains]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Interact with the [[Pokémon Nexus]] once ready to raise {{DL|Rank (Mystery Dungeon)|Expedition Rank}} to Silver (Male and Female)}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Snorlax Sea]], [[Mewtwo Sea]], [[Arceus Sea]], [[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Florio Nature Park]]<sup><span style="color:#3A546B;">Night</span></sup>, [[Secret Side Path]]<sup><span style="color:#3A546B;">Night</span></sup>, {{DL|Florio Nature Park|Florio Island Illumina Spot}}<sup><span style="color:#067162;">Level 2</span></sup>}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Violeta Palace|Violeta Palace: Stage 367]]}}
+|}
+|}
+{{Availability/Footer}}
+
+Combee will not appear in Pokémon Mystery Dungeon: Explorers of Darkness until a rescue mission involving it has been completed, using a Wonder Mail code such as the following:
+:X5&F @YKQ 0-70
+:@FWH 0FX& P8Y9
+:Objective: Rescue Combee on floor 6 of [[Apple Woods]].
+
+===Held items===
+{{HeldItems/header|type=Bug|type2=Flying}}
+{{HeldItems/Games2|Diamond|Pearl|Pokémon Diamond and Pearl Versions}}
+{{HeldItems/Items1|Honey|100|rows=2}}
+{{HeldItems/Games1|Platinum|Pokémon Platinum Version}}
+{{HeldItems/Games1|Ranch|gcolor=a46931|My Pokémon Ranch}}
+{{HeldItems/Items1|Occa Berry|100}}
+{{HeldItems/Games2|HeartGold|SoulSilver|Pokémon HeartGold and SoulSilver Versions}}
+{{HeldItems/Items1|Honey|100|rows=2}}
+{{HeldItems/Games2|Black|White|tcolor1=fff|Pokémon Black and White Versions}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=fff|Pokémon Black and White Versions 2}}
+{{HeldItems/Items1|Honey|5|rows=4}}
+{{HeldItems/Games2|X|Y|tcolor1=FFF|tcolor2=FFF|Pokémon X and Y}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Games2|Brilliant Diamond|Shining Pearl|Pokémon Brilliant Diamond and Shining Pearl}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Dazzling Honey|35|Spoiled Apricorn|15|Exp. Candy S|100|Seed of Mastery|10}}
+{{HeldItems/Games2|Scarlet|Violet|tcolor1=FFF|tcolor2=FFF|Pokémon Scarlet and Violet}}
+{{HeldItems/Items1|Honey|30}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Bug
+|type2=Flying
+|HP=30
+|Attack=30
+|Defense=42
+|SpAtk=30
+|SpDef=42
+|Speed=70}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Bug
+|type2=Flying
+|Speed=5
+|SpeedMax=5
+|Power=1
+|PowerMax=2
+|Technique=1
+|TechniqueMax=1
+|Stamina=1
+|StaminaMax=2
+|Jump=5
+|JumpMax=5
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Bug
+|type2=Flying
+|Normal=100
+|Fighting=25
+|Flying=200
+|Poison=100
+|Ground=0
+|Rock=400
+|Bug=50
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=100
+|Grass=25
+|Electric=200
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|flying=ironballiv
+|newground=½}}
+
+===Learnset===
+Combee is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Combee|Bug|Flying|4}}
+{{learnlist/level9|1|Sweet Scent|Normal|Status|—|100|20}}
+{{learnlist/level9|1|Gust|Flying|Special|40|100|35||'''}}
+{{learnlist/level9|1|Struggle Bug|Bug|Special|50|100|20||'''}}
+{{learnlist/level9|1|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/levelf/9|Combee|Bug|Flying|4}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Combee|Bug|Flying|4}}
+{{learnlist/tm9|TM015|Struggle Bug|Bug|Special|50|100|20||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM162|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM182|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM185|Lunge|Bug|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM219|Skitter Smack|Bug|Physical|70|90|10||'''}}
+{{learnlist/tmf/9|Combee|Bug|Flying|4}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Combee|Bug|Flying|4}}
+{{learnlist/breed9null}}
+{{learnlist/breedf/9|Combee|Bug|Flying|4}}
+
+===Side game data===
+{{Spindata/Head|type=Bug|type2=Flying}}
+{{Spindata/MDTDS|col=6|type=Bug|ndex=415
+|body=1
+|rate=6.4
+|IQ=A
+}}
+|-
+{{Spindata/PSMD|col=6|type=Bug|ndex=415
+|coset=6 (♂)
+|conto=Combee (♀)
+|recruitment=Raise the {{DL|Rank (Mystery Dungeon)|Expedition Rank}} to Silver
+|P1=Combining power is what we Combee do! We comb through all possibilities!
+|P2=This is more that I can handle.
+}}
+|-
+{{Spindata/PSMD|col=6|type=Bug|ndex=415 f
+|coset=6 (♀)
+|conto={{p|Beedrill}}, Combee (♂)
+|recruitment=Raise the {{DL|Rank (Mystery Dungeon)|Expedition Rank}} to Silver
+|P1=Oh, we have to make [[Honey]]! Busy-busy!
+|P2=This is rough…and we are busy-busy!
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Bug
+|group=Bug
+|assist=Flying
+|field=Cut
+|fieldpower=1
+|num=059
+|browser=It lets loose gusts of wind to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Bug
+|group=Bug
+|assist=Flying
+|field=Cut
+|fieldpower=1
+|num=192
+|pastnum=206
+|browser=It launches twisters.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Bug
+|att=1
+|def=1
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Bug
+|att=1
+|def=1
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Bug|ndex=415 f
+|walk=2.08
+|hp=41
+|attack=63
+|defense=46
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Bug|ndex=415
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Bug|ndex=415|num=554
+|min=30
+|max=100
+|raisemaxlevel=10
+|skill=Mega Boost+
+|skilldesc=Fills the Mega Gauge of the same type of Pokémon more.
+|amelia=2
+}}
+|-
+{{Spindata/GO|col=6|type=Bug|ndex=415
+|hatch=5 km
+|buddy=3
+|candy=Combee
+|evocandy=50 (female only)
+|stamina=102
+|attack=59
+|defense=83
+|fast={{m|Bug Bite}}
+|special={{m|Bug Buzz}}
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Bug|ndex=415|pdex=024
+|dex=From the moment they’re born, the trio that make up Combee work together for the sake of {{p|Vespiquen}}. The nectar they gather from flowers that grow near [[crystabloom]]s is particularly rich and sweet.}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Bug
+|type2=Flying
+|ndex=0415
+|dex=Default
+|pokodex=057
+|specialty1=Litter
+|habitatdex=Default
+|habitat1=008
+|habitat1name=Pretty flower bed
+|idealhabitat=Bright
+|flavor=Sweet
+|favorite1=Lots of nature
+|favorite2=Nice breezes
+|favorite3=Wooden stuff
+|favorite4=Gatherings
+|favorite5=Group activities
+}}
+|}
+
+Combee had a 100% female encounter rate in {{g|GO}} when it was initially released on February 1, 2019. However, it was later changed to 12.5% on February 15.
+
+===Evolution data===
+{{Evobox-2
+|type1=Bug
+|type2=Flying
+|pictype=art
+|no1=0415
+|name1=Combee
+|type1-1=Bug
+|type2-1=Flying
+|evo1={{Bag/s|Rare Candy|SV}} + [[File:Female icon HOME.png|link=Gender|32px]]<br>{{color2|000|Level|Level 21}}<br><small>({{color2|000|Gender|female}})</small>
+|no2=0416
+|name2=Vespiquen
+|type1-2=Bug
+|type2-2=Flying}}
+
+===Sprites===
+{{Spritebox/Header|type=Bug|type2=Flying}}
+{{Spritebox/NA|gen=IV}}
+{{Spritebox/4/Gender|ndex=415}}
+{{Spritebox/5/Gender|ndex=415|no_v2=y}}
+{{Spritebox/6/Gender|ndex=415|crop=97}}
+{{Spritebox/7/Gender|ndex=415|crop=98}}
+{{Spritebox/8/GenderLA|ndex=415|LAcrop=157}}
+<!--{{Spritebox/9/Gender|ndex=0415}}-->
+{{Spritebox/HOME/Gender|ndex=0415}}
+{{Spritebox/Footer|415|Combee}}
+
+==In animation==
+[[File:Male Combee anime.png|thumb|left|250px|Male Combee in {{aniseries|DP}}]]
+[[File:Sky Relay Combee.png|thumb|250px|Female Combee in {{aniseries|XY}}]]
+===Main series===
+====Major appearances====
+Combee debuted in ''[[DP031|The Grass-Type Is Always Greener!]]'', where they led {{Ash}} and {{ashfr}} on their quest to find the Enchanted [[Honey]]. Multiple additional Combee then appeared in ''[[DP032|An Angry Combeenation!]]''.
+
+In ''[[BW124|Danger, Sweet as Honey!]]'', multiple Combee were living at [[Honey Island]] and were revered for the famed honey they produced.
+
+====Minor appearances====
+In ''[[M10|The Rise of Darkrai]]'', multiple Combee were in the [[Alamos Town]] garden.
+
+In the beginning of ''[[M11|Giratina and the Sky Warrior]]'', three Combee were living in a forest.
+
+In a flashback in ''[[DP099|A Trainer and Child Reunion!]]'', multiple Combee were living in the forest where [[Aaron]]'s training center was located.
+
+In ''[[M12|Arceus and the Jewel of Life]]'', multiple Combee were living at [[Michina Town]].
+
+In ''[[DP140|Historical Mystery Tour!]]'', Ash encountered multiple Combee in [[Xatu's Forest]].
+
+In ''[[XY002|Lumiose City Pursuit!]]'', a Combee was at {{an|Professor Sycamore}}'s lab.
+
+In ''[[XY010|Mega-Mega Meowth Madness!]]'' and ''[[XY040|Day Three Blockbusters!]]'', three female Combee were at Professor Sycamore's lab.
+
+In flashbacks in ''[[XYS01|Mega Evolution Special I]]'' and ''[[XY068|Garchomp's Mega Bond!]]'', two Combee were at Professor Sycamore's lab.
+
+Multiple Combee appeared in ''[[M17|Diancie and the Cocoon of Destruction]]''.
+
+In ''[[XY077|A Relay in the Sky!]]'', a {{pkmn|Trainer}}'s Combee competed in the [[Pokémon Sky Relay]].
+
+In ''[[XY137|Battling With a Clean Slate!]]'', a female Combee was at Professor Sycamore's lab.
+
+Five Combee appeared in ''[[M20|I Choose You!]]''.
+
+A Combee appeared in ''[[M23|Secrets of the Jungle]]''.
+
+Two Combee appeared in ''[[JN090|Showdown at the Gates of Warp!]]''.
+
+Multiple Combee appeared in ''[[HZ044|The Plan to Capture Rayquaza]]''.
+
+A Trainer's Combee appeared in ''[[HZ075|The Wonders of the World!]]'', during a flashback. Another appeared in the wild.
+
+A Combee appeared in ''[[HZ098|Reunion in Cortondo]]''.
+
+Multiple Combee appeared in [[HZ141]], during a [[Unite Battle]] at [[Remoat Stadium]].
+
+A Combee appeared in [[HZ145]].
+
+A Trainer's Combee appeared in [[HZ148]].
+
+A Combee appeared in [[HZ150]].
+
+====Pokédex entries====
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP032|Combee|Dawn's Pokédex|Combee, the Tiny Bee Pokémon. When sleeping, Combee stack up on each other like a hive.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+{{Animedexheader|Unova}}
+{{Animedexbody|BW124|Combee|Ash's Pokédex|Combee, the Tiny Bee Pokémon. A trio of Combee stays together for life, busily carrying sweet nectar from flower to flower.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+===Pokémon: Paldean Winds===
+A Combee appeared in ''[[PPW01|Breathe Out]]'', under the ownership of a Trainer.
+
+===POKÉTOON===
+A Trainer's Combee appeared in ''[[PT16|A Tale of Two Charcadet]]''.
+
+==In the manga==
+[[File:{{#ifexpr: ({{#time: H}} mod 2)=0|Male|Female}} Combee Adventures.png|thumb|200px|{{#ifexpr: ({{#time: H}} mod 2)=0|Male|Female}} Combee in [[Pokémon Adventures]]]]
+===Movie adaptations===
+Two Combee appeared in the {{ma|Diancie and the Cocoon of Destruction|manga adaptation}} of ''[[M17|Diancie and the Cocoon of Destruction]]'' as a resident of [[Allearth Forest]].
+
+===Pocket Monsters Diamond & Pearl===
+A Combee appeared in [[PDP05]].
+
+===Pokémon Adventures===
+In ''[[PS343|Honey for Combee]]'', multiple Combee attacked {{adv|Diamond}}, {{adv|Pearl}}, and {{adv|Platinum}} when Diamond licked the [[Honey]] off the trees that were slathered for the Combee.
+
+{{adv|Maya}} owns a Combee, who first appeared in ''[[PS525|The Transfer Student]]''.
+
+Multiple wild Combee appeared in the [[Wild Area]] in ''[[PASS04|Zap!! A Rising Beam of Light]]''.
+{{-}}
+
+==In the TCG==
+{{main|Combee (TCG)}}
+
+==Trivia==
+* Combee is the only Pokémon with a gender-dependent evolutionary line to have aesthetic [[List of Pokémon with gender differences|gender differences]].
+* Combee is the only {{t|Bug}}- or {{type|Flying}} {{DL|List of Pokémon by shape|Pokémon consisting of multiple bodies}}.
+* Combee is the only Pokémon with a [[base stats|base stat]] total of 244.
+* Combee has the lowest base {{stat|HP}} stat and the lowest base stat total of all Flying-type Pokémon.
+** It also has the lowest base {{stat|Special Attack}} stat of all Flying-type Pokémon, tying with {{p|Zubat}}, {{p|Taillow}}, {{p|Starly}}, and {{p|Pikipek}}.
+* Combee is the first Pokémon in the {{pkmn|animated series}} to use 3D animation, namely in the {{aniseries|DP}} episode ''[[DP031|The Grass-Type is Always Greener]]''.
+
+===Concept and development===
+[[File:Early Combee concept art.png|thumb|250px|Early design of Combee<ref name=Sugimori>"What It Takes to Create a Pokémon." Interview with Ken Sugimori in ''[[Pokémon Ultra Sun & Pokémon Ultra Moon Edition: The Official National Pokédex]]'', p. xvi-xvii</ref>]]
+In an interview for ''[[Pokémon Ultra Sun & Pokémon Ultra Moon Edition: The Official National Pokédex]]'', [[Ken Sugimori]] elaborated on the design process for Combee in particular. Based on a request to create a "Pokémon made of three honeycombs stuck together", the designers came up with a design featuring three larvae wedged inside a honeycomb. Sugimori noted that while the concept sounded "gross", it is nonetheless a distinctive and attention-grabbing idea, so the team decided to keep the design and tweak it slightly. Combee's three faces were simplified, based on simple faces found in old comic books, to make its overall appearance friendlier.<ref name=Sugimori/>
+
+===Origin===
+Combee is based on {{wp|honeycomb}}s and {{wp|honey bee}}s. The red spot on female Combee, along with how only female Combee can evolve into Vespiquen, may be based on [[wp:Queen_bee#Identification|queen marking]].
+
+====Name origin====
+Combee may be derived from ''honeycomb'', ''combination'' (referring to it being made up of three segments), and ''bee''.
+
+Mitsuhoney may be a combination of 蜜蜂 ''mitsubachi'' (honey bee), 三つ ''mittsu'' (three), and ''honey''.
+
+==In other languages==
+{{Other languages|type=Bug|type2=Flying
+|ja=ミツハニー ''Mitsuhoney''|jameaning=From 蜜蜂 ''mitsubachi'' (honey bee), 三つ ''mittsu'' (three), and ''honey''
+|fr=Apitrini|frmeaning=From ''apis'' (Latin for "bee"), ''trinité'' (trinity), and ''mini''
+|es=Combee|esmeaning=Same as English name
+|de=Wadribie|demeaning=From ''Wabe'' (honeycomb), ''Drei'' (three), and ''Biene'' (bee)
+|it=Combee|itmeaning=Same as English name
+|ko=세꿀버리 ''Sekkulbeori''|komeaning=From 셋 ''set'' (three) and 꿀벌 ''kkulbeol'' (honey bee)
+|zh_cmn=三蜜蜂 ''Sānmìfēng''|zh_cmnmeaning=From 三 ''sān'' (three) and 蜜蜂 ''mìfēng'' (honey bee)
+|zh_yue=三蜜蜂 ''Sāammahtfūng''|zh_yuemeaning=From 三 ''sāam'' (three) and 蜜蜂 ''mahtfūng'' (honey bee)
+|pt_br=Combee|pt_brmeaning=Same as English name
+|hi=टीनबी ''Tinbee''|himeaning=From तीन ''teen'' (three) and ''bee''
+|th=มิทซึฮันนี ''Mitsuehanni''|thmeaning=Transcription of Japanese name
+}}
+
+==References==
+<references/>
+
+==Related articles==
+* [[Pokémon fusion]]
+
+==External links==
+{{Links/4|ndex=0415|name=Combee|url=combee}}
+
+{{PokémonPrevNext/Head|type=Bug|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0414|prev=Mothim|nextnum=0416|next=Vespiquen}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon that evolve based on gender]]
+[[Category:Pokémon in the Lental Photodex]]
+
+[[de:Wadribie]]
+[[es:Combee]]
+[[fr:Apitrini]]
+[[it:Combee]]
+[[ja:ミツハニー]]
+[[zh:三蜜蜂]]

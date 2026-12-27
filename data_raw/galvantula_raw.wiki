@@ -1,0 +1,486 @@
+{{PokémonPrevNext/Head|type=Bug|type2=Electric}}
+{{PokémonPrevNext/GO|species=Galvantula}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0595|prev=Joltik|nextnum=0597|next=Ferroseed|round=none}}
+{{PokémonPrevNext/Disambig|species=Galvantula}}
+|}
+{{Pokémon Infobox
+|name=Galvantula
+|jname=デンチュラ
+|jtranslit=Denchura
+|tmname=Dentula
+|category=EleSpider
+|typebox=1
+|type1=Bug
+|type2=Electric
+|abilityn=d
+|ability1=Compound Eyes
+|ability2=Unnerve
+|abilityd=Swarm
+|ndex=0596
+|height-ftin=2'07"
+|height-m=0.8
+|weight-lbs=31.5
+|weight-kg=14.3
+|egggroupn=1
+|egggroup1=Bug
+|eggcycles=20
+|expyield=165
+|lv100exp=1,000,000
+|gendercode=127
+|color=Yellow
+|catchrate=75
+|evtotal=2
+|evsp=2
+|body=14
+|generation=5
+|friendship=70
+}}
+'''Galvantula''' ([[List of Japanese Pokémon names|Japanese]]: '''デンチュラ''' ''Dentula'') is a dual-type {{2t|Bug|Electric}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It [[Evolution|evolve]]s from {{p|Joltik}} starting at [[level]] 36.
+
+==Biology==
+[[File:Chargestone Cavern TID.png|thumb|left|250px|Galvantula {{m|Electroweb|webs}}]]
+Galvantula is a yellow arachnid {{OBP|Pokémon|species}}.  Its body consists of a head and abdomen. Its head is yellow on top and light purple on the bottom. It has two large, blue, forward-facing eyes with black pupils, and four, smaller, {{wp|Simple eye in invertebrates|simple eye}}s sitting in a 2×2 pattern on its forehead. Similarly to its pre-evolved form, the smaller eyes lack eyelids and pupils, and stay open when Galvantula blinks or sleeps. It has two long pedipalps connected from the underside of its head, which are blue and hairless on their lower half and covered in thick yellow fur on the upper half. Galvantula's body is covered in yellow and light purple fur on top with blue fur under its abdomen. Four tufts of hair sprout from under its abdomen and grow upward. Two large tufts sprout from the left and right of the rear, while two smaller ones sprout from each side. The fur on its back is light purple and with three thick, yellow stripes running up from its rear. Despite being based on a spider, Galvantula has only four legs. Each leg is connected to the head by a blue upper half. The lower half is covered in yellow fur and forms a bell-shape over its blue, conical feet.
+
+Galvantula likes to use [[Electroweb (move)|electrically charged silk]] to ensnare prey. Galvantula preys on the chicks of bird Pokémon that cannot fly, by placing electrified threads near the nests. Galvantula attacks its foes with electricity by using the fur located on its abdomen. The electricity stuns the victim which can last three days and three nights. This allows Galvantula to consume the target at its leisure. Its pedipalps are very strong, allowing Galvantula to hold down unruly prey. It also uses electric webs to defend itself from threats. As seen in the {{aniseries|BW}} episode ''[[BW017|Scraggy—Hatched to be Wild!]]'', Galvantula is not particularly aggressive unless provoked. If bothered, it may attack in groups. In the episode ''[[BW062|Crisis at Chargestone Cave!]]'', it is shown to be extremely caring and protective of its pre-evolved form, Joltik, and will aggressively find ways to help it.
+
+===Evolution===
+Galvantula evolves from {{p|Joltik}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">{{evobox-2
+|type1=Bug
+|type2=Electric
+|no1=0595
+|name1=Joltik
+|type1-1=Bug
+|type2-1=Electric
+|evo1=
+|no2=0596
+|name2=Galvantula
+|type1-2=Bug
+|type2-2=Electric}}</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Bug|type2=Electric}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/2|gen=V|reg1=Unova|num1=102|label1={{gameIcon|Bl}}{{gameIcon|W}}:|reg2=Unova|num2=174|label2={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry1|v=Black|t=FFF|entry=When attacked, they create an electric barrier by spitting out many electrically charged threads.}}
+{{Dex/Entry1|v=White|entry=They employ an electrically charged web to trap their prey. While it is immobilized by shock, they leisurely consume it.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It creates barriers from electrified silk that stun foes. This works as a weapon as well as a defense.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=They employ an electrically charged web to trap their prey. While it is immobilized by shock, they leisurely consume it.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=When attacked, they create an electric barrier by spitting out many electrically charged threads.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=They employ an electrically charged web to trap their prey. While it is immobilized by shock, they leisurely consume it.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=When attacked, they create an electric barrier by spitting out many electrically charged threads.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=065|reg2=Isle of Armor|reg3=Crown Tundra|num3=094|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It launches electrified fur from its abdomen as its means of attack. Opponents hit by the fur could be in for three full days and nights of paralysis.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It lays traps of electrified threads near the nests of bird Pokémon, aiming to snare chicks that are not yet good at flying.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=133|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=They employ an electrically charged web to trap their prey. While it is immobilized by shock, they leisurely consume it.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=When attacked, they create an electric barrier by spitting out many electrically charged threads.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{electric color dark}}; background:#{{bug color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{bug color light}}; background:#{{bug color light}} | [[File:Pokédex Image Galvantula SV Blueberry.png|x200px]]
+|-
+| Galvantula in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Bug|type2=Electric}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area=[[Evolution|Evolve]] {{p|Joltik}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Evolution|Evolve]] {{p|Joltik}}}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Spooky Manor}}{{tt|*|Only obtainable when using an account connected to Pokémon Black 2 or White 2}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Electric-type Safari|Electric]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Joltik}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area={{rt|7|Galar}}, [[Lake of Outrage]]<br>[[Giant's Seat]], [[Giant's Cap]], [[South Lake Miloch]] ([[Wanderer]])<br>[[Rolling Fields/Dens|Rolling Fields]], [[Dappled Grove/Dens|Dappled Grove]], [[South Lake Miloch/Dens|South Lake Miloch]], [[Motostoke Riverbank/Dens|Motostoke Riverbank]], [[Bridge Field/Dens|Bridge Field]], [[Giant's Cap/Dens|Giant's Cap]], [[Lake of Outrage/Dens|Lake of Outrage]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Giant's Bed]], [[Old Cemetery]], [[Giant's Foot]], [[Three-Point Pass]], [[Ballimere Lake]]<br>[[Training Lowlands/Dens|Training Lowlands]], [[Frostpoint Field/Dens|Frostpoint Field]], [[Giant's Bed/Dens|Giant's Bed]], [[Three-Point Pass/Dens|Three-Point Pass]], [[Frigid Sea/Dens|Frigid Sea]], [[Ballimere Lake/Dens|Ballimere Lake]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 3.0.0+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Canyon Biome]], [[Chargestone Cavern]], [[Polar Biome]]<br>[[Tera Raid Battle]]s ({{DL|List of 4★ Tera Raid Battles (Blueberry Academy)|Galvantula|4★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Bug|type2=Electric}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Factory: [[Firebreathing Mountain]], [[World Axle - B2F]]}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Tech Area]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Violight]]}}
+{{Availability/Entry1|1|v=MD GTI|link=Pokémon Mystery Dungeon: Gates to Infinity|color={{silver color}}|area=[[Scorching Desert]] (1F-10F), [[Tyrian Maze]] (B1-B11), [[Silent Tundra]] (Uncharted Road, Gilded Hall), [[Dreamy Island]] (Uncharted Road, Gilded Hall), [[Moonlit Forest]] (Gilded Hall), [[Pika Land]] (1F-14F)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Challenge Battle#Lord of the Bugs|Challenge Battle: Lord of the Bugs]] <small>(Possible Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Sunday Stage 3|Safari Jungle: Stage 3]]{{dotw|Su}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[White Ruins (Rumble World)#Rumbling Hall|White Ruins: Rumbling Hall]] <small>(All Areas)</small>, [[Distortion Land#Electromagnetic Plant|Distortion Land: Electromagnetic Plant]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Mimikyu Sea]], [[Mimikyu Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 258]]}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+
+===Stats===
+====Base stats====
+{{Base stats
+|HP=70
+|Attack=77
+|Defense=60
+|SpAtk=97
+|SpDef=60
+|Speed=108
+|type=Bug
+|type2=Electric
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Bug
+|type2=Electric
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=200
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=200
+|Water=100
+|Grass=50
+|Electric=50
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100}}
+
+===Learnset===
+Galvantula is available in {{pkmn|Scarlet and Violet}} Version 3.0.0+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Galvantula|Bug|Electric|5}}
+{{learnlist/level9|1|Absorb|Grass|Special|20|100|25}}
+{{learnlist/level9|1|Fury Cutter|Bug|Physical|40|95|20||'''}}
+{{learnlist/level9|1|Electroweb|Electric|Special|55|95|15||'''}}
+{{learnlist/level9|1|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Sticky Web|Bug|Status|—|—|20}}
+{{learnlist/level9|12|String Shot|Bug|Status|—|95|40}}
+{{learnlist/level9|16|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/level9|20|Electro Ball|Electric|Special|—|100|10||'''}}
+{{learnlist/level9|24|Agility|Psychic|Status|—|—|30}}
+{{learnlist/level9|28|Sucker Punch|Dark|Physical|70|100|5}}
+{{learnlist/level9|32|Slash|Normal|Physical|70|100|20}}
+{{learnlist/level9|39|Discharge|Electric|Special|80|100|15||'''}}
+{{learnlist/level9|44|Screech|Normal|Status|—|85|40}}
+{{learnlist/level9|50|Gastro Acid|Poison|Status|—|100|10}}
+{{learnlist/level9|56|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/levelf/9|Galvantula|Bug|Electric|5}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Galvantula|Bug|Electric|5}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM015|Struggle Bug|Bug|Special|50|100|20||'''}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM021|Pounce|Bug|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM048|Volt Switch|Electric|Special|70|100|20||'''}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM072|Electro Ball|Electric|Special|—|100|10||'''}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM095|Leech Life|Bug|Physical|80|100|10||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM105|X-Scissor|Bug|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||'''}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM147|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM162|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM173|Charge|Electric|Status|—|—|20}}
+{{learnlist/tm9|TM182|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM185|Lunge|Bug|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM211|Electroweb|Electric|Special|55|95|15||'''}}
+{{learnlist/tm9|TM219|Skitter Smack|Bug|Physical|70|90|10||'''}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tmf/9|Galvantula|Bug|Electric|5}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Galvantula|Bug|Electric|5}}
+{{learnlist/breed9|{{MSP/H|0123|Scyther}}{{MSP/H|0212|Scizor}}{{MSP/H|0900|Kleavor}}{{MSP/H|0193|Yanma}}{{MSP/H|0469|Yanmega}}{{MSP/H|0313|Volbeat}}|Double Team|Normal|Status|—|—|15|grid=7}}
+{{learnlist/breed9|{{MSP/H|0167|Spinarak}}{{MSP/H|0168|Ariados}}{{MSP/H|0313|Volbeat}}{{MSP/H|0751|Dewpider}}{{MSP/H|0752|Araquanid}}{{MSP/H|0873|Frosmoth}}|Infestation|Bug|Special|20|100|20||'''|grid=7}}
+{{learnlist/breed9|{{MSP/H|0751|Dewpider}}{{MSP/H|0752|Araquanid}}{{MSP/H|0920|Lokix}}{{MSP/H|0953|Rellor}}{{MSP/H|0954|Rabsca}}|Lunge|Bug|Physical|80|100|15||'''|grid=7}}
+{{learnlist/breed9|{{MSP/H|0167|Spinarak}}{{MSP/H|0168|Ariados}}{{MSP/H|0207|Rellor}}|Poison Sting|Poison|Physical|15|100|35|grid=7}}
+{{learnlist/breed9|{{MSP/H|0313|Volbeat}}{{MSP/H|0401|Kricketot}}{{MSP/H|0415|Combee}}{{MSP/H|0540|Sewaddle}}{{MSP/H|0541|Swadloon}}{{MSP/H|0542|Leavanny}}{{MSP/H|0636|Larvesta}}{{MSP/H|0637|Volcarona}}{{MSP/H|0666|Vivillon}}{{MSP/H|0742|Cutiefly}}{{MSP/H|0743|Ribombee}}{{MSP/H|0872|Snom}}{{MSP/H|0873|Frosmoth}}{{MSP/H|0917|Tarountula}}{{MSP/H|0918|Spidops}}{{MSP/H|0919|Nymble}}{{MSP/H|0920|Lokix}}{{MSP/H|0953|Rellor}}{{MSP/H|0954|Rabsca}}|Struggle Bug|Bug|Special|50|100|20||'''|grid=7}}
+{{learnlist/breedf/9|Galvantula|Bug|Electric|5}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Galvantula|Bug|Electric|5}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Galvantula|Bug|Electric|5}}
+
+===Side game data===
+{{Spindata/Head|type=Bug|type2=Electric}}
+{{Spindata/PSMD|col=6|type=Bug|ndex=596
+|coset=9
+|conto={{form|Burmy and Wormadam|Trash Cloak}} {{p|Burmy}}
+|recruitment=Feed an [[Food (Mystery Dungeon)|Apple]] to in a dungeon
+|P1=My web is charged with electricity! It'll shock you!
+|P2=Grah… This is electrifying!
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Bug
+|att=3
+|def=2
+|speed=4
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Bug|ndex=596
+|walk=2.67
+|hp=53
+|attack=78
+|defense=51
+|speed=70
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Bug|ndex=596
+|strong=[[File:Tepig icon.png|link=Tepig (Pokémon)]]
+|weak=[[File:Pikachu icon.png|link=Pikachu (Pokémon)]][[File:Snivy icon.png|link=Snivy (Pokémon)]]
+|pad=He doesn't like to deal with {{p|Reuniclus}}, because he was forced to help with Reuniclus's experiments in the past. He is determined to protect and raise {{p|Joltik}}.
+}}
+|-
+{{Spindata/Conquest|col=6|type=Electric|ndex=596
+|HP=3
+|atk=3
+|def=2
+|spd=4
+|range=3
+|move=Discharge
+|ability1=Compoundeyes
+|ability2=Sequence
+|ability3=Sponge
+|evo=Evolves from {{p|Joltik}} when its Speed is 84 or higher
+|link=[[Motozane]], [[Sekisō]], and [[Yasutomo]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Bug|ndex=596
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Bug|ndex=596|num=370
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Paralyze
+|skilldesc=Leaves the foe paralyzed.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Bug|ndex=596
+|hatch=N/A
+|buddy=3
+|evolution=N/A
+|stamina=172
+|attack=201
+|defense=128
+|fast={{m|Volt Switch}}, {{m|Fury Cutter}}
+|special={{m|Cross Poison}}, {{m|Bug Buzz}}, {{m|Discharge}}, {{m|Energy Ball}}, {{m|Lunge}}{{tt|*|From September 14, 2020 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+
+}}
+|}
+
+===Evolution data===
+{{evobox-2
+|type1=Bug
+|type2=Electric
+|no1=0595
+|name1=Joltik
+|type1-1=Bug
+|type2-1=Electric
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 36}}
+|no2=0596
+|name2=Galvantula
+|type1-2=Bug
+|type2-2=Electric}}
+
+===Sprites===
+{{Spritebox/Header|type=Bug|type2=Electric}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=596|no_v2=y}}
+{{Spritebox/6|ndex=596|crop=95}}
+{{Spritebox/7|ndex=596|crop=92}}
+{{Spritebox/8|ndex=596}}
+<!--{{Spritebox/9|ndex=0596}}-->
+{{Spritebox/HOME|ndex=0596}}
+{{Spritebox/Footer|596|Galvantula}}
+
+==In animation==
+[[File:Nito Galvantula.png|thumb|250px|Galvantula in {{aniseries|JN}}]]
+===Major appearances===
+Multiple Galvantula debuted in ''[[BW017|Scraggy—Hatched to be Wild!]]'', where they attacked {{Ash}}'s newly hatched {{AP|Scraggy}}.
+
+In ''[[BW062|Crisis at Chargestone Cave!]]'', multiple Galvantula and Joltik were residents of [[Chargestone Cave]], where they fed off on its electricity. However, they began stealing electricity from Pokémon and objects to feed on because the rocks in the Chargestone Cave that they normally fed on were being stolen by {{TRT}}. They reappeared in a flashback in ''[[BW065|Battling the Bully!]]''.
+
+In ''[[BW112|Team Plasma's Pokémon Power Plot!]]'', [[Colress]] used a Galvantula as a test specimen. It appeared to be one of Colress' favorites, as he called it his "star test subject", but it passed out when Colress attempted to increase the intensity of the EM waves. After it recovered, it was forced to fight {{AP|Pikachu}} and {{TP|Iris|Axew}}. It was eventually released from Colress's control when Team Rocket stole his data and deactivated the machine.
+
+In ''[[BW125|Cilan and the Case of the Purrloin Witness!]]'', [[Teaque]] used a Galvantula during his battle against Ash in the [[Marine Cup Tournament]]. It battled Pikachu during the finals and was defeated, but not before it knocked out the ship's electricity as part of Teaque's strategy.
+
+===Minor appearances===
+In ''[[BW024|Emolga the Irresistible!]]'', a Galvantula attacked Ash, {{an|Cilan}}, and {{an|Bianca}}.
+
+In ''[[BW090|Jostling for the Junior Cup!]]'', [[Shepherd]]'s Galvantula battled Cilan and his {{TP|Cilan|Pansage}} in the first round of the [[Pokémon World Tournament Junior Cup]]. It was soon defeated.
+
+Two Galvantula appeared in a fantasy in ''[[BW109|New Places... Familiar Faces!]]''.
+
+A Galvantula appeared in ''[[BW119|Meowth, Colress and Team Rivalry!]]''.
+
+A Galvantula appeared in a fantasy or a flashback in ''[[BW134|The Journalist from Another Region!]]''.
+
+In ''[[BW139|Team Rocket's Shocking Recruit!]]'', a Galvantula attacked Axew, which led {{an|Iris}} to believe {{TP|Iris|Emolga}} was the culprit.
+
+A Galvantula appeared in a fantasy in ''[[XY009|Clemont's Got a Secret!]]''.
+
+A Galvantula appeared in ''[[JN080|Trial on a Golden Scale!]]'', under the ownership of [[Nito]].
+
+===Pokédex entries===
+{{Animedexheader|Unova}}
+{{Animedexbody|BW017|Galvantula|Ash's Pokédex|Galvantula, the EleSpider Pokémon. Galvantula attacks its prey by {{m|Electroweb|shooting electrically-charged threads}} and its front mandibles can hold down opponents.}}
+{{Animedexbody|BW062|Galvantula|Ash's Pokédex|Galvantula, the EleSpider Pokémon and the evolved form of {{p|Joltik}}. Galvantula captures its enemies using its electrically-charged threads.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+==In the manga==
+[[File:Black Tula.png|thumb|200px|Galvantula in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+{{main|Tula}}
+A {{pkmn2|wild}} Galvantula attacked a [[BW Agency]] commercial shoot and injured several people in the process in ''[[PS465|Lights, Camera...Action]]''. He was defeated by {{adv|Black}}, who then proceeded to {{pkmn2|caught|catch}} and later [[nickname]] him Tula.
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS465|Lights, Camera, Action]]|When attacked, they create an electric barrier by spitting out many electrically charged threads.}}
+{{Mangadexfooter}}
+
+===Pokémon + Nobunaga's Ambition ~ Ranse's Color Picture Scroll ~===
+A Galvantula appeared in [[PNA5]].
+
+===Pokémon RéBURST===
+[[Tougo]] owns a Galvantula.
+
+==In the TCG==
+{{main|Galvantula (TCG)}}
+
+==Trivia==
+* Galvantula is the only Pokémon to weigh 31.5&nbsp;lbs. (14.3&nbsp;kg).
+
+===Concept and development===
+Galvantula was designed by [[Saya Tsuruta]].<ref>[https://twitter.com/saya_tsuruta/status/1131920610995531776 Saya Tsuruta's Twitter account. Posted on May 24, 2019].</ref>
+
+===Origin===
+Galvantula appears to be based on a {{wp|tarantula}}. The electric webs it creates are similar to {{wp|electric fence}}s.
+
+====Name origin====
+Galvantula may be a combination of ''{{wp|galvanism}}'' and ''tarantula''.
+
+Dentula may be a combination of 電 den (electricity), and タランチュラ ''tarantula''.
+
+==In other languages==
+{{Other languages|type=Bug|type2=Electric
+|ja=デンチュラ ''Dentula''|jameaning=From 電池 ''denchi'' (battery), 電柱 ''denchū'' (utility pole), 虫 ''chū'' (bug), and ''tarantula''
+|fr=Mygavolt|frmeaning=From ''mygale'' (mygalomorph) and ''mégavolt'' (megavolt)
+|es=Galvantula|esmeaning=Same as English name
+|de=Voltula|demeaning=From ''{{wp|Volt}}'' and ''tarantula''
+|it=Galvantula|itmeaning=Same as English name
+|ko=전툴라 ''Jeontula''|komeaning=From 전 (電) ''jeon'' (electricity) and ''tarantula''
+|zh_cmn=電蜘蛛 / 电蜘蛛 ''Diànzhīzhū''|zh_cmnmeaning=From 電 / 电 ''diàn'' (electricity) and 蜘蛛 ''zhīzhū'' (spider)
+|zh_yue=電蜘蛛 ''Dihnjījyū''|zh_yuemeaning=From 電 ''dihn'' (electricity) and 蜘蛛 ''jījyū'' (spider)
+|pt_br=Galvantula|pt_brmeaning=Same as English name
+|hi=टरैंट्रिका ''Tarantricka''|himeaning=From ''tarantula'' and ''electric''
+|ru=Галвантула ''Galvantula''|rumeaning=Transcription of English name
+|th=เดนทูลา ''Denthula''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Tula]]
+
+==References==
+<references />
+
+==External links==
+{{Links/5|ndex=0596|name=Galvantula|url=galvantula}}
+
+{{PokémonPrevNext/Head|type=Bug|type2=Electric}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0595|prev=Joltik|nextnum=0597|next=Ferroseed}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Voltula]]
+[[es:Galvantula]]
+[[fr:Mygavolt]]
+[[it:Galvantula]]
+[[ja:デンチュラ]]
+[[zh:电蜘蛛]]

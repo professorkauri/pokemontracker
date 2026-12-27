@@ -1,0 +1,484 @@
+{{PokémonPrevNext/Head|type=Psychic|type2=Flying}}
+{{PokémonPrevNext/GO|species=Sigilyph}}
+{{PokémonPrevNext/Pokémon|type=Psychic|prevnum=0560|prev=Scrafty|nextnum=0562|next=Yamask|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Sigilyph
+|jname=シンボラー
+|jtranslit=Shinborā
+|tmname=Symboler
+|category=Avianoid
+|typebox=1
+|type1=Psychic
+|type2=Flying
+|abilityn=d
+|ability1=Wonder Skin
+|ability2=Magic Guard
+|abilityd=Tinted Lens
+|ndex=0561
+|height-ftin=4'07"
+|height-m=1.4
+|weight-lbs=30.9
+|weight-kg=14.0
+|egggroupn=1
+|egggroup1=Flying
+|eggcycles=20
+|expyield=172
+|lv100exp=1,000,000
+|gendercode=127
+|color=Black
+|catchrate=45
+|evtotal=2
+|evsa=2
+|body=09
+|generation=5
+|friendship=70
+}}
+'''Sigilyph''' ([[List of Japanese Pokémon names|Japanese]]: '''シンボラー''' ''Symboler'') is a dual-type {{2t|Psychic|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It is not known to [[Evolution|evolve]] into or from any other Pokémon.
+
+==Biology==
+Sigilyph is a multicolored, {{wp|totem pole}}-like {{OBP|Pokémon|species}}, possessing a single cyan eye on its black head, as well as two similar-looking eyespots (distinguishable as such because they never blink) on its body. Its base is mostly black, with a green zigzag pattern in the middle and a black pattern surrounded by green. Sigilyph has a pair of wings and a long tail-like appendage that are yellow with blue and red stripes on each of the "feathers". It has two black "feet" with three toes each and two small spikes at its base. Sigilyph's psychic powers grant it the ability to levitate constantly.
+
+Sigilyph will use its psychic powers to attack anyone who invades its territory. Due to it retaining memories from when it guarded an ancient city or served as the guardians' emissaries, it apparently flies along the same route constantly. Sigilyph lives in deserts and rocky environments.
+
+==Game data==
+===NPC appearances===
+* [[PokéPark 2: Wonders Beyond]]: Sigilyph is in charge of [[Wish Park]]'s Flight Zone and the {{DL|Attraction (PokéPark)|Flight of Fancy}} Attraction.
+
+===Pokédex entries===
+{{Dex/Header|type=Psychic|type2=Flying}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/2|gen=V|reg1=Unova|num1=067|label1={{gameIcon|Bl}}{{gameIcon|W}}:|reg2=Unova|num2=120|label2={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry1|v=Black|t=FFF|entry=They never vary the route they fly, because their memories of guarding an ancient city remain steadfast.}}
+{{Dex/Entry1|v=White|entry=The guardians of an ancient city, they use their psychic power to attack enemies that invade their territory.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=The guardians of an ancient city, they always fly the same route while keeping watch for invaders.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=090|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=The guardians of an ancient city, they use their psychic power to attack enemies that invade their territory.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=The guardians of an ancient city, they always fly the same route while keeping watch for invaders.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=The guardians of an ancient city, they use their psychic power to attack enemies that invade their territory.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=The guardians of an ancient city, they always fly the same route while keeping watch for invaders.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=297|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Psychic power allows these Pokémon to fly. Some say they were the guardians of an ancient city. Others say they were the guardians' emissaries.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=A discovery was made in the desert where Sigilyph fly. The ruins of what may have been an ancient city were found beneath the sands.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Psychic|type2=Flying}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area=[[Desert Resort]]}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[Desert Resort]]<br>[[Desert Resort]] ([[N's Pokémon]]) <br> [[Unova Link|Transfer]] from {{pkmn|Dream Radar}}}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Windswept Sky}}{{tt|*|Only obtainable when using an account connected to Pokémon Black 2 or White 2}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|10|Kalos}}, [[Friend Safari]] ([[Friend Safari#Psychic-type Safari|Psychic]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Trade]]}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Ultra Space Wilds]] ({{DL|Ultra Space Wilds|Cliff World}})}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Lake of Outrage]], [[Stony Wilderness]], [[Motostoke Riverbank]]<br>[[Rolling Fields/Dens|Rolling Fields]], [[East Lake Axewell/Dens|East Lake Axewell]], [[Motostoke Riverbank/Dens|Motostoke Riverbank]], [[Bridge Field/Dens|Bridge Field]], [[Stony Wilderness/Dens|Stony Wilderness]], [[Giant's Cap/Dens|Giant's Cap]], [[Hammerlocke Hills/Dens|Hammerlocke Hills]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Psychic|type2=Flying}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Desert: [[Rugged Flats]], Tower: All{{tt|*|Arceus encounter}}}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Wish Park]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Vehicle Gallery#A Flowing Desert|Vehicle Gallery: A Flowing Desert]] <small>(Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Dragon Hill#Stage 2|Dragon Hill: Stage 2]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Fairy Land#Guardian's Peak|Fairy Land: Guardian's Peak]] <small>(All Areas, Entrance Boss)</small>,<br>[[Legend Terrain#Meteorite Parkland|Legend Terrain: Meteorite Parkland]] <small>(Special)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Celebi Sea]], [[Entei Sea]], [[Celebi Sea]]<sup>Final</sup>, [[Entei Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Ruins of Remembrance]], {{DL|Ruins of Remembrance|Aurus Island Illumina Spot}}<sup><span style="color:#067162;">Level 2</span></sup>}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Daily Pokémon#The Daily Pokémon (#2)|The Daily Pokémon (#2)]]''}}
+{{Availability/Entry1|1|v=GO|color={{GO color}}|t=FFF|area={{wp|Egypt}}, {{wp|Greece}}, and {{wp|Israel}}}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Trainer Lodge]] Friendship Level 100: {{sync|N|Sigilyph}}<br>[[Sync pair scout]]: {{sync|Olympia|Sigilyph}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Psychic
+|type2=Flying
+|HP=72
+|Attack=58
+|Defense=80
+|SpAtk=103
+|SpDef=80
+|Speed=97}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Psychic
+|type2=Flying
+|Normal=100
+|Fighting=25
+|Flying=100
+|Poison=100
+|Ground=0
+|Rock=200
+|Bug=100
+|Ghost=200
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=50
+|Electric=200
+|Psychic=50
+|Ice=200
+|Dragon=100
+|Dark=200
+|Fairy=100
+|notes=yes
+|flying=yes
+|newground=1}}
+
+===Learnset===
+Sigilyph is available in {{pkmn|Sword and Shield}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/8|Sigilyph|Psychic|Flying|5}}
+{{learnlist/level8|1|Gust|Flying|Special|40|100|35||'''}}
+{{learnlist/level8|1|Confusion|Psychic|Special|50|100|25||'''}}
+{{learnlist/level8|5|Gravity|Psychic|Status|—|—|5}}
+{{learnlist/level8|10|Hypnosis|Psychic|Status|—|60|20}}
+{{learnlist/level8|15|Air Cutter|Flying|Special|60|95|25||'''}}
+{{learnlist/level8|20|Psybeam|Psychic|Special|65|100|20||'''}}
+{{learnlist/level8|25|Whirlwind|Normal|Status|—|—|20}}
+{{learnlist/level8|30|Cosmic Power|Psychic|Status|—|—|20}}
+{{learnlist/level8|35|Air Slash|Flying|Special|75|95|15||'''}}
+{{learnlist/level8|40|Psychic|Psychic|Special|90|100|10||'''}}
+{{learnlist/level8|45|Tailwind|Flying|Status|—|—|15}}
+{{learnlist/level8|50|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/level8|50|Reflect|Psychic|Status|—|—|20}}
+{{learnlist/level8|55|Sky Attack|Flying|Physical|140|90|5||'''}}
+{{learnlist/level8|60|Skill Swap|Psychic|Status|—|—|10}}
+{{learnlist/levelf/8|Sigilyph|Psychic|Flying|5}}
+
+====By [[TM]]/[[TR]]====
+{{learnlist/tmh/8|Sigilyph|Psychic|Flying|5}}
+{{learnlist/tm8|TM06|Fly|Flying|Physical|90|95|15||'''}}
+{{learnlist/tm8|TM08|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm8|TM09|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm8|TM11|Solar Beam|Grass|Special|120|100|10}}
+{{learnlist/tm8|TM14|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm8|TM17|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm8|TM18|Reflect|Psychic|Status|—|—|20}}
+{{learnlist/tm8|TM19|Safeguard|Normal|Status|—|—|25}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM23|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM27|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm8|TM30|Steel Wing|Steel|Physical|70|90|25}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM33|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM40|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm8|TM44|Imprison|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM60|Power Swap|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM62|Speed Swap|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM69|Psycho Cut|Psychic|Physical|70|100|20||'''}}
+{{learnlist/tm8|TM70|Trick Room|Psychic|Status|—|—|5}}
+{{learnlist/tm8|TM72|Magic Room|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tm8|TM95|Air Slash|Flying|Special|75|95|15||'''}}
+{{learnlist/tr|TR05|Ice Beam|Ice|Special|90|100|10}}
+{{learnlist/tr|TR11|Psychic|Psychic|Special|90|100|10||'''}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR25|Psyshock|Psychic|Special|80|100|10||'''}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR33|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tr|TR34|Future Sight|Psychic|Special|120|100|10||'''}}
+{{learnlist/tr|TR36|Heat Wave|Fire|Special|95|90|10}}
+{{learnlist/tr|TR38|Trick|Psychic|Status|—|100|10}}
+{{learnlist/tr|TR40|Skill Swap|Psychic|Status|—|—|10}}
+{{learnlist/tr|TR44|Cosmic Power|Psychic|Status|—|—|20}}
+{{learnlist/tr|TR49|Calm Mind|Psychic|Status|—|—|20}}
+{{learnlist/tr|TR58|Dark Pulse|Dark|Special|80|100|15}}
+{{learnlist/tr|TR65|Energy Ball|Grass|Special|90|100|10}}
+{{learnlist/tr|TR69|Zen Headbutt|Psychic|Physical|80|90|15||'''}}
+{{learnlist/tr|TR70|Flash Cannon|Steel|Special|80|100|10}}
+{{learnlist/tr|TR82|Stored Power|Psychic|Special|20|100|10||'''}}
+{{learnlist/tr|TR92|Dazzling Gleam|Fairy|Special|80|100|10}}
+{{learnlist/tmf/8|Sigilyph|Psychic|Flying|5}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/8|Sigilyph|Psychic|Flying|5}}
+{{learnlist/breed8|{{MSP/8c|142|Aerodactyl}}{{MSP/8c|176|Togetic}}{{MSP/8c|468|Togekiss}}{{MSP/8c|566|Archen}}{{MSP/8c|567|Archeops}}|Ancient Power|Rock|Special|60|100|5|grid=7}}
+{{learnlist/breed8|{{MSP/8c|163|Hoothoot}}{{MSP/8c|164|Noctowl}}{{MSP/8c|177|Natu}}{{MSP/8c|178|Xatu}}|Psycho Shift|Psychic|Status|—|100|10|grid=7}}
+{{learnlist/breed8|{{MSP/8c|163|Hoothoot}}{{MSP/8c|164|Noctowl}}{{MSP/8c|278|Wingull}}{{MSP/8c|279|Pelipper}}{{MSP/8c|519|Pidove}}{{MSP/8c|520|Tranquill}}{{MSP/8c|521|Unfezant}}{{MSP/8c|661|Fletchling}}{{MSP/8c|662|Fletchinder}}{{MSP/8c|663|Talonflame}}{{MSP/8c|701|Hawlucha}}{{MSP/8c|714|Noibat}}{{MSP/8c|715|Noivern}}|Roost|Flying|Status|—|—|10|grid=7}}
+{{learnlist/breedf/8|Sigilyph|Psychic|Flying|5}}
+
+====By [[Move Tutor|tutoring]]====
+{{learnlist/tutorh/8|Sigilyph|Psychic|Flying|5}}
+{{learnlist/tutor8|Dual Wingbeat|Flying|Physical|40|90|10||'''|no|yes}}
+{{learnlist/tutor8|Expanding Force|Psychic|Special|80|100|10||'''|no|yes}}
+{{learnlist/tutorf/8|Sigilyph|Psychic|Flying|5}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Sigilyph|Psychic|Flying|5}}
+{{learnlist/prevgen8|Sigilyph|5|Aerial Ace|Flying|Physical|60|—|20||'''|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sigilyph|5|Charge Beam|Electric|Special|50|90|10|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sigilyph|5|Confide|Normal|Status|—|—|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sigilyph|5|Defog|Flying|Status|—|—|15|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Sigilyph|5|Double Team|Normal|Status|—|—|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sigilyph|5|Dream Eater|Psychic|Special|100|100|15||'''|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sigilyph|5|Flash|Normal|Status|—|100|20|V=yes<!--TM-->|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Frustration|Normal|Physical|—|100|20|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Hidden Power|Normal|Special|60|100|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Magic Coat|Psychic|Status|—|—|15|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Sigilyph|5|Miracle Eye|Psychic|Status|—|—|40|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Mirror Move|Flying|Status|—|—|20|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Pluck|Flying|Physical|60|100|20||'''|V=yes<!--TM-->}}
+{{learnlist/prevgen8|Sigilyph|5|Psych Up|Normal|Status|—|—|10|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sigilyph|5|Psywave|Psychic|Special|—|100|15|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Return|Normal|Physical|—|100|20|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Secret Power|Normal|Physical|70|100|20|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Shock Wave|Electric|Special|60|—|20|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Sigilyph|5|Signal Beam|Bug|Special|75|100|15|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Smack Down|Rock|Physical|50|100|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sigilyph|5|Swagger|Normal|Status|—|85|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sigilyph|5|Synchronoise|Psychic|Special|120|100|10||'''|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Telekinesis|Psychic|Status|—|—|15|V=yes<!--TM-->|VII=yes<!--tutor-->|x=yes}}
+{{learnlist/prevgen8|Sigilyph|5|Toxic|Poison|Status|—|90|10|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgenf/8|Sigilyph|Psychic|Flying|5}}
+
+===Side game data===
+{{Spindata/Head|type=Psychic|type2=Flying}}
+{{Spindata/PSMD|col=6|type=Psychic|ndex=561
+|coset=22
+|conto={{p|Xatu}}
+|recruitment=Explore the last floor of a dungeon
+|P1=We have been protecting an ancient city for generations. That memory is still passed down.
+|P2=I cannot be certain, but I believe I will soon be unable to lift a muscle...
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Psychic
+|att=4
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Psychic|ndex=561
+|walk=1.17
+|hp=54
+|attack=79
+|defense=55
+|speed=60
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Psychic|ndex=561
+|strong=[[File:Pikachu icon.png|link=Pikachu (Pokémon)]]
+|weak=[[File:Snivy icon.png|link=Snivy (Pokémon)]]
+|pad=Until he met {{p|Darkrai}} and {{p|Reuniclus}}, he had been wandering around [[Wish Park]] and searching for friends he could talk to about this world's history and future.
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Psychic|ndex=561
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Psychic|ndex=561|num=165
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Barrier Bash
+|skilldesc=Removes one barrier-type disruption without fail.
+}}
+|-
+{{Spindata/GO|col=6|type=Psychic|ndex=561
+|hatch=N/A
+|buddy=5
+|evolution=N/A
+|stamina=176
+|attack=204
+|defense=167
+|fast={{m|Air Slash}}, {{m|Zen Headbutt}}
+|special={{m|Air Cutter}}, {{m|Psybeam}}, {{m|Ancient Power}}, {{m|Signal Beam}}
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Psychic|ndex=561|pdex=208
+|dex=The Sigilyph patrolling the [[Ruins of Remembrance]] let out a warning whenever it noticed anything. It must have been guarding those ruins for a very long time.}}
+|}
+
+===Evolution data===
+{{evobox-1
+|pictype=art
+|type1=Psychic
+|type2=Flying
+|no1=0561
+|name1=Sigilyph
+|type1-1=Psychic
+|type2-1=Flying}}
+
+===Sprites===
+{{Spritebox/Header|type=Psychic|type2=Flying}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=561|no_v2=y}}
+{{Spritebox/6|ndex=561|crop=117}}
+{{Spritebox/7|ndex=561|crop=112}}
+{{Spritebox/8|ndex=561}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0561}}
+{{Spritebox/Footer|561|Sigilyph}}
+
+==In animation==
+[[File:Damon Sigilyph.png|thumb|250px|Sigilyph in {{aniseries|BW}}]]
+===Main series===
+====Major appearances====
+Sigilyph debuted in [[M14|''White—Victini and Zekrom'' and ''Black—Victini and Reshiram'']], under the ownership of [[Damon]]. He used its power to activate the energy harnessed by the {{p|Solosis}} and {{p|Duosion}} in the [[Sword of the Vale]] so he could lift it into the sky.
+
+Sigilyph made its animated series debut in ''[[BW064|Explorers of the Hero's Ruin!]]'', where it was one of the guardians of the [[Hero's Ruin]].
+
+In ''[[XY092|Cloudy Fate, Bright Future!]]'', {{OBP|Carrie|XY092}} used a Sigilyph to attack [[Professor Sycamore]] and his assistants [[Sophie]] and [[Cosette]], and then to battle {{Ash}}. She operated under the belief that they were all the threat to [[Kalos]] that [[Olympia]] had predicted.
+
+====Minor appearances====
+Multiple {{pkmn2|wild}} Sigilyph appeared in ''White—Victini and Zekrom'' and ''Black—Victini and Reshiram''. One appeared in the opening sequences of both {{pkmn|movie}}s, while the others appeared in a flashback as former residents of the now-relocated [[Sword of the Vale]].
+
+A Sigilyph appeared in ''[[JN046|Getting More Than You Battled For!]]''.
+
+A Trainer's Sigilyph appeared in ''[[JN122|It's... Champion Time!]]''.
+
+A wild Sigilyph appeared in ''[[HZ089|Where the Adventure Leads]]'' as one of the Pokémon fleeing from [[Laqua]].
+
+====Pokédex entries====
+{{Animedexheader|Unova}}
+{{Animedexbody|BW064|Sigilyph|Ash's Pokédex|Sigilyph, the Avianoid Pokémon. Sigilyph keeps enemies from invading its territory with its Psychic powers and was the guardian of cities long ago.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+===Pokémon Generations===
+[[File:Team Plasma Scolipede Whirlipede Sigilyph PG.png|thumb|250px|Sigilyph in [[Pokémon Generations]]]]
+In ''[[PG13|The Uprising]]'', {{tc|Team Plasma Grunt}}s used multiple Sigilyph to battle [[Iris]] and the [[Unova]] [[Gym Leader]]s at [[N's Castle]].
+{{-}}
+
+==In the manga==
+[[File:Sabin Sigilyph.png|thumb|150px|Sigilyph in [[Pokémon RéBURST]].]]
+===Pokémon Adventures===
+A Sigilyph was among several Pokémon attracted to [[Alder]]'s wrestling match with his {{p|Bouffalant}} in [[Nimbasa City]] in ''[[PS487|A New Perspective]]''.
+
+A Trainer's Sigilyph appeared in ''[[PS489|Drawing Bridges]]'' and ''[[PS547|The Final Battle]]''.
+
+A Sigilyph appears under the ownership of an unknown Trainer in ''[[PS525|The Transfer Student]]'' where it battled with {{adv|Whitley}}'s [[Foongy]].
+
+{{adv|N}}'s Sigilyph first appeared in ''[[PS546|Giant Chasm]]''.
+
+A Sigilyph appeared in a flashback in ''[[PS548|Epilogue]]''.
+
+===Pokémon RéBURST===
+A Sigilyph appears as a [[Burst]] form of [[Sabin]].
+
+===Movie adaptations===
+[[Damon]]'s Sigilyph appears in the manga adaptation of ''{{ma|White—Victini and Zekrom}}''. It is used by its trainer to trap {{OBP|Victini|M14}} inside the [[Sword of the Vale]].
+
+==In the TCG==
+{{main|Sigilyph (TCG)}}
+
+==Trivia==
+* Sigilyph was included in a segment featuring commonly mispronounced Pokémon names in the [[2023 Pokémon World Championships]] livestreams, where the pronunciation of its name was given as "SIH-jih-liff".<ref>[https://www.youtube.com/live/TPCZwMOAq-s?t=37390 2023 Pokémon World Championships livestream]</ref><ref>[https://www.youtube.com/live/7jEeWbTwA9g?t=18584 2023 Pokémon World Championships livestream]</ref>
+* Sigilyph's English {{pkmn|category}}, "Avianoid", may be a combination of ''avian'' (pertaining to birds) and ''-oid'' (suffix derived from an Ancient Greek word meaning "form" or "likeness"). The name can be taken to mean "bird-like creature".
+* Sigilyph is the only Pokémon that can have the Ability {{a|Wonder Skin}} which does not have it as a [[Hidden Ability]].
+* Excluding Flying-type {{p|Arceus}}, Sigilyph is the only Pokémon that can learn {{m|Gravity}} by leveling up and can effectively [[grounded|ground]] itself with this move.
+* In {{g|GO}}, Sigilyph is a [[List of Pokémon by availability in Pokémon GO#Region-exclusive Pokémon|region-exclusive]] Pokémon generally found in {{wp|Egypt}} and {{wp|Greece}}.
+
+===Concept and development===
+Sigilyph was designed by [[Keiko Moritsugu]].<ref>[https://imgur.com/a/cgf0g14 Archive of deleted tweet by Keiko Moritsugu]</ref>
+
+===Design variations===
+Early artwork, including Ken Sugimori's official art and some TCG art, shows Sigilyph missing the lines on the lower half of its body.
+
+===Origin===
+Sigilyph appears to have been inspired by the {{wp|Nazca lines}}, specifically the avian figures, and {{wp|Kachina|kachina dolls}}. Like Sigilyph, the Nazca lines are found in a desert. It also resembles a {{wp|wind chime}} or a {{wp|totem pole}}, the latter of which is found throughout the {{wp|United States}} and {{wp|Canada}}.
+
+====Name origin====
+Sigilyph may be a combination of ''{{wp|sigil}}'' and ''{{wp|glyph}}''. It may also come from ''{{wp|sylph}}'', a mythological spirit of the air.
+
+Symboler may be a combination of ''symbol'' and the agentive suffix ''-er''. It may also involve ''{{wp|Bora (wind)|bora}}'' (a type of wind) or ''{{wp|Ra}}'' (the Ancient Egyptian falcon-headed sun god).
+
+==In other languages==
+{{Other languages|type=Psychic|type2=Flying
+|ja=シンボラー ''Symboler''|jameaning=From ''symbol'' and ''{{wp|Bora (wind)|bora}}'' or ''{{wp|Ra}}''
+|fr=Cryptéro|frmeaning=From ''cryptogramme'' ({{wp|cryptogram}}) and πτερόν ''pterón'' (Greek for "wing")
+|es=Sigilyph|esmeaning=Same as English name
+|de=Symvolara|demeaning=From ''Symbol'' and ''volare'' (Latin for "to fly")
+|it=Sigilyph|itmeaning=Same as English name
+|ko=심보러 ''Symboler''|komeaning=Transcription of Japanese name
+|zh_cmn=象徵鳥 / 象征鸟 ''Xiàngzhēngniǎo''|zh_cmnmeaning=From 象徵 / 象征 ''xiàngzhēng'' (symbol) and 鳥 / 鸟 ''niǎo'' (bird)
+|zh_yue=象徵鳥 ''Jeuhngjīngníuh''|zh_yuemeaning=From 象徵 ''jeuhngjīng'' (symbol) and 鳥 ''níuh'' (bird)
+|pt_br=Sigilyph|pt_brmeaning=Same as English name
+|hi=सिम्बलाय ''Symboleye''|himeaning=From ''symbol'' and ''eye''
+|ru=Сигилифф ''Sigiliff''|rumeaning=Transcription of English name
+|th=ซิมโบลา ''Simbola''|thmeaning=Transcription of Japanese name
+}}
+<br clear="left">
+
+==References==
+<references />
+
+==External links==
+{{Links/5|ndex=0561|name=Sigilyph|url=sigilyph}}
+
+{{PokémonPrevNext/Head|type=Psychic|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Psychic|prevnum=0560|prev=Scrafty|nextnum=0562|next=Yamask}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Symvolara]]
+[[es:Sigilyph]]
+[[fr:Cryptéro]]
+[[it:Sigilyph]]
+[[ja:シンボラー]]
+[[zh:象征鸟]]

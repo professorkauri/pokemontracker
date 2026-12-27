@@ -1,0 +1,635 @@
+{{PokémonPrevNext/Head|type=Bug|type2=Flying}}
+{{PokémonPrevNext/GO|species=Yanma}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0192|prev=Sunflora|nextnum=0194|next=Wooper|round=none}}
+{{PokémonPrevNext/Disambig|species=Yanma}}
+|}
+{{Pokémon Infobox
+|name=Yanma
+|jname=ヤンヤンマ
+|tmname=Yanyanma
+|ndex=0193
+|typebox=1
+|type1=Bug
+|type2=Flying
+|category=Clear Wing
+|height-ftin=3'11"
+|height-m=1.2
+|weight-lbs=83.8
+|weight-kg=38.0
+|abilityn=d
+|ability1=Speed Boost
+|ability2=Compound Eyes
+|abilityd=Frisk
+|egggroupn=1
+|egggroup1=Bug
+|eggcycles=20
+|evtotal=1{{tt|*|2 in Generation III}}
+|evsp=1{{tt|*|2 in Generation III}}
+|expyield=78
+|oldexp=147
+|lv100exp=1,000,000
+|gendercode=127
+|color=Red
+|catchrate=75
+|body=13
+|generation=2
+|friendship=70
+}}
+'''Yanma''' ([[List of Japanese Pokémon names|Japanese]]: '''ヤンヤンマ''' ''Yanyanma'') is a dual-type {{2t|Bug|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s into {{p|Yanmega}} when [[level]]ed up while knowing {{m|Ancient Power}}.
+
+==Biology==
+Yanma is a large, red {{wp|insect|insectoid}} {{OBP|Pokémon|species}} that resembles a {{wp|dragonfly}}. Compared to its long, thin abdomen, its thorax is short and wide. It has three pairs of gray two-toed legs and two pairs of wings with red bands on them. The see through wings are described as frail and thin. A bright green mask marking covers most of its face, and it has two spikes on top of its head. Its blue eyes can see all around its body at 360 degrees without even moving its head. This allows Yanma to have a high evasiveness. The end of Yanma's tail has two flat extensions from the sides and two gray spikes in the center.
+
+Yanma is a skillful flier. It can make sudden stops, turn in midair and hover in place by flapping its wings at a high speed. Yanma's eyes ensure the prey will not escape its sight, even when behind. It can also generate shock waves capable of breaking glass or even launching a house skyward by flapping its wings very fast. Yanma is often found in {{DL|List of Pokémon by habitat|Forest Pokémon|wooded and swampy areas}}. It hunts insects for food, using its eyesight to spot and its flight abilities to pursue prey. Yanma is also territorial, flitting around to guard its territory.
+
+===Evolution===
+Yanma evolves into {{p|Yanmega}}.
+
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Bug
+|type2=Flying
+|pictype=art
+|no1=0193
+|name1=Yanma
+|type1-1=Bug
+|type2-1=Flying
+|evo1=
+|no2=0469
+|name2=Yanmega
+|type1-2=Bug
+|type2-2=Flying}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Bug|type2=Flying}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=101}}
+{{Dex/Entry1|v=Gold|entry=If it flaps its wings really fast, it can generate shock waves that will shatter windows in the area.}}
+{{Dex/Entry1|v=Silver|entry=Its large eyes can scan 360 degrees. It looks in all directions to seek out insects as its prey.}}
+{{Dex/Entry1|v=Crystal|entry=It can see in all directions without moving its big eyes, helping it spot attackers and food right away.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=If it flaps its wings really fast, it can generate shock waves that will shatter windows in the area. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Its large eyes can scan 360 degrees. It looks in all directions to seek out insects as its prey. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Yanma</sc> is capable of seeing 360 degrees without having to move its eyes. It is a great flier that is adept at making sudden stops and turning midair. This {{ScPkmn}} uses its flying ability to quickly chase down targeted prey.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=It can see 360 degrees without moving its eyes. It is a great flier capable of making sudden stops and turning midair to quickly chase down targeted prey.}}
+{{Dex/Entry1|v=FireRed|entry=Its large eyes can scan 360 degrees. It looks in all directions to seek out insects as its prey.}}
+{{Dex/Entry1|v=LeafGreen|entry=If it flaps its wings really fast, it can generate shock waves that will shatter windows in the area.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=183|label1={{gameIcon|Pt}}:|reg2=Johto|num2=101}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=Its eyes can see 360 degrees without moving its head. It won't miss prey--even those behind it.}}
+{{Dex/Entry1|v=Platinum|entry=It can hover in one spot by flapping its wings at high speed. It flits about to guard its territory.}}
+{{Dex/Entry1|v=HeartGold|entry=If it flaps its wings really fast, it can generate shock waves that will shatter windows in the area.}}
+{{Dex/Entry1|v=SoulSilver|entry=Its large eyes can scan 360 degrees. It looks in all directions to seek out insects as its prey.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=286|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It can hover in one spot by flapping its wings at high speed. It flits about to guard its territory.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=By flapping its wings at high speed, it can fly freely through the air. Even sudden stops are no problem.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=087|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Its eyes can see 360 degrees without moving its head. It won't miss prey--even those behind it.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=If it flaps its wings really fast, it can generate shock waves that will shatter windows in the area.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Yanma is capable of seeing 360 degrees without having to move its eyes. It is a great flier that is adept at making sudden stops and turning midair. This Pokémon uses its flying ability to quickly chase down targeted prey.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=105}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword and Shield]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=Its eyes can see 360 degrees without the Pokémon moving its head. It won't miss prey—even those behind it.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Its frail wings are so thin that one can see clear through them. However, during flight these wings exhibit the power to churn air with force enough to launch a house skyward.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=3|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=As Yanma surveys its territory, it periodically stops to hover in place by flapping its wings at high speeds.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It can see in all directions without moving its big eyes, helping it spot both attackers and prey right away.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{flying color dark}}; background:#{{bug color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{flying color dark}}; background:#{{bug color light}}; {{roundy|5px}};" | [[File:Pokédex Image Yanma SV Kitakami.png|x200px]]
+|-
+| Yanma in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Bug|type2=Flying}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area={{rt|35|Johto}}}}
+{{Availability/Entry1|v=Crystal|area={{rt|35|Johto}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1/None|v=Emerald}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Ruin Valley]]}}
+{{Availability/Entry1|v=Colosseum|area=[[Pyrite Bldg]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Great Marsh]] (after obtaining [[National Pokédex]])}}
+{{Availability/Entry1|v=Platinum|area=[[Great Marsh]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{rt|35|Johto}}}}
+{{Availability/Entry1|v=Pal Park|color=A2E0A3|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Field}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{rt|14|Unova}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area={{rt|3|Unova}}, [[Pinwheel Forest]] (outer)}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Windswept Sky}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|10|Kalos}} ([[Horde Encounter]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area={{pkmn|breeding|Breed}} {{p|Yanmega}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Great Marsh]] (after obtaining [[National Pokédex]])}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Crimson Mirelands]]:''' [[Gapejaw Bog]], [[Ursa's Ring]], [[Droning Meadow]], massive [[mass outbreak]]s<br>'''[[Coronet Highlands]]:''' [[Heavenward Lookout]]{{Sup/t|D}}, Heavenward Lookout (mass outbreaks), massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Kitakami Road]], [[Mossfell Confluence]], [[Oni Mountain]], [[Infernal Pass]], [[Crystal Pool]], [[Wistful Fields]], [[Paradise Barrens]], [[Timeless Woods]], [[Kitakami Wilds]]<br>[[Tera Raid Battle]]s ({{DL|List of 2★ Tera Raid Battles (Kitakami)|Yanma|2★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Bug|type2=Flying}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Channel|color={{water color}}|area=[[Springleaf Field|Back Yard]]}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 18, Endless Level 38, Forever Level 18, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Silent Chasm]] (1F-8F), [[Pitfall Valley]] (9F-15F), [[Remains Island]] (B9-B15)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Steam Cave]] (1F-8F, Upper Steam Cave 1F), [[Lush Prairie]] (1F-5F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Steam Cave]] (1F-8F, Upper Steam Cave 1F), [[Lush Prairie]] (1F-5F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|color={{SoA color}}|link=Pokémon Ranger: Shadows of Almia|area=[[Union Road]]}}
+{{Availability/Entry1|v=Ranch|color={{Diamond color}}|link=My Pokémon Ranch|area=[[Hayley's trades]]}}
+<!--{{Availability/Entry1|v=MD Stormy|link=Pokémon Mystery Dungeon (WiiWare)|color={{water color}}|area=}}-->
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area={{ra|Submarine}}, [[Sophian Road]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Forest: [[Everspring Valley]], [[World Axle - B1F]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Challenge Battle#Lord of the Bugs|Challenge Battle: Lord of the Bugs]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Island of Haste#Stage 5|Island of Haste: Stage 5]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Silver Isles#Fragrant Tree|Silver Isles: Fragrant Tree]] <small>(All Areas)</small>, [[Plasma Tundra#Abundant Orchard|Plasma Tundra: Abundant Orchard]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Fleeing Pokémon}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Pinsir Sea]], [[Castform Sea]], [[Entei Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Arceus Sea]], [[Entei Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Silent Chasm]] (4F-6F), [[Pitfall Valley]] (9F-15F), [[Purity Forest]] (26F-30F)<br/>Fainted Pokémon: [[Sinister Woods]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Violeta Palace|Violeta Palace: Stage 354]]}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Bug|type2=Flying}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Steel Wing Yanma|English|United States|5|February 22 to March 14, 2002|link=List of PCNY event Pokémon distributions in Generation II#Steel Wing Yanma}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Sweet Kiss Yanma|English|United States|5|February 28 to March 6, 2003|link=List of PCNY event Pokémon distributions in Generation II#Sweet Kiss Yanma}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Bug|type2=Flying}}
+{{HeldItems/Games2|Diamond|Pearl|Pokémon Diamond and Pearl Versions}}
+{{HeldItems/Items1|Wide Lens|5|rows=2}}
+{{HeldItems/Games1|Platinum|Pokémon Platinum Version}}
+{{HeldItems/Games1|Ranch|gcolor=a46931|My Pokémon Ranch}}
+{{HeldItems/Items1|Charti Berry|100}}
+{{HeldItems/Games2|HeartGold|SoulSilver|Pokémon HeartGold and SoulSilver Versions}}
+{{HeldItems/Items1|Wide Lens|5|rows=5}}
+{{HeldItems/Games2|Black|White|tcolor1=FFF|Pokémon Black and White Versions}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=FFF|Pokémon Black and White Versions 2}}
+{{HeldItems/Games2|X|Y|tcolor1=fff|Pokémon X and Y}}
+{{HeldItems/Games2|Brilliant Diamond|Shining Pearl|Pokémon Brilliant Diamond and Shining Pearl}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Hearty Grains|35|Vivichoke|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Bug
+|type2=Flying
+|HP=     65
+|Attack= 65
+|Defense=45
+|SpAtk=  75
+|SpDef=  45
+|Speed=  95}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Bug
+|type2=Flying
+|Speed=3
+|SpeedMax=5
+|Power=2
+|PowerMax=2
+|Technique=1
+|TechniqueMax=1
+|Stamina=2
+|StaminaMax=3
+|Jump=5
+|JumpMax=5
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Bug
+|type2=Flying
+|Normal=  100
+|Fighting= 25
+|Flying=  200
+|Poison=  100
+|Ground=    0
+|Rock=    400
+|Bug=      50
+|Ghost=   100
+|Steel=   100
+|Fire=    200
+|Water=   100
+|Grass=    25
+|Electric=200
+|Psychic= 100
+|Ice=     200
+|Dragon=  100
+|Dark=    100
+|Fairy=   100
+|notes=yes
+|flying=ironballiv
+|newground=½}}
+
+===Learnset===
+Yanma is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Yanma|Bug|Flying|2}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35||}}
+{{learnlist/level9|6|Quick Attack|Normal|Physical|40|100|30||}}
+{{learnlist/level9|11|Double Team|Normal|Status|—|—|15||}}
+{{learnlist/level9|14|Air Cutter|Flying|Special|60|95|25||'''}}
+{{learnlist/level9|17|Detect|Fighting|Status|—|—|5||}}
+{{learnlist/level9|22|Supersonic|Normal|Status|—|55|20||}}
+{{learnlist/level9|27|Uproar|Normal|Special|90|100|10||}}
+{{learnlist/level9|30|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/level9|33|Ancient Power|Rock|Special|60|100|5||}}
+{{learnlist/level9|38|Hypnosis|Psychic|Status|—|60|20||}}
+{{learnlist/level9|43|Wing Attack|Flying|Physical|60|100|35||'''}}
+{{learnlist/level9|46|Screech|Normal|Status|—|85|40||}}
+{{learnlist/level9|49|U-turn|Bug|Physical|70|100|20||'''}}
+{{learnlist/level9|54|Air Slash|Flying|Special|75|95|15||'''}}
+{{learnlist/level9|57|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/levelf/9|Yanma|Bug|Flying|2}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Yanma|Bug|Flying|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM015|Struggle Bug|Bug|Special|50|100|20||'''}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||}}
+{{learnlist/tm9|TM021|Pounce|Bug|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20||'''}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||}}
+{{learnlist/tm9|TM040|Air Cutter|Flying|Special|60|95|25||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm9|TM060|U-turn|Bug|Physical|70|100|20||'''}}
+{{learnlist/tm9|TM065|Air Slash|Flying|Special|75|95|15||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM095|Leech Life|Bug|Physical|80|100|10||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||}}
+{{learnlist/tm9|TM113|Tailwind|Flying|Status|—|—|15||}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15||}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10||}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15||}}
+{{learnlist/tm9|TM162|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM182|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM185|Lunge|Bug|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10||}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM219|Skitter Smack|Bug|Physical|70|90|10||'''}}
+{{learnlist/tm9|TM228|Psychic Noise|Psychic|Special|75|100|10}}
+{{learnlist/tmf/9|Yanma|Bug|Flying|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Yanma|Bug|Flying|2}}
+{{learnlist/breed9|{{MSP/H|0204|Pineco}}{{MSP/H|0205|Forretress}}{{MSP/H|0313|Volbeat}}{{MSP/H|0636|Larvesta}}{{MSP/H|0637|Volcarona}}|Double-Edge|Normal|Physical|120|100|15|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0330|Flygon}}{{MSP/H|0469|Yanmega}}{{MSP/H|0917|Tarountula}}{{MSP/H|0918|Spidops}}{{MSP/H|0919|Nymble}}{{MSP/H|0920|Lokix}}|Feint|Normal|Physical|30|100|10|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0284|Masquerain}}{{MSP/H|0637|Volcarona}}|Whirlwind|Normal|Status|—|—|20|||grid=6}}
+{{learnlist/breedf/9|Yanma|Bug|Flying|2}}
+
+====Special moves====
+{{learnlist/eventh/9|Yanma|Bug|Flying|2}}
+{{learnlist/event9|[[Wistful Fields|Wild Tera Pokémon]]|Psychic|Psychic|Special|90|100|10}}
+{{learnlist/event9|[[Wistful Fields|Wild Tera Pokémon]]<sup>{{tt|Lv.&nbsp;24|Before finishing The Way Home}}</sup>|Uproar|Normal|Special|90|100|10|}}
+{{learnlist/eventf/9|Yanma|Bug|Flying|2}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg grass color}}; border: 3px solid #{{tcg grass color dark}}"
+|-
+! style="background: #{{tcg grass color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg grass color light}}; {{roundytr|5px}}" | Card
+|- style="background:#fff"
+| {{m|Agility}}
+| [[Yanma (Legends Awakened 128)]]
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Baton Pass}}
+| style="background:#fff; {{roundybr|5px}}" | [[Yanma (Supreme Victors SH9)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Bug|type2=Flying}}
+{{Spindata/Trozei|col=6|type=Bug|ndex=193|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Bug|ndex=193
+|body=1
+|rate=7.4
+|area=Mist-Rise Forest
+|P1=Front, sides, and to the back--there's nothing my eyes don't see.
+|P2=Urf... My health is reduced to half.
+|P3=I'm crashing down... My wings are barely moving...
+|PL=There! My level's gone up!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Bug|ndex=193
+|body=1
+|rate=8.2
+|IQ=D
+}}
+|-
+{{Spindata/PSMD|col=6|type=Bug|ndex=193
+|coset=None
+|conto=None
+|recruitment=Fleeing Pokémon
+|P1=Yanma goes zoooom!
+|P2=Yanma's wings can flap no longer...
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Flying
+|group=Flying
+|assist=Flying
+|field=Cut
+|fieldpower=2
+|num=118
+|browser=It flits around while launching supersonic waves and shock waves.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Bug
+|group=Bug
+|assist=Bug
+|field=Cut
+|fieldpower=2
+|past=NA
+|num=204
+|browser=It flings gooey blobs that make Pokémon Slowed.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Bug
+|att=3
+|def=1
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Bug|ndex=193
+|walk=1.67
+|hp=52
+|attack=73
+|defense=46
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Bug|ndex=193
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Bug|ndex=193|num=506
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Hitting Streak
+|skilldesc=Increases damage when it is triggered in a row.
+}}
+|-
+{{Spindata/GO|col=6|type=Bug|ndex=193
+|hatch=N/A
+|buddy=3
+|candy=Yanma
+|evocandy=100 + {{bag/GO|Sinnoh Stone}}1
+|stamina=163|attack=154|defense=94
+|fast={{m|Quick Attack}}, {{m|Wing Attack}}
+|special={{m|Ancient Power}}, {{m|Aerial Ace}}, {{m|Silver Wind}}
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Bug
+|type2=Flying
+|pictype=art
+|no1=0193
+|name1=Yanma
+|type1-1=Bug
+|type2-1=Flying
+|evo1={{bag/s|Rare Candy|SV}} + [[File:Bag TM Rock SV Sprite.png|40px|link=Ancient Power (move)]]<br>{{color2|000|Level|Level up}}<br>knowing {{color2|000|Ancient Power (move)|Ancient Power}}
+|no2=0469
+|name2=Yanmega
+|type1-2=Bug
+|type2-2=Flying}}
+
+===Sprites===
+{{Spritebox/Header|type=Bug|type2=Flying}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=193}}
+{{Spritebox/3|ndex=193}}
+{{Spritebox/4|ndex=193}}
+{{Spritebox/5|ndex=193|no_v2=y}}
+{{Spritebox/6|ndex=193|crop=110}}
+{{Spritebox/7|ndex=193|crop=112}}
+{{Spritebox/8/LA|ndex=193|LAcrop=178}}
+<!--{{Spritebox/9|ndex=0193}}-->
+{{Spritebox/HOME|ndex=0193}}
+{{Spritebox/Footer|193|Yanma}}
+
+==In animation==
+===Main series===
+[[File:Yanma anime.png|thumb|250px|Yanma in {{aniseries|HZ}}]]
+====Major appearances====
+=====[[Jessie's Yanma]]=====
+In ''[[DP080|The Thief That Keeps on Thieving!]]'', {{OBP|Tyler|DP080}} was about to {{pkmn2|caught|catch}} a Yanma that his {{p|Piplup}} had weakened when the [[Team Rocket trio]] showed up and [[Jessie]] caught her instead. They sent her to {{an|Giovanni}}; however, [[Team Rocket]] already had obtained a large number of Yanma, and so Giovanni returned her to them. When Jessie used Yanma in {{pkmn|battle}}, she used {{m|Ancient Power}} and evolved into a Yanmega.
+
+=====Other=====
+Yanma debuted in ''[[EP177|Wings n' Things]]'', under the ownership of [[Zachary Evans]]. Because it was breaking glass in a town due to its inability to control its wings' sonic aspect, Zachary reluctantly abandoned it. Yanma was then captured by Team Rocket and used for one of their schemes, but Zachary rescued it and had it blast the trio off.
+
+In ''[[AG014|All in a Day's Wurmple]]'', [[Forrester Franklin]]'s Yanma battled {{Ash}} alongside {{p|Ariados}} in a [[Double Battle]], with the two going up against {{AP|Pikachu}} and {{AP|Treecko}}. After a long battle, Ash emerged victorious.
+
+In ''[[DP050|Tag! We're It...!]]'', a Yanma competed in the [[Hearthome City Tag Battle Competition]]. It fought alongside a {{p|Bagon}} against [[Brock's Sudowoodo]] and [[Holly]]'s {{p|Wingull}}, but they were defeated.
+
+In ''[[DP080|The Thief That Keeps on Thieving!]]'', Tyler was set on catching a Yanma throughout the episode. Several Yanma got away from him due to Team Rocket’s interference, but in the end, he managed to catch one.
+
+====Minor appearances====
+A Yanma appeared in ''[[PK10|Pikachu's PikaBoo]]''.
+
+In ''[[M05|Pokémon Heroes: Latios & Latias]]'', a Yanma was living in the {{OBP|Secret Garden|location}}. Others flew over the [[Tour de Alto Mare]] competitors.
+
+In ''[[AG080|That's Just Swellow]]'', a Yanma competed in the [[Crossgate PokéRinger]].
+
+In ''[[M08|Lucario and the Mystery of Mew]]'', multiple Yanma were living in the [[Tree of Beginning]], while another was seen in the opening sequence of the {{pkmn|movie}}.
+
+Multiple Yanma appeared in ''[[M10|The Rise of Darkrai]]''.
+
+Two Yanma appeared in ''[[DP071|Pokémon Ranger and the Kidnapped Riolu! (Part 1)]]''. A third appeared alongside them in [[DP072|the second part]].
+
+Multiple Yanma appeared in ''[[M12|Arceus and the Jewel of Life]]''.
+
+In ''[[M13|Zoroark: Master of Illusions]]'', multiple Yanma were living in [[Crown City]]. Three took part in surrounding {{OBP|Zorua|M13}} in the park along with the other Pokémon with the intention of attacking him in retribution for what {{OBP|Zoroark|M13}} did to the city. Before a fight could break out, the Sunkern, along with the other Pokémon, were calmed down by {{OBP|Celebi|M13}}.
+
+A Yanma appeared in a flashback in ''[[JN032|Time After Time!]]''.
+
+In ''[[JN033|Trade, Borrow, and Steal!]]'', a Yanma was part of [[Kricketina Kylie]]'s Bug-type Pokémon collection, as shown in her [[Rotom Phone]].
+
+In ''[[JN133|The Mew from Here!]]'', a Yanma was seen on [[Faraway Island]].
+
+Two Yanma appeared in ''[[HZ070|Tinkatink's Hammer Wasn't Made in a Day]]''.
+
+A Yanma appeared in ''[[HZ071|Encounters at the Crystal Pool]]''.
+
+====Pokédex entries====
+{{Animedexheader|Johto|no}}
+{{Animedexbody|EP177|Yanma|Ash's Pokédex|Yanma, the Clear Wing Pokémon. Through the use of its two large eyes, Yanma can see in all directions at once. Yanma is capable of beating its wings at a high rate of speed, generating a {{m|Sonic Boom|powerful shockwave}} strong enough to shatter glass.}}
+{{Animedexbody|EP177|Yanma|James's book|Yanma can flap its wings fast enough to generate a shockwave capable of shattering windows.}}
+{{Animedexbody|EP177|None|po=Yanma's attacks|Ash's Pokédex|Two of Yanma's strongest attacks are the {{m|Tackle}}, {{m|Double Team}}, and the {{m|Sonic Boom}}.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP080|Yanma|Dawn's Pokédex|Yanma, the Clear Wing Pokémon. Its eyes can see a full 360 degrees around without moving its head.}}
+{{Animedexbody|DP080|Yanma|Giovanni's laptop|{{i|Poké Ball}} contents: Yanma. Its usable moves: {{m|Wing Attack}}, {{m|Quick Attack}}, Sonic Boom, and {{m|Ancient Power}}.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+
+===Pokémon Evolutions===
+In ''[[PE07|The Show]]'', a Yanma briefly appeared under the ownership of a {{pkmn|Trainer}} in [[Ecruteak City]].
+
+==In the manga==
+===Pokémon Adventures===
+[[File:Indigo Plateau approach Adventures.png|thumb|Yanma in [[Pokémon Adventures]]]]
+Yanma debuted in ''[[PS121|Off Course with Corsola]]'', where {{adv|Crystal}} {{pkmn2|caught}} it and sent it to {{adv|Professor Oak}} via the Portable Transfer System. It was seen in its Poké Ball on a shelf.
+
+A {{tc|School Kid}}'s Yanma was seen in ''[[PS153|Oh, It's Ho-Oh!]]'', going towards the [[Indigo Plateau]].
+
+A trio of Yanma was accidentally let loose in ''[[PS154|Yikes, It's Yanma!]]'', causing minor chaos at the [[Indigo Plateau]] by taking an infant hostage. {{adv|Gold}} quelled them by taking advantage of their near-360-degree vision with [[Sudobo]]'s Poké Ball and then successfully rescued the child.
+
+A Yanma appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS154]]|Its two big eyes can turn 360 degrees, observing the surroundings, in search of insects for food.{{tt|*|Chuang Yi's translation}}}}
+{{Mangadexfooter}}
+
+===Pokémon: Yeah! I Got Pokémon!===
+[[Shu]] {{pkmn2|caught}} a Yanma in [[GDZ48]].
+
+===Pokémon Mystery Dungeon: Ginji's Rescue Team===
+A Yanma appeared in ''[[GRT2|I Want to be Human Again!]]''.
+
+==In the TCG==
+{{main|Yanma (TCG)}}
+
+==Trivia==
+* Yanma shares the same base {{stat|Speed}} stat with its evolved form.
+* In [[Pokémon Sun and Moon|Pokémon Sun, Moon]], [[Pokémon Ultra Sun and Ultra Moon|Ultra Sun, and Ultra Moon]], despite being able to learn {{m|Leech Life}} through breeding, Yanma cannot learn it via [[TM28]]. Its evolved form can, however.
+
+===Origin===
+Yanma seems to be based on a {{wp|dragonfly}}, possibly the {{wp|banded darter (dragonfly)|banded darter}}. Because of its size and weight, it might have been inspired by prehistoric ancestors to modern dragonflies and {{wp|Damselfly|damselflies}} in the ''{{wp|Meganeura}}'' genus, commonly referred to as "griffinflies". This is further supported by its Evolution, Yanmega, which is much more closely linked to ancient dragonflies. This connection is further referenced by its Evolution method.
+
+====Name origin====
+Yanma and Yanyanma derive from [[wiktionary:蜻蜓#Etymology 1 2|蜻蜓]] ''yanma'' ({{wp|Aeshnidae|hawker}}, a kind of dragonfly).
+
+==In other languages==
+{{Other languages|type=Bug|type2=Flying
+|ja=ヤンヤンマ ''Yanyanma''|jameaning=From やんや ''yanya'' (hooray) and 蜻蜓 ''yanma'' (large dragonfly)
+|fr=Yanma|frmeaning=Same as English name
+|es=Yanma|esmeaning=Same as English name
+|de=Yanma|demeaning=Same as English name
+|it=Yanma|itmeaning=Same as English name
+|ko=왕자리 ''Wangjari''|komeaning=From 왕 (王) ''wang'' (king) and 잠자리 ''jamjari'' (dragonfly)
+|zh_cmn=蜻蜻蜓 ''Qīngqīngtíng''{{tt|*|Games}}<br>陽陽瑪 / 阳阳玛 ''Yángyángmǎ''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 蜻蜓 ''qīngtíng'' (dragonfly)<br>Transcription of Japanese name
+|zh_yue=蜻蜻蜓 ''Chīngchīngtìhng''{{tt|*|Games}}<br>陽陽瑪 ''Yèuhngyèuhngmáh''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 蜻蜓 ''chīngtìhng'' (dragonfly)<br>Transcription of Japanese name
+|pt_br=Yanma|pt_brmeaning=Same as English name
+|hi=हेलीकीट ''Helikit''|himeaning=From ''helicopter'' and कीट ''keet'' (insect/bug)
+|ru=Янма ''Yanma''|rumeaning=Transcription of English name
+|th=ยันยันมา ''Yanyanma''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+*[[Jessie's Yanmega|Jessie's Yanma]]
+
+==External links==
+{{Links/2|ndex=0193|name=Yanma|url=yanma}}
+
+{{PokémonPrevNext/Head|type=Bug|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0192|prev=Sunflora|nextnum=0194|next=Wooper}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Shadow Pokémon in Pokémon Colosseum]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Pokémon that evolve with certain moves]]
+[[Category:Pokémon that evolve with Ancient Power]]
+[[Category:Pokémon whose EV yield changed]]
+
+[[de:Yanma]]
+[[es:Yanma]]
+[[fr:Yanma]]
+[[it:Yanma]]
+[[ja:ヤンヤンマ]]
+[[zh:蜻蜻蜓]]

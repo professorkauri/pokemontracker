@@ -1,0 +1,377 @@
+{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/GO|species=Quaxly}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0911|prev=Skeledirge|nextnum=0913|next=Quaxwell|round=none}}
+{{PokémonPrevNext/Disambig|species=Quaxly}}
+|}
+{{Pokémon Infobox
+|name=Quaxly
+|jname=クワッス
+|tmname=Kuwassu
+|ndex=0912
+|type1=Water
+|category=Duckling
+|height-ftin=1'08"
+|height-m=0.5
+|weight-lbs=13.4
+|weight-kg=6.1
+|abilityn=1
+|ability1=Torrent
+|ability2=
+|abilityd=Moxie
+|egggroupn=2
+|egggroup1=Flying
+|egggroup2=Water 1
+|eggcycles=20
+|evtotal=1
+|evhp=0
+|evat=1
+|evde=0
+|evsa=0
+|evsd=0
+|evsp=0
+|expyield= 62
+|lv100exp=1,059,860
+|gendercode=31
+|color=Blue
+|catchrate=45
+|body=06
+|generation=9
+|friendship=50
+}}
+'''Quaxly''' ([[List of Japanese Pokémon names|Japanese]]: '''クワッス''' ''Kuwassu'') is a {{type|Water}} {{OBP|Pokémon|species}} introduced in [[Generation IX]].
+
+It [[Evolution|evolves]] into {{p|Quaxwell}} starting at [[level]] 16, which evolves into {{p|Quaquaval}} starting at level 36.
+
+Along with {{p|Sprigatito}} and {{p|Fuecoco}}, Quaxly is one of the three [[Paldea first partner Pokémon|first partner Pokémon of Paldea]] available at the beginning of [[Pokémon Scarlet and Violet]]. They were also the first Generation IX Pokémon to be revealed to the public on [[Pokémon Day#2022|February 27, 2022]], through a [[Pokémon_Presents#February 27, 2022|Pokémon Presents]] video presentation.
+
+==Biology==
+[[File:Quaxly Messy Coif anime.png|250px|thumb|left|Quaxly with a messy, unkempt coif]]
+Quaxly is a white duckling-like Pokémon. It has a yellow beak and blue eyes. It has teal webbed feet and a large teal coif-like crest that covers its head, with a feathery tuft in the front and a white curvy line shaped like a wave. Quaxly's coif has a smooth feel thanks to the rich, moist cream that holds it. The cream it secretes can repel grime. The coif can become unkempt should it get dry.<ref name=SVsite>[https://scarletviolet.pokemon.com/en-us/pokemon/quaxly/ Quaxly — Pokémon Scarlet and Pokémon Violet | Official Website]</ref>
+
+Quaxly is an earnest and tidy Pokémon, and tends to overthink things. Quaxly's feathers secrete a glossy gel which protects its body against water and grime. It hates getting itself dirty, especially on its head. Quaxly's strong legs allow it to swim without issues, even in strong currents. It also uses its legs to repeatedly kick its foes with swift speed.<ref name=SVsite /> Although found in [[Paldea]], Quaxly is not native to the region, instead having migrated from faraway places a long time ago. As mentioned in the [[Sleep style|Sleep Style Dex]], the coif on its head grows dry and messy should Quaxly sleep for a very long time. However, this tend to happen on extremely rare occasions.
+{{left clear}}
+
+===Evolution===
+Quaxly evolves into {{p|Quaxwell}}, which evolves into {{p|Quaquaval}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Water
+|no1=0912
+|name1=Quaxly
+|type1-1=Water
+|evo1=
+|no2=0913
+|name2=Quaxwell
+|type1-2=Water
+|evo2=
+|no3=0914
+|name3=Quaquaval
+|type1-3=Water
+|type2-3=Fighting}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Water}}
+{{Dex/NA|gen=IX}}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=7|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=This Pokémon migrated to Paldea from distant lands long ago. The gel secreted by its feathers repels water and grime.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Its strong legs let it easily swim around in even fast-flowing rivers. It likes to keep things tidy and is prone to overthinking things.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{water color dark}}; background:#{{water color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{water color light}}; background:#{{water color light}} | [[File:Pokédex Image Quaxly SV.png|x200px]]
+|-
+| Quaxly in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Water}}
+{{Availability/NA|gen=IX}}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=[[First partner Pokémon]] from [[Clavell]] in [[Cabo Poco]]}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Water}}
+{{Availability/NA|gen=IX}}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Great 1)<br>[[Cyan Beach]] (from Basic 3)<br>[[Lapis Lakeside]], [[Old Gold Power Plant]], [[Greengrass Isle]]<sup>Expert</sup> (from Basic 1)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Egg event]] (''{{DL|Egg event|A Lively Trio!}}''): {{sync/player|egg|Quaxly}}<br>Six-Year Anniversary Event (''Terastal Festival''): {{sync|Nemona|Quaxly}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Language/Region|type=Water}}
+{{eventAvail|{{gameabbrev9|SV}}|Dot's Quaxly|All|Online|5|May 19 to November 30, 2024|link=List of event Pokémon distributions in Pokémon Scarlet and Violet#Dot's Quaxly}}
+|}
+=====In-game events=====
+{{eventAvail/h|type=Water|lochide=yes}}
+{{eventAvail|{{gameabbrevss|HOME}}|HOME Hidden Ability Quaxly|Worldwide|hide|5|May 30, 2023 onwards|link=List of game-based Pokémon distributions in Generation IX#Quaxly}}
+|}
+
+<!--===Held items===-->
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Water
+|HP=55
+|Attack=65
+|Defense=45
+|SpAtk=50
+|SpDef=45
+|Speed=50
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Water
+|Normal=100
+|Fighting=100
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=50
+|Grass=200
+|Electric=200
+|Psychic=100
+|Ice=50
+|Dragon=100
+|Dark=100
+|Fairy=100
+}}
+
+===Learnset===
+Quaxly is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Quaxly|Water|Water|9}}
+{{learnlist/level9|1|Pound|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Growl|Normal|Status|—|100|40}}
+{{learnlist/level9|1|Water Gun|Water|Special|40|100|25||'''}}
+{{learnlist/level9|7|Work Up|Normal|Status|—|—|30}}
+{{learnlist/level9|10|Wing Attack|Flying|Physical|60|100|35}}
+{{learnlist/level9|13|Aqua Jet|Water|Physical|40|100|20||'''}}
+{{learnlist/level9|17|Double Hit|Normal|Physical|35|90|10}}
+{{learnlist/level9|21|Aqua Cutter|Water|Physical|70|100|20||'''}}
+{{learnlist/level9|24|Air Slash|Flying|Special|75|95|15}}
+{{learnlist/level9|28|Focus Energy|Normal|Status|—|—|30}}
+{{learnlist/level9|31|Acrobatics|Flying|Physical|55|100|15}}
+{{learnlist/level9|35|Liquidation|Water|Physical|85|100|10||'''}}
+{{learnlist/levelf/9|Quaxly|Water|Water|9}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Quaxly|Water|Water|9}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20||''}}
+{{learnlist/tm9|TM014|Acrobatics|Flying|Physical|55|100|15}}
+{{learnlist/tm9|TM019|Disarming Voice|Fairy|Special|40|—|15}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM040|Air Cutter|Flying|Special|60|95|25}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM065|Air Slash|Flying|Special|75|95|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10|patch=Version 2.0.1 onwards}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10|patch=Version 2.0.1 onwards}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10||'''}}
+{{learnlist/tm9|TM122|Encore|Normal|Status|—|100|5}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM132|Baton Pass|Normal|Status|—|—|40}}
+{{learnlist/tm9|TM139|Misty Terrain|Fairy|Status|—|—|10}}
+{{learnlist/tm9|TM142|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/tm9|TM145|Water Pledge|Water|Special|80|100|10||'''}}
+{{learnlist/tm9|TM164|Brave Bird|Flying|Physical|120|100|15}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM208|Whirlpool|Water|Special|35|85|15||'''}}
+{{learnlist/tmf/9|Quaxly|Water|Water|9}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Quaxly|Water|Water|9}}
+{{learnlist/breed9|{{MSP/H|0701|Hawlucha}}{{MSP/H|0973|Flamigo}}|Detect|Fighting|Status|—|—|5|grid=7}}
+{{learnlist/breed9|{{MSP/H|0956|Espathra}}|Last Resort|Normal|Physical|140|100|5|grid=7}}
+{{learnlist/breed9|{{MSP/H|0007|Squirtle}}{{MSP/H|0008|Wartortle}}{{MSP/H|0009|Blastoise}}|Rapid Spin|Normal|Physical|50|100|40|grid=7}}
+{{learnlist/breed9|{{MSP/H|0149|Dragonite}}{{MSP/H|0163|Hoothoot}}{{MSP/H|0164|Noctowl}}{{MSP/H|0278|Wingull}}{{MSP/H|0279|Pelipper}}{{MSP/H|0580|Ducklett}}{{MSP/H|0581|Swanna}}{{MSP/H|0661|Fletchling}}{{MSP/H|0662|Fletchinder}}{{MSP/H|0663|Talonflame}}{{MSP/H|0701|Hawlucha}}{{MSP/H|0714|Noibat}}{{MSP/H|0715|Noivern}}{{MSP/H|0731|Pikipek}}{{MSP/H|0732|Trumbeak}}{{MSP/H|0733|Toucannon}}{{MSP/H|0741|Oricorio}}{{MSP/H|0931|Squawkabilly}}{{MSP/H|0940|Wattrel}}{{MSP/H|0941|Kilowattrel}}{{MSP/H|0973|Flamigo}}|Roost|Flying|Status|—|—|5|grid=7}}
+{{learnlist/breedf/9|Quaxly|Water|Water|9}}
+
+===Side game data===
+{{Spindata/Head|type=Water}}
+{{Spindata/GO|col=6|type=Water|ndex=0912
+|hatch=N/A
+|buddy=3
+|candy=Quaxly
+|evocandy=25
+|stamina=146
+|attack=120
+|defense=86
+|fast={{m|Water Gun}}, {{m|Wing Attack}}
+|special={{m|Aqua Jet}}, {{m|Aerial Ace}}, {{m|Liquidation}}
+}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0912
+|sleeptype=Slumbering
+|type=Water
+|dexentry=Quaxly likes to keep things tidy, and the gel it secretes repels grime. Sometimes when it sleeps for a long time, the coif on its head grows dry and messy, though this is extremely rare.
+|sleepstyle1=Seated Sleep
+|sleepstyle2=Styling Sleep
+|sleepstyle3=Disheveled Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=5
+|specialty=Ingredients
+|candyNum=40
+|pokemon=Quaxly
+|evolution=Lv. 12
+|berry=Oran
+|ingredient1=Greengrass Soybeans
+|ingredient2=Large Leek
+|ingredient3=Pure Oil
+|carrylimit=10
+|skillname=Charge Strength M
+|skilldesc=Increases Snorlax's Strength by 880.
+}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Water
+|no1=0912
+|name1=Quaxly
+|type1-1=Water
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 16}}
+|no2=0913
+|name2=Quaxwell
+|type1-2=Water
+|evo2={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 36}}
+|no3=0914
+|name3=Quaquaval
+|type1-3=Water
+|type2-3=Fighting
+}}
+
+===Sprites===
+{{Spritebox/Header|type=water}}
+{{Spritebox/NA|gen=IX}}
+<!--{{Spritebox/9|ndex=0912}}-->
+{{Spritebox/HOME|ndex=0912}}
+{{Spritebox/Footer|912|Quaxly}}
+
+==In animation==
+===Main series===
+[[File:Dot Quaxly.png|thumb|250px|Quaxly in {{aniseries|HZ}}]]
+[[File:Dot Quaxly Terastal.png|thumb|left|250px|{{Tera}}stallized Quaxly in ''Pokémon Horizons: The Series'']]
+====Major appearances====
+=====[[Dot's Quaxly]]=====
+Quaxly properly debuted in the main series in ''[[HZ001|The Pendant That Starts It All (Part One)]]'', appearing in one of [[Dot|Nidothing]]'s videos. He was one of the [[wild Pokémon]] living aboard the [[Brave Olivine]]. He was officially {{pkmn2|caught}} by [[Dot]] in ''[[HZ016|Quaxly, We Can Do It]]'', {{Tera}}stallized into a {{t|Water}} [[type]] for the first time in ''[[HZ050|Trending Terastallization! Dance, Dance, Quaxly!]]'' during Dot's [[Tera Training]] battle against {{an|Iono}}, and evolved into {{p|Quaxwell}} in ''[[HZ059|Dance, Quaxly! The Blue Medali Step!]]''.
+
+====Minor appearances====
+A Quaxly appeared in a [[Team Rocket Expedition which stands by the evils of love and truth|post-episode segment]] that aired with [[JN135]].
+
+A Trainer's Quaxly appeared in ''[[HZ136|Stellar Finale]]''.
+
+====Pokédex entries====
+{{Animedexheader|Paldea}}
+{{Animedexbody|HZ007|Quaxly|Roy's Rotom Phone|Quaxly, the Duckling Pokémon. A {{t|Water}} type. Quaxly is an excellent swimmer, even in strong waters. It is very particular and holds strong opinions.}}
+{{Animedexfooter/Pokémon|Paldea}}
+
+===Pokémon: Paldean Winds===
+[[File:Hohma Quaxly.png|thumb|250px|Quaxly in [[Pokémon: Paldean Winds]]]]
+A Quaxly appeared in ''[[PPW01|Breathe Out]]'', under the ownership of [[Hohma]]. It evolved into {{p|Quaxwell}} in ''[[PPW03|Take a Breath]]'', during an impromptu training session at [[Caph Squad's Base]].
+{{-}}
+
+==In the manga==
+[[File:Nemona Quaxly Adventures.png|thumb|170px|Quaxly in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Quaxly debuted in ''[[PASV07|Fierce Battle! The Stony Cliff Titan!!]]'', under the ownership of {{adv|Nemona}}. It later evolved into {{p|Quaxwell}} in ''[[PASV16|Powerful! The Fiery Warrior, Mela!!]]''.
+{{-}}
+
+==In the TCG==
+{{main|Quaxly (TCG)}}
+==Trivia==
+* Quaxly is the only one of the [[first partner Pokémon]] that is foreign to the [[region]] that it was introduced in, as evidenced by its [[Pokédex]] entry in Pokémon Scarlet.
+* In [[Generation IX]], prior to the Version 2.0.1 update of {{g|Scarlet and Violet}}, Quaxly and its Evolution were unable to learn {{m|Substitute}} and {{m|Sleep Talk}} via [[TM]]. However, this has since been fixed.
+* Qwaxly is the only Pokémon to weigh 13.4&nbsp;lbs. (6.1&nbsp;kg).
+
+===Concept and development===
+[[File:Quaxly SV concept art.jpg|thumb|250px|[[:a:Category:Concept art from Pokémon Scarlet and Violet|Concept art]] featuring Quaxly from {{game|Scarlet and Violet|s}}.]]
+[[File:Quaxly expressions SV concept art.jpg|thumb|250px|Concept art featuring Quaxly's expressions.]]
+
+===Merchandise===
+* Quaxly was featured as a Match Battle pack variant and in the digital play/card listing in the [[2023 McDonald's promotional Pokémon toys]].
+
+===Origin===
+Quaxly appears to be based on a duckling of the {{wp|Crested (duck breed)|Crested domestic duck breed}} or the {{wp|crested duck|South American crested duck}}. The crest itself resembles a {{wp|beret}}, a {{wp|turban}}, or a {{wp|pompadour hairstyle}}. The crest might also be a visual pun on the hairstyle called the {{wp|ducktail}}. The teal colorations on its feet and crest may be inspired by the {{wp|blue-footed booby}}, or another visual pun on the {{wp|Eurasian teal|teal}} (a type of duck). Its behavior may also be based on {{wp|hornpipe}} dancing.
+
+Quaxly's Pokédex entry in Scarlet could be a reference to the exotic origin of aforementioned species in regard to Iberia. The crested breed of ducks was introduced from the {{wp|Dutch East Indies}} and popularized in North America. Crested ducks and blue-footed boobies are native to South America. Given the carnival theme in its Evolutions, this may also refer to the {{wp|Rio Carnival}}.
+
+====Name origin====
+Quaxly may be a combination of ''quack'', ''wax'' (referring to {{wp|hair wax}}), and ''duckling''.
+
+Kuwassu may be derived from クワック ''kuwakku'' (quack) and an {{wp|anagram}} of ワックス ''wakkusu'' (wax).
+
+==In other languages==
+{{Other languages|type=Water|type2=Water
+|ja=クワッス ''Kuwassu''|jameaning= From クワック ''kuwakku'' (quack) and an anagram of ワックス ''wakkusu'' (wax)
+|fr=Coiffeton|frmeaning=From ''{{wp|coiffe}}'' or ''coiffure'' (headwear or hairstyle) and ''caneton'' (duckling)
+|es=Quaxly|esmeaning=Same as English name
+|de=Kwaks|demeaning=From ''Quak'' (quack) and ''Wachs'' (wax)
+|it=Quaxly|itmeaning=Same as English name
+|ko=꾸왁스 ''Kkuwakseu''|komeaning=From 꽥꽥 ''kkwaek-kkwaek'' (quack) and 왁스 ''wakseu'' (wax)
+|zh_cmn=潤水鴨 / 润水鸭 ''Rùnshuǐyā''|zh_cmnmeaning=From 潤 / 润 ''rùn'' (wet), 水 ''shuǐ'' (water), 鴨 / 鸭 ''yā'' (duck), and 水鴨 ''shuǐyā'' (teal)
+|zh_yue=潤水鴨 ''Yeuhnséuiaap''|zh_yuemeaning=From 潤 ''yeuhn'' (wet), 水 ''séui'' (water), 鴨 ''aap'' (duck), and 水鴨 ''séuiaap'' (teal)
+|pt_br=Quaxly|pt_brmeaning=Same as English name
+|hi=क्वैक्सी ''Quaxy''|himeaning=Similar to English name
+|th=แคว็กซ์ ''Khwaek''|thmeaning=Transcription of Japanese name
+}}
+
+==See also==
+* [[Dot's Quaxly]]
+* [[Quaquaval (UNITE)]]
+* [[First partner Pokémon]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/9|ndex=0912|name=Quaxly|url=quaxly}}
+
+{{First partner trios|Water}}{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0911|prev=Skeledirge|nextnum=0913|next=Quaxwell}}
+|}
+{{Project Pokédex notice}}
+[[Category:First partner Pokémon|912]]
+
+[[de:Kwaks]]
+[[es:Quaxly]]
+[[fr:Coiffeton]]
+[[it:Quaxly]]
+[[ja:クワッス]]
+[[zh:润水鸭]]

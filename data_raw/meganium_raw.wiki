@@ -1,0 +1,877 @@
+{{PokémonPrevNext/Head|type=Grass}}
+{{PokémonPrevNext/GO|species=Meganium}}
+{{PokémonPrevNext/Pokémon|type=Grass|species=Meganium|prevnum=0153|prev=Bayleef|nextnum=0155|next=Cyndaquil|round=none}}
+{{PokémonPrevNext/Disambig|species=Meganium}}
+|}
+{{Pokémon Infobox
+|name=Meganium
+|jname=メガニウム
+|tmname=Meganium
+|forme=2
+|form2=Mega Meganium
+|image2=0154Meganium-Mega.png
+|mega=Meganiumite
+|jtranslit=Meganiumu
+|category=Herb
+|typebox=1
+|type1=Grass
+|form2type1=Grass
+|form2type2=Fairy
+|abilityn=dm
+|abilitylayout=2+1
+|abilitycolm=2
+|ability1=Overgrow
+|abilitym=Mega Sol
+|abilityd=Leaf Guard
+|ndex=0154
+|height-ftin=5'11"
+|height-m=1.8
+|weight-lbs=221.6
+|weight-kg=100.5
+|height-ftin2=7'10"
+|height-m2=2.4
+|weight-lbs2=443.1
+|weight-kg2=201.0
+|egggroupn=2
+|egggroup1=Monster
+|egggroup2=Grass
+|gendercode=31
+|eggcycles=20
+|evtotal=3
+|evsd=2
+|evde=1
+|expyield=236
+|oldexp=208
+|lv100exp=1,059,860
+|color=Green
+|catchrate=45
+|body=08
+|generation=2
+|friendship=70
+}}
+'''Meganium''' ([[List of Japanese Pokémon names|Japanese]]: '''メガニウム''' ''Meganium'') is a {{type|Grass}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolves]] from {{p|Bayleef}} starting at [[level]] 32. It is the final form of {{p|Chikorita}}.
+
+Meganium can [[Mega Evolution|Mega Evolve]] into '''Mega Meganium''' using the [[Meganiumite]]. Mega Meganium was introduced in [[Pokémon Legends: Z-A]].
+
+==Biology==
+Meganium is a large, quadrupedal, {{wp|Reptile|reptilian}} {{OBP|Pokémon|species}} that resembles a {{wp|Sauropoda|sauropod}} {{wp|dinosaur}}. It has a pale green body, a long, well-defined neck, a pair of eyes with yellow irises, a short, rounded snout, a pair of {{wp|stamen}}-like feelers, which are longer on the male than on the female, and a stubby tail. Each of its feet have a set of three white claws. Around its neck, there is a large, pink flower with six petals, a frilly white edge, and a short, spiky, yellow pattern on the center.
+
+The flower around its neck emits a soothing, refreshing aroma, and its breath has the power to restore the life of withered plants. Meganium can use its fragrance to weaken the fighting spirit of opposing Pokémon, causing them to even sleep peacefully side-by-side with it, as mentioned in {{g|Sleep}}.<ref>[[Sleep style|Sleep Style Dex]]</ref> The flower's calming effects appear to extend to being something of a sleep aid. It tends to be very docile and has been portrayed as a peacemaker in the {{aniseries|AG}} episode ''[[AG161|Odd Pokémon Out!]]''. Meganium can rarely be found living in {{DL|List of Pokémon by habitat|Grassland Pokémon|grasslands}}.
+
+===Forms===
+Meganium can [[Mega Evolution|Mega Evolve]] into Mega Meganium.
+
+As a result of Mega Evolution, Mega Meganium undergoes rapid growth,<ref name=ZAsite>[https://legends.pokemon.com/en-us/story-world/pokemon/mega-meganium Mega Meganium | Pokémon Legends: Z-A]</ref> making its body bigger and increasing the number of large flowers around its neck to four. The flowers are noticeably thicker than on regular Meganium, have each a different color (from top to bottom: red, dark pink, light pink, and white), and have six petals ending in a pointy tip, with a spiky pattern branching radially from the center on three of these petals. This pattern is red on the white flower and white in all of the others. Mega Meganium's stamen-like feelers branch from a single point as a V-shape and curl onto themselves near the tip. Its tail has grown, and the bottom of each of its legs is covered in dark green frills that resemble foliage.
+
+Mega Meganium can detect changes in the weather with its feelers, allowing it to seek out places where it can photosynthesize more efficiently. Accordingly, its four flowers store up massive amounts of solar energy, producing a fragrant substance that, depending on the dosage inhaled, can either calm down or cause agitation on those who smell it. The accumulated solar power also allows Mega Meganium to unleash powerful {{m|Solar Beam}}s instantly from its four flowers, a move also known as "{{a|Mega Sol|Mega Sol Cannon}}". Due to its larger body, Mega Meganium's physical capabilities have been improved, with it now excelling in close combat and trampling foes when its Solar Beams prove ineffective. Mega Evolution is said to have made its fighting style bolder, but this has also led to it becoming more careless in certain situations.<ref name=ZAsite/><ref>[https://www.pokemon.co.jp/ex/legends_z-a/ja/pokemon/251106_01/ 『Pokémon LEGENDS Z-A 公式サイト (Mega Meganium | "Pokémon LEGENDS Z-A" Official Website)]</ref>
+
+Mega Meganium is the [[Signature Ability|only known Pokémon]] that can have {{a|Mega Sol}} as an [[Ability]].
+
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{grass color}}; {{roundy|10px}} border: 3px solid #{{fairy color dark}}"
+|-
+| {{color2|000|Mega Evolution|Mega}} Meganium
+|-
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{grass color light}}; width:96px; height:96px"| [[File:0154Meganium-Mega.png|100px]]
+|}
+|}
+
+===Evolution===
+Meganium evolves from {{p|Bayleef}} and is the final form of {{p|Chikorita}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Grass
+|no1=0152
+|name1=Chikorita
+|type1-1=Grass
+|evo1=
+|no2=0153
+|name2=Bayleef
+|type1-2=Grass
+|evo2=
+|no3=0154
+|name3=Meganium
+|type1-3=Grass
+}}
+</div>
+
+==Game data==
+===NPC appearances===
+* [[Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team]]: Meganium leads an unnamed rescue team that gathers at [[Pokémon Square]] just before the player and partner are able to access [[Magma Cavern]].
+* [[New Pokémon Snap]]: Meganium is one of the [[Illumina phenomenon|Illumina Pokémon]], a group of Pokémon who saved the [[Lental]] [[region]] from the [[Tellur Meteorite]] 2000 years ago. It resides in the {{DL|Florio Nature Park|Florio Island Illumina Spot}}.
+
+===Pokédex entries===
+{{Dex/Header|type=grass}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=003}}
+{{Dex/Entry1|v=Gold|entry=The aroma that rises from its petals contains a substance that calms aggressive feelings.}}
+{{Dex/Entry1|v=Silver|entry=<sc>Meganium</sc>'s breath has the power to revive dead grass and plants. It can make them healthy again.}}
+{{Dex/Entry1|v=Crystal|entry=Anyone who stands beside it becomes refreshed, just as if they were relaxing in a sunny forest.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=The aroma that rises from its petals contains a substance that calms aggressive feelings. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br><sc>Meganium</sc>'s breath has the power to revive dead grass and plants. It can make them healthy again. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=The fragrance of <sc>Meganium</sc>'s flower soothes and calms emotions. In battle, this {{ScPkmn}} gives off more of its becalming scent to blunt the foe's fighting spirit.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=The fragrance of a <sc>Meganium</sc>'s flower soothes and calms emotions. In battle, it gives off more of its becalming scent to blunt the foe's fighting spirit.}}
+{{Dex/Entry1|v=FireRed|entry=<sc>Meganium</sc>'s breath has the power to revive dead grass and plants. It can make them healthy again.}}
+{{Dex/Entry1|v=LeafGreen|entry=The aroma that rises from its petals contains a substance that calms aggressive feelings.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=003}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=Its breath has the fantastic ability to revive dead plants and flowers.}}
+{{Dex/Entry1|v=HeartGold|entry=The aroma that rises from its petals contains a substance that calms aggressive feelings.}}
+{{Dex/Entry1|v=SoulSilver|entry=<sc>Meganium</sc>'s breath has the power to revive dead grass and plants. It can make them healthy again.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=Its breath has the fantastic ability to revive dead plants and flowers.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Its breath has the fantastic ability to revive dead plants and flowers.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=The aroma that rises from its petals contains a substance that calms aggressive feelings.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Meganium's breath has the power to revive dead grass and plants. It can make them healthy again.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|entry=The fragrance of Meganium's flower soothes and calms emotions. In battle, this Pokémon gives off more of its becalming scent to blunt the foe's fighting spirit.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword, Shield]], and {{pkmn|Legends: Arceus}}}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=Its breath has the fantastic ability to revive dead plants and flowers.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=175|reg4=Lumiose|num4=003|reg5=Hyperspace}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Anyone who stands beside it becomes refreshed, just as if they were soaking in the soothing atmosphere of a forest.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Meganium’s breath holds within it the power to revive grasses and plants that have withered.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The aroma that rises from its petals contains a substance that calms aggressive feelings.}}
+{{Dex/Form|Mega Meganium}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=This Pokémon can fire a tremendously powerful {{m|Solar Beam}} from its four flowers. Another name for this is {{a|Mega Sol}} Cannon.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{grass color dark}}; background:#{{grass color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{grass color dark}}; background:#{{grass color light}}; {{roundy|5px}};" | [[File:Pokédex Image Meganium SV Blueberry.png|x200px]]
+|-
+| Meganium in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Grass}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+{{Availability/Entry1|v=Crystal|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1|v=Emerald|t=FFF|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen}}
+{{Availability/Entry1|v=Colosseum|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2/None|v=Diamond|v2=Pearl}}
+{{Availability/Entry1/None|v=Platinum}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|land}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Field}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2/None|v=Black|v2=White|area=[[Poké Transfer]]}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2|area=[[Poké Transfer]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2/None|v=X|v2=Y|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 3.0.0+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+{{Availability/Entry1|v=Legends: Z-A|t=fff|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ [[List of Grass-type hyperspace wild zones|Grass-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Grass}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area={{PM|1|Phobos Train}}, Trozei Battle, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Olive Jungle]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area={{OBP|Mystery Jungle|Explorers of Time, Darkness, and Sky}} (1F-29F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area={{OBP|Mystery Jungle|Explorers of Time, Darkness, and Sky}} (1F-29F)}}
+{{Availability/Entry1/None|v=MD Wii|link=Pokémon Mystery Dungeon (WiiWare)|color={{sinnoh color}}|t={{sinnoh color dark}}|area=[[Evolution|Evolve]] {{p|Bayleef}}{{tt|*|Evolve from Wonder Mail unlocked Chikorita}}}}
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Rand's House]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Autumnwood: [[Volcanic Slope]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Flower Garden#The Garden at the End of Time|Flower Garden: The Garden at the End of Time]], [[Variety Battle#A Battle in the Tower|Variety Battle: A Battle in the Tower]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Pitch-Black Cavern#Stage 5|Pitch-Black Cavern: Stage 5]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Silver Isles#Fragrant Tree|Silver Isles: Fragrant Tree]] <small>(Back Boss)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 24|Area 24: Stage 08]]}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=[[Baram Town]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Snorlax Sea]], [[Entei Sea]], [[Mewtwo Sea]], [[Lugia Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Entei Sea]]<sup>Final</sup>, [[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Evolution|Evolve]] {{p|Bayleef}}}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area={{DL|Florio Nature Park|Florio Island Illumina Spot}}}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Master 5)<br>[[Lapis Lakeside]] (from Ultra 4)<br>[[Greengrass Isle]]<sup>Expert</sup> (from Great 4)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Great Challenge|Meganium Appears]]''}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Evolution]]: {{sync|Lyra|Bayleef}}<br>EX Fair [[sync pair scout]]: {{sync|Urbain|Meganium}} <small>('''{{me|Meganium}}''')</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=grass}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Meganium|English|United States|40{{shinystar|II}}|December 6 to 12, 2002|link=List of PCNY event Pokémon distributions in Generation II#Shiny Meganium}}
+{{eventAvail|{{gameabbrevss|Champ}}|Season M-1 Battle Pass Meganium|All|Online|—|April 8 to May 13, 2026|link=List of event distributions in Pokémon Champions#Season M-1 Battle Pass Pokémon}}
+|}
+
+=====In-game events=====
+{{eventAvail/h|Region|type=grass|lochide=yes}}
+{{eventAvail|{{gameabbrev6|XYORAS}}|Hidden Ability Pokémon Bank Meganium|Japanese, American, PAL, and Korean|hide|50|February 27 to November 30, 2015|link=List of game-based Pokémon distributions in Generation VI#Meganium}}
+|}
+
+=====[[Poké Portal News]]=====
+{{eventAvail/h|Tera Type|type=Grass|lochide=yes}}
+{{eventAvail|{{gameabbrev9|SV}}|Meganium the Unrivaled|Psychic|hide|100|April 5 to 7, 2024<br>April 12 to 14, 2024<br>January 30 to February 5, 2026|link=Poké Portal News/2024#April 5 to 7, 2024 & April 12 to 14}}
+|}
+
+===Stats===
+====Base stats====
+=====Meganium=====
+{{Stats
+|type=Grass
+|HP=80
+|Attack=82
+|Defense=100
+|SpAtk=83
+|SpDef=100
+|Speed=80}}
+
+=====Mega Meganium=====
+{{Stats
+|type=Grass
+|type2=Fairy
+|HP=80
+|Attack=92
+|Defense=115
+|SpAtk=143
+|SpDef=115
+|Speed=80
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Grass
+|Speed=2
+|SpeedMax=2
+|Power=3
+|PowerMax=5
+|Technique=5
+|TechniqueMax=5
+|Stamina=5
+|StaminaMax=5
+|Jump=2
+|JumpMax=2
+}}
+
+===Type effectiveness===
+====Meganium====
+{{TypeEffectiveness
+|type1=grass
+|Normal=100
+|Fighting=100
+|Flying=200
+|Poison=200
+|Ground=50
+|Rock=100
+|Bug=200
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=50
+|Grass=50
+|Electric=50
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100}}
+
+====Mega Meganium====
+{{TypeEffectiveness
+|type1=Grass
+|type2=Fairy
+|Normal=100
+|Flying=200
+|Fighting=50
+|Ground=50
+|Rock=100
+|Bug=100
+|Poison=400
+|Ghost=100
+|Steel=200
+|Fairy=100
+|Fire=200
+|Water=50
+|Grass=50
+|Electric=50
+|Psychic=100
+|Ice=200
+|Dragon=0
+|Dark=50
+}}
+
+===Learnset===
+Meganium is available in {{pkmn|Scarlet and Violet}} Version 3.0.0+ and {{pkmn|Legends: Z-A}}.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Meganium|Grass|Grass|2}}
+{{learnlist/level9|1|Petal Blizzard|Grass|Physical|90|100|15||'''}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35||}}
+{{learnlist/level9|1|Growl|Normal|Status|&mdash;|100|40||}}
+{{learnlist/level9|1|Razor Leaf|Grass|Physical|55|95|25||'''}}
+{{learnlist/level9|1|Poison Powder|Poison|Status|&mdash;|75|35||}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Petal Dance|Grass|Special|120|100|10||'''}}
+{{learnlist/level9|12|Synthesis|Grass|Status|&mdash;|&mdash;|5||}}
+{{learnlist/level9|18|Reflect|Psychic|Status|&mdash;|&mdash;|20||}}
+{{learnlist/level9|22|Magical Leaf|Grass|Special|60|&mdash;|20||'''}}
+{{learnlist/level9|26|Leech Seed|Grass|Status|&mdash;|90|10}}
+{{learnlist/level9|34|Sweet Scent|Normal|Status|&mdash;|100|20||}}
+{{learnlist/level9|40|Light Screen|Psychic|Status|&mdash;|&mdash;|30||}}
+{{learnlist/level9|46|Body Slam|Normal|Physical|85|100|15||}}
+{{learnlist/level9|54|Safeguard|Normal|Status|&mdash;|&mdash;|25||}}
+{{learnlist/level9|60|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/level9|65|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/levelf/9|Meganium|Grass|Grass|2}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Meganium|Grass|Grass|2}}
+{{learnlist/levelZA|{{tt|Evo.|Learned upon evolving}}|35|Leaf Blade|Grass|Physical|90|8||'''}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}|19|Giga Drain|Grass|Special|75|9||'''}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4}}
+{{learnlist/levelZA|1|10|Tail Whip|Normal|Status|—|7}}
+{{learnlist/levelZA|6|9|Leafage|Grass|Physical|40|6||'''}}
+{{learnlist/levelZA|9|12|Disarming Voice|Fairy|Special|40|6||''}}
+{{learnlist/levelZA|12|15|Razor Leaf|Grass|Physical|55|6||'''}}
+{{learnlist/levelZA|14|17|Leech Seed|Grass|Status|—|12}}
+{{learnlist/levelZA|22|25|Body Slam|Normal|Physical|85|8}}
+{{learnlist/levelZA|27|30|Reflect|Psychic|Status|—|12}}
+{{learnlist/levelZA|36|39|Safeguard|Normal|Status|—|12}}
+{{learnlist/levelZA|40|43|Synthesis|Grass|Status|—|15}}
+{{learnlist/levelZA|45|48|Solar Beam|Grass|Special|120|12||'''}}
+{{learnlist/levelZA|50|53|Light Screen|Psychic|Status|—|12}}
+{{learnlist/levelZA|56|59|Leaf Storm|Grass|Special|130|10||'''}}
+{{learnlist/levelf/9|Meganium|Grass|Grass|2}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Meganium|Grass|Grass|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20}}
+{{learnlist/tm9|TM003|Fake Tears|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/tm9|TM044|Dragon Tail|Dragon|Physical|60|90|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM056|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM074|Reflect|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM089|Body Press|Fighting|Physical|80|100|10}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm9|TM122|Encore|Normal|Status|—|100|5}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM137|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tm9|TM146|Grass Pledge|Grass|Special|80|100|10||'''}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM155|Frenzy Plant|Grass|Special|150|90|5||'''}}
+{{learnlist/tm9|TM156|Outrage|Dragon|Physical|120|100|10}}
+{{learnlist/tm9|TM159|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20}}
+{{learnlist/tm9|TM190|Solar Blade|Grass|Physical|125|100|10||'''}}
+{{learnlist/tm9|TM193|Weather Ball|Normal|Special|50|100|10}}
+{{learnlist/tm9|TM194|Grassy Glide|Grass|Physical|55|100|20||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM206|Petal Blizzard|Grass|Physical|90|100|15||'''}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Meganium|Grass|Grass|2}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Meganium|Grass|Grass|2}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM004|Rock Smash|Fighting|Physical|40|6}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8||'''}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM040|Bullet Seed|Grass|Physical|15|6||'''}}
+{{learnlist/tmZA|TM042|Giga Drain|Grass|Special|75|9||'''}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM052|Earth Power|Ground|Special|90|8}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12||'''}}
+{{learnlist/tmZA|TM069|Earthquake|Ground|Physical|100|10}}
+{{learnlist/tmZA|TM078|Bulldoze|Ground|Physical|60|6}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM087|Iron Tail|Steel|Physical|100|10}}
+{{learnlist/tmZA|TM091|Curse|Ghost|Status|—|15}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8||''}}
+{{learnlist/tmZA|TM093|Outrage|Dragon|Physical|120|15}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM115|Trailblaze|Grass|Physical|40|6||'''}}
+{{learnlist/tmZA|TM120|Ancient Power|Rock|Special|60|6}}
+{{learnlist/tmZA|TM128|Seed Bomb|Grass|Physical|35|7||'''}}
+{{learnlist/tmZA|TM151|Petal Dance|Grass|Special|40|10||'''}}
+{{learnlist/tmZA|TM152|Solar Blade|Grass|Physical|125|12||'''}}
+{{learnlist/tmZA|TM160|Frenzy Plant|Grass|Special|150|20||'''}}
+{{learnlist/tmf/9|Meganium|Grass|Grass|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Meganium|Grass|Grass|2}}
+{{learnlist/breed9|{{MSP/H|0408|Cranidos}}{{MSP/H|0409|Rampardos}}{{MSP/H|0410|Shieldon}}{{MSP/H|0411|Bastiodon}}|Ancient Power|Rock|Special|60|100|5|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0286|Breloom}}{{MSP/H|0833|Chewtle}}{{MSP/H|0834|Drednaw}}|Counter|Fighting|Physical|&mdash;|100|20|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0143|Snorlax}}{{MSP/H|0158|Totodile}}{{MSP/H|0159|Croconaw}}{{MSP/H|0160|Feraligatr}}{{MSP/H|0270|Lotad}}{{MSP/H|0271|Lombre}}{{MSP/H|0272|Ludicolo}}{{MSP/H|0928|Smoliv}}{{MSP/H|0929|Dolliv}}{{MSP/H|0930|Arboliva}}|Flail|Normal|Physical|&mdash;|100|15|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0079|Slowpoke}}{{MSP/H|0079-Galar|Slowpoke}}{{MSP/H|0080|Slowbro}}{{MSP/H|0080-Galar|Slowbro}}{{MSP/H|0199|Slowking}}{{MSP/H|0199-Galar|Slowking}}|Heal Pulse|Psychic|Status|&mdash;|&mdash;|10|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0192|Sunflora}}{{MSP/H|0331|Cacnea}}{{MSP/H|0332|Cacturne}}{{MSP/H|0459|Snover}}{{MSP/H|0460|Abomasnow}}{{MSP/H|0590|Foongus}}{{MSP/H|0591|Amoonguss}}{{MSP/H|0708|Phantump}}{{MSP/H|0709|Trevenant}}{{MSP/H|0753|Fomantis}}{{MSP/H|0754|Lurantis}}|Ingrain|Grass|Status|&mdash;|&mdash;|20|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0069|Bellsprout}}{{MSP/H|0070|Weepinbell}}{{MSP/H|0071|Victreebel}}{{MSP/H|0495|Snivy}}{{MSP/H|0496|Servine}}{{MSP/H|0497|Serperior}}{{MSP/H|0764|Comfey}}|Vine Whip|Grass|Physical|45|100|25||'''|grid=6}}
+{{learnlist/breedf/9|Meganium|Grass|Grass|2}}
+
+====By a prior [[Evolution]]====
+{{Learnlist/prevoh/9|Meganium|Grass|Grass|2}}
+{{Learnlist/prevo9null}}
+{{Learnlist/prevof/9|Meganium|Grass|Grass|2}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg grass color}}; border: 3px solid #{{tcg grass color dark}}"
+|-
+! style="background: #{{tcg grass color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg grass color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Sleep Powder}}
+| style="background:#fff; {{roundybr|5px}}" | [[Meganium (Expedition 53)]]<br>[[Meganium (HeartGold & SoulSilver 26)]]
+|}
+
+===Side game data===
+<!--====Meganium====-->
+{{Spindata/Head|type=Grass}}
+{{Spindata/Trozei|col=6|type=Grass|ndex=154|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Grass|ndex=154
+|body=1
+|rate=Evolve
+|area=Beau Plains
+|P1=My breath revives wilted flowers and plants!
+|P2=Uh-oh! My HP is about half gone!
+|P3=I'm hurting... It's tough to even lift my head.
+|PL=Yeah! Leveled up! Let there be more power of plants!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Grass|ndex=154
+|body=1
+|rate=12
+|IQ=H
+}}
+|-
+{{Spindata/PSMD|col=6|type=Grass|ndex=154
+|coset=1 (♂)
+|conto=Meganium (♀), {{p|Typhlosion}}, {{p|Croconaw}}
+|recruitment=Talk to in [[Baram Town]]
+|P1=Smell my flowers and keep your cool!
+|P2=It's a bit too much…
+|protag=1
+}}
+|-
+{{Spindata/PSMD|col=6|type=Grass|ndex=154
+|coset=1 (♀)
+|conto=Meganium (♂), {{p|Croconaw}}
+|recruitment=Talk to in [[Baram Town]]
+|P1=Be calm and relax.
+|P2=I'm tired, but…but I can still go on…
+|protag=1
+}}
+|-
+{{Spindata/Ranger|col=6|type=Grass
+|group=Grass
+|assist=Grass
+|fieldpower=3
+|field=Crush
+|loop=25
+|MinEXP=120
+|MaxEXP=180
+|num=009
+|browser=The beam Meganium forcefully fires from its mouth has huge destructive power.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Grass
+|group=Grass
+|assist=Grass
+|field=Cut
+|fieldpower=1
+|num=172
+|pastnum=018
+|browser=It makes vines appear from the ground and launches a beam attack.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Grass
+|att=3
+|def=4
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Grass|ndex=154 f
+|walk=1.19
+|hp=55
+|attack=79
+|defense=59
+|speed=60
+}}
+|-
+{{Spindata/Picross|col=6|type=Grass|pokemon=Meganium
+|skill=Auto Fix
+|maxsize=15
+|rank=Expert
+|activation=Automatic
+|recovery=01:00
+|effect=It automatically fixes squares when you incorrectly fill them in.
+|squares=15
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Grass|ndex=154
+|power=3
+|skill=True Strength
+|skilldesc=Increases damage dealt when energy levels are half or less.
+}}
+{{Spindata/Shuffle|col=3|type=Grass|ndex=154|num=581
+|min=70
+|max=140
+|raisemaxlevel=20
+|skill=Stabilize+
+|skilldesc=Sometimes erases two of the foe's disruptions on the board.
+|swapper={{sk|Block Shot}}
+|amelia=1
+|psb=[[Great Challenge#Week 2|Great Challenge (Week 2)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Grass|ndex=0154
+|hatch=N/A
+|buddy=3
+|candy=Chikorita
+|evolution=N/A<!--{{Mega Energy|Meganium}}{{tt||First time}}/{{tt||1st Mega Level}}/{{tt||2nd Mega Level}}/{{tt||3rd Mega Level}}-->
+|stamina=190
+|attack=168
+|defense=202
+|fast={{m|Razor Leaf}}, {{m|Vine Whip}}, {{m|Magical Leaf}}{{tt|*|From September 1, 2023 onward}}
+|special={{m|Petal Blizzard}}, {{m|Solar Beam}}, {{m|Earthquake}}, {{m|Frenzy Plant}}{{tt|†|Event-exclusive from Chikorita Community Day}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Grass|ndex=154|pdex=028
+|dex=[[Illumina phenomenon|Illumina Pokémon]] hadn’t been seen on [[Florio Island]] for almost a century until you encountered this one and took its photo! Meganium seems so happy living with the other Pokémon on {{DL|Florio Nature Park|Florio Island Illumina Spot|that flowery hill}}.}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0154
+|sleeptype=Dozing
+|type=Grass
+|dexentry=The fragrance given off by its flower soothes and calms emotions. Fewer Pokémon fight around Meganium—you'll often even see them sleeping peacefully side-by-side.
+|sleepstyle1=Peaceful Sleep
+|sleepstyle2=Head-Bobbing Sleep
+|sleepstyle3=Bloom-Filled Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=20
+|specialty=Berries
+|evolution=
+|pokemon=Chikorita
+|candyNum=
+|berry=Durin
+|ingredient1=Soothing Cacao
+|ingredient2=Honey
+|ingredient3=Large Leek
+|carrylimit=20
+|skillname=Charge Strength S
+|skilldesc=Increases Snorlax's Strength by anywhere from 200 to 800.
+}}
+|}<!--
+
+====Mega Meganium====
+{{Spindata/Head|type=Grass|type2=Fairy}}
+{{Spindata/GO|col=6|type=Grass|ndex=0154M
+|hatch=N/A
+|buddy=3
+|candy=Chikorita
+|evolution=N/A
+|stamina=190
+|attack=276
+|defense=232
+|fast={{m|Razor Leaf}}, {{m|Vine Whip}}, {{m|Magical Leaf}}
+|special={{m|Petal Blizzard}}, {{m|Solar Beam}}, {{m|Earthquake}}, {{m|Frenzy Plant}}{{tt|†|Event-exclusive from Chikorita Community Day}}, {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}-->
+
+===Form data===
+====Mega Evolution====
+{{Evobox/Formes
+|sprite1=0154Meganium
+|name1=Meganium
+|type1-1=Grass
+|forme1=Meganium
+|loc1=Default
+|item1=Meganiumite
+|itemfile1=Bag Meganiumite Champs Sprite.png
+|itemsize1=40px
+|sprite2=0154Meganium-Mega
+|type1-2=Grass
+|type2-2=Fairy
+|forme2=Mega Meganium
+|loc2={{color2|000|Held item|Held}} Meganiumite
+}}
+
+===Evolution data===
+{{Evobox-3
+|type1=Grass
+|no1=0152
+|name1=Chikorita
+|type1-1=Grass
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 16}}
+|no2=0153
+|name2=Bayleef
+|type1-2=Grass
+|evo2={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 32}}
+|no3=0154
+|name3=Meganium
+|type1-3=Grass
+}}
+
+===Sprites===
+{{Incomplete|needs=Generation IX missing}}{{Spritebox/Header|type=grass}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=154}}
+{{Spritebox/3|ndex=154}}
+{{Spritebox/4/Gender|ndex=154}}
+{{Spritebox/5/Gender|ndex=154|no_v2=y}}
+{{Spritebox/6/Gender|ndex=154|crop=103}}
+{{Spritebox/7/Gender|ndex=154|crop=104}}
+<!--{{Spritebox/8/BDSP/Gender|ndex=154}}
+{{Spritebox/9|ndex=0154}}-->
+{{Spritebox/HOME/2FormsGender|ndex=0154|form1=M}}
+{{Spritebox/Footer|154|Meganium}}
+
+==In animation==
+===Main series===
+[[File:Oliver Stanium.png|thumb|250px|Meganium in {{aniseries|JN}}]]
+====Major appearances====
+=====[[Vincent's Meganium]]=====
+Meganium made its debut appearance in ''[[The Legend of Thunder!]]'', where [[Vincent]] used it to help save {{OBP|Raikou|The Legend of Thunder!}} from [[Team Rocket]]. It reappeared in ''[[EP268|Tie One On!]]'', where it battled against and tied with [[Ash's Bulbasaur]] in the [[Silver Conference]].
+
+=====[[Casey's Meganium]]=====
+Meganium made its main series debut in ''[[EP261|Here's Lookin' at You, Elekid]]'', where {{an|Casey}}'s {{p|Bayleef}} was revealed to have evolved into a Meganium sometime before the episode. It shares its {{pkmn|Trainer}}'s fighting spirit and love of [[baseball]].
+
+=====Other=====
+In ''[[AG065|Gulpin it Down]]'', an [[Officer Jenny]] used a Meganium in addition to a {{p|Parasect}} and {{p|Tangela}} as part of an effort to stop the massive army of {{p|Gulpin}} encroaching the town.
+
+In ''[[AG106|Beg, Burrow and Steal]]'', [[Elisa]] used a Meganium to stop a {{p|Donphan}} from chasing {{OBP|Hal|AG106}} and prevent {{TRT}} from stealing the {{p|Vibrava}}.
+
+In ''[[AG161|Odd Pokémon Out]]'', the [[Nurse Joy]] of [[Camomile Island]] owns a Meganium that became the object of affection for both [[Ash's Grovyle]] and a {{pkmn2|wild}} {{p|Tropius}}, though it only reciprocated the Tropius's feelings, resulting in a heartbreak for Grovyle.
+
+In ''[[JN020|Dreams Are Made of These!]]'', {{OBP|Oliver|JN020}} has a Meganium [[nickname]]d Stanium. He faced {{Ash}} and {{AP|Pikachu}} in a [[World Coronation Series]] battle, but despite initially having the upper hand, he eventually lost.
+
+====Minor appearances====
+In ''[[EP266|A Claim to Flame!]]'', a Trainer's Meganium battled in a qualifying match for the Silver Conference.
+
+In ''[[DP146|Dressed for Jess Success!]]'', a {{pkmn|Coordinator}}'s Meganium competed in the [[Contest Battle|Battle Stage]] of the {{to|Lilypad}} {{pkmn|Contest}}. It went up against a {{p|Tyrogue}} and ultimately lost.
+
+A Meganium appeared in the opening sequence of ''[[M13|Zoroark: Master of Illusions]]''.
+
+Six Meganium appeared in ''[[HZ085|The Pokémon Paradise of Laqua!]]'', among the Pokémon living in [[Laqua]].
+
+A Meganium appeared in ''[[HZ089|Where the Adventure Leads]]''.
+
+A Meganium appeared in [[HZ146]], where it were among the Pokémon living on [[Greengrass Isle]].
+
+====Pokédex entries====
+{{Animedexheader|Johto}}
+{{Animedexbody|EP261|Meganium|Ash's Pokédex|Meganium, the Herb Pokémon. Meganium has the ability to fully restore dried-up plants and bring them back to life with its breath.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Hoenn}}
+{{Animedexbody|AG106|Meganium|May's Pokédex|Meganium, the Herb Pokémon. Meganium is {{p|Chikorita}}'s final evolved form. It releases a scent from its petals that has the power to quell the desire to fight.}}
+{{Animedexfooter/Pokémon|Hoenn}}
+{{Animedexheader|Emerald}}
+{{Animedexbody|AG161|Meganium|May's Pokédex|Meganium, the Herb Pokémon. Meganium's breath has the power to revive dead grass and plants, and the fragrance emanating from its flower petals can soothe any angry, hostile emotions.}}
+{{Animedexfooter/Pokémon|Emerald}}
+{{Animedexheader|Galar}}
+{{Animedexbody|JN020|Meganium|Ash's Rotom Phone|Meganium, the Herb Pokémon. A {{t|Grass}} type, and the final evolved form of {{p|Chikorita}}. Meganium gives off a fragrance containing a substance that reduces its foe's urge to fight.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===GOTCHA!===
+A Meganium briefly appeared in [[GOTCHA!]], under the ownership of {{ga|Silver}}.
+
+==In the manga==
+[[File:Crystal Megaree.png|thumb|200px|Meganium in [[Pokémon Adventures]]]]
+===Pocket Monsters HGSS Jō's Big Adventure===
+{{OBP|Tsubaki|JBA}} owns a Meganium, which first appeared in [[JBA4]]. It evolved from his Bayleef. Meganium reappeared in a flashback in [[JBA5]].
+
+===Pokémon Adventures===
+{{main|Megaree}}
+Meganium made its [[Pokémon Adventures]] debut in ''[[PS148|Lively Lugia (Part 3)]]'', where {{adv|Crystal}}'s {{p|Bayleef}}, Megaree, evolved into one during a battle against {{p|Lugia}}.
+
+[[Ultima]] also owns a Meganium, which first appeared in ''[[PS272|Old Ultima Puts Them to the Test]]''.
+{{-}}
+
+==In the TCG==
+{{main|Meganium (TCG)}}
+
+==Other appearances==
+[[File:UNITE Meganium.png|200px|thumb|Meganium in Pokémon UNITE]]
+===[[Pokémon UNITE]]===
+{{main|Meganium (UNITE)}}
+Meganium is playable through obtaining a Unite License. It is a melee supporter that starts as Chikorita and evolves into Bayleef at level 5, which evolves into Meganium at level 7.
+{{-}}
+
+==Trivia==
+* Bayleef and Meganium are the only {{OBP|Pokémon|species}} to have a one-point difference between their base {{stat|Attack}} and {{stat|Special Attack}} stats.
+* Meganium's [[evolution]]ary line are the only [[first partner Pokémon]] evolutionary line to keep their Japanese voices in the English [[dub]] of the {{pkmn|animated series}}. This is due to them having nearly identical names in English and Japanese (with Meganium even being spelled identically to its official Japanese romanization).
+
+===Concept and development===
+[[File:Spr 2d 154.png|thumb|150px|right|Early design of {{nowrap|Meganium}}]]
+Meganium appeared in the {{game|Gold and Silver|s}} {{pkmn|Gold and Silver Spaceworld '97 demo|Spaceworld '97 demo}}, originally named ハナリュウ ''Hanaryū''.
+
+===Design variations===
+Meganium's design has slightly changed over the years. Its original design in {{g|Gold and Silver Versions}} had orange petals, round green inner petals, and florets around the base of the neck. In {{v|Crystal}}, Meganium's flower was changed to be closer to the modern design, save for a pair of stripes on each petal. These stripes would remain until their removal in {{g|HeartGold and SoulSilver Versions}}.
+
+===Origin===
+Meganium has the appearance of a {{wp|sauropoda|sauropod}}, particularly an ''{{wp|Apatosaurus}}''. Its flower seems to be based on a type of hybrid {{wp|daylily}} (compare to [https://www.montgomeryareadaylilysociety.com/links/pdfs/HistoricalDaylilies3.pdf cultivars] like ''H.'' 'Morning Dawn' and ''H.'' 'Magic Obsession') and its long neck makes it similar to the ''{{wp|Amorphophallus titanum|titan arum}}''. It may also draw inspiration from {{wp|pelargonium|geraniums}}, as suggested by its name. Meganium's design may have also been influenced by ''{{wp|Aachenosaurus}}'', an ancient plant whose fossils were once believed to belong to a dinosaur. Its proportions and face resemble those of the herbivorous {{wp|Galápagos tortoises}}, with its neck flower resembling the way their shells open at the front.
+
+Mega Meganium's layered neck flowers resembles a [[wp:Ruff_(clothing)|ruff]] and [[wp:Jabot_(neckwear)|jabot]]. The flared foliage around its feet may draw inspiration from [[wp:Bloomers|bloomers]] and [[wp:Pantalettes|pantalettes]]. These were all items of clothing popularly worn by Europeans closely associated with [[wp:Regent|regency]] and the [[wp:Clergy|clergy]] during the [[wp:French_Renaissance|French Renaissance]] period. They have also influenced outfits worn by European entertainers such as French {{wp|can-can}} costumes and the Spanish {{wp|traje de flamenca}}. It may also be associated with spring festivals, particularly the {{wp|Seville Fair|Feria de Abril}}, which may parallel Mega Meganium's affinity for sunlight, as the dress's skirt has also been officially described as opening like a flower.<ref>https://visitasevilla.es/en/wp-content/uploads/sites/2/2026/03/ENG_Feria-2026_compressed.pdf</ref> The type of flowers on Mega Meganium's neck is likely inspired by {{wp|impatiens}}, a type of flower that can bloom at any time of day and can even bloom without sunlight, which could explain Mega Meganium's signature ability {{a|Mega Sol}}.
+
+====Name origin====
+Meganium, in English, may be a combination of ''[[wiktionary:mega-#English|mega&#8209;]]'' and ''{{wp|geranium}}''.
+
+Meganium, in Japanese, may be a combination of ''[[wiktionary:メガ|メガ]]'' ''mega&#8209;'' and ''geranium''.
+
+==In other languages==
+{{Other languages|type=grass|type2=grass
+|ja=メガニウム ''Meganium''|jameaning=From ''mega'' and ''{{wp|geranium}}''
+|fr=Méganium|frmeaning=Same as English/Japanese name
+|es=Meganium|esmeaning=Same as English/Japanese name
+|de=Meganie|demeaning=From ''mega'' and ''Geranie'' (geranium)
+|it=Meganium|itmeaning=Same as English/Japanese name
+|ko=메가니움 ''Meganium''|komeaning=Transcription of Japanese name
+|zh_cmn=大竺葵 ''Dàzhúkuí''{{tt|*|Games}}<br>大菊花 ''Dàjúhuā''{{tt|*|Pre-Gen VII Media}}|zh_cmnmeaning=From 大 ''dà'' (big) and 天竺葵 ''tiānzhúkuí'' (geranium)<br>From 大 ''dà'' (big) and 菊花 ''júhuā'' (chrysanthemum)
+|zh_yue=大竺葵 ''Daaihjūkkwàih''{{tt|*|Games}}<br>大菊花 ''Daaihgūkfā''{{tt|*|Pre-Gen VII Media}}|zh_yuemeaning=From 大 ''daai'' (big) and 天竺葵 ''tīnjūkkwàih'' (geranium)<br>From 大 ''daai'' (big) and 菊花 ''gūkfā'' (chrysanthemum)
+|pt_br=Meganium|pt_brmeaning=Same as English/Japanese name
+|hi=मैगेनियम ''Meganium''|himeaning=Transcription of English name
+|ru=Меганиум ''Meganium''|rumeaning=Transcription of English name
+|th=เมกาเนียม ''Mekaniam''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+
+==References==
+<references/>
+==See also==
+* [[Casey's Meganium]]
+* [[Vincent's Meganium]]
+* [[Megaree]]
+* [[Meganium (UNITE)]]
+* [[First partner Pokémon]]
+* [[Illumina phenomenon]]
+* [[Mega Evolution]]
+
+==External links==
+{{Links/2|ndex=0154|name=Meganium|url=meganium}}
+{{Illumina Pokémon}}
+{{Mega Evolution}}
+{{PokémonPrevNext/Head|type=Grass}}
+{{PokémonPrevNext/Pokémon|type=Grass|species=Meganium|prevnum=0153|prev=Bayleef|nextnum=0155|next=Cyndaquil|round=yes}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Mega Evolution Pokédex]]
+[[Category:Pokémon in the Lental Photodex]]
+
+[[de:Meganie]]
+[[es:Meganium]]
+[[fr:Méganium]]
+[[it:Meganium]]
+[[ja:メガニウム]]
+[[zh:大竺葵]]

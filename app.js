@@ -1,11 +1,61 @@
 (async () => {
   const DATA = window.POKEMON_DATA;
+  const existingBoxIds = new Set(DATA.boxes.map(box => box.id));
+  DATA.boxes.push(...(window.POKEMON_FORM_BOXES || []).filter(box => !existingBoxIds.has(box.id)));
   const STORAGE_KEY = 'pokemon-home-tracker-v2';
   const LEGACY_STORAGE_KEY = 'pokemon-home-tracker-v1';
   const FAVOURITES_KEY = 'pokemon-home-tracker-favourites-v1';
   const GAME_FILTER_KEY = 'pokemon-home-tracker-game-filter-v1';
   const FAVOURITE_COLOURS = ['White', 'Grey', 'Black', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Blue', 'Purple', 'Magenta', 'Pink'];
   const STATUS_NAMES = ['missing', 'target', 'caught', 'home'];
+  const GAME_CHOICE_ALIASES = {
+    'sword-expansion-pass': 'expansion-pass',
+    'shield-expansion-pass': 'expansion-pass',
+    'the-hidden-treasure-of-area-zero-scarlet': 'the-hidden-treasure-of-area-zero',
+    'the-hidden-treasure-of-area-zero-violet': 'the-hidden-treasure-of-area-zero'
+  };
+  const gameChoiceId = game => GAME_CHOICE_ALIASES[game] || game;
+  const DLC_GAME_IDS = new Set(['expansion-pass', 'the-hidden-treasure-of-area-zero', 'mega-dimension']);
+  const DLC_DEX_REQUIREMENTS = {
+    'isle-of-armor-viii': 'expansion-pass',
+    'crown-tundra-viii': 'expansion-pass',
+    'kitakami-ix': 'the-hidden-treasure-of-area-zero',
+    'blueberry-ix': 'the-hidden-treasure-of-area-zero',
+    'hyperspace-ix': 'mega-dimension'
+  };
+  const GAME_GROUPS = [
+    { title: 'Generation 1', regions: [
+      ['red', 'red-japan', 'green-japan', 'blue', 'blue-japan', 'yellow']
+    ] },
+    { title: 'Generation 2', regions: [
+      ['gold', 'silver', 'crystal']
+    ] },
+    { title: 'Generation 3', regions: [
+      ['ruby', 'sapphire', 'emerald'], ['firered', 'leafgreen'], ['colosseum', 'xd']
+    ] },
+    { title: 'Generation 4', regions: [
+      ['diamond', 'pearl', 'platinum'], ['heartgold', 'soulsilver', 'pok-walker']
+    ] },
+    { title: 'Generation 5', regions: [
+      ['black', 'white', 'black-2', 'white-2', 'dream-world']
+    ] },
+    { title: 'Generation 6', regions: [
+      ['x', 'y'], ['omega-ruby', 'alpha-sapphire']
+    ] },
+    { title: 'Generation 7', regions: [
+      ['sun', 'moon', 'ultra-sun', 'ultra-moon'], ['lets-go-pikachu', 'lets-go-eevee']
+    ] },
+    { title: 'Generation 8', regions: [
+      ['sword', 'shield', 'expansion-pass'],
+      ['brilliant-diamond', 'shining-pearl'], ['legends-arceus']
+    ] },
+    { title: 'Generation 9', regions: [
+      ['scarlet', 'violet', 'the-hidden-treasure-of-area-zero']
+    ] },
+    { title: 'Generation 10', regions: [
+      ['legends-za', 'mega-dimension']
+    ] }
+  ];
   const REGION_STARTS = new Map([[1, 'Kanto'], [152, 'Johto'], [252, 'Hoenn'], [387, 'Sinnoh'], [494, 'Unova'], [650, 'Kalos'], [722, 'Alola'], [810, 'Galar'], [899, 'Hisui'], [906, 'Paldea']]);
   const FORM_BOX_BY_POKEMON = new Map(DATA.boxes.filter(box => box.id.startsWith('forms-')).flatMap(box => box.pokemon.map(pokemon => [pokemon.id, box.id])));
   const boxesEl = document.querySelector('#boxes');
@@ -19,13 +69,16 @@
   const manageOwnedGames = document.querySelector('#manage-owned-games');
   const nationalSpecies = DATA.boxes.filter(box => box.id.startsWith('dex-')).flatMap(box => box.pokemon);
   const allPokemon = DATA.boxes.flatMap(box => box.pokemon);
-  const locationGameIds = new Set(allPokemon.flatMap(pokemon => Object.keys(pokemon.locationsByGame || {})));
+  const NATIONAL_BOX_BY_POKEMON = new Map(DATA.boxes.filter(box => box.id.startsWith('dex-'))
+    .flatMap(box => box.pokemon.map(pokemon => [pokemon.id, box.id])));
+  const availableGameIds = new Set(allPokemon.flatMap(pokemon => pokemon.games || []).map(gameChoiceId));
   const EVOLUTION_FAMILY_OVERRIDES = new Map([
     ['tyrogue', new Set(['tyrogue', 'hitmonlee', 'hitmonchan', 'hitmontop'])]
   ]);
-  const allGames = DATA.games?.length
-    ? [...DATA.games.filter(game => locationGameIds.has(game)), ...[...locationGameIds].filter(game => !DATA.games.includes(game))]
-    : [...locationGameIds].sort();
+  const listedGames = DATA.games?.length ? DATA.games.map(gameChoiceId) : [];
+  const allGames = listedGames.length
+    ? [...new Set([...listedGames.filter(game => availableGameIds.has(game)), ...availableGameIds])]
+    : [...availableGameIds].sort();
   const speciesIds = new Set(nationalSpecies.map(pokemon => pokemon.id));
   const favouriteGroups = await loadFavouriteGroups();
   const excludedFavouriteGroupIds = new Set(favouriteGroups.filter(group => group.exclude).flatMap(group => group.pokemon || []));
@@ -49,7 +102,28 @@
   let renderedPanels = new Map();
 
   function normalizeSearch(value) { return value.trim().toLowerCase().replace(/\s+/g, ' '); }
-  function titleCaseGame(id) { return id.split('-').map(word => word[0].toUpperCase() + word.slice(1)).join(' '); }
+  function titleCaseGame(id) {
+    const labels = {
+      'legends-za': 'Legends: Z-A', 'legends-arceus': 'Legends: Arceus',
+      'mega-dimension': 'Legends: Z-A DLC: Mega Dimension',
+      'expansion-pass': 'Sword/Shield DLC: Expansion Pass',
+      'the-hidden-treasure-of-area-zero': 'Scarlet/Violet DLC: The Hidden Treasure of Area Zero',
+      'pok-walker': 'Pokéwalker'
+    };
+    return labels[id] || id.split('-').filter(Boolean).map(word => word[0].toUpperCase() + word.slice(1)).join(' ');
+  }
+  function nationalBoxHeading() {
+    if (view !== 'pokedex' || gameFilter.source === 'all') return 'Pokemon Home (National) Pokedex';
+    if (gameFilter.source === 'owned') return 'All Games I Own (National) Pokedex';
+    return `${titleCaseGame(gameFilter.source)} Pokedex`;
+  }
+  function dexEditionLabel(edition) {
+    if (edition === 'pokopia') return 'Pokopia';
+    const match = edition.match(/^(.*)-(i|ii|iii|iv|v|vi|vii|viii|ix)(?:-(original|updated|platinum))?$/);
+    if (!match) return titleCaseGame(edition);
+    const region = match[1].split('-').filter(Boolean).map(word => word[0].toUpperCase() + word.slice(1)).join(' ');
+    return `${region} (Gen ${match[2].toUpperCase()}${match[3] ? `, ${titleCaseGame(match[3])}` : ''})`;
+  }
   function sortGames(games) {
     const order = new Map(allGames.map((game, index) => [game, index]));
     return [...games].sort((first, second) =>
@@ -79,8 +153,9 @@
   function loadGameFilter() {
     try {
       const saved = JSON.parse(localStorage.getItem(GAME_FILTER_KEY)) || {};
-      const owned = Array.isArray(saved.owned) ? sortGames(saved.owned.filter(game => allGames.includes(game))) : [];
-      const legacySpecific = owned.includes(saved.specific) ? saved.specific : '';
+      const owned = Array.isArray(saved.owned) ? sortGames([...new Set(saved.owned.map(gameChoiceId).filter(game => allGames.includes(game)))]) : [];
+      const legacySpecific = owned.includes(gameChoiceId(saved.specific)) && !DLC_GAME_IDS.has(gameChoiceId(saved.specific))
+        ? gameChoiceId(saved.specific) : '';
       const legacyDisabled = saved.enabled === false;
       const source = legacyDisabled
         ? 'all'
@@ -88,8 +163,10 @@
         ? legacySpecific || 'owned'
         : saved.source === 'owned'
           ? 'owned'
-          : allGames.includes(saved.source)
-            ? saved.source
+          : DLC_GAME_IDS.has(gameChoiceId(saved.source))
+            ? 'owned'
+          : allGames.includes(gameChoiceId(saved.source)) && !DLC_GAME_IDS.has(gameChoiceId(saved.source))
+            ? gameChoiceId(saved.source)
             : 'all';
       return {
         source,
@@ -171,7 +248,9 @@
     catch { return {}; }
   }
   function saveState() { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); updateCounts(); }
-  function key(boxId, pokemonId, mode) { return `${boxId}|${pokemonId}|${mode}`; }
+  function key(boxId, pokemonId, mode) {
+    return `${boxId.startsWith('game-') ? NATIONAL_BOX_BY_POKEMON.get(pokemonId) || boxId : boxId}|${pokemonId}|${mode}`;
+  }
   function getStatus(boxId, pokemonId, mode) { return state[key(boxId, pokemonId, mode)] || 0; }
   function syncModeControls() {
     document.querySelectorAll('.mode-control [data-mode]').forEach(button => {
@@ -182,15 +261,39 @@
     if (gameFilter.source === 'all') return null;
     return gameFilter.source === 'owned' ? gameFilter.owned : [gameFilter.source];
   }
-  function pokemonMatchesGameFilter(box, pokemon) {
-    const matchesMissing = !gameFilter.missingOnly || getStatus(box.id, pokemon.id, activeMode) < 2;
-    if (!matchesMissing) return false;
+  function pokemonAvailableInSelectedGames(pokemon) {
     const games = activeFilterGames();
     if (games === null) return true;
-    return games.length > 0 && games.some(game => Object.prototype.hasOwnProperty.call(pokemon.locationsByGame || {}, game));
+    const dlcSources = {
+      sword: ['expansion-pass', 'sword-expansion-pass'],
+      shield: ['expansion-pass', 'shield-expansion-pass'],
+      scarlet: ['the-hidden-treasure-of-area-zero', 'the-hidden-treasure-of-area-zero-scarlet'],
+      violet: ['the-hidden-treasure-of-area-zero', 'the-hidden-treasure-of-area-zero-violet'],
+      'legends-za': ['mega-dimension']
+    };
+    const dlcForGame = {
+      sword: 'expansion-pass', shield: 'expansion-pass',
+      scarlet: 'the-hidden-treasure-of-area-zero', violet: 'the-hidden-treasure-of-area-zero',
+      'legends-za': 'mega-dimension'
+    };
+    return games.length > 0 && games.some(game => {
+      const sources = [game];
+      if (DLC_GAME_IDS.has(game)) {
+        if (game === 'expansion-pass') sources.push('sword-expansion-pass', 'shield-expansion-pass');
+        if (game === 'the-hidden-treasure-of-area-zero') sources.push(
+          'the-hidden-treasure-of-area-zero-scarlet', 'the-hidden-treasure-of-area-zero-violet');
+      } else if (gameFilter.owned.includes(dlcForGame[game])) {
+        sources.push(...(dlcSources[game] || []));
+      }
+      return sources.some(source => {
+        if (!pokemon.games?.includes(source)) return false;
+        const locations = pokemon.locationsByGame?.[source] || [];
+        return !locations.length || locations.some(location => location.trim().toLowerCase() !== 'unobtainable');
+      });
+    });
   }
-  function dexFilterIsActive() {
-    return gameFilter.missingOnly || gameFilter.source !== 'all';
+  function pokemonPassesDexVisibilityFilter(box, pokemon) {
+    return !gameFilter.missingOnly || getStatus(box.id, pokemon.id, activeMode) < 2;
   }
   function imagePath(pokemonId, mode) { return `images/thumbs/${mode}/${pokemonId}.webp`; }
   function artworkPath(pokemonId, mode) { return `images/${mode}/${pokemonId}.png`; }
@@ -356,9 +459,10 @@
     });
 
     const section = button.closest('.box');
-    const remainsVisible = queueStatus !== null || view !== 'pokedex' || pokemonMatchesGameFilter(box, pokemon);
+    const remainsVisible = queueStatus !== null || view !== 'pokedex' || pokemonPassesDexVisibilityFilter(box, pokemon);
 
     if (remainsVisible) button.replaceWith(card(box, pokemon, mode, queueStatus, favouriteMode));
+    else if (box.dexEdition) button.replaceWith(emptySlot());
     else {
       const grid = button.closest('.pokemon-grid');
       button.remove();
@@ -428,8 +532,11 @@
     };
     const locations = Object.entries(pokemon.locationsByGame || {});
     const entries = pokemon.pokedexEntries || [];
-    const regionalDexLabel = Object.entries(pokemon.regionalDexNumbers || {})
-      .map(([dex, number]) => `${titleCaseGame(dex)} #${number}`).join(' · ');
+    const regionalDexLabel = pokemon.dexNumbers
+      ? [`National #${pokemon.dex}`, ...Object.entries(pokemon.dexNumbers)
+        .map(([edition, number]) => `${dexEditionLabel(edition)} #${number}`)].join(' · ')
+      : Object.entries(pokemon.regionalDexNumbers || {})
+        .map(([dex, number]) => `${titleCaseGame(dex)} #${number}`).join(' · ');
     const statDefinitions = [
       ['hp', 'HP'], ['attack', 'Attack'], ['defense', 'Defense'],
       ['special-attack', 'Sp. Atk'], ['special-defense', 'Sp. Def'], ['speed', 'Speed']
@@ -461,7 +568,7 @@
       ${evolutionMarkup}
       ${formGroups.length ? `<section class="pokemon-info-forms-section"><div class="pokemon-info-forms-head"><h3>Collected Forms</h3><div class="pokemon-info-forms-mode"><button type="button" data-forms-mode="regular" class="${mode === 'regular' ? 'active' : ''}">Regular</button><button type="button" data-forms-mode="shiny" class="${mode === 'shiny' ? 'active' : ''}">Shiny</button></div></div><div class="pokemon-info-forms"></div></section>` : ''}
       <section class="pokemon-info-stats-section"><h3>Stats</h3><div class="pokemon-info-stats">${statRows}</div><div class="pokemon-info-metadata">${metadata}</div></section>
-      <section><h3>Available in</h3><div class="pokemon-info-locations">${locations.length ? locations.map(([game, places]) => `<div><strong>${escapeHtml(titleCaseGame(game))}</strong><span>${places.map(titleCaseGame).join(' · ')}</span></div>`).join('') : '<p>Location information unavailable.</p>'}</div></section>
+      <section><h3>Game locations</h3><div class="pokemon-info-locations">${locations.length ? locations.map(([game, places]) => `<div><strong>${escapeHtml(titleCaseGame(game))}</strong><span>${places.map(escapeHtml).join(' · ')}</span></div>`).join('') : '<p>Location information unavailable.</p>'}</div></section>
       <section><h3>Pokédex Entries</h3>${regionalDexLabel ? `<p class="pokemon-info-regional-dex"><strong>Regional Dex</strong> ${escapeHtml(regionalDexLabel)}</p>` : ''}<div class="pokemon-info-entries">${entries.length ? entries.map(entry => `<div><strong>${escapeHtml(titleCaseGame(entry.game))}</strong><span>${escapeHtml(entry.text)}</span></div>`).join('') : '<p>No Pokédex entries available.</p>'}</div></section>
     </div>`;
     const close = () => closePokemonInfo();
@@ -613,6 +720,9 @@
   }
 
   function card(box, pokemon, mode, queueStatus, favouriteMode = false) {
+    if (view === 'pokedex' && activeFilterGames() !== null && !pokemonAvailableInSelectedGames(pokemon)) {
+      return lockedCard(box, pokemon, mode);
+    }
     const status = getStatus(box.id, pokemon.id, mode);
     const button = document.createElement('button');
     button.type = 'button';
@@ -621,6 +731,8 @@
     button.dataset.mode = mode;
     button.draggable = false;
     updateCardVisual(button, pokemon, status, favouriteMode, mode);
+    const dexNumber = cardDexNumber(box, pokemon);
+    if (dexNumber != null) button.insertAdjacentHTML('afterbegin', `<span class="dex-slot-number">${dexNumber}</span>`);
     let longPressTimer = null;
     let longPressHandled = false;
     button.addEventListener('pointerdown', event => {
@@ -646,6 +758,28 @@
       if (longPressHandled) { longPressHandled = false; event.preventDefault(); return; }
       updatePokemonStatus(button, box, pokemon, mode, queueStatus, favouriteMode);
     });
+    return button;
+  }
+
+  function cardDexNumber(box, pokemon) {
+    if (box.dexEdition) return pokemon.dexNumbers?.[box.dexEdition];
+    if (box.id.startsWith('dex-') || box.id.includes('-extra-')) return pokemon.dex;
+    return null;
+  }
+
+  function lockedCard(box, pokemon, mode) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'pokemon locked';
+    button.dataset.boxId = box.id;
+    button.dataset.pokemonId = pokemon.id;
+    button.dataset.mode = mode;
+    button.title = `${pokemon.name}: unavailable in selected games. Open Pokémon information`;
+    button.setAttribute('aria-label', button.title);
+    const dexNumber = cardDexNumber(box, pokemon);
+    button.innerHTML = `${dexNumber != null ? `<span class="dex-slot-number">${dexNumber}</span>` : ''}${imageMarkup(pokemon, mode, 'alt=""')}<span class="lock-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 10V7a5 5 0 0 1 10 0v3"/><rect x="5" y="10" width="14" height="11" rx="2"/><circle cx="12" cy="15.5" r="1"/></svg></span><small>${escapeHtml(pokemon.name)}</small>`;
+    addImageFallbacks(button);
+    button.addEventListener('click', () => showPokemonInfo(pokemon, mode, box));
     return button;
   }
 
@@ -694,6 +828,15 @@
 
   function appendPokemonGridItems(grid, box, pokemon, mode, queueStatus, options, filtered) {
     const columns = 6;
+    if (box.dexEdition) {
+      const byNumber = new Map(pokemon.map(entry => [entry.dexNumbers?.[box.dexEdition], entry]));
+      for (let number = box.dexStart; number < box.dexStart + 30; number++) {
+        const entry = byNumber.get(number);
+        grid.append(entry && pokemonPassesDexVisibilityFilter(box, entry)
+          ? card(box, entry, mode, queueStatus, false) : emptySlot());
+      }
+      return;
+    }
     if (!box.id.startsWith('forms-')) {
       pokemon.forEach(p => grid.append(card(box, p, mode, queueStatus, options.favouriteMode)));
       if (!filtered) for (let i = pokemon.length; i < 30; i++) grid.append(emptySlot());
@@ -802,7 +945,7 @@
     const labelledRegions = new Set();
     for (const box of boxes) {
       if (queueStatus === null) {
-        const filteredPokemon = favouriteMode ? box.pokemon : box.pokemon.filter(pokemon => pokemonMatchesGameFilter(box, pokemon));
+        const filteredPokemon = favouriteMode ? box.pokemon : box.pokemon.filter(pokemon => pokemonPassesDexVisibilityFilter(box, pokemon));
         if (filteredPokemon.length) {
           const regions = box.id.startsWith('dex-')
             ? regionsInPokemon(filteredPokemon).filter(region => {
@@ -811,7 +954,7 @@
               return true;
             })
             : [];
-          panels.push(boxPanel(box, activeMode, null, { pokemon: filteredPokemon, favouriteMode, forceOpen: favouriteMode, showMatchCount: !favouriteMode && dexFilterIsActive(), regions }));
+          panels.push(boxPanel(box, activeMode, null, { pokemon: filteredPokemon, favouriteMode, forceOpen: favouriteMode, showMatchCount: !favouriteMode && gameFilter.missingOnly, regions }));
         }
       }
       else for (const mode of ['regular', 'shiny']) {
@@ -834,6 +977,70 @@
     heading.className = 'box-section-title';
     heading.textContent = title;
     boxesEl.append(heading, ...panels);
+  }
+
+  function appendGameDex(game) {
+    const heading = document.createElement('h2');
+    heading.className = 'box-section-title';
+    heading.textContent = nationalBoxHeading();
+    boxesEl.append(heading);
+    const editions = DATA.gameDexes?.[game] || [];
+    const numberedIds = new Set(nationalSpecies
+      .filter(pokemon => editions.some(edition => pokemon.dexNumbers?.[edition.id]))
+      .map(pokemon => pokemon.id));
+    const sections = [];
+    let hasBox = false;
+    const addPanel = box => {
+      if (!hasBox && (!openKey || !openKey.startsWith(`game-${game}-`))) openKey = box.id;
+      hasBox = true;
+      sections.push(boxPanel(box, activeMode, null));
+    };
+    for (const edition of editions) {
+      const requiredDlc = DLC_DEX_REQUIREMENTS[edition.id];
+      if (requiredDlc && !gameFilter.owned.includes(requiredDlc)) continue;
+      const byStart = new Map();
+      for (const pokemon of nationalSpecies) {
+        const number = pokemon.dexNumbers?.[edition.id];
+        if (!number) continue;
+        const start = Math.floor((number - 1) / 30) * 30 + 1;
+        if (!byStart.has(start)) byStart.set(start, []);
+        byStart.get(start).push(pokemon);
+      }
+      if (!byStart.size) continue;
+      const title = document.createElement('h3');
+      title.className = 'game-dex-title';
+      const count = [...byStart.values()].reduce((total, pokemon) => total + pokemon.length, 0);
+      title.textContent = `${edition.label} Pokedex (${count})`;
+      sections.push(title);
+      for (const start of [...byStart.keys()].sort((a, b) => a - b)) {
+        const box = { id: `game-${game}-${edition.id}-${start}`, title: `${start}–${start + 29}`,
+          pokemon: byStart.get(start), dexEdition: edition.id, dexStart: start };
+        addPanel(box);
+      }
+    }
+    const extra = nationalSpecies.filter(pokemon =>
+      !numberedIds.has(pokemon.id)
+      && pokemon.pokedexEntries?.some(entry => entry.game === game)
+      && pokemonAvailableInSelectedGames(pokemon));
+    if (extra.length) {
+      const title = document.createElement('h3');
+      title.className = 'game-dex-title';
+      title.textContent = `Obtainable outside the regional Pokedex (${extra.length})`;
+      sections.push(title);
+      const byStart = new Map();
+      for (const pokemon of extra) {
+        const start = Math.floor((pokemon.dex - 1) / 30) * 30 + 1;
+        if (!byStart.has(start)) byStart.set(start, []);
+        byStart.get(start).push(pokemon);
+      }
+      for (const start of [...byStart.keys()].sort((a, b) => a - b)) {
+        const box = { id: `game-${game}-extra-${start}`, title: `National ${start}–${start + 29}`,
+          pokemon: byStart.get(start) };
+        addPanel(box);
+      }
+    }
+    boxesEl.append(...sections);
+    if (!hasBox) heading.remove();
   }
 
   function favouriteSlot(label, slot, candidates, category, favouriteLabel = label, chooserAction = openChooser) {
@@ -1236,13 +1443,14 @@
       button.classList.toggle('active', String(gameFilter.missingOnly) === button.dataset.missingOnly);
     });
     gameFilterSource.replaceChildren(
-      new Option('All Pokemon', 'all'),
-      new Option('In Games I Own', 'owned')
+      new Option('Pokemon Home', 'all'),
+      new Option('All Games I Own', 'owned')
     );
-    for (const game of gameFilter.owned) {
+    const selectableOwnedGames = gameFilter.owned.filter(game => !DLC_GAME_IDS.has(game));
+    for (const game of selectableOwnedGames) {
       gameFilterSource.append(new Option(titleCaseGame(game), game));
     }
-    if (gameFilter.source !== 'all' && gameFilter.source !== 'owned' && !gameFilter.owned.includes(gameFilter.source)) {
+    if (gameFilter.source !== 'all' && gameFilter.source !== 'owned' && !selectableOwnedGames.includes(gameFilter.source)) {
       gameFilter.source = 'owned';
       saveGameFilter();
     }
@@ -1267,12 +1475,36 @@
       </div>
     `;
     const list = modal.querySelector('.games-list');
-    for (const game of allGames) {
+    const remaining = new Set(allGames);
+    const gameChoice = game => {
       const owned = gameFilter.owned.includes(game);
       const label = document.createElement('label');
       label.className = `game-choice ${owned ? 'owned' : ''}`;
       label.innerHTML = `<input type="checkbox" value="${game}" ${owned ? 'checked' : ''}><span>${titleCaseGame(game)}</span><b>Owned</b>`;
-      list.append(label);
+      return label;
+    };
+    const appendGeneration = (title, regions) => {
+      const groups = regions.map(region => region.filter(game => remaining.has(game))).filter(region => region.length);
+      if (!groups.length) return;
+      const section = document.createElement('section');
+      section.className = 'games-generation';
+      const heading = document.createElement('h3');
+      heading.textContent = title;
+      section.append(heading);
+      for (const group of groups) {
+        const row = document.createElement('div');
+        row.className = 'games-region';
+        for (const game of group) {
+          row.append(gameChoice(game));
+          remaining.delete(game);
+        }
+        section.append(row);
+      }
+      list.append(section);
+    };
+    for (const group of GAME_GROUPS) appendGeneration(group.title, group.regions);
+    if (remaining.size) {
+      appendGeneration('Other Games', [[...remaining]]);
     }
     const close = () => { modal.remove(); syncGameFilterControls(); render(); };
     list.addEventListener('change', event => {
@@ -1312,11 +1544,14 @@
     if (view === 'favourites') {
       appendFavouriteGroups();
     } else if (view === 'search') {
-      appendSearchGroup('National Pokédex', nationalDex);
+      appendSearchGroup(nationalBoxHeading(), nationalDex);
       appendSearchGroup('Pokémon Forms', forms);
+    } else if (view === 'pokedex' && gameFilter.source !== 'all' && gameFilter.source !== 'owned') {
+      appendGameDex(gameFilter.source);
     } else {
+      if (openKey?.startsWith('game-')) openKey = nationalDex[0]?.id || null;
       const queueStatus = view === 'target' ? 1 : view === 'transfer' ? 2 : null;
-      appendBoxGroup('National Pokédex', nationalDex, queueStatus);
+      appendBoxGroup(nationalBoxHeading(), nationalDex, queueStatus);
       appendBoxGroup('Pokémon Forms', forms, queueStatus);
     }
     const hasBoxes = boxesEl.querySelector('.box') !== null;

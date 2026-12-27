@@ -1,0 +1,353 @@
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/GO|species=Pincurchin}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0870|prev=Falinks|nextnum=0872|next=Snom|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Pincurchin
+|jname=バチンウニ
+|jtranslit=Bachin'uni
+|tmname=Bachinuni
+|ndex=0871
+|type1=Electric
+|category=Sea Urchin
+|height-ftin=1'00"
+|height-m=0.3
+|weight-lbs=2.2
+|weight-kg=1.0
+|abilityn=d
+|ability1=Lightning Rod
+|abilityd=Electric Surge
+|egggroupn=2
+|egggroup1=Water 1
+|egggroup2=Amorphous
+|eggcycles=20
+|evtotal=2
+|evat=2
+|expyield=152
+|lv100exp=1,000,000
+|gendercode=127
+|color=Purple
+|catchrate=75
+|body=10
+|generation=8
+|friendship=50
+}}
+'''Pincurchin''' ([[List of Japanese Pokémon names|Japanese]]: '''バチンウニ''' ''Bachinuni'') is an {{type|Electric}} {{OBP|Pokémon|species}} introduced in [[Generation VIII]].
+
+It is not known to [[Evolution|evolve]] into or from any other Pokémon.
+
+==Biology==
+Pincurchin is an {{wp|echinoderm}} {{OBP|Pokémon|species}} with a black, sea urchin-like body. Its face has two yellow eyes with black, triangle-shaped pupils on each of them, and two yellow circular mouthparts. A line of sharp spines runs down its back, along with two other lines of two spines each on the side of its body. Each spine has a grayish tip which glows yellow when electric current runs through it. 
+
+Pincurchin has five hard teeth, which it uses to feed on seaweed by scraping them off rocks and other surfaces. As its food digests, Pincurchin generates electricity, which it stores in its spines. If one of the spines gets broken off, it will continue to emit electricity for approximately three hours. Pincurchin's yellow mouthparts, in contrast, do not conduct electricity. Pincurchin has a timid and easily frightened disposition and will discharge electricity when startled. This serves well as protection against its natural predator {{p|Mareanie}}. 
+
+In [[Generation IX]], {{m|Zing Zap}} is its [[signature move]].
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Electric}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=353|reg2=Isle of Armor|num2=126|reg3=Crown Tundra|num3=158|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It feeds on seaweed, using its teeth to scrape it off rocks. Electric current flows from the tips of its spines.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It stores electricity in each spine. Even if one gets broken off, it still continues to emit electricity for at least three hours.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=321|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=This Pokémon generates electricity when it digests food. It uses its five hard teeth to scrape seaweed off surfaces and eat it.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=This Pokémon is so timid that even brushing against seaweed will make it discharge electricity in surprise. Its lips do not conduct electricity.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia (Bubbly)|num1=045}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=It feeds on seaweed, using its teeth to scrape it off rocks. Electric current flows from the tips of its spines.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{electric color dark}}; background:#{{electric color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{electric color light}}; background:#{{electric color light}} | [[File:Pokédex Image Pincurchin SV.png|x200px]]
+|-
+| Pincurchin in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Electric}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area={{rt|9|Galar}}<br>[[Giant's Mirror/Dens|Giant's Mirror]], [[Lake of Outrage/Dens|Lake of Outrage]], [[Motostoke Riverbank/Dens|Motostoke Riverbank]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Courageous Cavern]], [[Loop Lagoon]]<br>[[Frigid Sea]] (walking and {{m|Surf}}ing)<br>[[Frostpoint Field/Dens|Frostpoint Field]], [[Giant's Bed/Dens|Giant's Bed]], [[Three-Point Pass/Dens|Three-Point Pass]], [[Frigid Sea/Dens|Frigid Sea]], [[Ballimere Lake/Dens|Ballimere Lake]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=East Province: [[East Province (Area Two)|Area Two]]<br>West Province: [[West Province (Area Two)|Area Two]]<br>North Province: [[North Province (Area One)|Area One]], [[North Province (Area Three)|Area Three]]<br>North Province: [[Glaseado Mountain]] ({{t|Electric}} {{Tera}} [[Type]])<br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Paldea)|Pincurchin|3★}}, {{DL|List of 5★ Tera Raid Battles (Paldea)|Pincurchin|5★}}, {{DL|List of 6★ Tera Raid Battles (Paldea)|Pincurchin|6★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Electric}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area={{DL|Damage Challenge|Training Ticket Exchange}}: {{sync|Hop|Pincurchin}}<br>[[Trainer Lodge]] Friendship Level 100: {{sync|Miriam|Pincurchin}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Electric|lochide=yes}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|17, 30, 40, 50|March 19 to 25, 2020|link=Wild Area News#March 19 to March 25, 2020}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Electric
+|HP=48
+|Attack=101
+|Defense=95
+|SpAtk=91
+|SpDef=85
+|Speed=15
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Electric
+|Normal=100
+|Fighting=100
+|Flying=50
+|Poison=100
+|Ground=200
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=50
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|lightningrod=maybe
+}}
+
+===Learnset===
+Pincurchin is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Pincurchin|Electric|Electric|8}}
+{{learnlist/level9|1|Peck|Flying|Physical|35|100|35}}
+{{learnlist/level9|1|Thunder Shock|Electric|Special|40|100|30||'''}}
+{{learnlist/level9|5|Water Gun|Water|Special|40|100|25}}
+{{learnlist/level9|10|Charge|Electric|Status|—|—|20}}
+{{learnlist/level9|15|Fury Attack|Normal|Physical|15|85|20}}
+{{learnlist/level9|20|Spark|Electric|Physical|65|100|20||'''}}
+{{learnlist/level9|25|Bubble Beam|Water|Special|65|100|20}}
+{{learnlist/level9|30|Recover|Normal|Status|—|—|5}}
+{{learnlist/level9|35|Curse|Ghost|Status|—|—|10}}
+{{learnlist/level9|40|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/level9|45|Poison Jab|Poison|Physical|80|100|20}}
+{{learnlist/level9|50|Zing Zap|Electric|Physical|80|100|10||'''}}
+{{learnlist/level9|55|Acupressure|Normal|Status|—|—|30}}
+{{learnlist/level9|60|Discharge|Electric|Special|80|100|15||'''}}
+{{learnlist/levelf/9|Pincurchin|Electric|Electric|8}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Pincurchin|Electric|Electric|8}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM029|Hex|Ghost|Special|65|100|10}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM045|Venoshock|Poison|Special|65|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM072|Electro Ball|Electric|Special|—|100|10||'''}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM090|Spikes|Ground|Status|—|—|20}}
+{{learnlist/tm9|TM091|Toxic Spikes|Poison|Status|—|—|20}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||'''}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/tm9|TM136|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/tm9|TM142|Hydro Pump|Water|Special|110|80|5}}
+{{learnlist/tm9|TM147|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM173|Charge|Electric|Status|—|—|20}}
+{{learnlist/tm9|TM188|Scald|Water|Special|80|100|15}}
+{{learnlist/tm9|TM202|Pain Split|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM209|Muddy Water|Water|Special|90|85|10}}
+{{learnlist/tm9|TM210|Supercell Slam|Electric|Physical|100|95|15||'''}}
+{{learnlist/tm9|TM211|Electroweb|Electric|Special|55|95|15||'''}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Pincurchin|Electric|Electric|8}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Pincurchin|Electric|Electric|8}}
+{{learnlist/breed9|{{MSP/H|0088|Grimer}}{{MSP/H|0088|Grimer|form=-Alola}}{{MSP/H|0089|Muk}}{{MSP/H|0089|Muk|form=-Alola}}{{MSP/H|0109|Koffing}}{{MSP/H|0110|Weezing}}{{MSP/H|0110-Galar|Weezing}}{{MSP/H|0422|Shellos}}{{MSP/H|0423|Gastrodon}}{{MSP/H|0442|Spiritomb}}{{MSP/H|0607|Litwick}}{{MSP/H|0608|Lampent}}{{MSP/H|0609|Chandelure}}|Memento|Dark|Status|—|100|10|grid=7}}
+{{learnlist/breed9|{{MSP/H|0092|Gastly}}{{MSP/H|0093|Haunter}}{{MSP/H|0094|Gengar}}{{MSP/H|0353|Shuppet}}{{MSP/H|0354|Banette}}{{MSP/H|0442|Spiritomb}}{{MSP/H|0816|Sobble}}{{MSP/H|0817|Drizzile}}{{MSP/H|0818|Inteleon}}{{MSP/H|0938|Tadbulb}}{{MSP/H|0939|Bellibolt}}|Sucker Punch|Dark|Physical|70|100|5|grid=7}}
+{{learnlist/breedf/9|Pincurchin|Electric|Electric|8}}
+
+====Special moves====
+{{learnlist/eventh/9|Pincurchin|Electric|Electric|8}}
+{{learnlist/event9|[[Glaseado Mountain|Wild Tera Pokémon]]|Sucker Punch|Dark|Physical|70|100|5}}
+{{learnlist/event9|[[Glaseado Mountain|Wild Tera Pokémon]]|Surf|Water|Special|90|100|15}}
+{{learnlist/eventf/9|Pincurchin|Electric|Electric|8}}
+
+===Side game data===
+{{Spindata/Head|type=Electric|}}
+{{Spindata/GO|col=6|type=Electric|ndex=0871
+|egg=N/A
+|buddy=5
+|candy=Pincurchin
+|evolution=N/A
+|stamina=134
+|attack=176
+|defense=161
+|fast={{m|Thunder Shock}}, {{m|Water Gun}}, {{m|Poison Jab}}
+|special={{m|Discharge}}, {{m|Thunderbolt}}, {{m|Bubble Beam}}
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Electric
+|ndex=0871
+|dex=Bubbly
+|pokodex=045
+|specialty1=Generate
+|habitatdex=Bubbly
+|habitat1=014
+|habitat1name=Creepy chimney rocks
+|idealhabitat=Humid
+|flavor=Bitter
+|favorite1=Electronics
+|favorite2=Round stuff
+|favorite3=Sharp stuff
+|favorite4=Watching stuff
+|favorite5=Ocean vibes
+}}
+|}
+
+===Evolution data===
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-1
+|type1=Electric
+|pictype=art
+|no1=0871
+|name1=Pincurchin
+|type1-1=Electric}}
+</div>
+
+===Sprites===
+{{Spritebox/Header|type=Electric}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8|ndex=871}}
+<!--{{Spritebox/9|ndex=0871}}-->
+{{Spritebox/HOME|ndex=0871}}
+{{Spritebox/Footer|871|Pincurchin}}
+
+==In animation==
+[[File:Yakata Pincurchin.png|thumb|250px|Pincurchin in {{aniseries|HZ}}]]
+===Main series===
+====Major appearances====
+A Pincurchin appeared in [[HZ149]], under the ownership of [[Yakata]].
+
+====Minor appearances====
+Pincurchin debuted in ''[[JN115|Curtain Up! Fight the Fights!]]'', under the ownership of a {{pkmn|Trainer}}.
+
+A Trainer's Pincurchin appeared in ''[[HZ042|Transform! Hero of the Seas, Palafin]]''.
+
+A Pincurchin appeared in ''[[HZ104|Charcadet's Wish]]''.
+
+A Trainer's Pincurchin appeared in ''[[HZ136|Stellar Finale]]''.
+
+===Pokémon: Twilight Wings===
+Four Pincurchin appeared in ''[[TW04|Early-Evening Waves]]'' as residents of a lake where [[Nessa]] was doing a photo shoot.
+
+===GOTCHA!===
+A Pincurchin briefly appeared in [[GOTCHA!]], under the ownership of [[Hop]].
+{{-}}
+
+==In the manga==
+[[File:Hop Pincurchin Adventures.png|thumb|200px|Pincurchin in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+[[Hop]]'s Pincurchin first appeared in ''[[PASS11|Gulp!! Gulp Pokémon]]'', battling against a wild {{p|Cramorant}}.
+{{-}}
+
+==In the TCG==
+{{main|Pincurchin (TCG)}}
+==Trivia==
+* Pincurchin is the only {{type|Electric}} Pokémon [[List of Pokémon by shape#Pokémon with tentacles or a multiped body|with a multiped body]].
+* Pincurchin has the lowest base {{stat|Speed}} stat of all {{type|Electric}} {{OBP|Pokémon|species}}. 
+=== Merchandise ===
+
+* Pincurchin features alongside {{p|Pyukumuku}} and {{p|Snom}} in a [https://www.pokemoncenter.com/product/710-29974/pyukumuku-pincurchin-and-snom-pokemon-pins-3-pack 3-Pack of Enamel Pins]. 
+* Two motorized Pincurchin plushies were released as part of the [https://www.pokemoncenter.com/product/72-11028-101/pincurchin-munchies-watch-plush Munchies Watch] collection. Their mouths are connected by a green strand of kelp, which stretches when pulled and promptly retracts back inwards. 
+* Pincurchin and Pyukumuku both came included within a 2023 [[Re-Ment|RE-MENT]] Terrarium from the Happy Everyday collection, featuring a beach shore and hibiscus. 
+
+=== Origin ===
+Pincurchin appears to be based on a {{wp|sea urchin}}, especially the {{wp|Echinometra mathaei|burrowing urchin}}. Its behavior may reference the ability that some sea urchins have to inject {{wp|venom}} using their spines as a defense mechanism, although in Pincurchin's case, its spines emit electricity instead. Its yellow mouthparts (orange in its {{Shiny}} coloration) may be a reference to sea urchin roe, which is often yellow or orange in color and is considered a delicacy. Pincurchin may also draw some inspiration from {{wp|pincushion}}s. Its Electric typing may reference the fact that sea urchin fossils were historically associated with lightning in parts of southern England, being a common type of {{wp|thunderstone (folklore)|thunderstone}} and thought to be petrified thunderbolts.
+
+====Name origin====
+Pincurchin may be a combination of ''pincushion'' and ''sea urchin''.
+
+Bachinuni may be a combination of バチン ''bachin'' (onomatopoeia for crackling electricity) and 海胆 ''uni'' (sea urchin). It may also be derived from バフンウニ ''Bafun uni'' (''{{wp|Hemicentrotus|Hemicentrotus pulcherrimus}}''), which is one of the most popular species of sea urchins.
+
+==In other languages==
+{{Other languages|type=Electric|type2=Electric
+|ja=バチンウニ ''Bachinuni''|jameaning=From バチン ''bachin'' (onomatopoeia for crackling electricity) and 海胆 ''uni'' (sea urchin)
+|fr=Wattapik|frmeaning=From ''watt'' and ''piquant'' (spiky)
+|es=Pincurchin|esmeaning=Same as English name
+|de=Britzigel|demeaning=From ''Blitz'' (lightning), ''britzeln'' (buzzing sound), and ''Seeigel'' (sea urchin)
+|it=Pincurchin|itmeaning=Same as English name
+|ko=찌르성게 ''Jjireuseongge''|komeaning=From 찌르다 ''jjireuda'' (to pierce) and 성게 ''seongge'' (sea urchin)
+|zh_cmn=啪嚓海膽 / 啪嚓海胆 ''Pācāhǎidǎn''|zh_cmnmeaning=From 啪嚓啪嚓 ''pācāpācā'' (crackling sound) and 海膽 / 海胆 ''hǎidǎn'' (sea urchin)
+|zh_yue=啪嚓海膽 ''Pāakchaathóidáam''|zh_yuemeaning=From 啪嚓啪嚓 ''pāakchaatpāakchaat'' (crackling sound) and 海膽 ''hóidáam'' (sea urchin)
+|pt_br=Pincurchin|pt_brmeaning=Same as English name
+|hi=ज़ैपर्चिन ''Zapurchin''|himeaning=From ''zap'' and ''urchin'' (sea urchin)
+|th=บาจินอุนิ ''Bachinuni''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+<!--
+==References==
+<references/>-->
+
+==External links==
+{{Links/8|ndex=0871|name=Pincurchin|url=pincurchin}}
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0870|prev=Falinks|nextnum=0872|next=Snom}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Britzigel]]
+[[es:Pincurchin]]
+[[fr:Wattapik]]
+[[it:Pincurchin]]
+[[ja:バチンウニ]]
+[[zh:啪嚓海胆]]

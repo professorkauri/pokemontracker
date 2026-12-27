@@ -1,0 +1,477 @@
+{{PokémonPrevNext/Head|type=Bug|type2=Grass}}
+{{PokémonPrevNext/GO|species=Swadloon}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0540|prev=Sewaddle|nextnum=0542|next=Leavanny|round=none}}
+{{PokémonPrevNext/Disambig|species=Swadloon}}
+|}
+{{Pokémon Infobox
+|name=Swadloon
+|jname=クルマユ
+|tmname=Kurumayu
+|category=Leaf-Wrapped
+|typebox=1
+|type1=Bug
+|type2=Grass
+|abilityn=d
+|ability1=Leaf Guard
+|ability2=Chlorophyll
+|abilityd=Overcoat
+|ndex=0541
+|height-ftin=1'08"
+|height-m=0.5
+|weight-lbs=16.1
+|weight-kg=7.3
+|egggroupn=1
+|egggroup1=Bug
+|eggcycles=15
+|expyield=133
+|lv100exp=1,059,860
+|evtotal=2
+|evde=2
+|gendercode=127
+|color=Green
+|catchrate=120
+|body=04
+|generation=5
+|friendship=70
+}}
+'''Swadloon''' ([[List of Japanese Pokémon names|Japanese]]: '''クルマユ''' ''Kurumayu'') is a dual-type {{2t|Bug|Grass}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It [[Evolution|evolves]] from {{p|Sewaddle}} starting at [[level]] 20 and evolves into {{p|Leavanny}} when [[friendship Evolution|leveled up with high friendship]].
+
+==Biology==
+Swadloon is a round, yellow {{OBP|Pokémon|species}} with two stubby arms inside of a cloak of leaves. It drapes the leaves over itself and draws them closed around its body, so only a large, crescent slit remains for its face to appear. This leafy cloak keeps the Pokémon warm. Under its cloak are darker green, limp leaves that frame the sides of Swadloon's face and trail down on the sides of its body. The top of the cloak has two semicircular leaves that form a V shape. These two head leaves allow Swadloon to detect air movements and feel the surrounding area. On its back are the veins of the leaf as well as a bit at the bottom tip of the cloak resembling a rounded tail. Swadloon lives on the forest floor and converts fallen leaves into nourishment, which helps the surrounding plant life grow.
+
+===Evolution===
+Swadloon evolves from {{p|Sewaddle}} and evolves into {{p|Leavanny}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">{{evobox-3
+|type1=Bug
+|type2=Grass
+|pictype=art
+|no1=0540
+|name1=Sewaddle
+|type1-1=Bug
+|type2-1=Grass
+|evo1=
+|no2=0541
+|name2=Swadloon
+|type1-2=Bug
+|type2-2=Grass
+|evo2=
+|no3=0542
+|name3=Leavanny
+|type1-3=Bug
+|type2-3=Grass}}</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Mystery Dungeon: Gates to Infinity}}: Swadloon is a minor character and one of the residents of [[Post Town]] alongside his mother {{p|Leavanny}} whose best friend is {{p|Lillipup}} and had discovered [[Entercards]] but had to keep hold of them.
+
+===Pokédex entries===
+{{Dex/Header|type=Bug|type2=Grass}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/2|gen=V|reg1=Unova|num1=047|label1={{gameIcon|Bl}}{{gameIcon|W}}:|reg2=Unova|num2=018|label2={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry1|v=Black|t=FFF|entry=Forests where Swadloon live have superb foliage because the nutrients they make from fallen leaves nourish the plant life.}}
+{{Dex/Entry1|v=White|entry=It protects itself from the cold by wrapping up in leaves. It stays on the move, eating leaves in forests.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Preferring dark, damp places, it spends the entire day eating fallen leaves that lie around it.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Forests where Swadloon live have superb foliage because the nutrients they make from fallen leaves nourish the plant life.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It protects itself from the cold by wrapping up in leaves. It stays on the move, eating leaves in forests.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Forests where Swadloon live have superb foliage because the nutrients they make from fallen leaves nourish the plant life.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It protects itself from the cold by wrapping up in leaves. It stays on the move, eating leaves in forests.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Generation VIII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=14|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Swadloon lives quietly at the feet of trees. It prefers eating fallen leaves that have grown soft rather than fresh ones.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Swadloon wraps itself in leaves for protection. It uses the two leaves atop its head to detect air movements and feel out its surroundings.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{grass color dark}}; background:#{{bug color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{bug color light}}; background:#{{bug color light}} | [[File:Pokédex Image Swadloon SV Kitakami.png|x200px]]
+|-
+| Swadloon in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Bug|type2=Grass}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area={{rt|6|Unova}}, [[Lostlorn Forest]]<br>[[Pinwheel Forest]] (inner) ({{DL|Tall grass|dark grass}})}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area={{rt|6|Unova}}, [[Pinwheel Forest]] (inner), [[Lostlorn Forest]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Grass-type Safari|Grass]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Sewaddle}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Sewaddle}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Sewaddle}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Mossfell Confluence]], [[Wistful Fields]]<br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Kitakami)|Swadloon|3★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Bug|type2=Grass}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Treetops: [[Soothing Shore]]}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Arcane Area]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Greenleaf]], [[Chrysalia]]}}
+{{Availability/Entry1|1|v=MD GTI|link=Pokémon Mystery Dungeon: Gates to Infinity|color={{silver color}}|area=[[Silent Tundra]] (Uncharted Road, Gilded Hall), [[Dreamy Island]] (Uncharted Road, Gilded Hall), [[Moonlit Forest]] (Gilded Hall)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Verdant Plaza#Green Hide-and-Seek|Verdant Plaza: Green Hide-and-Seek]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Dragon Hill#Stage 1|Dragon Hill: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Starlight Islands#Time-Leap Plains|Starlight Islands: Time-Leap Plains]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Rowlet Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: [[Pokémon Safari/2015-Feb. 2018#11th release|''Pokémon Safari'']] <small>(11th release)</small>}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Trainer Lodge]] Friendship Level 100: {{sync|Carmine|Swadloon}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Bug|type2=Grass}}
+{{HeldItems/Games2|Black|White|tcolor1=fff|Pokémon Black and White Versions}}
+{{HeldItems/Items1|Mental Herb|5|rows=2}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=fff|Pokémon Black and White Versions 2}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Bug
+|type2=Grass
+|HP=55
+|Attack=63
+|Defense=90
+|SpAtk=50
+|SpDef=80
+|Speed=42}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Bug
+|type2=Grass
+|Normal=100
+|Fighting=50
+|Flying=400
+|Poison=200
+|Ground=25
+|Rock=200
+|Bug=200
+|Ghost=100
+|Steel=100
+|Fire=400
+|Water=50
+|Grass=25
+|Electric=50
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100}}
+
+===Learnset===
+Swadloon is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Swadloon|Bug|Grass|5}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35||}}
+{{learnlist/level9|1|String Shot|Bug|Status|—|95|40||}}
+{{learnlist/level9|1|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/level9|1|Razor Leaf|Grass|Physical|55|95|25||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Protect|Normal|Status|—|—|10||}}
+{{learnlist/level9|22|Struggle Bug|Bug|Special|50|100|20||'''}}
+{{learnlist/level9|29|Endure|Normal|Status|—|—|10||}}
+{{learnlist/level9|31|Sticky Web|Bug|Status|—|—|20||}}
+{{learnlist/level9|36|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/level9|43|Flail|Normal|Physical|—|100|15||}}
+{{learnlist/levelf/9|Swadloon|Bug|Grass|5}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Swadloon|Bug|Grass|5}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM015|Struggle Bug|Bug|Special|50|100|20||'''}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM021|Pounce|Bug|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30||}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15||}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm9|TM132|Baton Pass|Normal|Status|—|—|40||}}
+{{learnlist/tm9|TM137|Grassy Terrain|Grass|Status|—|—|10||}}
+{{learnlist/tm9|TM162|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM182|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM185|Lunge|Bug|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM194|Grassy Glide|Grass|Physical|55|100|20||'''}}
+{{learnlist/tm9|TM211|Electroweb|Electric|Special|55|95|15}}
+{{learnlist/tm9|TM219|Skitter Smack|Bug|Physical|70|90|10||'''}}
+{{learnlist/tmf/9|Swadloon|Bug|Grass|5}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Swadloon|Bug|Grass|5}}
+{{learnlist/breed9|{{MSP/H|0193|Yanma}}{{MSP/H|0469|Yanmega}}{{MSP/H|0207|Gligar}}{{MSP/H|0472|Gliscor}}{{MSP/H|0329|Vibrava}}{{MSP/H|0330|Flygon}}{{MSP/H|0402|Kricketune}}{{MSP/H|0636|Larvesta}}{{MSP/H|0637|Volcarona}}{{MSP/H|0919|Nymble}}{{MSP/H|0920|Lokix}}|Screech|Normal|Status|—|85|40||grid=6}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Snore|Normal|Special|50|100|15|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0742|Cutiefly}}{{MSP/H|0743|Ribombee}}|Switcheroo|Dark|Status|—|100|10|||grid=6}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Synthesis|Grass|Status|—|—|5|||grid=6}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Worry Seed|Grass|Status|—|100|10|||grid=6}}
+{{learnlist/breedf/9|Swadloon|Bug|Grass|5}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Swadloon|Bug|Grass|5}}
+{{learnlist/prevo8null}}
+{{learnlist/prevof/9|Swadloon|Bug|Grass|5}}
+
+===Side game data===
+{{Spindata/Head|type=Bug|type2=Grass}}
+{{Spindata/PSMD|col=6|type=Bug|ndex=541
+|coset=5
+|conto={{p|Tranquill}}
+|recruitment=Rescue
+|P1=I can't take cold weather. It's freezing!
+|P2=I'm feeling light in the head, and... everything feels so c-c-cold...
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Bug
+|att=2
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Bug|ndex=541
+|walk=2.92
+|hp=49
+|attack=72
+|defense=56
+|speed=60
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Bug|ndex=541
+|pad=She came to the [[Arcane Area]] to see a lot of beautiful things to make clothes. Once she sets her mind on something, she is stubborn and never gives up.
+}}
+|-
+{{Spindata/Conquest|col=6|type=Grass|ndex=541
+|HP=2
+|atk=1
+|def=3
+|spd=2
+|range=2
+|move=Razor Leaf
+|ability1=Grass Cloak
+|ability2=Stealth
+|ability3=Shackle
+|evo=Evolves from {{p|Sewaddle}} when its Defense is 60 or higher<br>Evolves into {{p|Leavanny}} when it has a link of 65% or higher |
+|link=[[Ujichika]] and [[Ujihiro]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Bug|ndex=541
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Bug|ndex=541|num=612
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Power of 4+
+|skilldesc=Deals even more damage when you make a match of four.
+|amelia=2
+}}
+|-
+{{Spindata/GO|col=6|type=Bug|ndex=541
+|hatch=N/A
+|buddy=1
+|candy=Sewaddle
+|evocandy=100
+|stamina=146
+|attack=115
+|defense=162
+|fast={{m|Struggle Bug}}, {{m|Bug Bite}}
+|special={{m|Energy Ball}}, {{m|Bug Buzz}}, {{m|Silver Wind}}
+}}
+|}
+
+===Evolution data===
+{{evobox-3
+|type1=Bug
+|type2=Grass
+|pictype=art
+|no1=0540
+|name1=Sewaddle
+|type1-1=Bug
+|type2-1=Grass
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 20}}
+|no2=0541
+|name2=Swadloon
+|type1-2=Bug
+|type2-2=Grass
+|evo2={{bag/s|Rare Candy|SV}} + {{bag/s|Soothe Bell|SV}}<br>{{color2|000|Level|Level up}} with<br>high {{color2|000|friendship}}
+|no3=0542
+|name3=Leavanny
+|type1-3=Bug
+|type2-3=Grass
+}}
+
+===Sprites===
+{{Spritebox/Header|type=Bug|type2=Grass}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=541|no_v2=y}}
+{{Spritebox/6|ndex=541|crop=70}}
+{{Spritebox/7|ndex=541|crop=76}}
+{{Spritebox/NA|gen=VIII|is=yes}}
+<!--{{Spritebox/9|ndex=0541}}-->
+{{Spritebox/HOME|ndex=0541}}
+{{Spritebox/Footer|541|Swadloon}}
+
+==In animation==
+===Main series===
+[[File:Ash Swadloon.png|thumb|250px|Swadloon in {{aniseries|BW}}]]
+====Major appearances====
+=====[[Ash's Swadloon]]=====
+In ''[[BW023|Battling For The Love of Bug-Types!]]'', {{Ash}}'s Sewaddle evolved into a Swadloon during his {{pkmn|battle}} with [[Burgh]], thus also marking the species' debut. He evolved into a Leavanny in ''[[BW074|Battling the Leaf Thieves!]]''.
+
+=====Other=====
+A {{pkmn|Trainer}}'s Swadloon appeared in ''[[BW051|Lost at the Stamp Rally!]]''. [[Erina]]'s {{p|Axew}} mistook Swadloon's Trainer for its own but wound up being tied by its {{m|String Shot}}.
+
+====Minor appearances====
+Multiple Swadloon appeared in ''[[BW054|The Four Seasons of Sawsbuck!]]''.
+
+A Trainer's Swadloon appeared in ''[[BW069|Climbing the Tower of Success!]]''.
+
+Multiple Swadloon appeared in a fantasy in ''[[BW080|Clash of the Connoisseurs!]]''.
+
+In ''[[M15|Kyurem VS. The Sword of Justice]]'', the {{OBP|Swords of Justice|M15}} legend featured multiple Swadloon.
+
+A Swadloon appeared in a flashback in ''[[BW112|Team Plasma's Pokémon Power Plot!]]''.
+
+A Swadloon appeared in ''[[BW114|Saving Braviary!]]''.
+
+A Trainer's Swadloon appeared in ''[[HZ047|Put Your Heart Into It!]]''.
+
+====Pokédex entries====
+{{Animedexheader|Unova}}
+{{Animedexbody|BW023|Swadloon|Ash's Pokédex|Swadloon, the Leaf-Wrapped Pokémon and the [[Evolution|evolved]] form of {{p|Sewaddle}}. Swadloon's body is covered in leaves which protect it from the cold. In forests where Swadloon live, the trees and grass grow very well.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+===Pokémon Evolutions===
+In ''[[PE04|The Plan]]'', two Swadloon briefly appeared in a flashback, in the forest where the young [[N]] was living.
+
+==In the manga==
+[[File:Worker Swadloon Adventures.png|thumb|200px|Swadloon in [[Pokémon Adventures]]]]
+===Pocket Monsters BW: The Heroes of Fire and Thunder===
+A Swadloon appeared in ''[[FAT1|Justice Trainer Shin Appears!]]''.
+
+===Pokémon Adventures===
+In ''[[PS481|Sandstorm]]'', a Swadloon appeared as one of the Pokémon owned by the {{tc|Worker}}s on {{rt|4|Unova}}.
+
+A Swadloon appeared in a fantasy in ''[[PS507|A Misunderstanding]]''.
+
+A Swadloon liberated by [[Team Plasma]] appeared in a flashback in ''[[PS529|Pokédex Lecture]]''.
+
+A {{pkmn|Trainer}}'s Swadloon appeared in ''[[PS539|Frozen World]]''.
+
+==In the TCG==
+{{main|Swadloon (TCG)}}
+
+==Trivia==
+===Origin===
+Swadloon appears to be based on a leaf-rolling insect {{wp|pupa}} or prepupa such as a ''{{wp|Pamphilius}}'' {{wp|sawfly}} caterpillar or a {{wp|Lepidoptera|lepidopteran}} prepupa such as a {{wp|Epargyreus clarus|silver-spotted skipper}}. Many {{wp|Holometabolism|holometabolous}} insects fold leaves over themselves for camouflage and shelter in their immobile pupal stage, eventually use silk to stick the leaves together and form its chrysalis. It also resembles a {{wp|Phylliidae|walking leaf}} and the nest of {{wp|weaver ant}}s. The appearance of Swadloon hiding in its blanket bears some resemblance to the stereotypical portrayal of people suffering from ''{{wp|hikikomori}}'' (acute social anxiety disorder) syndrome in Japanese media. Its Evolution into Leavanny (whose Japanese name is two kana away from "hikikomori") being caused by [[friendship]] may also be a lesson.
+
+====Name origin====
+Swadloon may be a combination of ''swaddle'' (to wrap a baby in cloth) and ''cocoon''.
+
+Kurumayu may be a combination of 包まる ''kurumaru'' (to be wrapped) and 繭 ''mayu'' (cocoon).
+
+==In other languages==
+{{Other languages|type=Bug|type2=Grass
+|ja=クルマユ ''Kurumayu''|jameaning=From 包まる ''kurumaru'' (to be wrapped) or 繭 ''mayu'' (cocoon)
+|fr=Couverdure|frmeaning=From ''couverture'' (blanket) and ''verdure'' (greenery)
+|es=Swadloon|esmeaning=Same as English name
+|de=Folikon|demeaning=From ''folium'' (Latin for "leaf") and ''Kokon'' (cocoon)
+|it=Swadloon|itmeaning=Same as English name
+|ko=두르쿤 ''Durcoon''|komeaning=From 두르다 ''dureuda'' (to wrap around, to wear) and ''cocoon''
+|zh_cmn=寶包繭 / 宝包茧 ''Bǎobāojiǎn''|zh_cmnmeaning=From 寶寶 / 宝宝 ''bǎobao'' (baby), 包 ''bāo'' (to wrap), and 繭 / 茧 ''jiǎn'' (cocoon)
+|zh_yue=寶包繭 ''Bóubāaugáan''|zh_yuemeaning=From 寶寶 ''bóubóu'' (baby), 包 ''bāau'' (to wrap), and 繭 ''gáan'' (cocoon)
+|pt_br=Swadloon|pt_brmeaning=Same as English name
+|hi=लिपटाकून ''Liptacoon''|himeaning=From लिपटा ''lipta'' (wrapped) and ''cocoon''
+|ru=Свадлун ''Svadlun''|rumeaning=Transcription of English name
+|th=คูรูมายุ ''Khurumayu''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Ash's Swadloon]]
+==References==
+<references/>
+==External links==
+{{Links/5|ndex=0541|name=Swadloon|url=swadloon}}
+
+{{PokémonPrevNext/Head|type=Bug|type2=Grass}}
+{{PokémonPrevNext/Pokémon|type=Bug|prevnum=0540|prev=Sewaddle|nextnum=0542|next=Leavanny}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon that evolve by friendship]]
+
+[[de:Folikon]]
+[[es:Swadloon]]
+[[fr:Couverdure]]
+[[it:Swadloon]]
+[[ja:クルマユ]]
+[[zh:宝包茧]]

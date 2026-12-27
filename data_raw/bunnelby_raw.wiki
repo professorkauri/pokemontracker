@@ -1,0 +1,418 @@
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/GO|species=Bunnelby}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0658|prev=Greninja|nextnum=0660|next=Diggersby|round=none}}
+{{PokémonPrevNext/Disambig|species=Bunnelby}}
+|}
+{{Pokémon Infobox
+|name=Bunnelby
+|jname=ホルビー
+|jtranslit=Horubī
+|tmname=Horubee
+|category=Digging
+|typebox=1
+|type1=Normal
+|ndex=0659
+|height-ftin=1'04"
+|height-m=0.4
+|weight-lbs=11.0
+|weight-kg=5.0
+|abilityn=d
+|ability1=Pickup
+|ability2=Cheek Pouch
+|abilityd=Huge Power
+|egggroupn=1
+|egggroup1=Field
+|gendercode=127
+|eggcycles=15
+|evtotal=1
+|evsp=1
+|expyield=47
+|lv100exp=1,000,000
+|color=Brown
+|catchrate=255
+|body=06
+|generation=6
+|friendship=70
+}}
+'''Bunnelby''' ([[List of Japanese Pokémon names|Japanese]]: '''ホルビー''' ''Horubee'') is a {{type|Normal}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] into {{p|Diggersby}} starting at level 20.
+
+==Biology==
+Bunnelby is a small, gray, rabbit-like {{OBP|Pokémon|species}}. The tips of its large ears are dark brown and have three finger-like sections each. It has black eyes, a small pink nose, prominent round cheeks, two tiny whiskers on each cheek, and large upper incisors. Its neck is surrounded by a ruff of stiff, brown fur. There are small brown spots on its hind legs and it has brown toes. It also has a fluffy gray tail. 
+
+Bunnelby's hand-like ears are strong enough to shovel dirt and chop tree roots. It can dig a nest up to 33 feet in just one night. Bunnelby are known to dig throughout the whole night without even stopping to rest. Bunnelby is very sensitive when it comes to danger. {{p|Corviknight}} is a natural predator of Bunnelby. Should it hear Corviknight's flapping, it will quickly dig a hole to hide underground.
+
+===Evolution===
+Bunnelby evolves into {{p|Diggersby}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=normal
+|pictype=art
+|no1=0659
+|name1=Bunnelby
+|type1-1=Normal
+|evo1=
+|no2=0660
+|name2=Diggersby
+|type1-2=Normal
+|type2-2=Ground}}
+</div>
+
+==Game data==
+===NPC appearances===
+*{{g|Super Mystery Dungeon}}: Bunnelby is in charge of underground explorations in the [[Expedition Society]].
+
+===Pokédex entries===
+{{Dex/Header|type=Normal}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=010|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=They use their large ears to dig burrows. They will dig the whole night through.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It has ears like shovels. Digging holes strengthens its ears so much that they can sever thick roots effortlessly.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=They use their large ears to dig burrows. They will dig the whole night through.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It has ears like shovels. Digging holes strengthens its ears so much that they can sever thick roots effortlessly.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=048|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It excels at digging holes. Using its ears, it can dig a nest {{tt|33 feet|10 meters}} deep in one night.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It's very sensitive to danger. The sound of Corviknight's flapping will have Bunnelby digging a hole to hide underground in moments.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=013|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=They use their large ears to dig burrows. They will dig the whole night through without rest.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=normal}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Route]]s {{rtn|2|kalos}}, {{rtn|3|kalos}}, {{rtn|5|kalos}}, and {{rtn|22|kalos}}}}
+{{Availability/Entry2/None||v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area= [[Rolling Fields]], [[Dappled Grove]], [[West Lake Axewell]], [[East Lake Axewell]], [[North Lake Miloch]], [[Giant's Cap]]<br>[[Rolling Fields/Dens|Rolling Fields]], [[East Lake Axewell/Dens|East Lake Axewell]], [[Motostoke Riverbank/Dens|Motostoke Riverbank]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Vert District]]:''' [[Vert Sector 4]], [[Vert Sector 6]], [[Vert Sector 8]], [[Wild Zone 1]]<br>'''[[Bleu District]]:''' [[Bleu Sector 3]], [[Bleu Sector 6]], [[Bleu Sector 8]], [[Wild Zone 5]]<br>'''[[Magenta District]]:''' [[Magenta Sector 7]], [[Magenta Sector 8]]<br>'''[[Rouge District]]:''' [[Rouge Sector 2]], [[Rouge Sector 8]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]] (only one alpha, during [[Mission (Legends: Z-A)#Side missions|Side Mission 001]])<br>'''[[Jaune District]]:''' [[Jaune Sector 6]], [[Jaune Sector 7]], [[Jaune Sector 11]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★, 2★ & 3★ [[List of Normal-type hyperspace wild zones|Normal-type wild zones]], 3★ [[List of Ground-type hyperspace wild zones|Ground-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Renegade Meadow#Stage 3|Renegade Meadow: Stage 3]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dark Land#Forgotten Forest|Dark Land: Forgotten Forest]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Aegislash Sea]], [[Zygarde Sea]], [[Greninja Sea]], [[Zygarde Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Laboratory of Ecology and Natural Sciences|Research Camp]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Violeta Palace|Violeta Palace: Stage 388]]}}
+|}
+|}
+{{Availability/Footer}}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Normal
+|HP=38
+|Attack=36
+|Defense=38
+|SpAtk=32
+|SpDef=36
+|Speed=57}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Normal
+|Normal=100
+|Fighting=200
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=100
+|Ghost=0
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|normal=yes
+|newghost=1
+}}
+
+===Learnset===
+Bunnelby is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Bunnelby|Normal|Normal|6}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4||'''}}
+{{learnlist/levelZA|1|10|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|7|10|Mud Shot|Ground|Special|55|6||''}}
+{{learnlist/levelZA|14|17|Quick Attack|Normal|Physical|30|3||'''}}
+{{learnlist/levelZA|24|27|Brutal Swing|Dark|Physical|60|6}}
+{{learnlist/levelZA|28|31|Dig|Ground|Physical|80|12||''}}
+{{learnlist/levelZA|32|35|Bounce|Flying|Physical|85|12}}
+{{learnlist/levelZA|36|39|Take Down|Normal|Physical|90|8||'''}}
+{{learnlist/levelZA|40|43|Super Fang|Normal|Physical|—|9}}
+{{learnlist/levelZA|44|47|Earthquake|Ground|Physical|100|10||''}}
+{{learnlist/levelf/9|Bunnelby|Normal|Normal|6}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Bunnelby|Normal|Normal|6}}
+{{learnlist/tmZA|TM001|Headbutt|Normal|Physical|70|7||'''}}
+{{learnlist/tmZA|TM004|Rock Smash|Fighting|Physical|40|6}}
+{{learnlist/tmZA|TM010|Brick Break|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM011|Bulk Up|Fighting|Status|—|18}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12||''}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM036|Rock Tomb|Rock|Physical|60|10}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6||''}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM052|Earth Power|Ground|Special|90|8||''}}
+{{learnlist/tmZA|TM053|Sludge Bomb|Poison|Special|90|7}}
+{{learnlist/tmZA|TM058|Iron Head|Steel|Physical|80|8}}
+{{learnlist/tmZA|TM065|Stone Edge|Rock|Physical|100|10}}
+{{learnlist/tmZA|TM069|Earthquake|Ground|Physical|100|10||''}}
+{{learnlist/tmZA|TM073|Surf|Water|Special|90|8}}
+{{learnlist/tmZA|TM078|Bulldoze|Ground|Physical|60|6||''}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM086|Wild Charge|Electric|Physical|90|8}}
+{{learnlist/tmZA|TM088|Spikes|Ground|Status|—|7}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7||'''}}
+{{learnlist/tmf/9|Bunnelby|Normal|Normal|6}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg colorless color}}; border: 3px solid #{{tcg colorless color dark}}"
+|-
+! style="background: #{{tcg colorless color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg colorless color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Rototiller}}
+| style="background:#fff; {{roundybr|5px}}" | [[Bunnelby (Primal Clash 121)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Normal}}
+{{Spindata/PSMD|col=6|type=Normal|ndex=659
+|coset=5
+|conto={{p|Archen}}, {{p|Swirlix}}
+|recruitment=Complete the epilogue story
+|P1=I'll give it my all! I can dig holes. Think that might come in handy during an adventure?
+|P2=This is an uphill struggle, but I won't quit, because I belong to the [[Expedition Society]]!
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Normal|ndex=659
+|walk=2.08
+|hp=44
+|attack=63
+|defense=44
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Normal|ndex=659
+|power=1
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Normal|ndex=659|num=545
+|min=30
+|max=85
+|raisemaxlevel=5
+|skill=Cloud Clear
+|skilldesc=Clears away one black-cloud disruption without fail.
+}}
+|-
+{{Spindata/GO
+| col = 6
+| type = Normal
+| ndex = 659
+| hatch = 2 km
+| buddy = 1
+| candy = Bunnelby
+| evocandy = 50
+| stamina = 116
+| attack = 68
+| defense = 72
+| fast = {{m|Mud-Slap}}, {{m|Quick Attack}}
+| special = {{m|Dig}}, {{m|Bulldoze}}, {{m|Earthquake}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Normal|ndex=659|pdex=032
+|dex=If you see any holes in the ground at the [[Laboratory of Ecology and Natural Sciences|research camp]], you can bet Bunnelby dug them. Its huge shovel-like ears let it dig a tremendous amount of soil in one go.}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=normal
+|pictype=art
+|no1=0659
+|name1=Bunnelby
+|type1-1=Normal
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 20}}
+|no2=0660
+|name2=Diggersby
+|type1-2=Normal
+|type2-2=Ground}}
+
+===Sprites===
+{{Spritebox/Header|type=normal}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6|ndex=659|crop=91}}
+{{Spritebox/7|ndex=659|crop=90}}
+{{Spritebox/8|ndex=659}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0659}}
+{{Spritebox/Footer|659|Bunnelby}}
+
+==In animation==
+[[File:Goh Bunnelby.png|thumb|250px|Bunnelby in the {{aniseries|JN}}]]
+===Main series===
+====Major appearances====
+=====[[Clemont's Bunnelby]]=====
+Bunnelby debuted in ''[[XY001|Kalos, Where Dreams and Adventures Begin!]]'', under the ownership of {{an|Clemont}}. In ''[[XY088|A Trip Down Memory Train!]]'', he was revealed to have {{pkmn2|caught}} him after saving him from a {{pkmn2|wild}} {{p|Diggersby}}. In ''[[JN103|The Future is Now, Thanks to Strategy!]]'', he was revealed to have evolved into a Diggersby.
+
+=====Other=====
+In ''[[JN042|Sword and Shield, Slumbering Weald!]]'', [[Goh]] caught a {{DL|List of Goh's Pokémon|Bunnelby}} that had stolen one of his scones in [[Galar]]. It has since then made further appearances in {{aniseries|JN}}.
+
+====Minor appearances====
+A {{pkmn|Trainer}}'s Bunnelby appeared in ''[[XY025|Climbing the Walls!]]''.
+
+A Bunnelby appeared in a flashback or a fantasy in ''[[XY035|The Forest Champion!]]''.
+
+A wild Bunnelby appeared in ''[[XY140|Till We Compete Again!]]''
+
+Two Trainers' Bunnelby appeared in ''[[XYS05|The Legend of X, Y, and Z!]]'', with one of them appearing during a flashback.
+
+Three Bunnelby appeared in ''[[JN005|Mind-Boggling Dynamax!]]'', with two under the ownership of different Trainers and the third being wild. The Trainers' Bunnelby were seen on the train heading to the [[Wild Area]], while the wild one was among the Pokémon seen in the Wild Area.
+
+A Trainer's Bunnelby appeared in ''[[JN008|The Sinnoh Iceberg Race!]]''.
+
+In ''[[JN047|Crowning the Chow Crusher!]]'', a Trainer's Bunnelby competed in the [[Pokémon Grand Eating Contest]].
+
+A Trainer's Bunnelby appeared in ''[[HZ058|Food Fit for a Kingambit!]]''.
+
+A Trainer's Bunnelby appeared in ''[[HZ112|Mega Evolution - Roy]]''.
+
+A Trainer's Bunnelby appeared in [[HZ142]].
+
+====Pokédex entries====
+{{Animedexheader|Galar}}
+{{Animedexbody|JN042|Bunnelby|Goh's Rotom Phone|Bunnelby, the Digging Pokémon. A {{t|Normal}} type. Sensitive to danger, if Bunnelby hears the sound of a {{p|Corviknight}}'s wings, it can dig a hole to hide in almost immediately.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===POKÉTOON===
+A Bunnelby appeared in ''[[PT20|Sing! Dance! Altaria!]]'', under the ownership of a {{pkmn|Trainer}}.
+
+==In the manga==
+[[File:Bunnelby Adventures.png|thumb|100px|Bunnelby in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Bunnelby debuted in ''[[PS550|X-actly What They Wanted]]'', where it was seen running with its {{pkmn|Trainer}} from the {{pkmn|battle}} between {{p|Xerneas}} and {{p|Yveltal}}.
+
+In ''[[PS553|Sylveon Enchants]]'', a Bunnelby was with a female {{tc|Rising Star}} at the Mini-game Corner.
+
+A Bunnelby appeared in ''[[PS592|Zygarde Agitated]]''.
+
+In ''[[PASS04|Zap!! A Rising Beam of Light]]'', multiple wild Bunnelby were in the [[Wild Area]].
+{{-}}
+
+==In the TCG==
+{{main|Bunnelby (TCG)}}
+
+==Trivia==
+<!--* Bunnelby was designed by [[Lee HyunJung]].{{fact}} - Do not unhide until a source is found, thank you-->
+
+===Concept and development===
+<gallery>
+Bunnelby XY concept art.png|[[:a:Category:Concept art from Pokémon X and Y|Concept art]] featuring Bunnelby from {{g|X and Y}}
+</gallery>
+
+===Origin===
+Bunnelby seems to be based on a {{wp|rabbit}}. Its ability to use its ears as digging tools to excavate through earth and roots may be a reference to {{wp|trowel}}s or {{wp|shovel}}s. Additionally, its red eyes and white ear tips in its Shiny form may be based on albinism.
+
+====Name origin====
+Bunnelby may be a combination of ''bunny'' and ''tunnel''. It may also involve ''{{wp|wallaby}}'' or ''baby''.
+
+Horubee may be a combination of 掘る ''horu'' (to dig) or ''hole'', ''rabbit'', and possibly ''wallaby'' or ''baby''.
+
+==In other languages==
+{{Other languages|type=Normal|type2=Normal
+|ja=ホルビー ''Horubee''|jameaning=From 掘る ''horu'' (to dig), ''hole'', ''rabbit'', and possibly ''{{wp|wallaby}}''
+|fr=Sapereau|frmeaning=From ''saper'' (erode) and ''lapereau'' (young rabbit)
+|es=Bunnelby|esmeaning=Same as English name
+|de=Scoppel|demeaning=From ''scoop'' and ''hoppeln'' (to hop)
+|it=Bunnelby|itmeaning=Same as English name
+|ko=파르빗 ''Parbit''|komeaning=From 파다 ''pada'' (to dig) and ''rabbit''
+|zh_cmn=掘掘兔 ''Juéjuétù''|zh_cmnmeaning=From 掘 ''jué'' (to dig) and 兔 ''tù'' (rabbit)
+|zh_yue=掘掘兔 ''Gwahtgwahttou''|zh_yuemeaning=From 掘 ''gwaht'' (to dig) and 兔 ''tou'' (rabbit)
+|pt_br=Bunnelby|pt_brmeaning=Same as English name
+|hi=डिगिबिट ''Diggybit''|himeaning=From ''dig'' and ''rabbit''
+|ru=Баннелби ''Bannelbi''|rumeaning=Transcription of English name
+|th=โฮรุบี ''Horubi''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Clemont's Bunnelby]]
+* [[Expedition Society]]
+
+==External links==
+{{Links/6|ndex=0659|name=Bunnelby|url=bunnelby}}
+
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0658|prev=Greninja|nextnum=0660|next=Diggersby}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Lental Photodex]]
+
+[[de:Scoppel]]
+[[es:Bunnelby]]
+[[fr:Sapereau]]
+[[it:Bunnelby]]
+[[ja:ホルビー]]
+[[zh:掘掘兔]]

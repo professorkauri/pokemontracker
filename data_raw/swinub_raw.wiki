@@ -1,0 +1,698 @@
+{{PokémonPrevNext/Head|type=Ice|type2=Ground}}
+{{PokémonPrevNext/GO|species=Swinub}}
+{{PokémonPrevNext/Pokémon|type=Ice|prevnum=0219|prev=Magcargo|nextnum=0221|next=Piloswine|round=none}}
+{{PokémonPrevNext/Disambig|species=Swinub}}
+|}
+{{Pokémon Infobox
+|name=Swinub
+|jname=ウリムー
+|jtranslit=Urimū
+|tmname=Urimoo
+|ndex=0220
+|typebox=1
+|type1=Ice
+|type2=Ground
+|category=Pig
+|height-ftin=1'04"
+|height-m=0.4
+|weight-lbs=14.3
+|weight-kg=6.5
+|abilityn=d
+|ability1=Oblivious
+|ability2=Snow Cloak
+|ability2note=<sup>{{color2|000|Generation IV|Gen IV+}}</sup>
+|abilityd=Thick Fat
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|evtotal=1
+|evat=1
+|expyield=50
+|oldexp=78
+|lv100exp=1,250,000
+|gendercode=127
+|color=Brown
+|catchrate=225
+|body=08
+|generation=2
+|friendship=70
+}}
+'''Swinub''' ([[List of Japanese Pokémon names|Japanese]]: '''ウリムー''' ''Urimoo'') is a dual-type {{2t|Ice|Ground}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s into {{p|Piloswine}} starting at [[level]] 33, which evolves into {{p|Mamoswine}} when [[level]]ed up while knowing {{m|Ancient Power}}.
+
+==Biology==
+Swinub is a small {{wp|swine|porcine}} {{OBP|Pokémon|species}}. Living in frigid temperatures, Swinub is covered in dense, brown, striped hair to keep it warm. The hair is so shaggy that it often covers its tuft-like small legs, making it appear like a legless lump. Swinub's eyes appear as if they are perpetually closed.
+
+The only time that Swinub's eyes have been seen open was in [[Pokémon Adventures]], during the battle between [[Pryce]] and [[Erika]] in ''[[PS163|Bringing up Bellossom]]'', when Pryce ordered his Swinub to dodge Erika's {{p|Skiploom}}'s attack.
+
+Swinub uses its pink, pig-like nose to dig through mud and snow, looking for anything edible. In [[Hisui]], ancient people relied on Swinub a lot because of this skill. Occasionally, it will come across hot springs while scouring the ground. Its favorite food is a type of mushroom that grows beneath dead grass, though it also eats Berries. When a Swinub finds an attractive smell, it will run desperately to find out the source of the aroma. It inhabits cold places, such as {{DL|List of Pokémon by habitat|Cave Pokémon|icy caves}}, mountainous regions, and frozen tundra.
+
+<gallery>
+Swinub eyes Adventures.png|Swinub's eyes in Pokémon Adventures
+Swinub feet.png|Swinub's feet
+</gallery>
+
+===Evolution===
+Swinub evolves into {{p|Piloswine}}, which evolves into {{p|Mamoswine}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Ice
+|type2=Ground
+|no1=0220
+|name1=Swinub
+|type1-1=Ice
+|type2-1=Ground
+|evo1=
+|no2=0221
+|name2=Piloswine
+|type1-2=Ice
+|type2-2=Ground
+|evo2=
+|no3=0473
+|name3=Mamoswine
+|type1-3=Ice
+|type2-3=Ground
+}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Ice|type2=Ground}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=191}}
+{{Dex/Entry1|v=Gold|entry=It rubs its snout on the ground to find and dig up food. It sometimes discovers hot springs.}}
+{{Dex/Entry1|v=Silver|entry=If it smells something enticing, it dashes headlong off to find the source of the aroma.}}
+{{Dex/Entry1|v=Crystal|entry=It uses the tip of its nose to dig for food. Its nose is so tough that even frozen ground poses no problem.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=It rubs its snout on the ground to find and dig up food. It sometimes discovers hot springs. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>If it smells something enticing, it dashes headlong off to find the source of the aroma. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Swinub</sc> roots for food by rubbing its snout against the ground. Its favorite food is a mushroom that grows under the cover of dead grass. This {{ScPkmn}} occasionally roots out hot springs.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=It roots for food by rubbing its snout against the ground. Its favorite food is a mushroom that grows under dried grass. It occasionally roots out hot springs.}}
+{{Dex/Entry1|v=FireRed|entry=If it smells something enticing, it dashes off headlong to find the source of the aroma.}}
+{{Dex/Entry1|v=LeafGreen|entry=It rubs its snout on the ground to find and dig up food. It sometimes discovers hot springs.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=203|label1={{gameIcon|Pt}}:|reg2=Johto|num2=195}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=It loves eating mushrooms that grow under dead grass. It also finds hot springs while foraging.}}
+{{Dex/Entry1|v=Platinum|entry=It has a very sensitive nose. It can locate mushrooms, berries, and even hot springs buried under ice.}}
+{{Dex/Entry1|v=HeartGold|entry=It rubs its snout on the ground to find and dig up food. It sometimes discovers hot springs.}}
+{{Dex/Entry1|v=SoulSilver|entry=If it smells something enticing, it dashes off headlong to find the source of the aroma.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=258|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It has a very sensitive nose. It can locate mushrooms, berries, and even hot springs buried under ice.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Rooting the tip of its snout into the ground, it searches for food. Sometimes it even digs up a hot spring.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=076|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It rubs its snout on the ground to find and dig up food. It sometimes discovers hot springs.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=If it smells something enticing, it dashes off headlong to find the source of the aroma.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Swinub roots for food by rubbing its snout against the ground. Its favorite food is a mushroom that grows under the cover of dead grass. This Pokémon occasionally roots out hot springs.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=075|reg2=Isle of Armor|reg3=Crown Tundra|num3=007|reg4=Sinnoh|reg5=Hisui|num5=212}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It rubs its snout on the ground to find and dig up food. It sometimes discovers hot springs.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=If it smells something enticing, it dashes off headlong to find the source of the aroma.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It loves eating mushrooms that grow under dead grass. It also finds hot springs while foraging.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Swinub excels at sniffing out mushrooms buried beneath grass or snow. Since ancient times, the people of Hisui have often relied upon this skill.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=50|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It searches for food by digging into the ground with its snout. Even frozen ground doesn't give it any trouble.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It rubs its snout against the ground, digging through the soil as it searches for food. Sometimes it digs up hot springs.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{ground color dark}}; background:#{{ice color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{ground color dark}}; background:#{{ice color light}}; {{roundy|5px}};" | [[File:Pokédex Image Swinub SV Kitakami.png|x200px]]
+|-
+| Swinub in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Ice|type2=Ground}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Ice Path]]}}
+{{Availability/Entry1|v=Crystal|area=[[Ice Path]]{{Sup/t|M}}{{Sup/t|D}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1/None|v=Emerald}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Icefall Cave]]}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Phenac City]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area={{rt|217|Sinnoh}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry1|v=Platinum|area={{rt|217|Sinnoh}}, [[Acuity Lakefront]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Ice Path]]}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+{{Availability/Entry1|v=Pokéwalker|color=FF3333|link=Pokéwalker|area={{pw|Icy Mountain Rd.}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{pkmn|breeding|Breed}} {{p|Piloswine}} or {{p|Mamoswine}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area={{pkmn|breeding|Breed}} {{p|Piloswine}} or {{p|Mamoswine}}}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Icy Cave}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{pkmn|breeding|Breed}} {{p|Piloswine}} or {{p|Mamoswine}}}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Tapu Village]] ({{DL|QR Scanner|Island Scan}}){{dotw|Mo}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Tapu Village]] ({{DL|QR Scanner|Island Scan}}){{dotw|Mo}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|v=Sword|t=FFF|area=[[Rolling Fields]], [[Giant's Seat]], [[Giant's Mirror]], [[Hammerlocke Hills]]<br>[[Dusty Bowl/Dens|Dusty Bowl]], [[Stony Wilderness/Dens|Stony Wilderness]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Shield|t=FFF|area=[[Rolling Fields]], [[Giant's Seat]], [[Giant's Mirror]], [[Hammerlocke Hills]], [[Dusty Bowl]]<br>[[Dusty Bowl/Dens|Dusty Bowl]], [[Stony Wilderness/Dens|Stony Wilderness]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Sword Expansion Pass|color={{sword color dark}}|t=fff|link=Pokémon Sword and Shield Expansion Pass|area=[[Slippery Slope]]}}
+{{Availability/Entry1|v=Shield Expansion Pass|color={{shield color dark}}|t=fff|link=Pokémon Sword and Shield Expansion Pass|area=[[Slippery Slope]]<br>[[Slippery Slope/Dens|Slippery Slope]], [[Giant's Bed/Dens|Giant's Bed]], [[Snowslide Slope/Dens|Snowslide Slope]], [[Frigid Sea/Dens|Frigid Sea]] ([[Max Raid Battle]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area={{rt|217|Sinnoh}} ([[Mass outbreak|Swarm]])<br>[[Grand Underground]] - [[Icy Cave]], [[Swampy Cave]], [[Whiteout Cave]], [[Glacial Cavern]], [[Bogsunk Cavern]]}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Crimson Mirelands]]:''' massive [[mass outbreak]]s<br>'''[[Alabaster Icelands]]:''' [[Avalanche Slopes]], [[Bonechill Wastes]] (additional&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]] nearby), near [[Arena's Approach]], [[Avalugg's Legacy]], massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Reveler's Road]], [[Kitakami Hall]], [[Mossfell Confluence]], [[Oni Mountain]], [[Oni's  Maw]], [[Chilling Waterhead]]<br>[[Tera Raid Battle]]s ({{DL|List of 2★ Tera Raid Battles (Kitakami)|Swinub|2★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Ice|type2=Ground}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Channel|color={{water color}}|area=[[Mt. Snowfall]]}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[SOL Laboratory 3]], Endless Level 34, Forever Level 4, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Sinister Woods]] (1F-3F), [[Wish Cave]] (17F-25F)}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Panula Cave]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Crevice Cave]] (B1F-B10F, Lower Crevice Cave B1F-B4F), [[Final Maze]] (B1F-B48F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Crevice Cave]] (B1F-B10F, Lower Crevice Cave B1F-B4F), [[Final Maze]] (B1F-B48F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Crysta Cave]]}}
+<!--{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=}}-->
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Layuda Island]], [[Ice Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Glacier: [[Frozen Tundra]]}}
+{{Availability/Entry1|1|v=MD GTI|link=Pokémon Mystery Dungeon: Gates to Infinity|color={{silver color}}|area=[[Mountain Pass]] (1F-7F), [[Inflora Forest]], [[Breezy Meadow]] (1F-8F), [[Tempting Path]] (1F-9F), [[Crags of Lament]] (1F-9F), [[Silent Tundra]] (Uncharted Road), [[Rusty Mountain]] (Gilded Hall), [[Jaws of the Abyss]] (Uncharted Road, Gilded Hall), [[Smoking Mountain]] (Uncharted Road, Gilded Hall)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Frenzy Square#Race against the Clock|Frenzy Square: Race against the Clock]], [[Chill Battle#Fever!|Chill Battle: Fever!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Friday Stage 1|Safari Jungle: Stage 1]]{{dotw|Fr}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Pearl Marsh#Aurora Ice Field|Pearl Marsh: Aurora Ice Field]] <small>(All Areas)</small>, [[Distortion Land#Outermost Snowfield|Distortion Land: Outermost Snowfield]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 22|Area 22: Stage 04]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Zapdos Sea]], [[Garchomp Sea]], [[Rowlet Sea]], [[Lugia Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Arceus Sea]], [[Greninja Sea]], [[Garchomp Sea]]<sup>Final</sup>, [[Rowlet Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=Swinub: [[Sinister Woods]] (1F-3F), [[Wish Cave]] (17F-23F), [[Purity Forest]] (19F-22F), [[Marvelous Sea]] (16F-17F), [[Fantasy Strait]] (16F-19F)<br/>Fainted Pokémon: [[Mt. Steel]], [[Wyvern Hill]]}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Shiver Snowfields]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 291]]}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Ice|type2=Ground}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Whirlwind Swinub|English|United States|5|December 20 to 26, 2002|link=List of PCNY event Pokémon distributions in Generation II#Whirlwind Swinub}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Ice|type2=Ground}}
+{{HeldItems/Games2|FireRed|LeafGreen|Pokémon FireRed and LeafGreen Versions}}
+{{HeldItems/Items1|Aspear Berry|50}}
+{{HeldItems/Games1|XD|tcolor=fff|Pokémon XD: Gale of Darkness}}
+{{HeldItems/Items1|NeverMeltIce|100}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Crunchy Salt|35|Ball of Mud|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Ice
+|type2=Ground
+|HP=50
+|Attack=50
+|Defense=40
+|SpAtk=30
+|SpDef=30
+|Speed=50}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Ice
+|type2=Ground
+|Speed=3
+|SpeedMax=3
+|Power=2
+|PowerMax=4
+|Technique=2
+|TechniqueMax=2
+|Stamina=3
+|StaminaMax=4
+|Jump=2
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Ice
+|type2=Ground
+|Normal=  100
+|Fighting=200
+|Flying=  100
+|Poison=   50
+|Ground=  100
+|Rock=    100
+|Bug=     100
+|Ghost=   100
+|Steel=   200
+|Fire=    200
+|Water=   200
+|Grass=   200
+|Electric=  0
+|Psychic= 100
+|Ice=     100
+|Dragon=  100
+|Dark=    100
+|Fairy=   100
+|notes=yes
+|thickfat=maybe
+|newfire=1
+|newice=½
+|ground=yes
+|newelectric=1}}
+
+===Learnset===
+Swinub is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Swinub|Ice|Ground|2}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35||}}
+{{learnlist/level9|1|Mud-Slap|Ground|Special|20|100|10||'''}}
+{{learnlist/level9|5|Powder Snow|Ice|Special|40|100|25||'''}}
+{{learnlist/level9|10|Flail|Normal|Physical|—|100|15||}}
+{{learnlist/level9|15|Ice Shard|Ice|Physical|40|100|30||'''}}
+{{learnlist/level9|20|Mist|Ice|Status|—|—|30||}}
+{{learnlist/level9|25|Endure|Normal|Status|—|—|10||}}
+{{learnlist/level9|30|Icy Wind|Ice|Special|55|95|15||'''}}
+{{learnlist/level9|35|Amnesia|Psychic|Status|—|—|20||}}
+{{learnlist/level9|40|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/level9|45|Earthquake|Ground|Physical|100|100|10||'''}}
+{{learnlist/level9|50|Blizzard|Ice|Special|110|70|5||'''}}
+{{learnlist/levelf/9|Swinub|Ice|Ground|2}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Swinub|Ice|Ground|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20||}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10||'''}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM010|Ice Fang|Ice|Physical|65|95|15||'''}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15||'''}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15||'''}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15||}}
+{{learnlist/tm9|TM046|Avalanche|Ice|Physical|60|100|10||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm9|TM051|Sandstorm|Rock|Status|—|—|10||}}
+{{learnlist/tm9|TM052|Snowscape|Ice|Status|—|—|10||}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10||'''}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10||}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM116|Stealth Rock|Rock|Status|—|—|20||}}
+{{learnlist/tm9|TM128|Amnesia|Psychic|Status|—|—|20||}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10||'''}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15||}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10||'''}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5||'''}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||'''}}
+{{learnlist/tm9|TM150|Stone Edge|Rock|Physical|100|80|5||}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM172|Roar|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM174|Haze|Ice|Status|—|—|30||}}
+{{learnlist/tm9|TM176|Sand Tomb|Ground|Physical|35|85|15||'''}}
+{{learnlist/tm9|TM179|Smack Down|Rock|Physical|50|100|15||}}
+{{learnlist/tm9|TM186|High Horsepower|Ground|Physical|95|95|10||'''}}
+{{learnlist/tm9|TM187|Icicle Spear|Ice|Physical|25|100|30||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tmf/9|Swinub|Ice|Ground|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Swinub|Ice|Ground|2}}
+{{learnlist/breed9|{{MSP/H|0206|Dunsparce}}{{MSP/H|0982|Dudunsparce}}{{MSP/H|0221|Piloswine}}{{MSP/H|0473|Mamoswine}}|Ancient Power|Rock|Special|60|100|5||}}
+{{learnlist/breed9|{{MSP/H|0023|Ekans}}{{MSP/H|0024|Arbok}}{{MSP/H|0052|Meowth}}{{MSP/H|0052|Meowth|form=-Alola}}{{MSP/H|0053|Persian}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0058|Growlithe}}{{MSP/H|0058|Growlithe|form=-Hisui}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059|Arcanine|form=-Hisui}}{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0209|Snubbull}}{{MSP/H|0210|Granbull}}{{MSP/H|0228|Houndour}}{{MSP/H|0229|Houndoom}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0336|Seviper}}{{MSP/H|0403|Shinx}}{{MSP/H|0404|Luxio}}{{MSP/H|0405|Luxray}}{{MSP/H|0418|Buizel}}{{MSP/H|0419|Floatzel}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}{{MSP/H|0551|Sandile}}{{MSP/H|0552|Krokorok}}{{MSP/H|0553|Krookodile}}{{MSP/H|0650|Chespin}}{{MSP/H|0651|Quilladin}}{{MSP/H|0652|Chesnaught}}{{MSP/H|0725|Litten}}{{MSP/H|0726|Torracat}}{{MSP/H|0727|Incineroar}}{{MSP/H|0734|Yungoos}}{{MSP/H|0735|Gumshoos}}{{MSP/H|0744|Rockruff}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745|Lycanroc|form=-Midnight}}{{MSP/H|0745|Lycanroc|form=-Dusk}}{{MSP/H|0819|Skwovet}}{{MSP/H|0820|Greedent}}{{MSP/H|0877|Morpeko}}{{MSP/H|0906|Sprigatito}}{{MSP/H|0907|Floragato}}{{MSP/H|0908|Meowscarada}}{{MSP/H|0909|Fuecoco}}{{MSP/H|0910|Crocalor}}{{MSP/H|0911|Skeledirge}}{{MSP/H|0921|Pawmi}}{{MSP/H|0922|Pawmo}}{{MSP/H|0923|Pawmot}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}{{MSP/H|0942|Maschiff}}{{MSP/H|0943|Mabosstiff}}{{MSP/H|0967|Cyclizar}}{{MSP/H|0971|Greavard}}{{MSP/H|0972|Houndstone}}|Bite|Dark|Physical|60|100|25}}
+{{learnlist/breed9|{{MSP/H|0322|Numel}}{{MSP/H|0323|Camerupt}}{{MSP/H|0324|Torkoal}}{{MSP/H|0335|Zangoose}}{{MSP/H|0570-Hisui|Zorua}}{{MSP/H|0571-Hisui|Zoroark}}|Curse|Ghost|Status|—|—|10||}}
+{{learnlist/breed9|{{MSP/H|0128|Tauros}}{{MSP/H|0128-Paldea Combat|Tauros}}{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0155|Cyndaquil}}{{MSP/H|0156|Quilava}}{{MSP/H|0157|Typhlosion}}{{MSP/H|0157-Hisui|Typhlosion}}{{MSP/H|0161|Sentret}}{{MSP/H|0162|Furret}}{{MSP/H|0206|Dunsparce}}{{MSP/H|0982|Dudunsparce}}{{MSP/H|0231|Phanpy}}{{MSP/H|0234|Stantler}}{{MSP/H|0899|Wyrdeer}}{{MSP/H|0322|Numel}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}{{MSP/H|0585|Deerling}}{{MSP/H|0586|Sawsbuck}}{{MSP/H|0672|Skiddo}}{{MSP/H|0673|Gogoat}}{{MSP/H|0766|Passimian}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}{{MSP/H|0915|Lechonk}}{{MSP/H|0916|Oinkologne}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}{{MSP/H|0942|Maschiff}}{{MSP/H|0943|Mabosstiff}}{{MSP/H|0967|Cyclizar}}{{MSP/H|0971|Greavard}}{{MSP/H|0972|Houndstone}}{{MSP/H|0974|Cetoddle}}{{MSP/H|0975|Cetitan}}|Double-Edge|Normal|Physical|120|100|15||}}
+{{learnlist/breed9|{{MSP/H|0050|Diglett}}{{MSP/H|0050-Alola|Diglett}}{{MSP/H|0051|Dugtrio}}{{MSP/H|0051-Alola|Dugtrio}}{{MSP/H|0323|Camerupt}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}{{MSP/H|0529|Drilbur}}{{MSP/H|0530|Excadrill}}|Fissure|Ground|Physical|—|30|5||}}
+{{learnlist/breed9|{{MSP/H|0037-Alola|Vulpix}}{{MSP/H|0038-Alola|Ninetales}}{{MSP/H|0471|Glaceon}}{{MSP/H|0875|Eiscue}}|Freeze-Dry|Ice|Special|70|100|20||'''}}
+{{learnlist/breed9|{{MSP/H|0028-Alola|Sandslash}}{{MSP/H|0614|Beartic}}|Icicle Crash|Ice|Physical|85|90|10||'''}}
+{{learnlist/breedf/9|Swinub|Ice|Ground|2}}
+
+===Side game data===
+{{Spindata/Head|type=Ice|type2=Ground}}
+{{Spindata/Trozei|col=6|type=Ice|ndex=220|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Ice|ndex=220
+|body=1
+|rate=10.9
+|area=Frigid Cavern
+|P1=Mmm... I smell something nice... It fills me with happiness!
+|P2=My HP's half gone already...
+|P3=I'm done... I can't distinguish aromas anymore...
+|PL=Oh, yes! I leveled up! It fills me with happiness!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Ice|ndex=220
+|body=1
+|rate=8.2
+|IQ=A
+}}
+|-
+{{Spindata/PSMD|col=6|type=Ice|ndex=220
+|coset=19
+|conto={{p|Numel}}, {{p|Cubchoo}}
+|recruitment=Traveling Pokémon
+|P1=I can smell out hot springs!
+|P2=I'm out of energy...
+}}
+|-
+{{Spindata/Ranger|col=6|type=Ice
+|group=Ground
+|assist=Ice
+|fieldpower=1
+|field=Tackle
+|loop=5
+|MinEXP=25
+|MaxEXP=29
+|num=172
+|browser=Swinub might appear cute, but it charges the unwary at wicked speed.
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Ice
+|group=Ground
+|assist=Ice
+|field=Tackle
+|fieldpower=1
+|num=200
+|browser=It breathes powdered snow and rams to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Ground
+|group=Ground
+|assist=Ground
+|field=Tackle
+|fieldpower=2
+|num=280
+|pastnum=132
+|browser=It triggers tremors to attack.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Ice
+|att=1
+|def=1
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Ice|ndex=220
+|walk=2.92
+|hp=48
+|attack=64
+|defense=43
+|speed=60
+}}
+|-
+{{Spindata/Picross|col=6|type=Ice|pokemon=Swinub
+|skill=Blue Force
+|maxsize=10
+|rank=Normal
+|activation=Anytime
+|recovery=00:05
+|effect=It changes the color of hint numbers to blue on rows with confirmable squares.
+|uses=1
+|duration=180 sec
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Ice|ndex=220
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Ice|ndex=220|num=413
+|min=30
+|max=85
+|raisemaxlevel=5
+|skill=Rock Break
+|skilldesc=Destroys one breakable-rock disruption without fail.
+}}
+|-
+{{Spindata/GO|col=6|type=Ice|ndex=220
+|hatch=N/A
+|buddy=3
+|candy=Swinub
+|evocandy=25{{tt|*|50 prior to March 05, 2019}}
+|stamina=137|attack=90|defense=69
+|fast={{m|Tackle}}, {{m|Powder Snow}}
+|special={{m|Icy Wind}}, {{m|Body Slam}}, {{m|Rock Slide}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Ice|ndex=220|pdex=161
+|dex=Swinub have an excellent sense of smell, which helps them find things buried in the snow. Whenever they go somewhere dangerous, {{p|Mamoswine}} are sure to go with them.}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Ice
+|type2=Ground
+|no1=0220
+|name1=Swinub
+|type1-1=Ice
+|type2-1=Ground
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 33}}
+|no2=0221
+|name2=Piloswine
+|type1-2=Ice
+|type2-2=Ground
+|evo2={{bag/s|Rare Candy|SV}} + [[File:Bag TM Rock SV Sprite.png|40px|link=Ancient Power (move)]]<br>{{color2|000|Level|Level up}}<br>knowing {{mcolor|Ancient Power|000}}
+|no3=0473
+|name3=Mamoswine
+|type1-3=Ice
+|type2-3=Ground
+}}
+
+===Sprites===
+{{Spritebox/Header|type=Ice|type2=Ground}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=220}}
+{{Spritebox/3|ndex=220}}
+{{Spritebox/4|ndex=220}}
+{{Spritebox/5|ndex=220|no_v2=y}}
+{{Spritebox/6|ndex=220|crop=50}}
+{{Spritebox/7|ndex=220|crop=48}}
+{{Spritebox/8/SwShLA|ndex=220|LAcrop=79}}
+<!--{{Spritebox/9|ndex=0220}}-->
+{{Spritebox/HOME|ndex=0220}}
+{{Spritebox/Footer|220|Swinub}}
+
+==In animation==
+===Main series===
+[[File:Dawn Swinub.png|thumb|250px|Swinub in {{aniseries|DP}}]]
+[[File:Shane Seeker Swinub.png|thumb|250px|{{Shiny}} Swinub in {{aniseries|JN}}]]
+[[File:Swinub Egg.png|thumb|100px|A Swinub {{pkmn|Egg}} in {{aniseries|AG}}]]
+====Major appearances====
+=====[[Dawn's Swinub]]=====
+In ''[[DP084|Hungry for the Good Life!]]'', {{an|Dawn}} {{pkmn2|caught}} a Swinub. It evolved into a {{p|Piloswine}} in ''[[DP104|Sleepless in Pre-Battle!]]'', and then into a {{p|Mamoswine}} in ''[[DP106|A Breed Stampede!]]''.
+
+=====Other=====
+Three Swinub debuted in ''[[EP188|Spring Fever]]''. [[Nickname]]d "Sue", "Ein", and "Ub", they were used by [[Peggy]] and [[Rory|her father]] to sniff out places to dig for hot springs.
+
+In ''[[AG188|Pinch Healing]]'', a Swinub was being babysat by a Poké-Sitter named {{OBP|Matt|AG188}}. At the [[Pokémon Center]], {{an|May}} was playing with it.
+
+In ''[[DP063|Hot Springing a Leak!]]'', three Swinub would help [[Leona]] at her and [[Leona's parents|her parents]]' hot spring.
+
+====Minor appearances====
+In the [[Banned episodes|banned episode]] [[EP250]], the [[Nurse Joy]] working in the [[Ice Path|Ice Cave]] owns a Swinub.
+
+In ''[[EP259|Entei at Your Own Risk]]'', two Swinub were resting in hot springs.
+
+In ''[[AG015|Gonna Rule The School!]]'', the [[Pokémon Trainers' School]] lent a Swinub to the school's underage students for use in lessons.
+
+A {{pkmn|Coordinator}}'s Swinub appeared in ''[[AG121|Hi Ho Silver Wind!]]''.
+
+In ''[[AG158|Queen of the Serpentine!]]'', a Swinub was one of [[Lucy]]'s pets.
+
+A Coordinator's Swinub appeared in ''[[AG160|Harley Rides Again]]''.
+
+A Swinub appeared in ''[[DP028|Drifloon On the Wind!]]''.
+
+In ''[[DP095|Battling the Generation Gap!]]'', a Swinub was part of [[Lila]]'s famous "Tiger Lily Smile".
+
+A Swinub appeared in the opening sequence of ''[[M13|Zoroark: Master of Illusions]]''.
+
+A Swinub appeared in a flashback or a fantasy in ''[[XY035|The Forest Champion!]]''.
+
+A {{pkmn|Trainer}}'s Swinub appeared in ''[[XY084|Adventures in Running Errands!]]''.
+
+A Swinub appeared in a flashback in ''[[XY108|A Watershed Moment!]]''.
+
+A Trainer's Swinub appeared in ''[[XY125|A League of His Own!]]''.
+
+Two Trainers' Swinub appeared in ''[[M21|The Power of Us]]''.
+
+A Trainer's Swinub appeared in ''[[SM130|Battling Besties!]]''.
+
+In ''[[JN014|Raid Battle in The Ruins!]]'', a {{Shiny}} Swinub was part of [[Shane Seeker]]'s Shiny Pokémon collection, as shown in his Pokédex.
+
+Multiple Swinub appeared in ''[[HZ036|Mission: Find Oinkologne's Partner!]]''.
+
+A Trainer's Swinub appeared in ''[[HZ069|Roy is Crocalor, and Crocalor is Roy!]]''.
+
+A Trainer's Swinub appeared in ''[[HZ070|Tinkatink's Hammer Wasn't Made in a Day]]''.
+
+A Swinub appeared in ''[[HZ094|The Pokémon Center Lady]]''.
+
+====Pokédex entries====
+{{Animedexheader|Johto}}
+{{Animedexbody|EP188|Swinub|Ash's Pokédex|Swinub, the Pig Pokémon. The Swinub has an extremely keen sense of smell, which it usually uses to find {{pkmn|food}}.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP063|Swinub|Dawn's Pokédex|Swinub, the Pig Pokémon. Swinub love mushrooms that grow under the dead grass, searching for them by smell and often discovering hot springs in the process.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+
+===Pokémon Evolutions===
+In ''[[PE07|The Show]]'', a Swinub briefly appeared under the ownership of a {{pkmn|Trainer}} in [[Ecruteak City]].
+
+==In the manga==
+[[File:Pryce Swinub Adventures.png|thumb|200px|Swinub in [[Pokémon Adventures]]]]
+===Pokémon Ranger: The Comic – Shadows of Almia===
+A Swinub appeared in [[PRV1]].
+
+===Pocket Monsters Diamond & Pearl===
+A Swinub appeared in [[PDP24]].
+
+===Pokémon Adventures===
+[[Pryce]] owns a Swinub, which is often kept on his lap when he rides his wheelchair (and during battle). When Pryce becomes lost in time, the Swinub is trapped with him. The same Swinub returned along with Pryce at [[Sinjoh Ruins]], and it fought alongside him against Dialga. It first appeared in ''[[PS144|Savvy Swinub]]''.
+
+In ''[[PS387|Striking Out Snover]]'', three wild Swinub were near [[Snowpoint City]], some of them being cared by [[Candice]].
+
+A Swinub appeared in ''[[PS388|To and Fro with Froslass]]''.
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS163]]|Once it smells a nice fragrance, it'll dash towards it.{{tt|*|Chuang Yi's translation}}}}
+{{Mangadexfooter}}
+
+===Pokémon Gold & Silver: The Golden Boys===
+{{tc|Camper}} Yuki used a Swinub in a tournament in ''[[GB14|Let's Fight! The Mini Pokémon Tournament]]'', where it fought {{GnB|Gold}}'s {{p|Elekid}} and lost.
+
+===Pokémon: Yeah! I Got Pokémon!===
+A Swinub appeared in [[GDZ64]], where it was {{pkmn2|caught}} by a Trainer who was passing by.
+
+===Pokémon Pocket Monsters===
+[[Pryce]] owns a Swinub, which battled {{TP|Red|Clefairy}} in ''[[PM100|Ice World]]''.
+
+==In the TCG==
+{{main|Swinub (TCG)}}
+
+==Trivia==
+* No other Pokémon has the same [[type]] [[List of Pokémon with unique type combinations|combination]] as Swinub and its evolutionary relatives.
+** This type combination is also the only one weak to all three [[first partner Pokémon]] types: {{t|Grass}}, {{t|Fire}}, and {{t|Water}}.
+* Swinub and its evolved forms are the only {{DL|List of Pokémon by color|brown}} Ice-type Pokémon.
+* Swinub is tied with {{p|Snom}} for the lowest base {{stat|Special Defense}} stat of all {{type|Ice}} Pokémon.
+* In {{2v2|HeartGold|SoulSilver}} coding, it is revealed that Swinub has {{m|Mud Shot}} listed as a "new HGSS" Egg Move, but it could already learn this move by breeding since [[Generation III]].
+* Swinub is one of the few Pokémon with the same sprite in both Gold and Silver.
+
+===Origin===
+Swinub's size and appearance seem to be a mix of a {{wp|wild pig|wild boar}} piglet and a long-haired {{wp|guinea pig}}. It may also be based on wordplay of the {{wp|groundhog}}. Both are similar in characteristics and behavior, while "{{t|Ground}} hog" describes Swinub's type and species quite well. Swinub also resembles the {{wp|Marsupial mole}}. Swinub's ability to find hot springs may reference the history of use of animals and their keen smell for this purpose, specifically it may reference to the legend of king {{wp|Bladud}} of {{wp|Bath, Somerset|Bath}} in {{wp|England}}, whose herd of pigs found hot springs that cured his {{wp|leprosy}}. Meanwhile, Swinub's ability to find mushrooms may reference {{wp|truffle hog|truffle hogs}}.
+
+Swinub's green, {{wp|watermelon}}-like {{Shiny}} coloration from [[Generation IV]] onward may reference the 瓜 ''uri'', meaning "melon", in 瓜坊 ''uribō'', meaning "wild boar piglet".
+
+====Name origin====
+Swinub may be a combination of ''{{wp|swine}}'' and ''nub'' (referring to its lump-like nose) or ''cub'', a young animal.
+
+Urimoo may be a combination of 瓜坊 ''uribō'' (wild boar piglet), หมู (Thai for pig) and ブーブー ''būbū'' ({{wp|onomatopoeia}} for oinking).
+
+==In other languages==
+{{Other languages|type=Ice|type2=Ground
+|ja=ウリムー ''Urimoo''|jameaning=From 瓜坊 ''uribō'' (wild boar piglet), หมู ''mǔu'' (Thai for pig) and ブーブー ''būbū'' (onomatopoeia for oinking)
+|fr=Marcacrin|frmeaning=From ''marcassin'' (wild boar piglet) and ''crin'' (horse hair)
+|es=Swinub|esmeaning=Same as English name
+|de=Quiekel|demeaning=From ''quieken'' (to squeal) and ''Ferkel'' (piglet)
+|it=Swinub|itmeaning=Same as English name
+|ko=꾸꾸리 ''Kkukkuri''|komeaning=From 꿀꿀 ''kkulkkul'' (onomatopoeia for oinking)
+|zh_cmn=小山豬 / 小山猪 ''Xiǎoshānzhū''|zh_cmnmeaning=From 小 ''xiǎo'' (small) and 山豬 / 山猪 ''shānzhū'' (wild boar)
+|zh_yue=小山豬 ''Síusāanjyū''|zh_yuemeaning=From 小 ''síu'' (small) and 山豬 ''sāanjyū'' (wild boar)
+|pt_br=Swinub|pt_brmeaning=Same as English name
+|hi=शुअरबी ''Shuarbee''|himeaning=From ''sure'' and सुअर ''suar'' (pig)
+|ru=Свинуб ''Svinub''|rumeaning=Transcription of English name
+|th=อุริมู ''Urimu''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Dawn's Swinub]]
+* [[Mamoswine (UNITE)]]
+
+==External links==
+{{Links/2|ndex=0220|name=Swinub|url=swinub}}
+
+{{PokémonPrevNext/Head|type=Ice|type2=Ground}}
+{{PokémonPrevNext/Pokémon|type=Ice|prevnum=0219|prev=Magcargo|nextnum=0221|next=Piloswine}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Shadow Pokémon in Pokémon XD]]
+[[Category:F.E.A.R.-compatible Pokémon]]
+
+[[de:Quiekel]]
+[[es:Swinub]]
+[[fr:Marcacrin]]
+[[it:Swinub]]
+[[ja:ウリムー]]
+[[zh:小山猪]]

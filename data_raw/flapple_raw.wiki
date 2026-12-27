@@ -1,0 +1,450 @@
+{{PokémonPrevNext/Head|type=Grass|type2=Dragon}}
+{{PokémonPrevNext/GO|species=Flapple}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0840|prev=Applin|nextnum=0842|next=Appletun|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Flapple
+|jname=アップリュー
+|jtranslit=Appuryū
+|tmname=Appryu
+|forme=2
+|form2=Gigantamax
+|image2=0841Flapple-Gigantamax.png
+|ndex=0841
+|type1=Grass
+|type2=Dragon
+|category=Apple Wing
+|height-ftin=1'00"
+|height-m=0.3
+|height-ftin2=78'09"+
+|height-m2=24.0+
+|weight-lbs=2.2
+|weight-kg=1.0
+|weight-lbs2=????.?
+|weight-kg2=???.?
+|abilityn=d
+|ability1=Ripen
+|ability2=Gluttony
+|abilityd=Hustle
+|egggroupn=2
+|egggroup1=Grass
+|egggroup2=Dragon
+|eggcycles=20
+|evtotal=2
+|evat=2
+|expyield=170
+|lv100exp=600,000
+|gendercode=127
+|color=Green
+|catchrate=45
+|body=09
+|generation=8
+|friendship=50
+}}
+'''Flapple''' ([[List of Japanese Pokémon names|Japanese]]: '''アップリュー''' ''Appryu'') is a dual-type {{2t|Grass|Dragon}} {{OBP|Pokémon|species}} introduced in [[Generation VIII]].
+
+It [[Evolution|evolves]] from {{p|Applin}} when exposed to a [[Tart Apple]]. It is one of Applin's three branched Evolutions, the others being {{p|Appletun}} and {{p|Dipplin}} (which evolves into {{p|Hydrapple}}).
+
+Flapple has a [[Gigantamax]] form that is identical in appearance to Gigantamax Appletun. It can Gigantamax into '''Gigantamax Flapple''' if it has the {{DL|Gigantamax|Gigantamax Factor}}.
+
+==Biology==
+[[File:Closed Flapple.png|thumb|left|250px|Flapple closed like an apple]]
+Flapple is a green, worm-like dragon {{OBP|Pokémon|species}} with a light green underside and yellow eyes. It uses parts of an apple to form its body. The top part of the apple sits on the top of its head, with a single horn sticking out; the bottom of the apple is attached to its tail; and the sides are attached to its limbs, which have three-fingered hands, allowing them to act as wings.
+
+Flapple's cheeks store acid strong enough to induce chemical burns and corrode metal. It can attack by spitting this acid at its targets. It is also able to disguise itself as an apple by folding its wings. Flapple repairs the apple on its body by using its body fluid. Flapple with clay-colored apples are generally stronger than its peers, and have won many battles.
+
+Flapple is the [[Signature move|only known Pokémon]] capable of learning the move {{m|Grav Apple}}. Flapple, {{p|Appletun}}, and their pre-Evolution {{p|Applin}} are the [[Signature Ability|only known Pokémon]] that can have {{a|Ripen}} as an [[Ability]].
+{{left clear}}
+===Forms===
+Flapple has a [[Gigantamax]] form.
+
+When exposed to Gigantamax energy, Flapple's body changes, becoming larger and stouter. A giant apple engulfs most of its body, leaving only its head, neck and tail exposed. Its leaf-like eyestalks stand up straight and it has a piece of the apple covering its head, with yellow carvings on it resembling nostrils. Its cheeks are rounded and it hangs its mouth open, letting its red tongue loll out. Its neck becomes taller and stretches upwards, while its tail becomes elongated and wraps around the base of the apple. Three red clouds float around its neck. Gigantamax Flapple and Appletun are physically identical.
+
+Gigantamax Flapple produces huge amounts of sweet nectar, which overflows from the top of its apple. The nectar's intense aroma pours out when it stretches its neck, and this aroma is so sweet it can cause other Pokémon to faint. 
+
+Gigantamax Flapple is the only known Pokémon capable of using the [[G-Max Move]] {{m|G-Max Tartness}}.
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{grass color}}; {{roundy|10px}} border: 3px solid #{{dragon color dark}}"
+|-
+| {{color2|000|Gigantamax}} Flapple
+|-
+| style="{{roundy|96px}} border: 2px solid #{{dragon color dark}}; background: #{{grass color light}}; width:96px; height:96px"| [[File:0841Flapple-Gigantamax.png|100px]]
+|}
+|}
+
+===Evolution===
+Flapple evolves from {{p|Applin}} and is one of its final forms, the others being {{p|Appletun}} and {{p|Hydrapple}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Grass
+|type2=Dragon
+|pictype=art
+|no1=0840
+|name1=Applin
+|type1-1=Grass
+|type2-1=Dragon
+|evo1=
+|no2=0841
+|name2=Flapple
+|type1-2=Grass
+|type2-2=Dragon
+}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Grass|type2=Dragon}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=206|reg2=Isle of Armor|num2=020|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|{{pkmn|Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl}}, and {{pkmn|Legends: Arceus}}}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It ate a sour apple, and that induced its evolution. In its cheeks, it stores an acid capable of causing chemical burns.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It flies on wings of apple skin and spits a powerful acid. It can also change its shape into that of an apple.}}
+{{Dex/Form|Gigantamax}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Under the influence of Gigantamax energy, it produces much more sweet nectar, and its shape has changed to resemble a giant apple.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=If it stretches its neck, the strong aroma of its nectar pours out. The scent is so sickeningly sweet that one whiff makes other Pokémon faint.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=109|reg2=Kitakami|num2=34|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It flutters around while seeking an opening in the opponent’s guard, then attacks by spitting acidic liquid strong enough to melt metal.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It uses its own body fluid to repair its apple. Strong Flapple that have won many battles have apples that are clay colored all over.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia (Event)|num1=011}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=It ate a sour apple, and that induced its evolution. In its cheeks, it stores an acid capable of causing chemical burns.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{dragon color dark}}; background:#{{grass color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{grass color light}}; background:#{{grass color light}} | [[File:Pokédex Image Flapple SV.png|x200px]]
+|style="border:2px solid #{{grass color light}}; background:#{{grass color light}} | [[File:Pokédex Image Flapple SV Kitakami.png|x200px]]
+|-
+| Flapple in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Flapple in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Grass|type2=Dragon}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|v=Sword|t=FFF|area=[[Axew's Eye/Dens|Axew's Eye]], [[Bridge Field/Dens|Bridge Field]], [[Dappled Grove/Dens|Dappled Grove]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Stony Wilderness/Dens|Stony Wilderness]] ([[Max Raid Battle]])<br>[[Dappled Grove/Dens|Dappled Grove]] ([[Max Raid Battle]]) <small>('''{{DL|Gigantamax|Gigantamax Factor}}''')</small>}}
+{{Availability/Entry1/None|v=Shield}}
+{{Availability/Entry1|v=Sword Expansion Pass|color={{sword color dark}}|t=fff|link=Pokémon Sword and Shield Expansion Pass|area=[[Stepping-Stone Sea]]<br>[[Loop Lagoon/Dens|Loop Lagoon]] ([[Max Raid Battle]])<br>[[Loop Lagoon/Dens|Loop Lagoon]] ([[Max Raid Battle]]) <small>('''{{DL|Gigantamax|Gigantamax Factor}}''')</small>}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Paldea)|Flapple|5★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Mossfell Confluence]]}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Grass|type2=Dragon|lochide=yes}}
+{{eventAvail|{{gameabbrev8|Sw}}|Wild Area News|No|hide|30, 40, 50, 60|January 9 to 31, 2020|link=Wild Area News#January 9 to 31, 2020}}
+{{eventAvail|{{gameabbrev8|Sw}}|Wild Area News|Yes|hide|40, 50, 60|January 9 to 31, 2020|link=Wild Area News#January 9 to 31, 2020}}
+{{eventAvail|{{gameabbrev8|Sw}}|Wild Area News|Yes|hide|40, 50, 60|January 31 to February 6, 2020|link=Wild Area News#January 31 to February 6, 2020}}
+{{eventAvail|{{gameabbrev8|Sh}}|Wild Area News|Yes|hide|40|June 2 to 29, 2020|link=Wild Area News#June 2 to 29, 2020}}
+{{eventAvail|{{gameabbrev8|Sh}}|Wild Area News|Yes|hide|40|June 17 to 28, 2020|link=Wild Area News#June 17 to 28, 2020}}
+{{eventAvail|{{gameabbrev8|Sh}}|Wild Area News|Yes|hide|30, 40, 50, 60|September 1 to 30, 2020|link=Wild Area News#September 1 to 30, 2020}}
+|}
+
+<!--====In side games====-->
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Grass
+|type2=Dragon
+|HP=70
+|Attack=110
+|Defense=80
+|SpAtk=95
+|SpDef=60
+|Speed=70
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Grass
+|type2=Dragon
+|Normal=100
+|Fighting=100
+|Flying=200
+|Poison=200
+|Ground=50
+|Rock=100
+|Bug=200
+|Ghost=100
+|Steel=100
+|Fire=100
+|Water=25
+|Grass=25
+|Electric=25
+|Psychic=100
+|Ice=400
+|Dragon=200
+|Dark=100
+|Fairy=200
+}}
+
+===Learnset===
+Flapple is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Flapple|Grass|Dragon|8}}
+{{learnlist/level9|1|Recycle|Normal|Status|—|—|10}}
+{{learnlist/level9|1|Withdraw|Water|Status|—|—|40}}
+{{learnlist/level9|1|Astonish|Ghost|Physical|30|100|15}}
+{{learnlist/level9|1|Growth|Normal|Status|—|—|20}}
+{{learnlist/level9|1|Twister|Dragon|Special|40|100|20||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Wing Attack|Flying|Physical|60|100|35}}
+{{learnlist/level9|4|Acid Spray|Poison|Special|40|100|20}}
+{{learnlist/level9|8|Acrobatics|Flying|Physical|55|100|15}}
+{{learnlist/level9|12|Leech Seed|Grass|Status|—|90|10}}
+{{learnlist/level9|16|Protect|Normal|Status|—|—|10}}
+{{learnlist/level9|20|Dragon Breath|Dragon|Special|60|100|20||'''}}
+{{learnlist/level9|24|Dragon Dance|Dragon|Status|—|—|20}}
+{{learnlist/level9|28|Dragon Pulse|Dragon|Special|85|100|10||'''}}
+{{learnlist/level9|32|Grav Apple|Grass|Physical|80|100|10||'''}}
+{{learnlist/level9|36|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/level9|40|Fly|Flying|Physical|90|95|15}}
+{{learnlist/level9|44|Dragon Rush|Dragon|Physical|100|75|10||'''}}
+{{learnlist/levelf/9|Flapple|Grass|Dragon|8}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Flapple|Grass|Dragon|8}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM013|Acid Spray|Poison|Special|40|100|20}}
+{{learnlist/tm9|TM014|Acrobatics|Flying|Physical|55|100|15}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM021|Pounce|Bug|Physical|50|100|20}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM056|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm9|TM060|U-turn|Bug|Physical|70|100|20}}
+{{learnlist/tm9|TM065|Air Slash|Flying|Special|75|95|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM097|Fly|Flying|Physical|90|95|15}}
+{{learnlist/tm9|TM100|Dragon Dance|Dragon|Status|—|—|20}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm9|TM115|Dragon Pulse|Dragon|Special|85|100|10||'''}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm9|TM121|Heavy Slam|Steel|Physical|—|100|10}}
+{{learnlist/tm9|TM137|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM156|Outrage|Dragon|Physical|120|100|10||'''}}
+{{learnlist/tm9|TM159|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm9|TM169|Draco Meteor|Dragon|Special|130|90|5||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM194|Grassy Glide|Grass|Physical|55|100|20||'''}}
+{{learnlist/tm9|TM197|Dual Wingbeat|Flying|Physical|40|90|10}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5||}}
+{{learnlist/tmf/9|Flapple|Grass|Dragon|8}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Flapple|Grass|Dragon|8}}
+{{learnlist/breed9|{{MSP/H|0946|Bramblin}}{{MSP/H|0947|Brambleghast}}|Defense Curl|Normal|Status|—|—|40|grid=5}}
+{{learnlist/breed9|{{MSP/H|0841|Flapple}}{{MSP/H|0842|Appletun}}{{MSP/H|1011|Dipplin}}{{MSP/H|1019|Hydrapple}}|Recycle|Normal|Status|—|—|10|grid=5}}
+{{learnlist/breed9|{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0946|Bramblin}}{{MSP/H|0947|Brambleghast}}|Rollout|Rock|Physical|30|90|20|grid=5}}
+{{learnlist/breed9|{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0331|Cacnea}}{{MSP/H|0332|Cacturne}}|Sucker Punch|Dark|Physical|70|100|5|grid=5}}
+{{learnlist/breedf/9|Flapple|Grass|Dragon|8}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Flapple|Grass|Dragon|8}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Flapple|Grass|Dragon|8}}
+
+===Side game data===
+<!--====Flapple====-->
+{{Spindata/Head|type=Grass|type2=Dragon}}
+{{Spindata/GO|col=6|type=Grass|ndex=0841
+|hatch=N/A
+|buddy=5
+|candy=Applin
+|evolution=N/A
+|stamina=172
+|attack=214
+|defense=144
+|fast={{m|Dragon Breath}}, {{m|Bullet Seed}}
+|special={{m|Seed Bomb}}, {{m|Fly}}, {{m|Dragon Pulse}}, {{m|Outrage}}
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Grass
+|type2=Dragon
+|ndex=0841
+|dex=Event
+|pokodex=011
+|specialty1=Grow
+|specialty2=Fly
+|habitatdex=Event
+|habitat1=012
+|habitat1name=Apple kitchen
+|idealhabitat=Bright
+|flavor=Sour
+|favorite1=Lots of nature
+|favorite2=Wooden stuff
+|favorite3=Looks like food
+|favorite4=Healing
+|favorite5=Exercise
+}}
+|}<!--
+
+====Gigantamax Flapple====
+{{Spindata/Head|type=Grass|type2=Dragon}}
+{{Spindata/GO|col=6|type=Grass|ndex=0841GMax
+|hatch=N/A
+|buddy=5
+|evolution=N/A
+|stamina=
+|attack=
+|defense=
+|fast=N/A
+|special= {{m|G-Max Tartness}}
+}}
+|}-->
+
+===Form data===
+====Gigantamax====
+{{Evobox/Formes
+|sprite1=0841Flapple
+|name1=Flapple
+|type1-1=Grass
+|type2-1=Dragon
+|forme1=Flapple
+|sprite2=0841Flapple-Gigantamax
+|forme2=Gigantamax<br>Flapple
+|loc1=[[File:Frienda Dynamax icon.png|link=Gigantamax|32px]]<br>{{color2|000|Gigantamax|Gigantamax Factor}}
+|loc2=Lasts for three turns
+|item1=Dynamax Band
+|itemfile1=Sword Shield Dynamax Band.png
+|itemsize1=40px
+}}
+
+===Evolution data===
+{{Evobox-2
+|type1=Grass
+|type2=Dragon
+|pictype=art
+|no1=0840
+|name1=Applin
+|type1-1=Grass
+|type2-1=Dragon
+|evo1={{Bag/s|Tart Apple|SV}}<br>{{color2|000|Tart Apple}}
+|no2=0841
+|name2=Flapple
+|type1-2=Grass
+|type2-2=Dragon
+}}
+
+===Sprites===
+{{Spritebox/Header|type=Grass|type2=Dragon}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8/2Forms|ndex=841|form1=Gi}}
+<!--{{Spritebox/9|ndex=0841}}-->
+{{Spritebox/HOME/2Forms|ndex=0841|form1=Gi}}
+{{Spritebox/Footer|841|Flapple}}
+
+==In animation==
+[[File:Hassel Flapple.png|thumb|250px|Flapple in {{aniseries|HZ}}]]
+===Main series===
+====Major appearances====
+In ''[[HZ055|Showdown! The Paldea Elite Four]]'', [[Hassel]] used a Flapple in his battle against [[Roy]] and [[Brassius]]. Alongside his {{p|Baxcalibur}}, it eventually emerged victorious.
+
+====Minor appearances====
+Flapple debuted in ''[[M23|Secrets of the Jungle]]''.
+
+Flapple made its animated series debut in ''[[JN131|Paring Pokémon While Parrying!]]'', under the ownership of a {{pkmn|Trainer}}.
+
+A Flapple appeared in ''[[HZ024|Reunion at the Ancient Castle!]]'' as one of the residents of [[Diana]]'s [[ancient castle]].
+
+===Pokémon: Twilight Wings===
+A {{pkmn|Trainer}}'s Flapple appeared in ''[[TW08|The Gathering of Stars]]''.
+{{-}}
+
+==In the manga==
+[[File:Flapple Adventures.png|thumb|150px|Flapple in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Flapple debuted in ''[[PASS41|Shing!! Final Form]]''.
+{{-}}
+
+==In the TCG==
+{{main|Flapple (TCG)}}
+==Trivia==
+* Flapple and its [[evolution]]ary line:
+** are the only Pokémon that are in both the {{egg|Grass}} and {{egg|Dragon}} [[Egg Group]]s.
+** require only 600,000 experience points to reach [[level]] 100, the lowest among [[Generation VIII]] Pokémon, and the lowest among {{type|Dragon}} Pokémon along with {{p|Altaria}}.
+* Flapple is the lightest {{OBP|Pokémon|species}} who can learn {{m|Heavy Slam}}.
+* Flapple and {{p|Appletun}} are the only Pokémon to have physically identical [[Gigantamax]] forms, although they are still treated as different Pokémon as they have distinct [[Pokédex entry|Pokédex entries]], [[G-Max Move]]s, and cries.
+** This is also the only instance of two different species of Pokémon that can be physically identical without the use of {{m|Transform}}, {{a|Imposter}}, or {{a|Illusion}}.
+** Despite being physically identical, they have different [[shape]]s according to the Pokédex due to all Gigantamax forms having the same shape as their base forms.
+
+===Origin===
+Flapple, like its evolutionary relatives, appears to be based on the popular image of a worm burrowing into an {{wp|apple}}, as well as a pun on the {{wp|wyrm}}, a type of dragon — hence its {{t|Dragon}} typing. Flapple may also reference winged dragons such as the {{wp|wyvern}}, {{wp|amphiptere}}, or some depictions of the {{wp|Lindworm}}. Appearance wise, Flapple has visual similarities with lizards, such as the {{wp|gecko}}.
+
+Given its flying apple motif and signature move, {{m|Grav Apple}}, Flapple could also be based on the tale of {{wp|Isaac Newton#Apple incident|Newton's apple}}. Popularized by {{wp|Voltaire}}, it claimed the English {{wp|Natural philosophy|natural philosopher}} Sir {{wp|Isaac Newton}} had the first thought of his system of gravity upon seeing an apple falling from a tree. This could also be the reason it learns {{m|Heavy Slam}}.
+
+Flapple's Gigantamax form appears to be based on a {{wp|caramel apple}}, a {{wp|candy apple}} or a {{wp|baked apple}}, and its ability to make Pokémon faint due to its sweetness may be a reference to a {{wp|diabetic coma}}. Flapple and Appletun having identical Gigantamax forms may be a reference to {{wp|convergent evolution}}, which can lead to separate organisms independently developing identical characteristics and body plans.
+
+====Name origin====
+Flapple may be a combination of ''flap'' and ''apple''.
+
+Appryu may be a combination of ''apple'' and 竜 ''ryū'' (dragon).
+
+==In other languages==
+{{Other languages|type=Grass|type2=Dragon
+|ja=アップリュー ''Appryu''|jameaning=From ''apple'' and 竜 ''ryū'' (dragon)
+|fr=Pomdrapi|frmeaning=From ''pomme d'Api'' (lady apple) and ''dragon''
+|es=Flapple|esmeaning=Same as English name
+|de=Drapfel|demeaning=From ''Drache'' (dragon) and ''Apfel'' (apple)
+|it=Flapple|itmeaning=Same as English name
+|ko=애프룡 ''Appryong''|komeaning=From ''apple'' and 룡 (龍) ''ryong'' (dragon)
+|zh_cmn=蘋裹龍 / 苹裹龙 ''Píngguǒlóng''|zh_cmnmeaning=From 蘋果 / 苹果 ''píngguǒ'' (apple), 裹 ''guǒ'' (to wrap up; parcel), and 龍 / 龙 ''lóng'' (dragon)
+|zh_yue=蘋裹龍 ''Pìhnggwólùhng''|zh_yuemeaning=From 蘋果 ''pìhnggwó'' (apple), 裹 ''gwó'' (to wrap up; parcel), and 龍 ''lùhng'' (dragon)
+|pt_br=Flapple|pt_brmeaning=Same as English name
+|hi=फ़्लैपल ''Flapple''|himeaning=Transcription of English name
+|th=แอปปริว ''Aepprio''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Gigantamax]]
+<!--
+==References==
+<references/>-->
+
+==External links==
+{{Links/8|ndex=0841|name=Flapple|url=flapple}}
+{{Gigantamax}}{{PokémonPrevNext/Head|type=Grass|type2=Dragon}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0840|prev=Applin|nextnum=0842|next=Appletun}}
+|}
+{{Project Pokédex notice}}
+
+
+[[de:Drapfel]]
+[[es:Flapple]]
+[[fr:Pomdrapi]]
+[[it:Flapple]]
+[[ja:アップリュー]]
+[[zh:苹裹龙]]

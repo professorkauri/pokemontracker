@@ -1,0 +1,646 @@
+{{PokémonPrevNext/Head|type=Ghost}}
+{{PokémonPrevNext/GO|species=Dusknoir}}
+{{PokémonPrevNext/Pokémon|type=Ghost|prevnum=0476|prev=Probopass|nextnum=0478|next=Froslass|round=none}}
+{{PokémonPrevNext/Disambig|species=Dusknoir}}
+|}
+{{Pokémon Infobox
+|name=Dusknoir
+|jname=ヨノワール
+|jtranslit=Yonowāru
+|tmname=Yonoir
+|category=Gripper
+|ndex=0477
+|typebox=1
+|type1=Ghost
+|height-ftin=7'03"
+|height-m=2.2
+|weight-lbs=235.0
+|weight-kg=106.6
+|abilityn=d
+|ability1=Pressure
+|abilityd=Frisk
+|abilitydcaption=Gen VI+
+|egggroupn=1
+|egggroup1=Amorphous
+|eggcycles=25
+|evtotal=3
+|evde=1
+|evsd=2
+|expyield=236
+|oldexp=210
+|lv100exp=800,000
+|gendercode=127
+|color=Black
+|catchrate=45
+|body=04
+|generation=4
+|friendship=35
+}}
+'''Dusknoir''' ([[List of Japanese Pokémon names|Japanese]]: '''ヨノワール''' ''Yonoir'') is a {{type|Ghost}} {{OBP|Pokémon|species}} introduced in [[Generation IV]].
+
+It [[Evolution|evolves]] from {{p|Dusclops}} when [[Trade Evolution|traded]] while holding a [[Reaper Cloth]]. It is the final form of {{p|Duskull}}.
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.) 
+
+==Biology==
+[[File:477Dusknoir Dream.png|thumb|200px|left|Dusknoir with its mouth open]]
+Dusknoir is a primarily black {{OBP|Pokémon|species}} that somewhat resembles a cyclops. Its cylindrical head is light gray with a single eye that has a yellow iris and a red pupil. Its eyelid resembles a smiling mouth, with its red eye being a tongue. There is a yellow band near the top of its head, and a short, yellow antenna with a disc-shaped tip extends from on top. Six flat projections extend from the base of its neck and surround its head, resembling an {{wp|upturned collar}}. Dusknoir has well-developed arms with two yellow bands near its wrists and large, gray hands. On the front of its torso are two almond-shaped markings, and on its back are two circular markings. Both sets of markings resemble eyes. A yellow band encircles its body, zigzagging along the front and forming a long curve around the back. It has a wispy tail in place of feet.
+
+The antenna on Dusknoir's head allows it to receive transmissions from the [[Ghost World|spirit world]], which tell it to bring people there. Dusknoir usually appears to those who are dead and bring their souls to the afterlife. Because of this, people highly fear Dusknoir. Sometimes, Dusknoir may accidentally take away the souls of those still alive, though this rarely happens. However, the {{aniseries|DP}} episode ''[[DP090|Ghoul Daze!]]'' has shown it protecting innocent people from being taken to the spirit world. It is unknown if Dusknoir has a will of its own, or if it is forced to follow the bidding of the transmissions it receives. The band on its body can open, similar to a mouth. Dusknoir is capable of using its belly mouth to swallow its target whole. It also uses this ability to take spirits into its body and carry them home or as it travels to unknown places. Dusknoir only consumes spectral essence, leaving only the empty remains of living beings untouched. As shown in ''[[HZ083|The Truth Revealed!]]'', Dusknoir can eat with the mouth on its stomach.
+
+===Evolution===
+Dusknoir evolves from {{p|Dusclops}} and is the final form of {{p|Duskull}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Ghost
+|pictype=art
+|no1=0355
+|name1=Duskull
+|type1-1=Ghost
+|evo1=
+|no2=0356
+|name2=Dusclops
+|type1-2=Ghost
+|evo2=
+|no3=0477
+|name3=Dusknoir
+|type1-3=Ghost}}
+</div>
+
+==Game data==
+===NPC appearances===
+{{spoilers}}
+* {{g|Mystery Dungeon: Explorers of Time and Explorers of Darkness}} and {{g|Mystery Dungeon: Explorers of Sky|Sky}}: {{mdc|Dusknoir|2}} is a major character in the main story line where he travels to the present from the future to hunt down {{mdc|Grovyle|2}} and the {{player}} to prevent them from changing the future. He also stars in the Special Episode [[In the Future of Darkness]].
+* {{g|Ranger: Shadows of Almia}}: Dusknoir is used by [[Blake Hall]] in an attempt to thwart the player.
+* {{g|Super Mystery Dungeon}}: The same Dusknoir from Explorers of Time, Darkness, and Sky appears as a recruitable character after completing his request via the [[Connection Orb]].
+{{endspoilers}}
+
+===Pokédex entries===
+{{Dex/Header|type=Ghost}}
+{{Dex/NA|gen=IV}}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=191|label1={{gameIcon|Pt}}:|reg2=Johto}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=The antenna on its head captures radio waves from the world of spirits that command it to take people there.}}
+{{Dex/Entry1|v=Platinum|entry=It is said to take lost spirits into its pliant body and guide them home.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=This feared Pokémon is said to travel to worlds unknown. Some even believe that it takes lost spirits along with it.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It is said to take lost spirits into its pliant body and guide them home.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It is said to take lost spirits into its pliant body and guide them home.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn|num4=155}}
+{{Dex/Entry1|v=X|t=FFF|entry=It is said to take lost spirits into its pliant body and guide them home.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=The antenna on its head captures radio waves from the world of spirits that command it to take people there.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=It is said to take lost spirits into its pliant body and guide them home.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=fff|entry=The antenna on its head captures radio waves from the world of spirits that command it to take people there.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=137|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=160}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=At the bidding of transmissions from the spirit world, it steals people and Pokémon away. No one knows whether it has a will of its own.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=With the mouth on its belly, Dusknoir swallows its target whole. The soul is the only thing eaten— Dusknoir disgorges the body before departing.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=The antenna on its head captures radio waves from the world of spirits that command it to take people there.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Comes to those whose lives have come to an end and escorts their souls to the afterlife. Known to mistakenly take the souls of those who yet have life left in them, albeit rarely.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=141|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It is said to take lost spirits into its pliant body and take them to the afterlife.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It comes and goes between this world and the afterlife. People fear this Pokémon because it is said to suck in lost spirits and take them along.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=244}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=It comes and goes between this world and the afterlife. People fear this Pokémon because it is said to suck in lost spirits and take them along.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{ghost color dark}}; background:#{{ghost color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{ghost color light}}; background:#{{ghost color light}} | [[File:Pokédex Image Dusknoir SV Kitakami.png|x200px]]
+|-
+| Dusknoir in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Ghost}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Dusclops}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Dusclops}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Dusclops}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2/None|v=Black|v2=White|area=[[Poké Transfer]]}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2|area=[[Poké Transfer]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Dusclops}}}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Dusclops}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Stony Wilderness]] ([[Wanderer]])<br/>[[Giant's Mirror/Dens|Giant's Mirror]], [[South Lake Miloch/Dens|South Lake Miloch]], [[Stony Wilderness/Dens|Stony Wilderness]] ([[Max Raid Battle]]s)}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Dusclops}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Cobalt Coastlands]]:''' [[Deadwood Haunt]]{{Sup/t|N}}&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]<br>'''[[Coronet Highlands]]:''' [[Space-time distortion]]s, massive [[mass outbreak]]s<br>'''[[Alabaster Icelands]]:''' massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Kitakami)|Dusknoir|5★}}, {{DL|List of 6★ Tera Raid Battles (Kitakami)|Dusknoir|6★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Ghost}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Spacial Rift]] (B14F-B15F, Deep Spacial Rift B1F-B4F), [[Sky Stairway]] (49F){{tt|*|After unlocking Marine Resort}}}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Spacial Rift]] (B14F-B15F, Deep Spacial Rift B1F-B4F), [[Sky Stairway]] (49F){{tt|*|After unlocking Marine Resort}}}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Hippowdon Temple]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Eternal Tower]]}}
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Haunted Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Noir Forest]], [[Dark Temple]], [[Light Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Hauntyard: [[World Axle - B1F]], [[Everspring Valley]], All{{tt|*|Altered Forme Giratina encounter}}}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Tech Area]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Evolution|Evolve]] {{p|Dusclops}}}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Flower Garden#Festival on Mount Moon|Flower Garden: Festival on Mount Moon]], [[Entranceway#A Fateful Showdown!|Entranceway: A Fateful Showdown!]] <small>(Reward)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Sky-High Ruins#Stage 1|Sky-High Ruins: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Legend Terrain#Tomb of Nightmares|Legend Terrain: Tomb of Nightmares]] <small>(Back Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Pinsir Sea]], [[Arceus Sea]], [[Garchomp Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=Fainted Pokémon: [[Silver Trench]], [[Far-Off Sea]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Great Challenge|Dusknoir Descends!]]''<br>Event: ''[[Great Challenge|Dusknoir Returns!]]''<br>Event: ''[[Great Challenge|Dusknoir Appears]]''<br>Event: ''[[Daily Pokémon#Great Daily (third release)|Great Daily Pokémon]]'' <small>(Third release)</small>}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Evolution]]: {{sync|Phoebe|Dusclops}}<br>Gym Scout [[ticket scout]]: {{sync|Fantina|Dusknoir}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Ghost}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Items1|Spell Tag|5}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Bugwort|35|Reaper Cloth|8|Exp. Candy L|100|Seed of Mastery|40}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Ghost
+|HP=45
+|Attack=100
+|Defense=135
+|SpAtk=65
+|SpDef=135
+|Speed=45}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Ghost
+|Speed=1
+|SpeedMax=2
+|Power=4
+|PowerMax=4
+|Technique=3
+|TechniqueMax=4
+|Stamina=4
+|StaminaMax=4
+|Jump=4
+|JumpMax=4
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Ghost
+|Normal=0
+|Fighting=0
+|Flying=100
+|Poison=50
+|Ground=100
+|Rock=100
+|Bug=50
+|Ghost=200
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=200
+|Fairy=100
+|notes=yes
+|ghost=yes
+|newnormal=1
+|newfighting=1}}
+
+===Learnset===
+Dusknoir is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Dusknoir|Ghost|Ghost|4}}
+{{learnlist/level9|1|Shadow Punch|Ghost|Physical|60|—|20||'''}}
+{{learnlist/level9|1|Fire Punch|Fire|Physical|75|100|15||}}
+{{learnlist/level9|1|Ice Punch|Ice|Physical|75|100|15||}}
+{{learnlist/level9|1|Thunder Punch|Electric|Physical|75|100|15||}}
+{{learnlist/level9|1|Gravity|Psychic|Status|—|—|5||}}
+{{learnlist/level9|1|Bind|Normal|Physical|15|85|20||}}
+{{learnlist/level9|1|Astonish|Ghost|Physical|30|100|15||'''}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30||}}
+{{learnlist/level9|1|Disable|Normal|Status|—|100|20||}}
+{{learnlist/level9|1|Shadow Sneak|Ghost|Physical|40|100|30||'''}}
+{{learnlist/level9|12|Confuse Ray|Ghost|Status|—|100|10||}}
+{{learnlist/level9|16|Night Shade|Ghost|Special|—|100|15||}}
+{{learnlist/level9|20|Payback|Dark|Physical|50|100|10||}}
+{{learnlist/level9|24|Will-O-Wisp|Fire|Status|—|85|15||}}
+{{learnlist/level9|28|Mean Look|Normal|Status|—|—|5||}}
+{{learnlist/level9|32|Hex|Ghost|Special|65|100|10||'''}}
+{{learnlist/level9|36|Curse|Ghost|Status|—|—|10||}}
+{{learnlist/level9|42|Shadow Ball|Ghost|Special|80|100|15||'''}}
+{{learnlist/level9|48|Future Sight|Psychic|Special|120|100|10||}}
+{{learnlist/level9|54|Destiny Bond|Ghost|Status|—|—|5||}}
+{{learnlist/levelf/9|Dusknoir|Ghost|Ghost|4}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Dusknoir|Ghost|Ghost|4}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM017|Confuse Ray|Ghost|Status|—|100|10||}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10||}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM029|Hex|Ghost|Special|65|100|10||'''}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15||}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15||}}
+{{learnlist/tm9|TM042|Night Shade|Ghost|Special|—|100|15||}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10||}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15||}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15||}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15||}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15||}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM080|Metronome|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10||}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20||}}
+{{learnlist/tm9|TM092|Imprison|Psychic|Status|—|—|10||}}
+{{learnlist/tm9|TM094|Dark Pulse|Dark|Special|80|100|15||}}
+{{learnlist/tm9|TM095|Leech Life|Bug|Physical|80|100|10||}}
+{{learnlist/tm9|TM098|Skill Swap|Psychic|Status|—|—|10||}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM107|Will-O-Wisp|Fire|Status|—|85|15||}}
+{{learnlist/tm9|TM109|Trick|Psychic|Status|—|100|10||}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15||'''}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10||}}
+{{learnlist/tm9|TM129|Calm Mind|Psychic|Status|—|—|20||}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10||}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5||}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||}}
+{{learnlist/tm9|TM151|Phantom Force|Ghost|Physical|90|100|10||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5||}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5||}}
+{{learnlist/tm9|TM161|Trick Room|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5||}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM174|Haze|Ice|Status|—|—|30||}}
+{{learnlist/tm9|TM177|Spite|Ghost|Status|—|100|10||}}
+{{learnlist/tm9|TM178|Gravity|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20||}}
+{{learnlist/tm9|TM198|Poltergeist|Ghost|Physical|110|90|5||'''}}
+{{learnlist/tm9|TM202|Pain Split|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM217|Future Sight|Psychic|Special|120|100|10}}
+{{learnlist/tm9|TM219|Skitter Smack|Bug|Physical|70|90|10}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tm9|TM225|Hard Press|Steel|Physical|—|100|10}}
+{{learnlist/tmf/9|Dusknoir|Ghost|Ghost|4}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Dusknoir|Ghost|Ghost|4}}
+{{learnlist/breed9|{{MSP/H|0109|Koffing}}{{MSP/H|0110|Weezing}}{{MSP/H|0110-Galar|Weezing}}|Haze|Ice|Status|—|—|30||}}
+{{learnlist/breed9|{{MSP/H|0088|Grimer}}{{MSP/H|0088-Alola|Grimer}}{{MSP/H|0089|Muk}}{{MSP/H|0089-Alola|Muk}}{{MSP/H|0109|Koffing}}{{MSP/H|0110|Weezing}}{{MSP/H|0110-Galar|Weezing}}{{MSP/H|0422|Shellos}}{{MSP/H|0423|Gastrodon}}{{MSP/H|0442|Spiritomb}}{{MSP/H|0607|Litwick}}{{MSP/H|0608|Lampent}}{{MSP/H|0609|Chandelure}}|Memento|Dark|Status|—|100|10||}}
+{{learnlist/breed9|{{MSP/H|0200|Misdreavus}}{{MSP/H|0316|Gulpin}}{{MSP/H|0577|Solosis}}{{MSP/H|0578|Duosion}}{{MSP/H|0579|Reuniclus}}{{MSP/H|0607|Litwick}}{{MSP/H|0608|Lampent}}{{MSP/H|0609|Chandelure}}{{MSP/H|0778|Mimikyu}}|Pain Split|Normal|Status|—|—|20||}}
+{{learnlist/breedf/9|Dusknoir|Ghost|Ghost|3}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Dusknoir|Ghost|Ghost|4}}
+{{learnlist/prevo8null}}
+{{learnlist/prevof/9|Dusknoir|Ghost|Ghost|4}}
+
+====[[Animated series move errors|Animated series-only moves]]====
+{| class="roundy" style="margin:auto; background: #{{ghost color}}; border: 3px solid #{{ghost color dark}}"
+! style="background: #{{ghost color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{ghost color light}}" | Type
+! style="background: #{{ghost color light}}; {{roundytr|5px}}" | Episode
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Rapid Spin}}
+| style="background:#{{normal color}}" | {{typecolor|Normal}}
+| style="background:#fff; {{roundybr|5px}}" | ''[[Pokémon Mystery Dungeon: Explorers of Sky - Beyond Time & Darkness]]''
+|}
+
+===Side game data===
+{{Spindata/Head|type=Ghost}}
+{{Spindata/MDTDS|col=6|type=Ghost|ndex=477
+|body=1
+|rate=8.2
+|IQ=F
+}}
+|-
+{{Spindata/PSMD|col=6|type=Ghost|ndex=477
+|coset=2
+|conto={{p|Grovyle}}, {{p|Sableye}}, {{p|Dialga}}
+|recruitment=Visit Dusknoir's secret base
+|P1=Whether it's in our world or another world… it's always darkest before dawn.
+|P2=No, I'm not done for!
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Ghost
+|group=Ghost
+|assist=Ghost
+|field=Psy Power
+|fieldpower=3
+|num=192
+|browser=It protects itself with a ghostly fire. It attacks with eerie orbs.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Ghost
+|group=Ghost
+|assist=Ghost
+|field=Psy Power
+|fieldpower=2
+|num=150
+|pastnum=198
+|browser=It shoots out orbs imbued with loathsome emotions that make Pokémon Paused.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Ghost
+|att=3
+|def=5
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Ghost
+|att=3
+|def=5
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Ghost|ndex=477
+|walk=1.42
+|hp=46
+|attack=80
+|defense=65
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Ghost|ndex=477
+|Pad=Dusknoir returns to the Haunted House in the [[Haunted Zone]] when the bell rings at nightfall. He is the Attraction Chief of {{DL|Attraction (PokéPark)|Dusknoir's Speed Slam}}.
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Ghost|ndex=477
+|pad=He lived in [[Haunted Zone|a mansion]] with {{p|Duskull}} in the past. He was like a boss to Duskull.
+}}
+|-
+{{Spindata/Conquest|col=6|type=Ghost|ndex=477
+|HP=2
+|atk=3
+|def=5
+|spd=2
+|range=2
+|move=Shadow Ball
+|ability1=Frighten
+|ability2=Interference
+|ability3=Black Hole
+|evo=Evolves from {{p|Dusclops}} after knocking out a [[Warrior]]'s Pokémon in a manner that allows recruitment, while its own Warrior is equipped with a [[Reaper Cloth]]
+|link=[[Ittetsu]] and [[Morinari]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Ghost|ndex=477
+|power=3
+}}
+{{Spindata/Shuffle|col=3|type=Ghost|ndex=477|num=324
+|min=70
+|max=110
+|raisemaxlevel=5
+|skill=Last-Ditch Effort
+|skilldesc=Increases damage when things are looking desperate.
+|swapper={{sk|Sleep Combo}}
+|amelia=1
+|psb=[[Great Challenge#Week 18|Great Challenge (Week 18)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Ghost|ndex=477
+|hatch=N/A
+|buddy=3
+|evolution=N/A
+|stamina=128
+|attack=180
+|defense=254
+|fast={{m|Hex}}, {{m|Astonish}}
+|special={{m|Ominous Wind}}, {{m|Psychic}}, {{m|Dark Pulse}}, {{m|Poltergeist}}{{tt|*|From December 1, 2022 onward}}, {{m|Shadow Punch}}{{tt|*|From September 3, 2024 onward}}, {{m|Dynamic Punch}}{{tt|*|From March 4, 2025 onward}}, {{m|Shadow Ball}}{{tt|†|Event-exclusive from Duskull Community Day}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Ghost
+|ndex=0477
+|dex=Default
+|pokodex=244
+|specialty1=Gather
+|specialty2=Trade
+|habitatdex=Default
+|habitat1=153
+|habitat1name=Trash site TV
+|idealhabitat=Dark
+|flavor=Bitter
+|favorite1=Spooky stuff
+|favorite2=Strange stuff
+|favorite3=Rides
+|favorite4=Group activities
+|favorite5=Containers
+}}
+|}
+
+===Evolution data===
+Dusknoir [[Evolution|evolves]] from {{p|Dusclops}} when [[Trade Evolution|traded]] while holding a [[Reaper Cloth]]. In {{g|Legends: Arceus}}, it evolves from Dusclops when exposed to a Reaper Cloth.
+{{Evobox-3
+|type1=Ghost
+|pictype=art
+|no1=0355
+|name1=Duskull
+|type1-1=Ghost
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 37}}
+|no2=0356
+|name2=Dusclops
+|type1-2=Ghost
+|evo2=[[File:Link Trade icon SV.png|40px|link=Trade]] + {{bag/s|Reaper Cloth|SV}}<br>{{color2|000|Trade}}<br>holding {{color2|000|Reaper Cloth}}
+|no3=0477
+|name3=Dusknoir
+|type1-3=Ghost}}
+
+===Sprites===
+{{Spritebox/Header|type=Ghost}}
+{{Spritebox/NA|gen=IV}}
+{{Spritebox/4|ndex=477}}
+{{Spritebox/5|ndex=477}}
+{{Spritebox/6|ndex=477|crop=114}}
+{{Spritebox/7|ndex=477|crop=128}}
+{{Spritebox/8/SwShLA|ndex=477|LAcrop=174}}
+<!--{{Spritebox/9|ndex=0477}}-->
+{{Spritebox/HOME|ndex=0477}}
+{{Spritebox/Footer|477|Dusknoir}}
+
+==In animation==
+[[File:Hamber Dusknoir.png|thumb|250px|Dusknoir in {{aniseries|HZ}}]]
+[[File:Hamber Dusknoir Terastal.png|thumb|250px|{{Tera}}stallized Dusknoir in ''Pokémon Horizons: The Series'']]
+===Main series===
+====Major appearances====
+=====[[Dusknoir (Explorers of Time, Darkness, and Sky)]]=====
+In ''[[Pokémon Mystery Dungeon: Explorers of Sky - Beyond Time & Darkness]]'', Dusknoir was sent back to the past by [[Primal Dialga]] to prevent [[Team Poképals]] from changing history.
+
+=====Other=====
+Dusknoir debuted in ''[[DP090|Ghoul Daze!]]'', where it tried to protect [[human]]s from a [[ghost girl]] who was trying to send them to the [[Ghost World|spirit world]]. However, Dusknoir was often blamed for the trouble that the girl caused.
+
+In ''[[DP185|Working on a Right Move!]]'', [[Conway]] used a Dusknoir in a {{pkmn|battle}} against {{Ash}} during the [[Lily of the Valley Conference]]. Using {{m|Trick Room}}, it was able to defeat {{AP|Noctowl}} and {{AP|Donphan}} before being defeated by {{AP|Gible}}, who used a combination of {{m|Draco Meteor}} and {{m|Dragon Pulse}}.
+
+In ''[[BW137|Celebrating the Hero's Comet!]]'', two Dusknoir were some of the episode's antagonists. They were residents of an {{OBP|unnamed island|BW137}} in the [[Decolore Islands]].
+
+In ''[[XY020|Breaking Titles at the Chateau!]]'', [[Farrell]]'s Dusknoir battled [[Nico]]'s {{p|Fletchinder}}, and after a tough match, it was defeated.
+
+In ''[[HZ024|Reunion at the Ancient Castle!]]'', a Dusknoir appeared under the ownership of [[Hamber]]. In ''[[HZ034|Respective Departures]]'', Hamber {{Tera}}stallized his Dusknoir into a {{t|Ghost}} [[type]] during his training battle against [[Amethio]].
+
+====Minor appearances====
+In the opening sequence of ''[[M12|Arceus and the Jewel of Life]]'', a Dusknoir battled [[Ash's Pikachu]].
+
+In ''[[JN075|A Midsummer Night's Light!]]'', [[Jessie]] pulled a Dusknoir from the [[Rocket Prize Master]].
+
+A Dusknoir appeared in a photo in ''[[HZ076|Wynaut?! Wy-Yes!]]''.
+
+====Pokédex entries====
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP090|Dusknoir|Dawn's Pokédex|Dusknoir, the Gripper Pokémon. It receives electrical waves from the [[Ghost World|spirit world]] with its antenna and is said to take people to the spirit world as well.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY020|Dusknoir|Serena's Pokédex|Dusknoir, the Gripper Pokémon. Dusknoir is said to travel between the human and spirit worlds.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===POKÉTOON===
+A Dusknoir appeared in ''[[PT06|Help! I've Turned into a Gengar]]''.
+
+==In the manga==
+[[File:Lily Dusknoir.png|thumb|220px|Dusknoir in [[Phantom Thief Pokémon 7]]]]
+[[File:Radio Director Dusknoir Adventures.png|thumb|220px|Dusknoir in [[Pokémon Adventures]]]]
+===Pokémon Ranger: The Comic – Shadows of Almia===
+A Dusknoir appeared in [[PRV4]] as one of the Pokémon [[Kincaid]] controlled.
+
+===Phantom Thief Pokémon 7===
+{{OBP|Lily|Pokémon 7}} owned a Dusknoir when she was a member of [[Team Galactic]].
+
+===Pocket Monsters DP===
+{{main|Dusknoir (Explorers of Time, Darkness, and Sky)}}
+Dusknoir appeared in [[PMDP18]] and was hired by {{PPM|Professor Oak}} to find the [[Time Gear]]s.
+
+===Pokémon Adventures===
+Dusknoir debuted in ''[[PS453|All About Arceus II]]'', under the ownership of [[Radio Director|Hiro]]. It was seen with its Trainer just after the [[Ecruteak Gym]] had been destroyed by {{adv|Arceus}}. Later, after the battle with Arceus had ended, it accompanied its Trainer to the [[Sinjoh Ruins]].
+
+A Dusknoir appeared in ''[[PASS32|Boom!! Reunion in a New Land]]''.
+
+===Pokémon Diamond and Pearl Adventure!===
+[[Mitsumi]] used Dusknoir to battle [[Hareta]] in ''[[DPA17|Clash! Hareta vs. Mitsumi!!]]''.
+
+===Pokémon Mystery Dungeon: Blazing Exploration Team===
+{{main|Dusknoir (Explorers of Time, Darkness, and Sky)}}
+Dusknoir appeared in [[Pokémon Mystery Dungeon: Blazing Exploration Team]], where it played the same role as it did in the games.
+
+===Pokémon Try Adventure===
+Dusknoir appeared in [[TA16]].
+
+==In the TCG==
+{{main|Dusknoir (TCG)}}
+
+==Trivia==
+* In the novelization of the ''{{aniseries|DP}}'' episode ''[[DP090|Ghoul Daze!]]'' included in the [[Pokémon Annual#2010|Pokémon Annual 2010]], Dusknoir is described on multiple occasions as being metallic.
+
+===Origin===
+Dusknoir appears to be a {{wp|Cyclopes|cyclopean}} {{wp|ghost}}. Its single eye is a common feature of many {{wp|yokai}}, although its round and hollow body may specifically allude to the {{wp|Chōchin-obake}}. Due to its single eye and abdominal mouth, Dusknoir may also be loosely based on a {{wp|mapinguari}}.
+
+Dusknoir acting as a guide for lost spirits to the spirit world is similar to the {{wp|Death (personification)|Grim Reaper}} and other {{wp|psychopomp}}s guiding souls to the afterlife. The use of its mouth (stylized similarly to a {{wp|jack-o'-lantern}}) as a gate to the spirit world may be inspired by a {{wp|Hellmouth}}.
+
+Dusknoir's ability to receive transmissions from the world of spirits may be based on paranormal explanations for {{wp|electronic voice phenomena}} (EVP).
+
+====Name origin====
+Dusknoir may be a combination of ''dusk'' and ''noir'' (French for "black").
+
+Yonoir may be a combination of 妖魔 ''yōma'' (ghost) or 夜 ''yoru'' (night), and ノワール ''noir'' (black) or 悪 ''waru'' (bad, evil).
+
+==In other languages==
+{{Other languages|type=Ghost|type2=Ghost
+|ja=ヨノワール ''Yonoir''|jameaning=From 妖魔 ''yōma'' (ghost), 夜 ''yoru'' (night), ノワール ''noir'' (French for "black"), and 悪 ''waru'' (bad, evil)
+|fr=Noctunoir|frmeaning=From ''nocturne'' (nocturnal) and ''noir'' (black)
+|es=Dusknoir|esmeaning=Same as English name
+|de=Zwirrfinst|demeaning=From ''Zwielicht'' (twilight), ''Irrlicht'' (will-o'-the-wisp), and ''Finsternis'' (darkness)
+|it=Dusknoir|itmeaning=Same as English name
+|ko=야느와르몽 ''Yaneuwareumong''|komeaning=From 야 (夜) ''ya'' (night), ''noir'', and 몽 (夢) ''mong'' (dream) or ''monster''
+|zh_cmn=黑夜魔靈 / 黑夜魔灵 ''Hēiyèmólíng''{{tt|*|Games}}<br>夜黑魔人 ''Yèhēimórén''{{tt|*|Pre-Gen VII Media}}|zh_cmnmeaning=From 黑夜 ''hēiyè'' (black night),  魔 ''mó'' (demon), and 靈 / 灵 ''líng'' (spirit)<br>From 夜 ''yè'' (night), 黑 ''hēi'' (black), 魔 ''mó'' (demon), and 人 ''rén'' (man)
+|zh_yue=黑夜魔靈 ''Hākyehmōlìhng''{{tt|*|Games}}<br>夜黑魔人 ''Yehhākmōyàhn''{{tt|*|Pre-Gen VII Media}}|zh_yuemeaning=From 黑夜 ''hākyeh'' (black night), 魔 ''mō'' (demon), and 靈 ''lìhng'' (spirit)<br>From 夜 ''yeh'' (night), 黑 ''hāk'' (black), 魔 ''mō'' (demon), and 人 ''yàhn'' (man)
+|pt_br=Dusknoir|pt_brmeaning=Same as English name
+|hi=कालरैना ''Kaalraina''|himeaning=From काला ''kaala'' (black) and रैना ''raina''/''reina'' (night)
+|ru=Даскнуар ''Dasknuar''|rumeaning=Transcription of English name
+|he=דאסקנואר ''Dasknoar''|hemeaning=Transcription of English name
+|th=โยนัวร์ ''Yonua''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Dusknoir (Explorers of Time, Darkness, and Sky)]]
+
+==External links==
+{{Links/4|ndex=0477|name=Dusknoir|url=dusknoir}}
+
+{{PokémonPrevNext/Head|type=Ghost}}
+{{PokémonPrevNext/Pokémon|type=Ghost|prevnum=0476|prev=Probopass|nextnum=0478|next=Froslass}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon with cross-generational Evolutions]]
+
+[[de:Zwirrfinst]]
+[[es:Dusknoir]]
+[[fr:Noctunoir]]
+[[it:Dusknoir]]
+[[ja:ヨノワール]]
+[[zh:黑夜魔灵]]

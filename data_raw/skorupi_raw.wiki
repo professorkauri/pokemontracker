@@ -1,0 +1,646 @@
+{{PokémonPrevNext/Head|type=Poison|type2=Bug}}
+{{PokémonPrevNext/GO|species=Skorupi}}
+{{PokémonPrevNext/Pokémon|type=Poison|prevnum=0450|prev=Hippowdon|nextnum=0452|next=Drapion|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Skorupi
+|jname=スコルピ
+|jtranslit=Sukorupi
+|tmname=Scorupi
+|ndex=0451
+|typebox=1
+|type1=Poison
+|type2=Bug
+|category=Scorpion
+|height-ftin=2'07"
+|height-m=0.8
+|weight-lbs=26.5
+|weight-kg=12.0
+|abilityn=d
+|ability1=Battle Armor
+|ability2=Sniper
+|abilityd=Keen Eye
+|egggroupn=2
+|egggroup1=Bug
+|egggroup2=Water 3
+|eggcycles=20
+|evtotal=1
+|evde=1
+|expyield=66
+|oldexp=114
+|lv100exp=1,250,000
+|gendercode=127
+|color=Purple
+|catchrate=120
+|body=14
+|generation=4
+|friendship=70
+}}
+'''Skorupi''' ([[List of Japanese Pokémon names|Japanese]]: '''スコルピ''' ''Scorupi'') is a dual-type {{2t|Poison|Bug}} {{OBP|Pokémon|species}} introduced in [[Generation IV]].
+
+It [[Evolution|evolve]]s into {{p|Drapion}} starting at [[level]] 40.
+
+==Biology==
+Skorupi is a {{OBP|Pokémon|species}} which resembles an oversized, pale purple scorpion. Its claws and tail have been swapped, giving it two stingers and a claw tail. The miniature jaws, claws, and tail claws are white. Its arms are attached directly to its head, close to its teal eyes. A pointed marking joins its eyes. The head, arms, two tail segments, and all four legs are light blue, while the body, tail end, and other two tail segments are a darker shade of blue.
+
+It buries itself in sand and lies in wait for unsuspecting prey, gripping it with its tail claws and injecting poison; it will then hold on until the poison takes effect. However, it is capable of surviving for a year without nourishment. Skorupi is related to {{p|Sizzlipede}} through a common ancestor. Skorupi is found in deserts and dry areas like [[Reversal Mountain]], though it can be found in marshy areas such as the [[Great Marsh]]. Skorupi is considered a highly dangerous Pokémon due to its lethal claws and poison. However, Skorupi cannot stand cold temperatures, becoming weaker when exposed.
+
+===Evolution===
+Skorupi evolves into {{p|Drapion}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Poison
+|type2=Bug
+|pictype=art
+|no1=0451
+|name1=Skorupi
+|type1-1=Poison
+|type2-1=Bug
+|evo1=
+|no2=0452
+|name2=Drapion
+|type1-2=Poison
+|type2-2=Dark}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Mystery Dungeon: Explorers of Sky}}: In the Special Episode [[Igglybuff the Prodigy]], Skorupi was a local bully that [[Guildmaster Wigglytuff|Wigglytuff]], then an Igglybuff, befriended by giving him and his friend {{p|Banette}} the [[Gummi]]s they demanded, and also going with them to explore the [[Murky Forest]].
+
+===Pokédex entries===
+{{Dex/Header|type=Poison|type2=Bug}}
+{{Dex/NA|gen=IV}}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=127|reg2=Johto}}
+{{Dex/Entry1|v=Diamond|entry=It grips prey with its tail claws and injects poison. It tenaciously hangs on until the poison takes.}}
+{{Dex/Entry1|v=Pearl|entry=It lives in arid lands. It buries itself in sand and lies in wait for unsuspecting prey.}}
+{{Dex/Entry1|v=Platinum|entry=As soon as the tail claws close, its needle tips secrete poison. It can survive a year without food.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=It burrows under the sand to lie in wait for prey. Its tail claws can inject its prey with a savage poison.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=201|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=As soon as the tail claws close, its needle tips secrete poison. It can survive a year without food.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It lives in arid regions and can go without food for a year while waiting for prey.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=015|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It grips prey with its tail claws and injects poison. It tenaciously hangs on until the poison takes.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It burrows under the sand to lie in wait for prey. Its tail claws can inject its prey with a savage poison.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=It grips prey with its tail claws and injects poison. It tenaciously hangs on until the poison takes.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It burrows under the sand to lie in wait for prey. Its tail claws can inject its prey with a savage poison.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=285|reg2=Isle of Armor|num2=050|reg3=Crown Tundra|reg4=Sinnoh|num4=127|reg5=Hisui|num5=148}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=After burrowing into the sand, it waits patiently for prey to come near. This Pokémon and Sizzlipede share common descent.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It attacks using the claws on its tail. Once locked in its grip, its prey is unable to move as this Pokémon's poison seeps in.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=It grips prey with its tail claws and injects poison. It tenaciously hangs on until the poison takes.}}
+{{Dex/Entry1|v=Shining Pearl|entry=It lives in arid lands. It buries itself in sand and lies in wait for unsuspecting prey.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Its claws are not only razor-sharp but poisonous, making Skorupi a highly dangerous Pokémon. It seems to be weakened by cold temperatures, however.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Poison|type2=Bug}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Great Marsh]]}}
+{{Availability/Entry1|v=Platinum|area=[[Great Marsh]]}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{safari|Johto}} (Wasteland with 28 Peak points)}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2/None|v=Black|v2=White}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Reversal Mountain]]<br>{{rt|13|Unova}} ([[Hidden Grotto]]){{tt|*|Lacunosa Town entrance, between two sets of stairs}}}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Rugged Mountain}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Route]]s {{rtn|14|Kalos}}, {{rtn|15|Kalos}}, and {{rtn|16|Kalos}}}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area={{rt|114|Hoenn}} ({{DL|DexNav|hidden Pokémon}}{{tt|*|After capturing or defeating Groudon/Kyogre}})}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area={{pkmn|breeding|Breed}} {{p|Drapion}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area={{rt|6|Galar}}, [[Giant's Mirror]], [[Motostoke Riverbank]]<br>[[East Lake Axewell/Dens|East Lake Axewell]], [[Giant's Cap/Dens|Giant's Cap]], [[Hammerlocke Hills/Dens|Hammerlocke Hills]], [[Motostoke Riverbank/Dens|Motostoke Riverbank]], [[North Lake Miloch/Dens|North Lake Miloch]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Soothing Wetlands]]}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Great Marsh]]<br>[[Grand Underground]] - [[Volcanic Cave]], [[Rocky Cave]], [[Swampy Cave]], [[Sandsear Cave]], [[Typhlo Cavern]], [[Big Bluff Cavern]], [[Bogsunk Cavern]]}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Crimson Mirelands]]:''' massive [[mass outbreak]]s<br>'''[[Cobalt Coastlands]]:''' [[Ginkgo Landing]], [[Castaway Shore]], massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Poison|type2=Bug}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Quicksand Cave]] (B1F-B10F, Quicksand Pit B1F-B5F), [[Final Maze]] (B1F-B48F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Quicksand Cave]] (B1F-B10F, Quicksand Pit B1F-B5F), [[Final Maze]] (B1F-B48F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Haruba Desert]], [[Hippowdon Temple]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Eternal Tower]]}}
+{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=[[Path to Treasure Island]]  (1F-7F), [[Final Cave]] (23F-26F)}}
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Granite Zone]], [[Meeting Place]]{{tt|*|Cannot be befriended here}}}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Oblivia Ruins]], [[Light Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble|color={{fire color}}|area=Desert: [[Rugged Flats]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Chrysalia]], [[Cragspur]], [[Viperia]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Model Train Room#All Aboard!|Model Train Room: All Aboard!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Infinite Ruins#Stage 1|Infinite Ruins: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Legend Terrain#Sky Crest Range|Legend Terrain: Sky Crest Range]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Jirachi Sea]], [[Garchomp Sea]], [[Zygarde Sea]], [[Arceus Sea]], [[Jirachi Sea]]<sup>Final</sup>, [[Garchomp Sea]]<sup>Final</sup>, [[Zygarde Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Sweltering Sands]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Desert Umbra|Desert Umbra: Stage 343]]}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Poison|type2=Bug}}
+{{HeldItems/Games2|Diamond|Pearl|Pokémon Diamond and Pearl Versions}}
+{{HeldItems/Items1|Poison Barb|5|rows=7}}
+{{HeldItems/Games1|Platinum|Pokémon Platinum Version}}
+{{HeldItems/Games2|HeartGold|SoulSilver|Pokémon HeartGold and SoulSilver Versions}}
+{{HeldItems/Games2|X|Y|tcolor1=FFF|tcolor2=FFF|Pokémon X and Y}}
+{{HeldItems/Games2|Omega Ruby|Alpha Sapphire|tcolor1=FFF|tcolor2=FFF|Pokémon Omega Ruby and Alpha  Sapphire}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Games2|Brilliant Diamond|Shining Pearl|Pokémon Brilliant Diamond and Shining Pearl}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Black Tumblestone|35|Ball of Mud|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Poison
+|type2=Bug
+|HP=     40
+|Attack= 50
+|Defense=90
+|SpAtk=  30
+|SpDef=  55
+|Speed=  65}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Poison
+|type2=Bug
+|Speed=2
+|SpeedMax=2
+|Power=3
+|PowerMax=4
+|Technique=4
+|TechniqueMax=5
+|Stamina=3
+|StaminaMax=4
+|Jump=2
+|JumpMax=2
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Poison
+|type2=Bug
+|Normal=  100
+|Fighting= 25
+|Flying=  200
+|Poison=   50
+|Ground=  100
+|Rock=    200
+|Bug=      50
+|Ghost=   100
+|Steel=   100
+|Fire=    200
+|Water=   100
+|Grass=    25
+|Electric=100
+|Psychic= 200
+|Ice=     100
+|Dragon=  100
+|Dark=    100
+|Fairy=    50}}
+
+===Learnset===
+Skorupi is available in {{pkmn|Sword and Shield}}, {{pkmn|Brilliant Diamond and Shining Pearl}}, and [[Pokémon Legends: Arceus]].
+
+====By [[Level|leveling up]]====
+{{gameabbrev8|SwSh}}{{gameabbrev8|BDSP}}
+{{learnlist/levelh/8|Skorupi|Poison|Bug|4}}
+{{learnlist/level8|1|Poison Sting|Poison|Physical|15|100|35||'''}}
+{{learnlist/level8|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level8|3|Hone Claws|Dark|Status|—|—|15}}
+{{learnlist/level8|6|Fell Stinger|Bug|Physical|50|100|25||'''}}
+{{learnlist/level8|9|Poison Fang|Poison|Physical|50|100|15||'''}}
+{{learnlist/level8|12|Bite|Dark|Physical|60|100|25||''}}
+{{learnlist/level8|15|Toxic Spikes|Poison|Status|—|—|20}}
+{{learnlist/level8|18|Bug Bite|Bug|Physical|60|100|20||'''}}
+{{learnlist/level8|21|Venoshock|Poison|Special|65|100|10||'''}}
+{{learnlist/level8|24|Knock Off|Dark|Physical|65|100|20||''}}
+{{learnlist/level8|27|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/level8|30|Pin Missile|Bug|Physical|25|95|20||'''}}
+{{learnlist/level8|33|Toxic|Poison|Status|—|90|10}}
+{{learnlist/level8|36|Night Slash|Dark|Physical|70|100|15||''}}
+{{learnlist/level8|39|Cross Poison|Poison|Physical|70|100|20||'''}}
+{{learnlist/level8|42|X-Scissor|Bug|Physical|80|100|15||'''}}
+{{learnlist/level8|45|Acupressure|Normal|Status|—|—|30}}
+{{learnlist/level8|48|Crunch|Dark|Physical|80|100|15||''}}
+{{learnlist/levelf/8|Skorupi|Poison|Bug|4}}
+
+{{gameabbrev8|LA}}
+{{learnlist/levelh/LA|Skorupi|Poison|Bug|4}}
+{{learnlist/levelLA|1|10|Poison Sting|Poison|Physical|30|40|20|100|100|20||'''}}
+{{learnlist/levelLA|6|15|Bite|Dark|Physical|60|75|45|100|100|20||''}}
+{{learnlist/levelLA|11|20|Venoshock|Poison|Special|65|80|50|100|100|15||'''}}
+{{learnlist/levelLA|18|28|Cross Poison|Poison|Physical|70|85|55|100|100|15||'''}}
+{{learnlist/levelLA|25|35|Swords Dance|Normal|Status|—|—|—|—|—|20||}}
+{{learnlist/levelLA|34|45|X-Scissor|Bug|Physical|80|100|60|100|100|10||'''}}
+{{learnlist/levelLA|43|54|Crunch|Dark|Physical|80|100|60|100|100|10||''}}
+{{learnlist/levelf/8|Skorupi|Poison|Bug|4}}
+
+====By [[TM]]/[[TR]]====
+{{gameabbrev8|SwSh}}
+{{learnlist/tmh/8|Skorupi|Poison|Bug|4}}
+{{learnlist/tm8|TM07|Pin Missile|Bug|Physical|25|95|20||'''}}
+{{learnlist/tm8|TM15|Dig|Ground|Physical|80|100|10}}
+{{learnlist/tm8|TM16|Screech|Normal|Status|—|85|40}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM23|Thief|Dark|Physical|60|100|25||''}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM26|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM33|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm8|TM34|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM43|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm8|TM48|Rock Tomb|Rock|Physical|60|95|15}}
+{{learnlist/tm8|TM57|Payback|Dark|Physical|50|100|10||''}}
+{{learnlist/tm8|TM58|Assurance|Dark|Physical|60|100|10||''}}
+{{learnlist/tm8|TM59|Fling|Dark|Physical|—|100|10||''}}
+{{learnlist/tm8|TM73|Cross Poison|Poison|Physical|70|100|20||'''}}
+{{learnlist/tm8|TM74|Venoshock|Poison|Special|65|100|10||'''}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tm8|TM94|False Swipe|Normal|Physical|40|100|40}}
+{{learnlist/tr|TR00|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tr|TR12|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR22|Sludge Bomb|Poison|Special|90|100|10||'''}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR31|Iron Tail|Steel|Physical|100|75|15}}
+{{learnlist/tr|TR32|Crunch|Dark|Physical|80|100|15||''}}
+{{learnlist/tr|TR33|Shadow Ball|Ghost|Special|80|100|15}}
+{{learnlist/tr|TR37|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tr|TR54|Toxic Spikes|Poison|Status|—|—|20}}
+{{learnlist/tr|TR57|Poison Jab|Poison|Physical|80|100|20||'''}}
+{{learnlist/tr|TR58|Dark Pulse|Dark|Special|80|100|15||''}}
+{{learnlist/tr|TR60|X-Scissor|Bug|Physical|80|100|15||'''}}
+{{learnlist/tr|TR61|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/tmf/8|Skorupi|Poison|Bug|4}}
+
+{{gameabbrev8|BDSP}}
+{{learnlist/tmh/8|Skorupi|Poison|Bug|4}}
+{{learnlist/tm8|TM06|Toxic|Poison|Status|—|90|10||}}
+{{learnlist/tm8|TM11|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm8|TM12|Taunt|Dark|Status|—|100|20||}}
+{{learnlist/tm8|TM17|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM18|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm8|TM23|Iron Tail|Steel|Physical|100|75|15||}}
+{{learnlist/tm8|TM28|Dig|Ground|Physical|80|100|10||}}
+{{learnlist/tm8|TM30|Shadow Ball|Ghost|Special|80|100|15||}}
+{{learnlist/tm8|TM31|Brick Break|Fighting|Physical|75|100|15||}}
+{{learnlist/tm8|TM32|Double Team|Normal|Status|—|—|15||}}
+{{learnlist/tm8|TM36|Sludge Bomb|Poison|Special|90|100|10||'''}}
+{{learnlist/tm8|TM39|Rock Tomb|Rock|Physical|60|95|15||}}
+{{learnlist/tm8|TM40|Aerial Ace|Flying|Physical|60|—|20||}}
+{{learnlist/tm8|TM41|Torment|Dark|Status|—|100|15||}}
+{{learnlist/tm8|TM42|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm8|TM44|Rest|Psychic|Status|—|—|10||}}
+{{learnlist/tm8|TM45|Attract|Normal|Status|—|100|15||}}
+{{learnlist/tm8|TM46|Thief|Dark|Physical|60|100|25||''}}
+{{learnlist/tm8|TM54|False Swipe|Normal|Physical|40|100|40||}}
+{{learnlist/tm8|TM56|Fling|Dark|Physical|—|100|10||''}}
+{{learnlist/tm8|TM58|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM62|Bug Buzz|Bug|Special|90|100|10||'''}}
+{{learnlist/tm8|TM66|Payback|Dark|Physical|50|100|10||''}}
+{{learnlist/tm8|TM70|Flash|Normal|Status|—|100|20||}}
+{{learnlist/tm8|TM75|Swords Dance|Normal|Status|—|—|20||}}
+{{learnlist/tm8|TM79|Dark Pulse|Dark|Special|80|100|15||''}}
+{{learnlist/tm8|TM81|X-Scissor|Bug|Physical|80|100|15||'''}}
+{{learnlist/tm8|TM82|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM84|Poison Jab|Poison|Physical|80|100|20||'''}}
+{{learnlist/tm8|TM87|Swagger|Normal|Status|—|85|15||}}
+{{learnlist/tm8|TM90|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM93|Cut|Normal|Physical|50|95|30||}}
+{{learnlist/tm8|TM96|Strength|Normal|Physical|80|100|15||}}
+{{learnlist/tm8|TM98|Rock Smash|Fighting|Physical|40|100|15||}}
+{{learnlist/tmf/8|Skorupi|Poison|Bug|4}}
+
+====By {{pkmn|breeding}}====
+{{gameabbrev8|SwSh}}
+{{learnlist/breedh/8|Skorupi|Poison|Bug|4}}
+{{learnlist/breed8|{{MSP/8c|345|Lileep}}{{MSP/8c|346|Cradily}}{{MSP/8c|826|Orbeetle}}|Confuse Ray|Ghost|Status|—|100|10|grid=7}}
+{{learnlist/breed8|{{MSP/8c|138|Omanyte}}{{MSP/8c|139|Omastar}}{{MSP/8c|140|Kabuto}}{{MSP/8c|141|Kabutops}}{{MSP/8c|290|Nincada}}{{MSP/8c|291|Ninjask}}{{MSP/8c|328|Trapinch}}{{MSP/8c|329|Vibrava}}{{MSP/8c|330|Flygon}}{{MSP/8c|557|Dwebble}}{{MSP/8c|558|Crustle}}{{MSP/8c|632|Durant}}{{MSP/8c|767|Wimpod}}{{MSP/8c|768|Golisopod}}|Sand Attack|Ground|Status|—|100|15|grid=7}}
+{{learnlist/breed8|{{MSP/8c|123|Scyther}}{{MSP/8c|212|Scizor}}{{MSP/8c|141|Kabutops}}{{MSP/8c|291|Ninjask}}{{MSP/8c|347|Anorith}}{{MSP/8c|348|Armaldo}}{{MSP/8c|557|Dwebble}}{{MSP/8c|558|Crustle}}{{MSP/8c|595|Joltik}}{{MSP/8c|596|Galvantula}}{{MSP/8c|688|Binacle}}{{MSP/8c|689|Barbaracle}}{{MSP/8c|768|Golisopod}}|Slash|Normal|Physical|70|100|20|grid=7}}
+{{learnlist/breed8|{{MSP/8c|012|Butterfree}}{{MSP/8c|637|Volcarona}}|Whirlwind|Normal|Status|—|—|20|grid=7}}
+{{learnlist/breedf/8|Skorupi|Poison|Bug|4}}
+
+{{gameabbrev8|BDSP}}
+{{learnlist/breedh/8|Skorupi|Poison|Bug|4}}
+{{learnlist/breed8|{{MSP/H|0015|Beedrill}}{{MSP/H|0123|Scyther}}{{MSP/H|0212|Scizor}}{{MSP/H|0165|Ledyba}}{{MSP/H|0166|Ledian}}{{MSP/H|0167|Spinarak}}{{MSP/H|0168|Ariados}}{{MSP/H|0283|Surskit}}{{MSP/H|0284|Masquerain}}{{MSP/H|0291|Ninjask}}|Agility|Psychic|Status|—|—|30|||grid=8}}
+{{learnlist/breed8|{{MSP/H|0313|Volbeat}}{{MSP/H|0345|Lileep}}{{MSP/H|0346|Cradily}}|Confuse Ray|Ghost|Status|—|100|10|||grid=8}}
+{{learnlist/breed8|{{MSP/H|0141|Kabutops}}{{MSP/H|0341|Corphish}}{{MSP/H|0342|Crawdaunt}}{{MSP/H|0402|Kricketune}}{{MSP/H|0451|Skorupi}}{{MSP/H|0452|Drapion}}{{MSP/H|0469|Yanmega}}{{MSP/H|0472|Gliscor}}|Night Slash|Dark|Physical|70|100|15||''|grid=8}}
+{{learnlist/breed8|{{MSP/H|0451|Skorupi}}{{MSP/H|0452|Drapion}}|Poison Tail|Poison|Physical|50|100|25|{{colorlink|Grand Underground|000|^}}|'''|grid=8}}
+{{learnlist/breed8|{{MSP/H|0138|Omanyte}}{{MSP/H|0139|Omastar}}{{MSP/H|0140|Kabuto}}{{MSP/H|0141|Kabutops}}{{MSP/H|0207|Gligar}}{{MSP/H|0472|Gliscor}}{{MSP/H|0290|Nincada}}{{MSP/H|0291|Ninjask}}{{MSP/H|0328|Trapinch}}{{MSP/H|0329|Vibrava}}{{MSP/H|0330|Flygon}}|Sand Attack|Ground|Status|—|100|15|||grid=8}}
+{{learnlist/breed8|{{MSP/H|0072|Tentacool}}{{MSP/H|0073|Tentacruel}}{{MSP/H|0193|Yanma}}{{MSP/H|0469|Yanmega}}{{MSP/H|0207|Gligar}}{{MSP/H|0472|Gliscor}}{{MSP/H|0291|Ninjask}}{{MSP/H|0329|Vibrava}}{{MSP/H|0330|Flygon}}{{MSP/H|0402|Kricketune}}|Screech|Normal|Status|—|85|40|||grid=8}}
+{{learnlist/breed8|{{MSP/H|0046|Paras}}{{MSP/H|0047|Parasect}}{{MSP/H|0123|Scyther}}{{MSP/H|0212|Scizor}}{{MSP/H|0141|Kabutops}}{{MSP/H|0207|Gligar}}{{MSP/H|0472|Gliscor}}{{MSP/H|0291|Ninjask}}{{MSP/H|0347|Anorith}}{{MSP/H|0348|Armaldo}}{{MSP/H|0402|Kricketune}}{{MSP/H|0469|Yanmega}}|Slash|Normal|Physical|70|100|20|||grid=8}}
+{{learnlist/breed8|{{MSP/H|0012|Butterfree}}{{MSP/H|0049|Venomoth}}{{MSP/H|0267|Beautifly}}{{MSP/H|0269|Dustox}}{{MSP/H|0284|Masquerain}}|Whirlwind|Normal|Status|—|—|20|||grid=8}}
+{{learnlist/breedf/8|Skorupi|Poison|Bug|4}}
+
+====By [[Move Tutor|tutoring]]====
+{{gameabbrev8|SwSh}}{{gameabbrev8|BDSP}}
+{{learnlist/tutorh/8|Skorupi|Poison|Bug|4}}
+{{learnlist/tutor8|Skitter Smack|Bug|Physical|70|90|10||'''|no|yes}}
+{{learnlist/tutorf/8|Skorupi|Poison|Bug|4}}
+
+{{gameabbrev8|LA}}
+{{learnlist/tutorh/PLA|Skorupi|Poison|Bug|4}}
+{{learnlist/tutorPLA|Aerial Ace|Flying|Physical|60|75|45|—|—|20||}}
+{{learnlist/tutorPLA|Aqua Tail|Water|Physical|85|105|65|90|100|10||}}
+{{learnlist/tutorPLA|Dark Pulse|Dark|Special|80|100|60|—|—|10||''}}
+{{learnlist/tutorPLA|False Swipe|Normal|Physical|40|50|30|100|100|30||}}
+{{learnlist/tutorPLA|Iron Tail|Steel|Physical|100|120|80|75|90|5||}}
+{{learnlist/tutorPLA|Poison Jab|Poison|Physical|80|100|60|100|100|10||'''}}
+{{learnlist/tutorPLA|Rest|Psychic|Status|—|—|—|—|—|10||}}
+{{learnlist/tutorPLA|Rock Smash|Fighting|Physical|40|50|30|100|100|20||}}
+{{learnlist/tutorPLA|Shadow Ball|Ghost|Special|80|100|60|100|100|10||}}
+{{learnlist/tutorPLA|Sludge Bomb|Poison|Special|80|100|60|100|100|10||'''}}
+{{learnlist/tutorPLA|X-Scissor|Bug|Physical|80|100|60|100|100|10||'''}}
+{{learnlist/tutorf/8|Skorupi|Poison|Bug|4}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Skorupi|Poison|Bug|4}}
+{{learnlist/prevgen8|Skorupi|4|Aerial Ace|Flying|Physical|60|—|20|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Skorupi|4|Aqua Tail|Water|Physical|90|90|10|IV=yes<!--tutor-->|V=yes<!--tutor,{{dwa|Rugged Mountain}}-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Skorupi|4|Captivate|Normal|Status|—|100|20|IV=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Skorupi|4|Confide|Normal|Status|—|—|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Skorupi|4|Cut|Normal|Physical|50|95|30|V=yes<!--TM-->|VI=yes<!--TM-->}}
+{{learnlist/prevgen8|Skorupi|4|Double Team|Normal|Status|—|—|15|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Skorupi|4|Feint Attack|Dark|Physical|60|—|20||''|IV=yes<!--breed-->|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgen8|Skorupi|4|Flash|Normal|Status|—|100|20|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Skorupi|4|Frustration|Normal|Physical|—|100|20|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Skorupi|4|Fury Cutter|Bug|Physical|40|95|20||'''|IV=yes<!--tutor-->}}
+{{learnlist/prevgen8|Skorupi|4|Headbutt|Normal|Physical|70|100|15|IV=yes<!--tutor-->}}
+{{learnlist/prevgen8|Skorupi|4|Hidden Power|Normal|Special|60|100|15|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Skorupi|4|Infestation|Bug|Special|20|100|20||'''|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Skorupi|4|Mud-Slap|Ground|Special|20|100|10|IV=yes<!--tutor-->}}
+{{learnlist/prevgen8|Skorupi|4|Natural Gift|Normal|Physical|—|100|15|IV=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Skorupi|4|Poison Tail|Poison|Physical|50|100|25||'''|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->}}
+{{learnlist/prevgen8|Skorupi|4|Pursuit|Dark|Physical|40|100|20||''|IV=yes<!--breed-->|V=yes<!--level,breed-->|VI=yes<!--level,breed-->|VII=yes<!--level,breed-->|x=yes}}
+{{learnlist/prevgen8|Skorupi|4|Return|Normal|Physical|—|100|20|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Skorupi|4|Rock Smash|Fighting|Physical|40|100|15|V=yes<!--TM-->|VI=yes<!--TM,TM-->}}
+{{learnlist/prevgen8|Skorupi|4|Secret Power|Normal|Physical|70|100|20|IV=yes<!--TM-->|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Skorupi|4|Strength|Normal|Physical|80|100|15|V=yes<!--TM-->|VI=yes<!--TM-->}}
+{{learnlist/prevgen8|Skorupi|4|Struggle Bug|Bug|Special|50|100|20||'''|V=yes<!--TM-->|VI=yes<!--TM-->}}
+{{learnlist/prevgen8|Skorupi|4|Swagger|Normal|Status|—|85|15|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Skorupi|4|Torment|Dark|Status|—|100|15|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Skorupi|4|Twineedle|Bug|Physical|25|100|20||'''|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgenf/8|Skorupi|Poison|Bug|4}}
+
+===Side game data===
+{{Spindata/Head|type=Poison|type2=Bug}}
+{{Spindata/MDTDS|col=6|type=Poison|ndex=451
+|body=1
+|rate=8.2
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Poison|ndex=451
+|coset=5
+|conto={{p|Gulpin}}
+|recruitment=Talk to in [[Baram Town]]
+|P1=I get joy out of stinging ambushes!
+|P2=My tail's dragging... So heavy...
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Poison
+|group=Poison
+|assist=Poison
+|field=Crush
+|fieldpower=1
+|num=173
+|browser=It spits poison needles and a poisonous fluid to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Poison
+|group=Poison
+|assist=Poison
+|field=Crush
+|fieldpower=2
+|num=262
+|pastnum=050
+|browser=It releases poison that makes Pokémon Tired.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Poison
+|att=1
+|def=3
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Poison
+|att=1
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Poison|ndex=451
+|walk=3.33
+|hp=45
+|attack=69
+|defense=54
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Poison|ndex=451
+|Pad=Skorupi guards the ruins in the [[Granite Zone]]. He gave you a tip on how to open the Secret Door.
+}}
+|-
+{{Spindata/Conquest|col=6|type=Poison|ndex=451
+|HP=1
+|atk=1
+|def=3
+|spd=3
+|range=3
+|move=Poison Jab
+|ability1=Battle Armor
+|ability2=Sniper
+|ability3=Shackle
+|evo=Evolves into {{p|Drapion}} when its Defense is 90 or higher
+|link=[[Kashinkoji]] and [[Seikurō]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Poison|ndex=451
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Poison|ndex=451|num=448
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Counterattack
+|skilldesc=Deals even more damage the more disruptions there are.
+}}
+|-
+{{Spindata/GO|col=6|type=Poison|ndex=451
+|hatch=5 km
+|buddy=5
+|candy=Skorupi
+|evocandy=50
+|stamina=120
+|attack=93
+|defense=151
+|fast={{m|Poison Sting}}, {{m|Infestation}}
+|special={{m|Cross Poison}}, {{m|Aqua Tail}}, {{m|Sludge Bomb}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Poison|ndex=451|pdex=123
+|dex=Skorupi often hides in the sand, waiting for its chance to catch a meal. It’s a very patient Pokémon that can survive for long stretches of time without {{pkmn|food}}.}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Poison
+|type2=Bug
+|pictype=art
+|no1=0451
+|name1=Skorupi
+|type1-1=Poison
+|type2-1=Bug
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 40}}
+|no2=0452
+|name2=Drapion
+|type1-2=Poison
+|type2-2=Dark}}
+
+===Sprites===
+{{Spritebox/Header|type=Poison|type2=Bug}}
+{{Spritebox/NA|gen=IV}}
+{{Spritebox/4|ndex=451}}
+{{Spritebox/5|ndex=451}}
+{{Spritebox/6|ndex=451|crop=82}}
+{{Spritebox/7|ndex=451|crop=69}}
+{{Spritebox/8/SwShLA|ndex=451|LAcrop=123}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0451}}
+{{Spritebox/Footer|451|Skorupi}}
+
+==In animation==
+[[File:Team Flare Skorupi.png|thumb|250px|Skorupi in {{aniseries|XY}}]]
+===Major appearances===
+Skorupi debuted in ''[[DP099|A Trainer and Child Reunion!]]'', under the ownership of [[Aaron]]. It was commonly seen [[Walking Pokémon|outside of its Poké Ball]].
+
+Multiple Skorupi appeared in ''[[XY094|From A to Z!]]'', ''[[XY102|Meeting at Terminus Cave!]]'', ''[[XY107|An Explosive Operation!]]'', and ''[[XY132|A Towering Takeover!]]'', all under the ownership of {{tc|Team Flare Grunt}}s.
+
+===Minor appearances===
+In ''[[DP114|Another One Gabites the Dust!]]'', a {{pkmn|Coordinator}}'s Skorupi competed in the [[Appeal|Performance Stage]] of the {{to|Chocovine}} {{pkmn|Contest}}.
+
+In ''[[DP125|Battling a Cute Drama!]]'', a Skorupi was at [[Shelter Town]]'s [[Pokémon Center]].
+
+In ''[[DP140|Historical Mystery Tour!]]'', {{Ash}} encountered a Skorupi in [[Xatu's Forest]].
+
+In ''[[JN139|Must Be Our Heroes and the Witch!]]'', a Skorupi appeared in a fantasy.
+
+A {{pkmn|Trainer}}'s Skorupi appeared in ''[[JN144|Getting to the Heart of it All!]]''.
+
+A Skorupi appeared in ''[[HZ035|The Wild Pair, Friede and Cap!]]''.
+
+==In the manga==
+[[File:Skorupi Adventures.png|thumb|200px|Skorupi in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+In ''[[PS364|A Skuffle with Skorupi]]'', {{adv|Platinum}} tried to catch a Skorupi in the [[Great Marsh]], but she failed and it fled.
+
+[[Team Rocket Elite Trio|Ken]]'s Skorupi first appeared in ''[[PS457|All About Arceus VI]]''.
+{{-}}
+
+==In the TCG==
+{{main|Skorupi (TCG)}}
+
+==Trivia==
+* Skorupi is the only dual-type {{2t|Bug|Poison}} Pokémon to have Poison as its primary [[type]] instead of its secondary type.
+** Skorupi is also the only Pokémon to have the Bug type changed upon [[Evolution]].
+* Skorupi and Drapion are the only {{cat|Generation IV Pokémon}} in the {{egg|Water 3}} [[Egg Group]].
+** Skorupi and Drapion are also the only [[Generation IV]] {{DL|List of Pokémon by shape|Pokémon with an insectoid body}}.
+
+===Origin===
+Skorupi appears to be based on a {{wp|scorpion}}. It has some characteristics that resemble a {{wp|Thelyphonida|vinegarroon}}, a similar arachnid. Its {{egg|Water 3}} Egg Group designation may be a reference to the ancient group of arthropods known as {{wp|Eurypterid|sea scorpions}} that used to inhabit the oceans and may have been the ancestors of modern scorpions.
+
+====Name origin====
+Skorupi and Scorupi appear to be shortenings of ''{{wp|scorpion}}''.
+
+==In other languages==
+{{Other languages|type=Poison|type2=Bug
+|ja=スコルピ ''Scorupi''|jameaning=From a shortening of ''scorpion''
+|fr=Rapion|frmeaning=From ''scorpion''
+|es=Skorupi|esmeaning=Same as English name
+|de=Pionskora|demeaning=From ''Skorpion'' (scorpion)
+|it=Skorupi|itmeaning=Same as English name
+|ko=스콜피 ''Skorupi''|komeaning=From a shortening of ''scorpion''
+|zh_cmn=鉗尾蠍 / 钳尾蝎 ''Qiánwěixiē''{{tt|*|Games}}<br>紫天蠍 / 紫天蝎 ''Zǐtiānxiē''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 鉗 / 钳 ''qián'' (pincers), 尾 ''wěi'' (tail), and 蠍 / 蝎 ''xiē'' (scorpion)<br>From 紫 ''zǐ'' (purple) and 天蠍 / 天蝎 ''Tiānxiē'' (Scorpius)
+|zh_yue=鉗尾蠍 ''Kìhmméihkit''{{tt|*|Games}}<br>紫天蠍 ''Jítīnkit''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 鉗 ''kìhm'' (pincers), 尾 ''méih'' (tail), and 蠍 ''kit'' (scorpion)<br>From 紫 ''jí'' (purple) and 天蠍 ''Tīnkit'' (Scorpius)
+|pt_br=Skorupi|pt_brmeaning=Same as English name
+|hi=बिछुविश ''Bichhuvish''|himeaning=From बिच्छू ''bicchu'' (scorpion) and विष ''vish'' (poison/venom)
+|th=สกอร์ปี ''Sakopi''|thmeaning=Transcription of Japanese name
+}}
+<br clear="left">
+
+==External links==
+{{Links/4|ndex=0451|name=Skorupi|url=skorupi}}
+
+{{PokémonPrevNext/Head|type=Poison|type2=Bug}}
+{{PokémonPrevNext/Pokémon|type=Poison|prevnum=0450|prev=Hippowdon|nextnum=0452|next=Drapion}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon that lose a type upon evolving]]
+
+[[de:Pionskora]]
+[[es:Skorupi]]
+[[fr:Rapion]]
+[[it:Skorupi]]
+[[ja:スコルピ]]
+[[zh:钳尾蝎]]

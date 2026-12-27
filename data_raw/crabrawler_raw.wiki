@@ -1,0 +1,483 @@
+{{PokémonPrevNext/Head|type=Fighting}}
+{{PokémonPrevNext/GO|species=Crabrawler}}
+{{PokémonPrevNext/Pokémon|type=Fighting|prevnum=0738|prev=Vikavolt|nextnum=0740|next=Crabominable|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Crabrawler
+|jname=マケンカニ
+|tmname=Makenkani
+|ndex=0739
+|type1=Fighting
+|category=Boxing
+|height-ftin=2'00"
+|height-m=0.6
+|weight-lbs=15.4
+|weight-kg=7.0
+|abilityn=d
+|ability1=Hyper Cutter
+|ability2=Iron Fist
+|abilityd=Anger Point
+|egggroupn=1
+|egggroup1=Water 3
+|eggcycles=20
+|evtotal=1
+|evat=1
+|expyield=68
+|lv100exp=1,000,000
+|gendercode=127
+|color=Purple
+|catchrate=225
+|body=14
+|generation=7
+|friendship=70
+}}
+'''Crabrawler''' ([[List of Japanese Pokémon names|Japanese]]: '''マケンカニ''' ''Makenkani'') is a {{type|Fighting}} {{OBP|Pokémon|species}} introduced in [[Generation VII]].
+
+It [[Evolution|evolves]] into {{p|Crabominable}} when [[level]]ed up at [[Mount Lanakila]] or when exposed to an [[Ice Stone]].
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for details.)
+
+==Biology==
+[[File:Crabrawler SM concept art.jpg|thumb|left|250px|[[:a:Category:Concept art from Pokémon Sun and Moon|Concept art]] featuring Crabrawler from {{g|Sun and Moon}}]]
+Crabrawler is a crustacean {{OBP|Pokémon|species}} that resembles a {{wp|crab}}. Its shell is purple, covering its yellow, striped body, and can be broken into four parts: two plain plates at its sides, each with a round, shoulder-like joint in the front, a plain plate on the back of its head, and a plate with blue stripes covering its lower back and abdomen. The plates don't meet all the way on its back, leaving a small, "V"-shaped opening. It has a purple face, featuring two purple antenulles and two oval eyes with blue eyelids, one of which is usually half-closed, as if it was a {{wp|black eye}}. Over its eyes, there is a long, {{wp|Pompadour (hairstyle)|pompadour}}-like, yellow antenna with a split end. It has three pairs of legs: the foremost one connects to the shoulder-like joints, is not covered by a shell, and ends in large, blue pincers resembling {{wp|boxing gloves}}, while the remaining pairs are shorter, have only the joints exposed, and end in a blue tip.
+
+Crabrawler is described as fiercely competitive, always striving to be at the top, both in terms of social standing and a physically high position. It can be found clinging to buildings or even tall people and Pokémon, resorting to violence if someone attempts to remove it from its perch.<ref name=SMsite>[http://www.pokemon-sunmoon.com/en-us/pokemon/crabrawler/ Pokémon Sun and Moon site | Crabrawler] ([https://web.archive.org/web/20170910153748mp_/http://www.pokemon-sunmoon.com/en-us/pokemon/crabrawler/ archived])</ref> In battle, it uses its hard pincers for both defensive and offensive purposes, guarding its head and stomach while closing in on opponents to deal powerful blows, capable of splitting tree trunks. They may break off from overuse, but new ones grow back quickly. The detached pincers have known uses in human culinary, such as in paellas, and the small amount of meat in them is said to be rich and delicious. In the event that Crabrawler loses a battle, its mouth will foam before it faints.
+
+{{Berries}} are Crabrawler's favorite food, so it shakes trees off with a punch in order to knock down ripe ones. In order to eat, many Crabrawler may gather around a tree and compete for the Berries, but only the last one standing is afforded the privilege.<ref name=SMsite/> The battles between two Crabrawler are said to resemble boxing matches. It has also been known to [[Pokémon predation|prey on]] {{p|Exeggcute}} and mistake {{rf|Alolan}} {{p|Exeggutor}} for coconut trees.
+{{left clear}}
+
+===Evolution===
+Crabrawler evolves into {{p|Crabominable}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Fighting
+|pictype=art
+|no1=0739
+|name1=Crabrawler
+|type1-1=Fighting
+|evo1=
+|no2=0740
+|name2=Crabominable
+|type1-2=Fighting
+|type2-2=Ice}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fighting}}
+{{Dex/NA|gen=VII}}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=059|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=071|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|{{pkmn|Let's Go, Pikachu! and Let's Go, Eevee!}}}}
+{{Dex/Entry1|v=Sun|entry=While guarding its weak points with its pincers, it looks for an opening and unleashes punches. When it loses, it foams at the mouth and faints.}}
+{{Dex/Entry1|v=Moon|entry=It punches so much, its pincers often come off from overuse, but they grow back quickly. What little meat they contain is rich and delicious.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Its hard pincers are well suited to both offense and defense. Fights between two Crabrawler are like boxing matches.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Crabrawler has been known to mistake {{p|Exeggutor}} for a coconut tree and climb it. The enraged Exeggutor shakes it off and stomps it.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Generation VIII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=118|reg2=Kitakami|reg3=Blueberry|num3=72|reg4=Lumiose|reg5=Hyperspace|num5=087}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=This Pokémon punches trees and eats the berries that drop down, training itself and getting food at the same time.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=If it loses its pincers, they'll quickly regrow. The pincers are popular ingredients in paella since their shells produce a tasty soup stock.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Its hard pincers are well-suited to both offense and defense. Fights between two Crabrawler are like boxing matches.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{fighting color dark}}; background:#{{fighting color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{fighting color dark}}; background:#{{fighting color light}}| [[File:Pokédex Image Crabrawler SM.png|x200px]]
+|style="border:2px solid #{{fighting color light}}; background:#{{fighting color light}} | [[File:Pokédex Image Crabrawler SV.png|x200px]]
+|style="border:2px solid #{{fighting color light}}; background:#{{fighting color light}} | [[File:Pokédex Image Crabrawler SV Blueberry.png|x200px]]
+|-
+| Crabrawler in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Crabrawler in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+| Crabrawler in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Fighting}}
+{{Availability/NA|gen=VII}}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Route]]s {{rtn|2|Alola}}, {{rtn|3|Alola}}, {{rtn|4|Alola}}, {{rtn|5|Alola}}, {{rtn|8|Alola}}, {{rtn|10|Alola}}, {{rtn|16|Alola}}, and {{rtn|17|Alola}}, [[Ula'ula Beach|Secluded Shore]], [[Poni Wilds]], [[Poni Plains]] ([[Berry pile]]s)}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Route]]s {{rtn|2|Alola}}, {{rtn|3|Alola}}, {{rtn|4|Alola}}, {{rtn|5|Alola}}, {{rtn|8|Alola}}, {{rtn|10|Alola}}, {{rtn|16|Alola}}, and {{rtn|17|Alola}}, [[Ula'ula Beach]], [[Poni Wilds]], [[Poni Plains]] ([[Berry pile]]s)}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area Five)|Area Five]]<br>East Province: [[East Province (Area Two)|Area Two]]<br>West Province: [[West Province (Area One)|Area One]], [[West Province (Area Two)|Area Two]]<br>North Province: [[Glaseado Mountain]]<br>[[Tera Raid Battle]]s ({{DL|List of 1★ Tera Raid Battles (Paldea)|Crabrawler|1★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Coastal Biome]], [[Chargestone Cavern]], [[Polar Biome]]}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★ & 4★ [[List of Fighting-type hyperspace wild zones|Fighting-type wild zones]], 4★ [[List of Ice-type hyperspace wild zones|Ice-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Fighting}}
+{{Availability/NA|gen=VII}}
+{{Availability/Gen|gen=VII}}
+{{Availability/NA/Side|gen=VII}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Blushing Beach]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: [[Pokémon Safari/2015-Feb. 2018#18th release|''Pokémon Safari'']] <small>(18th release)</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Fighting}}
+{{HeldItems/Games2|Sun|Moon|Pokémon Sun and Moon}}
+{{HeldItems/Items1|Aspear Berry|5|rows=3}}
+{{HeldItems/Games2|Ultra Sun|Ultra Moon|tcolor1=FFF|tcolor2=FFF|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Games2|Scarlet|Violet|tcolor1=FFF|tcolor2=FFF|Pokémon Scarlet and Violet}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Fighting
+|HP=47
+|Attack=82
+|Defense=57
+|SpAtk=42
+|SpDef=47
+|Speed=63
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Fighting
+|Normal=100
+|Fighting=100
+|Flying=200
+|Poison=100
+|Ground=100
+|Rock=50
+|Bug=50
+|Ghost=100
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=200
+|Ice=100
+|Dragon=100
+|Dark=50
+|Fairy=200
+}}
+
+===Learnset===
+Crabrawler is available in {{pkmn|Scarlet and Violet}} and {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Crabrawler|Fighting|Fighting|7}}
+{{learnlist/level9|1|Vise Grip|Normal|Physical|55|100|30}}
+{{learnlist/level9|5|Rock Smash|Fighting|Physical|40|100|15||'''}}
+{{learnlist/level9|9|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|13|Bubble Beam|Water|Special|65|100|20}}
+{{learnlist/level9|17|Protect|Normal|Status|—|—|10}}
+{{learnlist/level9|22|Brick Break|Fighting|Physical|75|100|15||'''}}
+{{learnlist/level9|25|Slam|Normal|Physical|80|75|20}}
+{{learnlist/level9|29|Payback|Dark|Physical|50|100|10}}
+{{learnlist/level9|33|Reversal|Fighting|Physical|—|100|15||'''}}
+{{learnlist/level9|37|Crabhammer|Water|Physical|100|90|10}}
+{{learnlist/level9|42|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/level9|45|Dynamic Punch|Fighting|Physical|100|50|5||'''}}
+{{learnlist/level9|49|Close Combat|Fighting|Physical|120|100|5||'''}}
+{{learnlist/levelf/9|Crabrawler|Fighting|Fighting|7}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Crabrawler|Fighting|Fighting|7}}
+{{learnlist/levelZA|1|10|Harden|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Rock Smash|Fighting|Physical|40|6||'''}}
+{{learnlist/levelZA|9|12|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|13|16|Bubble Beam|Water|Special|65|6}}
+{{learnlist/levelZA|17|20|Protect|Normal|Status|—|15}}
+{{learnlist/levelZA|20|23|Take Down|Normal|Physical|90|8}}
+{{learnlist/levelZA|22|25|Brick Break|Fighting|Physical|75|7||'''}}
+{{learnlist/levelZA|25|28|Bulk Up|Fighting|Status|—|18}}
+{{learnlist/levelZA|30|33|Mach Punch|Fighting|Physical|30|3||'''}}
+{{learnlist/levelZA|42|45|Iron Defense|Steel|Status|—|9}}
+{{learnlist/levelZA|45|48|Dynamic Punch|Fighting|Physical|100|12||'''}}
+{{learnlist/levelZA|49|52|Close Combat|Fighting|Physical|120|12||'''}}
+{{learnlist/levelf/9|Crabrawler|Fighting|Fighting|7}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Crabrawler|Fighting|Fighting|7}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM064|Bulk Up|Fighting|Status|—|—|20}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15||''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM073|Drain Punch|Fighting|Physical|75|100|10||'''}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10}}
+{{learnlist/tm9|TM099|Iron Head|Steel|Physical|80|100|15}}
+{{learnlist/tm9|TM102|Gunk Shot|Poison|Physical|120|80|5}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10}}
+{{learnlist/tm9|TM128|Amnesia|Psychic|Status|—|—|20}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15||'''}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5||'''}}
+{{learnlist/tm9|TM167|Close Combat|Fighting|Physical|120|100|5||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20||'''}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM213|Coaching|Fighting|Status|—|—|10}}
+{{learnlist/tm9|TM229|Upper Hand|Fighting|Physical|65|100|15||'''}}
+{{learnlist/tmf/9|Crabrawler|Fighting|Fighting|7}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Crabrawler|Fighting|Fighting|7}}
+{{learnlist/tmZA|TM004|Rock Smash|Fighting|Physical|40|6||'''}}
+{{learnlist/tmZA|TM010|Brick Break|Fighting|Physical|75|7||'''}}
+{{learnlist/tmZA|TM011|Bulk Up|Fighting|Status|—|18}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM023|Thunder Punch|Electric|Physical|75|7}}
+{{learnlist/tmZA|TM024|Ice Punch|Ice|Physical|75|7||''}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM036|Rock Tomb|Rock|Physical|60|10}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6}}
+{{learnlist/tmZA|TM058|Iron Head|Steel|Physical|80|8}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/tmZA|TM069|Earthquake|Ground|Physical|100|10}}
+{{learnlist/tmZA|TM076|Liquidation|Water|Physical|85|8}}
+{{learnlist/tmZA|TM078|Bulldoze|Ground|Physical|60|6}}
+{{learnlist/tmZA|TM080|Iron Defense|Steel|Status|—|9}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM100|Gunk Shot|Poison|Physical|120|10}}
+{{learnlist/tmZA|TM102|Focus Blast|Fighting|Special|120|12||'''}}
+{{learnlist/tmZA|TM107|Close Combat|Fighting|Physical|120|12||'''}}
+{{learnlist/tmZA|TM108|Comet Punch|Normal|Physical|30|6}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM110|Chilling Water|Water|Special|50|7}}
+{{learnlist/tmZA|TM121|Torment|Dark|Status|—|12}}
+{{learnlist/tmZA|TM131|Drain Punch|Fighting|Physical|75|7||'''}}
+{{learnlist/tmZA|TM139|Swagger|Normal|Status|—|10}}
+{{learnlist/tmZA|TM142|First Impression|Bug|Physical|90|6}}
+{{learnlist/tmf/9|Crabrawler|Fighting|Fighting|7}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Crabrawler|Fighting|Fighting|7}}
+{{learnlist/breed9|{{MSP/H|0341|Corphish}}{{MSP/H|0342|Crawdaunt}}|Endeavor|Normal|Physical|—|100|5|grid=2}}
+{{learnlist/breed9|{{bag/s|TM Fighting|SV|TM192}}{{tt|*|No Pokémon in the Water 3 Egg Group can learn Focus Punch via level-up. However, the move is available via TM192 and can be passed down from Crabrawler and Crabominable, or copied via Mirror Herb.}}|Focus Punch|Fighting|Physical|150|100|20||'''|grid=2}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Superpower|Fighting|Physical|120|100|5||'''|grid=2}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Wide Guard|Rock|Status|—|—|10|grid=2}}
+{{learnlist/breedf/9|Crabrawler|Fighting|Fighting|7}}
+
+===Side game data===
+{{Spindata/Head|type=Fighting}}
+{{Spindata/Shuffle|col=6|type=Fighting|ndex=739|num=742
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Heavy Hitter
+|skilldesc=Sometimes increases damage.
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Fighting|ndex=739
+|walk=2.67
+|hp=47
+|attack=71
+|defense=49
+|speed=60
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Fighting|ndex=739|pdex=082
+|dex=When Crabrawler fights, it attacks and defends just like a boxer. Sometimes it mistakes {{p|Exeggutor}} for a normal tree on [[Blushing Beach|the beach]] and punches it by accident.}}
+|-
+{{Spindata/GO|col=6|type=Fighting|ndex=739
+|hatch=N/A
+|buddy=3
+|candy=Crabrawler
+|evolution= {{candy|Crabrawler}} 50 + {{bag/GO|Glacial Lure Module}}
+|stamina=132
+|attack=150
+|defense=104
+|fast={{m|Rock Smash}}, {{m|Bubble}}
+|special={{m|Power-Up Punch}}, {{m|Crabhammer}}, {{m|Payback}}, {{m|Brick Break}}{{tt|*|From March 1, 2024 onward}}
+}}
+|}
+
+===Evolution data===
+In {{game4|SMUSUM}}, Crabrawler [[Evolution|evolves]] into {{p|Crabominable}} when [[level]]ed up at [[Mount Lanakila]]. In {{g|Scarlet and Violet}}, Crabrawler evolves when exposed to an [[Ice Stone]].
+{{Evobox-2
+|type1=Fighting
+|pictype=art
+|no1=0739
+|name1=Crabrawler
+|type1-1=Fighting
+|evo1=[[File:Town Map Icon BDSP.png|40px]]<br>{{color2|000|Level|Level up}}<br>at {{color2|000|Mount Lanakila}}<br><big><big>→</big></big><br>{{Bag/s|Ice Stone|SV}}<br>{{color2|000|Ice Stone}}<br><small>{{gameIcon|Sc}}{{gameIcon|V}} onwards</small>
+|no2=0740
+|name2=Crabominable
+|type1-2=Fighting
+|type2-2=Ice}}
+
+===Sprites===
+{{Spritebox/Header|type=Fighting}}
+{{Spritebox/NA|gen=VII}}
+{{Spritebox/7|ndex=739|crop=73}}
+{{Spritebox/NA|gen=VIII|is=yes}}
+<!--{{Spritebox/9|ndex=0739}}-->
+{{Spritebox/HOME|ndex=0739}}
+{{Spritebox/Footer|739|Crabrawler}}
+
+==In animation==
+===Main series===
+[[File:Hala Crabrawler.png|thumb|250px|Crabrawler in {{aniseries|SM}}]]
+====Major appearances====
+Crabrawler debuted in ''[[SM010|Trial and Tribulation!]]'', under the ownership of [[Hala]]. It was used in a battle against {{Ash}}, where it battled {{AP|Rowlet}} and proved to be a tough opponent. However, Rowlet was able to defeat Crabrawler in the end. It reappeared in ''[[SM060|Getting a Jump on the Competition!]]'', where it evolved into {{p|Crabominable}} after defeating a {{p|Sneasel}} on [[Mount Lanakila]].
+
+Multiple Crabrawler appeared in ''[[SM020|Partner Promises!]]''. They were having a sparring match on [[Treasure Island]], but fled when Ash asked if he and {{AP|Pikachu}} could join in.
+
+A Crabrawler appeared in ''[[SM126|Pikachu's Exciting Adventure!]]'', where it tried to steal [[Ash's hat]], only to be defeated by {{AP|Meltan}}.
+
+====Minor appearances====
+A {{pkmn|Trainer}}'s Crabrawler appeared in ''[[SM099|We Know Where You're Going, Eevee!]]''.
+
+A Trainer's Crabrawler appeared in ''[[SM113|This Magik Moment!]]''.
+
+A Trainer's Crabrawler appeared in ''[[SM129|Battle Royal 151!]]'', where it competed in the [[Battle Royal]] preliminary round of the [[Manalo Conference]], but ended up losing.
+
+Two Crabrawler appeared in ''[[HZ051|The Flower Tower]]''.
+
+A Crabrawler appeared in ''[[HZ085|The Pokémon Paradise of Laqua!]]'', among the Pokémon living in [[Laqua]].
+
+A Crabrawler appeared in ''[[HZ116|Terarium Training!]]'', where it was among the Pokémon seen at [[Blueberry Academy]].
+
+A Trainer's Crabrawler appeared in ''[[HZ130|Hamber's Moonlight Battle]]''.
+
+====Pokédex entries====
+{{Animedexheader|Alola}}
+{{Animedexbody|SM010|Crabrawler|Rotom Dex|Crabrawler, the Boxing Pokémon. A {{t|Fighting}} type. Crabrawler is always aiming to be number one. Crabrawler will guard its weak spots with its claws in battle and throw punches, looking for an opening.}}
+{{Animedexfooter/Pokémon|Alola}}
+{{Animedexheader|Paldea}}
+{{Animedexbody|HZ116|Crabrawler|Dot's Rotom Phone|Crabrawler, the Boxing Pokémon. A {{t|Fighting}} type. To obtain {{pkmn|food}}, it punches trees to knock {{berries}} down.}}
+{{Animedexfooter/Pokémon|Paldea}}
+
+===GOTCHA!===
+A Crabrawler briefly appeared in [[GOTCHA!]], under the ownership of [[Hala]].
+
+==In the manga==
+[[File:Crabrawler Adventures.png|thumb|250px|Crabrawler in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Multiple Crabrawler debuted in ''[[PASM21|Thieving and Boss Crabominable]]''. Upon arriving at [[Poni Island]], {{adv|Sun}} was attacked by a pair of them, and they proceeded to steal a [[Mirage Berry]] he was holding. After following them to [[Seafolk Village]], Sun discovered that the Crabrawler were part of a larger group led by a powerful {{p|Crabominable}}. They reappeared in ''[[PASM22|The Truth and Island Kahuna Hapu]]''.
+
+A Crabrawler belonging to the [[Aether Foundation]] appeared in a flashback in ''[[PASM25|Summon the Emissaries of the Moon and the Sun]]''.
+
+A {{tc|Team Star Grunt}}'s Crabrawler appeared in [[PASV32]].
+
+===Pokémon Horizon===
+A {{pkmn|Trainer}}'s Crabrawler appeared in ''[[HOR01|Journey to a New Horizon]]''.
+
+[[Hala]]'s Crabrawler appeared in ''[[HOR04|Mastering the Z-Move!]]''.
+{{-}}
+
+==In the TCG==
+{{main|Crabrawler (TCG)}}
+==Trivia==
+* Crabrawler and Crabominable are the only {{type|Fighting}} {{DL|List of Pokémon by shape|Pokémon with an insectoid body}}, and the only Fighting-type Pokémon in the {{egg3|Water 3}}.
+* Crabrawler is the only Pokémon with a base stat total of 338.
+
+===Concept and development===
+Crabrawler was known by the code name "Crab 1" during development.<ref name="GameIn">Hilliard, Kyle (October 19, 2016). "[https://web.archive.org/web/20240522180212/https://www.gameinformer.com/b/features/archive/2016/10/19/burning-questions-for-pokemon-sun-and-moon.aspx Burning Questions For Pokémon Sun & Moon.]" ''Game Informer'' (Archived on May 22, 2024.)</ref>
+
+===Origin===
+Crabrawler's pronounced tail tucked under a long body more closely resembles {{wp|Anomura}}n crustaceans, which are not "true" crabs. Specifically, it appears to be based on the {{wp|coconut crab}}, a terrestrial {{wp|hermit crab}} that climbs trees. Some of Crabrawler's attributes are also reminiscent of {{wp|boxing|professional boxer}}s, with its claws resembling {{wp|boxing glove}}s and one eye appearing swollen. Its general design concept may be based on the {{wp|Lybia tessellata|boxing crab}}. The colors of Crabrawler's claws in its normal and {{Shiny}} colorations might be a reference to the red corner and blue corner in boxing.
+
+====Name origin====
+Crabrawler may be a combination of ''crab'' and ''brawler''.
+
+Makenkani may be a combination of 負けん気 ''makenki'' (hates to lose, competitive spirit), 喧嘩 ''kenka'' (fight), and 蟹 ''kani'' (crab).
+
+==In other languages==
+{{Other languages|type=Fighting|type2=Fighting
+|ja=マケンカニ ''Makenkani''|jameaning=From 負けん気 ''makenki'' (hates to lose), 喧嘩 ''kenka'' (fight), and 蟹 ''kani'' (crab)
+|fr=Crabagarre|frmeaning=From ''crabe'' (crab) and ''bagarre'' (fight)
+|es=Crabrawler|esmeaning=Same as English name
+|de=Krabbox|demeaning=From ''Krabbe'' (crab) and ''boxen'' (to box)
+|it=Crabrawler|itmeaning=Same as English name
+|ko=오기지게 ''Ogijige''|komeaning=From 오기 (傲氣) ''ogi'' (arrogance), 기지 (機智) ''giji'' (quick-witted), and 게 ''ge'' (crab)
+|zh_cmn=好勝蟹 / 好胜蟹 ''Hàoshèngxiè''|zh_cmnmeaning=From 好勝 / 好胜 ''hàoshèng'' (competitive; aggresive) and 蟹 ''xiè'' (crab)
+|zh_yue=好勝蟹 ''Housingháaih''|zh_yuemeaning=From 好勝 ''housing'' (competitive; aggresive) and 蟹 ''háaih'' (crab)
+|pt_br=Crabrawler|pt_brmeaning=Same as English name
+|hi=क्रैबॉक्स ''Crabox''|himeaning=From ''crab'' and ''boxing'' or ''boxer'' or ''box''
+|ru=Крабролер ''Krabroler''|rumeaning=Transcription of English name
+|th=มาเค็นคานิ ''Makhenkhani''|thmeaning=Transcription of Japanese name
+}}
+
+==References==
+<references/>
+
+==External links==
+{{Links/7|ndex=0739|name=Crabrawler|url=crabrawler}}
+{{PokémonPrevNext/Head|type=Fighting}}
+{{PokémonPrevNext/Pokémon|type=Fighting|prevnum=0738|prev=Vikavolt|nextnum=0740|next=Crabominable}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category: Pokémon in the Poni Pokédex]]
+[[Category:Pokémon in the Lental Photodex]]
+[[Category:Pokémon that evolve by training in a certain location]]
+[[Category:Pokémon that evolve using Ice Stone]]
+[[Category:Pokémon that evolve by Evolution stone]]
+
+[[de:Krabbox]]
+[[es:Crabrawler]]
+[[fr:Crabagarre]]
+[[it:Crabrawler]]
+[[ja:マケンカニ]]
+[[zh:好胜蟹]]

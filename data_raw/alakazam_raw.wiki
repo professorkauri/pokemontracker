@@ -1,0 +1,920 @@
+{{PokémonPrevNext/Head|type=Psychic}}
+{{PokémonPrevNext/GO|species=Alakazam}}
+{{PokémonPrevNext/Pokémon|type=Psychic|prevnum=0064|prev=Kadabra|nextnum=0066|next=Machop|roundleft=none|roundright=none}}
+{{PokémonPrevNext/Disambig|species=Alakazam}}
+|}
+{{Pokémon Infobox
+|name=Alakazam
+|jname=フーディン
+|jtranslit=Fūdin
+|tmname=Foodin
+|forme=2
+|form2=Mega Alakazam
+|image2=0065Alakazam-Mega.png
+|mega=Alakazite
+|ndex=0065
+|type1=Psychic
+|category=Psi
+|height-ftin=4'11"
+|height-m=1.5
+|height-ftin2=3'11"
+|height-m2=1.2
+|weight-lbs=105.8
+|weight-kg=48.0
+|weight-lbs2=105.8
+|weight-kg2=48.0
+|abilitylayout=2+1
+|abilitycolm=2
+|ability1=Synchronize
+|ability2=Inner Focus
+|abilityd=Magic Guard
+|abilitym=Trace
+|egggroupn=1
+|egggroup1=Human-Like
+|eggcycles=20
+|evtotal=3
+|evsa=3
+|expyield=225<!--221 in Gen V-VI-->
+|oldexp=186
+|lv100exp=1,059,860
+|gendercode=63
+|color=Brown
+|catchrate=50
+|body=12
+|generation=1
+|friendship=70
+}}
+'''Alakazam''' ([[List of Japanese Pokémon names|Japanese]]: '''フーディン''' ''Foodin'') is a {{type|Psychic}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+It [[Evolution|evolves]] from {{p|Kadabra}} when [[Trade Evolution|traded]] or when exposed to a [[Linking Cord]]. It is the final form of {{p|Abra}}.
+
+(Refer to [[#Evolution data|Game data&rarr;Evolution data]] for more details.)
+
+Alakazam can [[Mega Evolution|Mega Evolve]] into '''Mega Alakazam''' using the [[Alakazite]].
+
+==Biology==
+[[File:Alakazam OS concept art.png|thumb|200px|left|Reference sheet of Alakazam for the [[original series]]]]
+Alakazam is a slightly {{wp|humanoid}} {{OBP|Pokémon|species}} with a large mustache. A female Alakazam has a significantly shorter mustache than a male. It has a long, thin snout, narrow eyes, ear-like spikes extending from the top of its head, and an additional spike protruding from each cheek. Covering its yellow, skeletal body are brown armor-like sections over its chest, shoulders, forearms, and knees. There are three toes on each foot, each of which has a white claw. Two of the toes face forward, while one faces backward. It wields a silver spoon in each hand, which act as amplifiers for its psychic abilities. The spoons are created using its psychic powers, and it may give one to someone it trusts. According to its [[Pokémon Ultra Moon]] Pokédex entry, anything eaten with the spoon becomes delicious.
+
+Alakazam is able to use all forms of psychic abilities. The overflow of its psychic powers can cause headaches to those nearby. These powers are used to move its body, as opposed to its weak muscles. It also uses its psychic powers to hold up its head, which is too heavy to be supported by its neck. Due to its continually growing brain, its head becomes larger with age. It is said to have an excellent memory and can {{wp|Eidetic memory|remember everything that it has experienced}} since hatching as an {{p|Abra}}, to the time of its death, and has an IQ that exceeds 5,000. It is found in {{DL|List of Pokémon by habitat|Urban Pokémon|urban areas}}.
+
+Alakazam and its pre-evolved form, {{p|Kadabra}}, are the [[signature move|only known Pokémon]] capable of learning the move {{m|Kinesis}}.
+
+===Forms===
+Alakazam can [[Mega Evolution|Mega Evolve]] into Mega Alakazam.
+
+As Mega Alakazam, its mustache turns white and becomes longer and bushier. It also grows a long, white beard. The armor-like sections become bulkier, and its upper body section becomes slightly shorter to reveal its thin stomach. The ear-like spikes become slightly shorter, and a larger spike forms on top of its head. Additionally, it gains an oval, red organ in the center of its forehead, which is said to emit psychic power.<ref>[http://www.pokemonxy.com/en-us/pokemon/mega_pokemon/#Mega%20Alakazam Mega Alakazam | Pokémon X and Pokémon Y] ([https://web.archive.org/web/20160406143554/http://www.pokemonxy.com/en-us/pokemon/mega_pokemon/#Mega%20Alakazam archived])</ref> Its lower legs become longer and slimmer, and its feet become skinnier and resemble talons. It gains three additional spoons, for a total of five that it levitates in the air. 
+
+At the cost of its already-low muscular strength, Mega Alakazam's power is entirely converted to pure psychic energy. Mega Alakazam is constantly floating thanks to its psychic powers. It can read the course of a person's entire life with a single glance. Mega Alakazam's red organ allows it to foresee every move an opponent makes and everything else. Its precognition is powerful enough to make an attack completely miss it.
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{psychic color}}; {{roundy|10px}} border: 3px solid #{{psychic color dark}}"
+|-
+| {{color2|000|Mega Evolution|Mega}} Alakazam
+|-
+| style="{{roundy|96px}} border: 2px solid #{{psychic color dark}}; background: #{{psychic color light}}; width:96px; height:96px"| [[File:0065Alakazam-Mega.png|100px]]
+|}
+|}
+
+===Evolution===
+Alakazam evolves from {{p|Kadabra}} and is the final form of {{p|Abra}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Psychic
+|pictype=art
+|no1=0063
+|name1=Abra
+|type1-1=Psychic
+|evo1=
+|no2=0064
+|name2=Kadabra
+|type1-2=Psychic
+|evo2=
+|no3=0065
+|name3=Alakazam
+|type1-3=Psychic}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Mystery Dungeon: Red Rescue Team and Blue Rescue Team}}: Alakazam is the leader of [[Team A.C.T.]], a [[Rank (Mystery Dungeon)|Gold Rank]] rescue team. He is already a great leader but strives to better himself further to be like his hero, {{p|Lucario}}. He also tells the player about a whirlwind near the [[Legendary Island]] after the player recruits [[legendary birds|Articuno, Zapdos, and Moltres]], unlocking access to [[Silver Trench]].
+
+===Pokédex entries===
+{{Dex/Header|type=Psychic}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=065}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=Its brain can outperform a supercomputer. Its intelligence quotient is said to be 5,000.}}
+{{Dex/Entry1|v=Yellow|entry=A {{ScPkmn}} that can memorize anything. It never forgets what it learns--that's why this {{ScPkmn}} is smart.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=A Pokémon that uses psychic power. It is highly intelligent and capable of instantly identifying its foe's weakness.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=091}}
+{{Dex/Entry1|v=Gold|entry=Closing both its eyes heightens all its other senses. This enables it to use its abilities to their extremes.}}
+{{Dex/Entry1|v=Silver|entry=Its brain cells multiply continually until it dies. As a result, it remembers everything.}}
+{{Dex/Entry1|v=Crystal|entry=It has an IQ of 5000. It calculates many things in order to gain the edge in every battle.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=Closing both its eyes heightens all its other senses. This enables it to use its abilities to their extremes. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Its brain cells multiply continually until it dies. As a result, it remembers everything. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|num1=041|reg2=Kanto|num2=065}}
+{{Dex/Entry1|v=Ruby|t=FFF|entry=<sc>Alakazam</sc>'s brain continually grows, making its head far too heavy to support with its neck. This {{ScPkmn}} holds its head up using its psychokinetic power instead.}}
+{{Dex/Entry1|v=Sapphire|t=FFF|entry=<sc>Alakazam</sc>'s brain continually grows, infinitely multiplying brain cells. This amazing brain gives this {{ScPkmn}} an astoundingly high IQ of 5,000. It has a thorough memory of everything that has occurred in the world.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=While it has strong psychic abilities and high intelligence, an <sc>Alakazam</sc>'s muscles are very weak. It uses psychic power to move its body.}}
+{{Dex/Entry1|v=FireRed|entry=It does not like physical attacks very much. Instead, it freely uses extra-sensory powers to defeat foes.}}
+{{Dex/Entry1|v=LeafGreen|entry=Its brain can outperform a supercomputer. Its IQ (intelligence quotient) is said to be around 5,000.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=022|reg2=Johto|num2=091}}
+{{Dex/Entry1|v=Diamond|entry=Its superb memory lets it recall everything it has experienced from birth. Its IQ exceeds 5,000.}}
+{{Dex/Entry1|v=Pearl|entry=Its highly developed brain is on par with a supercomputer. It can use all forms of psychic abilities.}}
+{{Dex/Entry1|v=Platinum|entry=The spoons clutched in its hands are said to have been created by its psychic powers.}}
+{{Dex/Entry1|v=HeartGold|entry=Closing both its eyes heightens all its other senses. This enables it to use its abilities to their extremes.}}
+{{Dex/Entry1|v=SoulSilver|entry=Its brain cells multiply continually until it dies. As a result, it remembers everything.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=The spoons clutched in its hands are said to have been created by its psychic powers.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=The spoons clutched in its hands are said to have been created by its psychic powers.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=104|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn|num4=042}}
+{{Dex/Entry1|v=X|t=FFF|entry=Its brain cells multiply continually until it dies. As a result, it remembers everything.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Its brain can outperform a supercomputer. Its IQ (intelligence quotient) is said to be around 5,000.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Alakazam's brain continually grows, making its head far too heavy to support with its neck. This Pokémon holds its head up using its psychokinetic power instead.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Alakazam's brain continually grows, infinitely multiplying brain cells. This amazing brain gives this Pokémon an astoundingly high IQ of 5,000. It has a thorough memory of everything that has occurred in the world.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=044|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=051|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto|num3=065}}
+{{Dex/Entry1|v=Sun|entry=It is said to have an IQ of approximately 5,000. Its overflowing psychokinetic powers cause headaches to anyone nearby.}}
+{{Dex/Entry1|v=Moon|entry=Its brain cells continue to increase in number until its death. The older the Alakazam, the larger its head.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Alakazam uses its psychic powers to make the spoons it carries. Each spoon is an original that there's only one of in the whole world.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=If it trusts someone deeply, it will let them have one of its spoons. Anything you eat with that spoon is apparently delicious.}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=A Pokémon that can memorize anything. It never forgets what it learns—that's why this Pokémon is smart.}}
+{{Dex/Form|Mega Alakazam}}
+{{Dex/Entry1|v=Sun|entry=As a result of Mega Evolution, its power has been entirely converted into psychic energy, and it has lost all strength in its muscles.}}
+{{Dex/Entry1|v=Moon|entry=Its hidden psychic power has been unleashed. A glance at someone gives it knowledge of the course of that person's life, from birth to death.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It sends out psychic power from the red organ on its forehead to foresee its opponents' every move.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Having traded away its muscles, Alakazam's true power has been unleashed. With its psychic powers, it can foresee all things.}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=It's adept at precognition. When attacks completely miss Alakazam, that's because it's seeing the future.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=033|reg3=Crown Tundra|reg4=Sinnoh|num4=022|reg5=Hisui|num5=060}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=It has an incredibly high level of intelligence. Some say that Alakazam remembers everything that ever happens to it, from birth till death.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Alakazam wields potent psychic powers. It's said that this Pokémon used these powers to create the spoons it holds.}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=Its superb memory lets it recall everything it has experienced from birth. Its IQ exceeds 5,000.}}
+{{Dex/Entry1|v=Shining Pearl|entry=Its highly developed brain is on par with a supercomputer. It can use all forms of psychic abilities.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=The longer Alakazam lives, the larger and heavier its head becomes. Our tests have shown that the strength of its psychic powers correlates positively to the weight of its head.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=064|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Its brain cells multiply continually until it dies. As a result, it remembers everything.}}
+{{Dex/Form|Mega Alakazam}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Alakazam has traded away its muscles, unleashing its true power. With its psychic powers, it can foresee all things.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=215}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=A Pokémon that can memorize anything. It never forgets what it learns—that's why this Pokémon is smart.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{psychic color dark}}; background:#{{psychic color}}; font-size:80%; border-radius: 10px"
+|-
+|style="{{roundy|20px}} border:2px solid #{{psychic color dark}}; background:#{{psychic color light}}| [[File:Pokédex Image Alakazam SM.png|x200px]]
+|style="{{roundy|20px}} border:2px solid #{{psychic color dark}}; background:#{{psychic color light}}| [[File:Pokédex Image Alakazam-Female SM.png|x200px]]
+|style="{{roundy|20px}} border:2px solid #{{psychic color dark}}; background:#{{psychic color light}}| [[File:Pokédex Image Alakazam-Mega SM.png|x200px]]
+|-
+|Male Alakazam in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|Female Alakazam in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|Mega Alakazam in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=psychic}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry2|v=Red|v2=Blue|t2=FFF|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry1|v=Blue|ex=(Japan)|t=FFF|link=Pokémon Blue Version (Japanese)|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry1|v=Yellow|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry1|v=Crystal|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry1|v=Emerald|t=FFF|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|land}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Field}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1/None|v=Black}}
+{{Availability/Entry1|v=White|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[In-game trade#Black 2 and White 2|Trade]] {{p|Hippowdon}} in [[Accumula Town]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=FFF|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Loop Lagoon]], [[Insular Sea]] ([[Wanderer]])<br>[[Soothing Wetlands/Dens|Soothing Wetlands]], [[Challenge Beach/Dens|Challenge Beach]] ([[Max Raid Battle]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' [[Sandgem Flats]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]], massive [[mass outbreak]]s<br>'''[[Cobalt Coastlands]]:''' [[Space-time distortion]]s<br>'''[[Alabaster Icelands]]:''' [[Lake Acuity]], massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Centrico Plaza]]:''' [[Wild Zone 20]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ [[List of Psychic-type hyperspace wild zones|Psychic-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Psychic}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Pinball: R&S|link=Pokémon Pinball: Ruby & Sapphire|color={{ruby color}}|t=FFF|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 81, Pair Trozei, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Treeshroud Forest]] (10F-20F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Treeshroud Forest]] (10F-20F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Altru Tower]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Eternal Tower]] <small>(Both Modes A & S)</small>}}
+<!--{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=}}-->
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Tower: [[Challenger's Ground]] (post-ending), Factory: All{{tt|*|Mewtwo encounter}}}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Evolution|Evolve]] {{p|Kadabra}}}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Toy Collection#Guided by Pichu|Toy Collection: Guided by Pichu]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Mountain of Order#Stage 2|Mountain of Order: Stage 2]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Sapphire Sea#Blue Tower|Sapphire Sea: Blue Tower]] <small>(Back Boss)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 12|Area 12: Stage 05]]}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete {{p|Whiscash}}'s [[Connection Orb]] mission}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Charizard Sea]]<sup>2019</sup>, [[Gengar Sea]], [[Mimikyu Sea]], [[Rowlet Sea]], [[Bulbasaur Sea]], [[Charizard Sea]]<sup>Final</sup>, [[Mimikyu Sea]]<sup>Final</sup>, [[Rowlet Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Mt. Faraway]] (30F-39F)<br/>Mystery House: [[Silver Trench]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: [[Pokémon Safari/2015-Feb. 2018#Sixth release|''Pokémon Safari'']] <small>(Sixth release)</small>}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Sabrina|Alakazam}} <small>('''{{me|Alakazam}}''')</small><br>[[Evolution]]: {{sync/player|egg|Kadabra}}<br>{{DL|Damage Challenge|Training Ticket Exchange}}: {{sync|Blue|Alakazam}}<br>[[Arc suit|Arc Suit]] Fair sync pair scout: {{sync|Sabrina|Alakazam|arc=y}} <small>('''{{me|Alakazam}}''')</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=psychic}}
+{{eventAvail|{{gameabbrev3|RSEFRLG}}|Journey Across America Alakazam|English|United States|70|February 25 to July 23, 2006|link=List of Journey Across America event Pokémon distributions#Alakazam}}
+{{eventAvail|{{gameabbrev3|RSEFRLG}}|Party of the Decade Alakazam|English|United States|70|August 8, 2006|link=List of Party of the Decade event Pokémon distributions#Alakazam}}
+|}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=Psychic}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Gold Berry|100|rows=2|image=None.png}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=fff|Pokémon Black and White Versions 2}}
+{{HeldItems/Items1|Lum Berry|100|availNote=[[In-game trade]],&#32;}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Items1|Twisted Spoon|5|availNote=[[Pokémon Sword and Shield Expansion Pass|Expansion Pass]] required,&#32;}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Hopo Berry|30|Spoiled Apricorn|15|Exp. Candy L|100|Seed of Mastery|40}}
+|}
+
+===Stats===
+====Base stats====
+=====Alakazam=====
+======Generation I to V======
+{{Stats
+|type=Psychic
+|HP=55
+|Attack=50
+|Defense=45
+|SpAtk=135
+|SpDef=85
+|Speed=120
+|Special=135
+}}
+
+======Generation VI onwards======
+{{Stats
+|type=Psychic
+|HP=55
+|Attack=50
+|Defense=45
+|SpAtk=135
+|SpDef=95
+|Speed=120
+}}
+
+=====Mega Alakazam=====
+======Generation VI======
+{{Base Stats
+|type=Psychic
+|HP=55
+|Attack=50
+|Defense=65
+|SpAtk=175
+|SpDef=95
+|Speed=150}}
+
+======Generation VII onwards======
+{{Base Stats
+|type=Psychic
+|HP=55
+|Attack=50
+|Defense=65
+|SpAtk=175
+|SpDef=105
+|Speed=150}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Psychic
+|Speed=3
+|SpeedMax=4
+|Power=1
+|PowerMax=1
+|Technique=5
+|TechniqueMax=5
+|Stamina=1
+|StaminaMax=1
+|Jump=2
+|JumpMax=2
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=psychic
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=200
+|Ghost=200
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=50
+|Ice=100
+|Dragon=100
+|Dark=200
+|Fairy=100
+|notes=yes
+|gen1psychic=yes
+|oldghost=0}}
+
+===Learnset===
+Alakazam is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Alakazam|Psychic|Psychic|1}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}|19|Confusion|Psychic|Special|50|6||'''}}
+{{learnlist/levelZA|1|10|Psybeam|Psychic|Special|65|6||'''}}
+{{learnlist/levelZA|1|10|Teleport|Psychic|Status|—|7}}
+{{learnlist/levelZA|10|13|Reflect|Psychic|Status|—|12}}
+{{learnlist/levelZA|20|23|Psycho Cut|Psychic|Physical|70|7||'''}}
+{{learnlist/levelZA|25|28|Recover|Normal|Status|—|15}}
+{{learnlist/levelZA|30|33|Psyshock|Psychic|Special|80|8||'''}}
+{{learnlist/levelZA|35|38|Psychic|Psychic|Special|90|8||'''}}
+{{learnlist/levelZA|40|43|Safeguard|Normal|Status|—|12}}
+{{learnlist/levelZA|45|48|Future Sight|Psychic|Special|120|10||'''}}
+{{learnlist/levelZA|50|53|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/levelf/9|Alakazam|Psychic|Psychic|1}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Alakazam|Psychic|Psychic|1}}
+{{learnlist/tmZA|TM003|Psyshock|Psychic|Special|80|8||'''}}
+{{learnlist/tmZA|TM006|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/tmZA|TM008|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM023|Thunder Punch|Electric|Physical|75|7}}
+{{learnlist/tmZA|TM024|Ice Punch|Ice|Physical|75|7}}
+{{learnlist/tmZA|TM026|Energy Ball|Grass|Special|90|8}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM029|Fire Punch|Fire|Physical|75|7}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8||'''}}
+{{learnlist/tmZA|TM060|Future Sight|Psychic|Special|120|10||'''}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8||'''}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM087|Iron Tail|Steel|Physical|100|10}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM099|Metronome|Normal|Status|—|4}}
+{{learnlist/tmZA|TM102|Focus Blast|Fighting|Special|120|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM127|Dream Eater|Psychic|Special|100|7||'''}}
+{{learnlist/tmZA|TM130|Charge Beam|Electric|Special|50|6}}
+{{learnlist/tmZA|TM131|Drain Punch|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM147|Tri Attack|Normal|Special|40|7}}
+{{learnlist/tmf/9|Alakazam|Psychic|Psychic|1}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg psychic color}}; border: 3px solid #{{tcg psychic color dark}}"
+|-
+! style="background: #{{tcg psychic color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg psychic color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Confuse Ray}}
+| style="background:#fff; {{roundybr|5px}}" | [[Alakazam (Base Set 1)]]
+|}
+
+===Side game data===
+====Alakazam====
+{{Spindata/Head|type=Psychic}}
+{{Spindata/Pinball|col=2|type=Psychic|ndex=065|acquisition=Evolve|evolved=yes}}
+{{Spindata/PinballRS|col=2|type=Psychic|ndex=065|acquisition=Evolve|evolved=yes}}
+{{Spindata/Trozei|col=2|type=Psychic|ndex=065|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Psychic|ndex=065
+|body=1
+|area=Decrepit Lab
+|P1=Do not believe in only what the eyes see!
+|P2=My health has been cut to half. I must beware.
+|P3=I failed to foresee this... I am done for...
+|PL=Hm! My level has gone up!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Psychic|ndex=065
+|body=1
+|rate=-12
+|IQ=F
+}}
+|-
+{{Spindata/PSMD|col=6|type=Psychic|ndex=065
+|coset=3
+|conto={{p|Whiscash}}
+|recruitment=Introduced by {{p|Whiscash}}
+|P1=If you desire my power, I'll help you as much as I can.
+|P2=It's rough, but I'll turn the tide!
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Psychic
+|group=Psychic
+|assist=Psychic
+|field=Teleport
+|fieldpower=-
+|num=184
+|browser=It warps around to move. It attacks by letting loose strange orbs.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Psychic
+|att=5
+|def=3
+|speed=4
+}}
+{{Spindata/RumbleBlast|col=3|type=Psychic
+|att=5
+|def=3
+|speed=4
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Psychic|ndex=065 f
+|walk=1.5
+|hp=49
+|attack=80
+|defense=53
+|speed=70
+}}
+|-
+{{Spindata/Conquest|col=6|type=Psychic|ndex=065
+|HP=2
+|atk=5
+|def=2
+|spd=5
+|range=3
+|move=Psychic
+|ability1=Instinct
+|ability2=Life Force
+|ability3=Inner Focus
+|evo=Evolves from {{p|Kadabra}} when it has a link of 55% or higher, after knocking out a [[Warrior]]'s Pokémon in a manner that allows recruitment
+|link='''[[Kanetsugu]]''' and [[Takahiro]]
+}}
+|-
+{{Spindata/Picross|col=6|type=Psychic|pokemon=Alakazam
+|skill=Freeze Time
+|maxsize=15
+|rank=Expert
+|activation=Anytime
+|recovery=01:00
+|effect=It makes the time stop for a while.
+|uses=2
+|duration=30 sec
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Psychic|ndex=065
+|power=3
+|skill=Builder
+|skilldesc=Repairs damage done to the walls of the Trozei Box.
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Psychic|ndex=065|num=486
+|mega=1
+|stone=Alakazite
+|min=70
+|max=110
+|raisemaxlevel=5
+|skill=Risk-Taker
+|skilldesc=Increases damage randomly.
+|megaspeedup=9
+|effectdesc=Erases unbreakable-block and rock disruptions (max 10) and damages the foe.
+|amelia=2
+}}
+|-
+{{Spindata/GO|col=6|type=Psychic|ndex=065
+|hatch=N/A
+|buddy=3
+|candy=Abra
+|evolution={{Mega Energy|Alakazam}}{{tt|200|First time}}/{{tt|40|1st Mega Level}}/{{tt|20|2nd Mega Level}}/{{tt|10|3rd Mega Level}}
+|stamina=146
+|attack=271
+|defense=167
+|fast={{m|Psycho Cut}}, {{m|Confusion}}, {{m|Counter}}{{tt|†|Event-exclusive from Abra Community Day}}
+|special={{m|Future Sight}}{{tt|*|From February 16, 2017 onward}}, {{m|Focus Blast}}{{tt|*|From February 16, 2017 onward}}, {{m|Shadow Ball}}, {{m|Fire Punch}}{{tt|*|From February 1, 2019 onward}}, {{m|Dazzling Gleam}}{{tt|†|Prior to February 16, 2017}}, {{m|Psychic}}{{tt|†|Prior to February 16, 2017}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Psychic
+|ndex=0065
+|dex=Default
+|pokodex=215
+|specialty1=Teleport
+|specialty2=Trade
+|habitatdex=Default
+|habitat1=168
+|habitat1name=Experiment space
+|habitat2=151
+|habitat2name=Surging psychic power
+|idealhabitat=Dark
+|flavor=Bitter
+|favorite1=Strange stuff
+|favorite2=Wobbly stuff
+|favorite3=Metal stuff
+|favorite4=Letters and words
+|favorite5=Watching stuff
+}}
+|}
+
+====Mega Alakazam====
+{{Spindata/Head|type=Psychic}}
+{{Spindata/PSMD|col=6|type=Psychic|ndex=065M
+|coset=3
+|conto={{p|Whiscash}}
+|recruitment=Introduced by {{p|Whiscash}}
+|P1=If you desire my power, I'll help you as much as I can.
+|P2=It's rough, but I'll turn the tide!
+}}
+|-
+{{Spindata/Picross|col=6|type=Psychic|pokemon=Mega Alakazam
+|skill=Freeze Time
+|maxsize=15
+|rank=Expert
+|activation=Anytime
+|recovery=01:00
+|effect=It makes the time stop for a while.
+|uses=5
+|duration=10 sec
+}}
+|-
+{{Spindata/GO|col=6|type=Psychic|ndex=065M
+|hatch=N/A
+|buddy=3
+|candy=Abra
+|evolution=N/A
+|stamina=146|attack=367|defense=207
+|fast={{m|Psycho Cut}}, {{m|Confusion}}, {{m|Counter}}{{tt|†|Event-exclusive from Abra Community Day}}
+|special={{m|Future Sight}}{{tt|*|From February 16, 2017 onward}}, {{m|Focus Blast}}{{tt|*|From February 16, 2017 onward}}, {{m|Shadow Ball}}, {{m|Fire Punch}}{{tt|*|From February 1, 2019 onward}}, {{m|Dazzling Gleam}}{{tt|†|Prior to February 16, 2017}}, {{m|Psychic}}{{tt|†|Prior to February 16, 2017}}, {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Form data===
+====Mega Evolution====
+{{Evobox/Formes
+|sprite1=0065Alakazam
+|name1=Alakazam
+|type1-1=Psychic
+|forme1=Alakazam
+|loc1=Default
+|item1=Alakazite
+|itemfile1=Bag Alakazite Champs Sprite.png
+|itemsize1=40px
+|sprite2=0065Alakazam-Mega
+|type1-2=Psychic
+|forme2=Mega Alakazam
+|loc2={{color2|000|Held item|Held}} Alakazite
+}}
+
+===Evolution data===
+Alakazam [[Evolution|evolves]] from {{p|Kadabra}} when [[Trade Evolution|traded]]. In {{g|Legends: Arceus}}, it can also evolve from Kadabra when exposed to a [[Linking Cord]].
+{{Evobox-3
+|type1=Psychic
+|pictype=art
+|no1=0063
+|name1=Abra
+|type1-1=Psychic
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 16}}
+|no2=0064
+|name2=Kadabra
+|type1-2=Psychic
+|evo2=[[File:Link Trade icon SV.png|40px|link=Trade]]<br>{{color2|000|Trade}}<br><big><big>→</big></big><br>{{bag/s|Linking Cord|LA}}<br>{{color2|000|Linking Cord}}<br><small>{{gameIcon|LA}} only</small>
+|no3=0065
+|name3=Alakazam
+|type1-3=Psychic}}
+
+===Sprites===
+{{Spritebox/Header|type=Psychic}}
+{{Spritebox/1|ndex=065}}
+{{Spritebox/2|ndex=065}}
+{{Spritebox/3|ndex=065}}
+{{Spritebox/4/Gender|ndex=065}}
+{{Spritebox/5/Gender|ndex=065}}
+{{Spritebox/6/2FormsGender|ndex=065|form1=M|crop=113}}
+{{Spritebox/7/2FormsGender/PE|ndex=065|form1=M|crop=113|PEcrop=223}}
+{{Spritebox/8/GenderLA|ndex=065|LAcrop=145}}
+{{Spritebox/NA|is=yes|gen=IX}}
+{{Spritebox/HOME/2FormsGender|ndex=0065|form1=M}}
+{{Spritebox/Footer|065|Alakazam}}
+
+==In animation==
+===Main series===
+[[File:Faba Alakazam.png|thumb|250px|Alakazam in {{aniseries|SM}}]]
+[[File:Gurkinn Mega Alakazam.png|thumb|250px|[[Mega Evolution|Mega]] Alakazam in {{aniseries|JN}}]]
+====Major appearances====
+Alakazam made its animated series debut in ''[[EP072|The Ancient Puzzle of Pokémopolis]]'', where a {{pkmn2|giant}} one was awakened near the site of the [[Pokémopolis]] ruins.
+
+In ''[[EP108|Pokémon Double Trouble]]'', [[Luana]] used an Alakazam in a [[Double Battle]] against {{Ash}} alongside {{p|Marowak}}. They battled {{AP|Pikachu}} and {{AP|Charizard}} but were defeated, Alakazam by its own redirected {{m|Hyper Beam}}.
+
+In ''[[EP171|Power Play!]]'', [[Alex Davis]]'s Alakazam battled {{Gary}} and his recently evolved {{TP|Gary|Umbreon}}, ultimately being defeated despite using a number of moves and combinations.
+
+In ''[[EP227|For Ho-Oh the Bells Toll]]'' and ''[[The Legend of Thunder!]]'', [[Eusine]] owns an Alakazam.
+
+In ''[[AG046|Candid Camerupt!]]'', [[Winstrate family|Vito Winstrate]] had his Alakazam stop his grandmother's {{p|Camerupt}}'s rampage.
+
+In ''[[AG169|Talking a Good Game]]'' and ''[[AG170|Second Time's the Charm]]'', [[Anabel]] used an Alakazam during both of her battles against Ash in the {{OBP|Battle Tower|Generation III}}.
+
+In ''[[DP027|Settling a Not-So-Old Score!]]'', {{si|Kenny}} used an Alakazam during the [[Appeal|Performance Stage]] of the {{to|Floaroma}} {{pkmn|Contest}}. It made a wonderful performance using its moves, which helped its Trainer get through to the next round.
+
+In ''[[DP124|To Thine Own Pokémon Be True!]]'', a {{pkmn|Trainer}}'s Alakazam competed in the [[Pokémon Ping Pong Tournament]].
+
+In ''[[XYS04|Mega Evolution Special IV]]'', a Trainer's Mega Alakazam was one of the ten Mega-Evolved Pokémon that [[Alain]] and his {{TP|Alain|Charizard}} had to defeat.
+
+In ''[[M19|Volcanion and the Mechanical Marvel]]'', an Alakazam capable of [[Mega Evolution|Mega Evolving]] was under the control of [[Levi]]'s Mega Wave. Alakazam was used to battle {{OBP|Volcanion|M19}} and was later seen using {{m|Psychic}} on the rest of the army of Mega-Evolved Pokémon. It was later freed from Levi's control when [[Alva]]'s Mega Wave Crystal was destroyed, and it escaped.
+
+In ''[[SM049|Mission: Total Recall!]]'', {{an|Faba}} used a male Alakazam to battle {{an|Gladion}}, where it managed to defeat {{TP|Gladion|Umbreon}}. It was later used in an attempt to erase {{an|Lillie}}'s memories, but it was defeated by {{TP|Gladion|Silvally}}. Alakazam has since made further appearances in {{aniseries|SM}}.
+
+In ''[[JN058|A Rollicking Roll…]]'', a Trainer's Alakazam got stuck in {{p|Gulpin}}'s giant ball. It used Psychic twice to make the giant ball fly.
+
+In ''[[JN084|An Adventure of Mega Proportions!]]'', [[Gurkinn]] Mega Evolved his Alakazam to battle Ash and his {{AP|Lucario}} as a test to get a [[Lucarionite]].
+
+=====[[Team A.C.T.]]=====
+In ''[[Pokémon Mystery Dungeon: Team Go-Getters Out of the Gate!]]'', an Alakazam and his team were considered for the job of rescuing Big Brother Pikachu, but were unavailable as they were already on another mission.
+
+====Minor appearances====
+Alakazam debuted in ''[[M01|Mewtwo Strikes Back]]'', under the ownership of a Trainer. It was defeated by {{OBP|Mewtwo|M01}} while the latter was serving {{an|Giovanni}} at the [[Viridian Gym]].
+
+In ''[[EP103|Misty Meets Her Match]]'', [[Rudy]]'s Alakazam was at the [[Trovita Gym]].
+
+In ''[[M02|The Power of One]]'', an Alakazam sensed the disturbance caused by [[Lawrence III]].
+
+In ''[[EP122|Flower Power]]'', an Alakazam was a part of [[Florando]]'s annual [[Pokémon Exhibition]].
+
+In ''[[EP156|The Psychic Sidekicks!]]'', an Alakazam lived in [[Len Town]].
+
+An Alakazam appeared in [[PK13]].
+
+In ''[[AG122|Deceit and Assist]]'', a {{pkmn|Coordinator}}'s Alakazam competed in the [[Hoenn Grand Festival]].
+
+In ''[[AG144|A Hurdle for Squirtle]]'', a Coordinator's Alakazam competed in the [[Saffron City]] [[Pokémon Contest]].
+
+In ''[[AG146|Fear Factor Phony]]'', an Alakazam lived at an abandoned mining colony.
+
+In ''[[DP038|One Big Happiny Family!]]'', [[Jessie]]'s fantasy featured an Alakazam.
+
+In ''[[DP140|Historical Mystery Tour!]]'', a {{tc|Clown}} owns an Alakazam. It was juggling some spoons.
+
+An Alakazam capable of Mega Evolving appeared in the opening of ''[[XYS01|Mega Evolution Special I]]''.
+
+A Trainer's Alakazam appeared in ''[[M23|Secrets of the Jungle]]''.
+
+A Trainer's Alakazam appeared in ''[[JN136|This Could be the Start of Something Big!]]''.
+
+====Pokédex entries====
+{{Animedexheader|Kanto}}
+{{Animedexbody|EP072|Alakazam|Ash's Pokédex|Alakazam, a Psi Pokémon. This Pokémon uses {{t|Psychic}} [[Move|attacks]] to overcome its opponents.}}
+{{Animedexfooter/Pokémon|Kanto}}
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP027|Alakazam|Dawn's Pokédex|Alakazam, the Psi Pokémon, and the evolved form of {{p|Kadabra}}. With a brain like a {{wp|supercomputer}}, it possesses many different supernatural powers.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+
+===Pokémon Origins===
+[[File:Blue Alakazam PO.png|thumb|250px|Alakazam in [[Pokémon Origins]]]]
+In ''[[PO03|File 3: Giovanni]]'', [[Sabrina]]'s Alakazam was defeated by {{OBP|Red|Origins}}'s {{p|Haunter}}.
+
+In ''[[PO04|File 4: Charizard]]'', {{OBP|Blue|Origins}} used an Alakazam during his battle with Red in the [[Indigo Plateau|Pokémon League]].
+
+===Pokémon Generations===
+[[File:Blue Alakazam PG.png|thumb|left|250px|Alakazam in [[Pokémon Generations]]]]
+In ''[[PG03|The Challenger]]'', {{ga|Blue}} used an Alakazam during his [[Indigo League]] battle against [[Lorelei]] and her {{p|Lapras}}. It eventually won, allowing Blue to advance to [[Bruno]]'s room.
+
+===GOTCHA!===
+An Alakazam briefly appeared in [[GOTCHA!]], under the ownership of {{ga|Blue}}.
+{{-}}
+
+==In the manga==
+[[File:Emerald Alakazam Adventures.png|200px|thumb|Alakazam in [[Pokémon Adventures]]]]
+[[File:Ile Mega Alakazam Adventures.png|thumb|left|150px|Mega Alakazam in Pokémon Adventures]]
+===Pocket Monsters HGSS Jō's Big Adventure===
+An Alakazam appeared as a silhouette in [[JBA5]], under the ownership of [[Sabrina]].
+
+===Pocket Monsters Diamond & Pearl===
+An Alakazam appeared in [[PDP08]].
+
+===Pokémon Adventures===
+Alakazam debuted in ''[[PS011|Buzz Off, Electabuzz!]]'' when {{adv|Red}} freed the Pokémon kidnapped by [[Lt. Surge]]. Instead of his beloved {{p|Abra}}, the [[Pokémon Fan Club Chairman]] found himself with an Alakazam.
+
+In ''[[PS065|Karate Machop!]]'', [[Sabrina]] owns an Alakazam, which she used to hand out the eight [[Spoons of Destiny]]. Red also received one prior to appearing at [[Cerise Island]] from {{adv|Giovanni}}. Otherwise, it was not seen as much in battle as its [[Sabrina's Kadabra|pre-evolved form]]. Later, in the {{MangaArc|Black 2 & White 2}}, Sabrina had her Alakazam use its abilities to pick out a [[Brycen-Man Series|Brycen-Man]] movie for {{adv|Whitley}}.
+
+In ''[[PS116|Rock, Paper...Scizor]]'', {{adv|Blue}} {{pkmn2|caught}} a {{pkmn2|wild}} Alakazam after it was rampaging near [[Viridian City]]. After he became the Gym Leader of Viridian City, he uses it to challenge opponents at his Gym when he is not there.
+
+An Alakazam was seen in a [[Poké Ball]] at {{adv|Professor Oak}}'s Laboratory in [[Cherrygrove City]] in ''[[PS121|Off Course with Corsola]]''.
+
+An Alakazam appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+An Alakazam was used by {{adv|Emerald}} in his [[Battle Pyramid]] and [[Battle Dome]] challenge in ''[[PS311|A Dust-Up With Dusclops]]''.
+
+[[Mira]] has an Alakazam, which was used against [[Cheryl]] and her {{p|Blissey}} in ''[[PS417|Leaping Past Lopunny]]''.
+
+An Alakazam appeared in ''[[PS418|Deprogramming Porygon-Z]]'', under the ownership of a {{tc|Veteran}}.
+
+A Trainer's Alakazam that could [[Mega Evolution|Mega Evolve]] appeared in a flashback in ''[[PS568|Connecting with Gardevoir]]''.
+
+[[Anabel]] owns an Alakazam, which first appeared in ''[[PASM24|Play the Melody That Echoes in the Altar]]''.
+
+===Pokémon Battle Frontier===
+[[Anabel]] has an Alakazam, which was one of the Pokémon that battled {{OBP|Enta|CBF}} in ''[[CBF6|Final Battle: Versus The Salon Maiden]]''.
+
+===Pokémon Gold & Silver: The Golden Boys===
+{{GnB|Black}} borrowed an Alakazam for a tournament in ''[[GB09|Let's Use Fighting Type Pokémon!!]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+[[Shu]] {{pkmn2|caught}} an Alakazam in [[GDZ34]].
+
+An Alakazam appeared in [[GDZ36]].
+
+===Pokémon Mystery Dungeon: Ginji's Rescue Team===
+{{main|Team A.C.T.}}
+The Alakazam from Team A.C.T. appears in [[Pokémon Mystery Dungeon: Ginji's Rescue Team]]. He, along with his teammates, is a role model of {{OBP|Mudkip|Ginji's Rescue Team}} and tries to rescue him when he mistakenly believes that [[Ginji]] is a threat to Mudkip's safety.
+
+===Pokémon Pocket Monsters===
+An Alakazam appeared in ''[[PM023|Clefairy Evolves... At Last?!]]''.
+
+{{PPM|Giovanni}} sent out an Alakazam in an attempt to battle {{p|Squirtle}} in ''[[PM047|Squirtle, the Crybaby Pokémon]]''. It reappeared in ''[[PM059|Good-Bye, Pikachu?!]]''.
+
+An Alakazam appeared in ''[[PM057|Clefairy, a Supernatural Being?!]]''.
+
+===Pokémon Ruby-Sapphire===
+{{PPM|Red}} is revealed to have caught an Alakazam in ''[[PMRS60|Clefairy Has Been Abandoned?!]]''.
+
+===Pokémon Zensho===
+{{Zensho|Satoshi}} was revealed to own an Alakazam in [[PZ10]].
+
+==In the TCG==
+{{main|Alakazam (TCG)}}
+
+==Trivia==
+* In {{2v2|HeartGold|SoulSilver}}, Alakazam is the same height as {{ga|Ethan}}.
+* Alakazam was the only Pokémon whose [[Base stats|base stat total]] does not increase by exactly 100 points upon [[Mega Evolution]], gaining instead only 90 points overall. This only applied to it in [[Generation VI]] because Mega Alakazam received another 10 points in its Special Defense in [[Generation VII]].
+** Because some form of Alakazam had its {{stat|Special Defense}} raised in both Generation VI and Generation VII, Alakazam is the only Pokémon whose base stats changed more than once after [[Generation II]].
+* Alakazam has the lowest average [[performance]] of any fully evolved Pokémon.
+* Alakazam can be seen as a counterpart to {{p|Machamp}}.
+** They both have a [[gender ratio]] of 3:1 males to females.
+** They are both in the {{egg|Human-Like}} Egg Group.
+** They are both the final forms of three-stage evolutionary lines and reach their final Evolution by [[trade|trading]].
+** They both have a Medium Slow [[experience]] growth rate.
+** They both have a base friendship of 70.
+** Alakazam excels in {{stat|Special Attack}}, while Machamp excels in {{stat|Attack}}.
+** Their evolutionary lines are next to each other in the [[List of Pokémon by National Pokédex number|National Pokédex]].
+** In [[Goldenrod City]] in {{game|Crystal}}, a boy will [[In-game trade#Pokémon Gold, Silver, and Crystal|trade]] his {{p|Machop}} for an {{p|Abra}}.
+** In [[Oreburgh City]], a girl will [[In-game trade#Pokémon Diamond, Pearl, and Platinum|trade]] her {{p|Abra}} for a {{p|Machop}}.
+** Alakazam has a [[Mega Evolution]], while Machamp has a [[Gigantamax]] form.
+* Alakazam can be seen as a counterpart to {{p|Gengar}}.
+** They are both weak to {{t|Ghost}} and {{type|Dark}} moves.
+** They are both the final forms of three-stage evolutionary lines and reach their final Evolution by [[trade|trading]].
+** They both have [[Mega Evolution]]s.
+** They have the same height of 4'11" (1.5 m).
+*** They both become shorter when they Mega Evolve.
+** They both have a base friendship of 70.
+** Since [[Generation VI]], they have the same base stat total of 500.
+*** They both have high {{stat|Speed}} and {{stat|Special Attack}} stats and low Defense, Special Defense, HP, and Attack stats.
+** In ''[[EP072|The Ancient Puzzle of Pokémopolis]]'', an Alakazam and a Gengar battle each other.
+* In {{2v2|Red|Blue}}, an Alakazam sent out by an opponent while the player's Pokémon has low health will have the cry of a {{p|Gastly}}.
+
+===Origin===
+Alakazam appears to be based on a {{wp|Magician (fantasy)|magician}} and also a {{wp|Spoon bending|spoon bender}}. It also shares similarities to {{wp|foxes}}, animals mythologically tied to magic. The pentagram shape of its head and hybrid fox and humanoid appearance may be based on {{wp|Abe no Seimei}}, a famous historical court magician associated with the pentagram and said to be a fox-human hybrid. The combination of human body, horns, ties to magic, and five-pointed star-shaped head similar to {{wp|pentagram}} make it similar to {{wp|Baphomet}}. As it created the spoons with its psychic powers, it may be based on the practice of {{wp|alchemy}}, an early science that sought to synthesize metals with magic. Its horns, talons, and long mustache are also reminiscent of {{wp|Chinese dragon}}s, which similarly are considered miraculous beings.
+
+Mega Alakazam appears to be based on a {{wp|sorcerer}} or {{wp|wizard}}, or possibly {{wp|sadhu}}s with psychic powers. The shape of its head resembles the main symbol of {{wp|Thelema}}, the unicursal hexagram, but with a gem in the place of the central five-petalled flower.
+
+====Name origin====
+Alakazam's name is derived from ''[[Wiktionary:alakazam#English|alakazam]]'', an incantation used in {{wp|magic (illusion)|stage magic}} similar to ''{{wp|abracadabra}}''.
+
+Foodin may be named after ''{{wp|Harry Houdini}}'', a famed {{wp|illusionist}} and {{wp|escape artist}}.
+
+==In other languages==
+{{Other languages|type=psychic|type2=psychic
+|ja=フーディン ''Foodin''|jameaning=From ''{{wp|Harry Houdini}}''
+|fr=Alakazam|frmeaning=Same as English name
+|es=Alakazam|esmeaning=Same as English name
+|de=Simsala|demeaning=From ''Simsalabim'' (magic word that typically follows 'abrakadabra')
+|it=Alakazam|itmeaning=Same as English name
+|ko=후딘 ''Fudin''|komeaning=Transcription of Japanese name
+|zh_cmn=胡地 ''Húdì''|zh_cmnmeaning=From the transcription of its Japanese name and 胡迪尼 ''Húdìní'' (Houdini)
+|zh_yue=胡地 ''Wùhdeih''{{tt|*|Games}}<br>富迪 ''Fudihk''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From the transcription of its Japanese name and 胡迪尼 ''Wùhdihknèih'' (Houdini)
+|pt_br=Alakazam|pt_brmeaning=Same as English name
+|hi=आलाकज़ाम ''Alakazam''|himeaning=Transcription of English name
+|ru=Алаказам ''Alakazam''|rumeaning=Transcription of English name
+|th=ฟูดิน ''Fudin''|thmeaning=Transcription of Japanese name
+}}
+
+==References==
+{{reflist}}
+
+==Related articles==
+* [[Team A.C.T.]]
+* [[Mega Evolution]]
+
+==External links==
+{{Links/1|ndex=0065|name=Alakazam|url=alakazam|overstrat=alakazam}}
+{{Mega Evolution}}{{PokémonPrevNext/Head|type=Psychic}}
+{{PokémonPrevNext/Pokémon|type=Psychic|prevnum=0064|prev=Kadabra|nextnum=0066|next=Machop}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Melemele Pokédex]]
+[[Category:Pokémon in the Mega Evolution Pokédex]]
+[[Category:Pokémon that are included in the Japan-only Pokémon Stadium]]
+[[Category:Pokémon whose base stats changed in Generation VI]]
+[[Category:Pokémon whose base stats changed in Generation VII]]
+
+[[de:Simsala]]
+[[es:Alakazam]]
+[[fr:Alakazam]]
+[[it:Alakazam]]
+[[ja:フーディン]]
+[[zh:胡地]]

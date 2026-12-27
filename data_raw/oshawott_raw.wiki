@@ -1,0 +1,636 @@
+{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/GO|species=Oshawott}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0500|prev=Emboar|nextnum=0502|next=Dewott|round=none}}
+{{PokémonPrevNext/Disambig|species=Oshawott}}
+|}
+{{Pokémon Infobox
+|name=Oshawott
+|jname=ミジュマル
+|tmname=Mijumaru
+|category=Sea Otter
+|type1=Water
+|abilitylayout=2
+|ability1=Torrent
+|abilityd=Shell Armor
+|ndex=0501
+|height-ftin=1'08"
+|height-m=0.5
+|weight-lbs=13.0
+|weight-kg=5.9
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|expyield=62<!--28 in Gen V-VI-->
+|lv100exp=1,059,860
+|gendercode=31
+|color=Blue
+|catchrate=45
+|evtotal=1
+|evsa=1
+|body=06
+|generation=5
+|friendship=70
+}}
+'''Oshawott''' ([[List of Japanese Pokémon names|Japanese]]: '''ミジュマル''' ''Mijumaru'') is a {{type|Water}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It [[Evolution|evolves]] into {{p|Dewott}} starting at [[level]] 17, which evolves into {{p|Samurott}} starting at level 36.
+
+In [[Hisui]], it evolves into Dewott starting at level 17, which evolves into {{rf|Hisuian}} Samurott starting at level 36.
+
+Along with {{p|Snivy}} and {{p|Tepig}}, Oshawott is one of the three [[Unova first partner Pokémon|first partner Pokémon of Unova]] available at the beginning of {{game|Black and White|s|Pokémon Black, White}}, {{B2W2|Black 2, and White 2}}. It is also one of the three [[Hisui first partner Pokémon|first partner Pokémon of Hisui]] in {{g|Legends: Arceus}}, alongside {{p|Rowlet}} and {{p|Cyndaquil}}.
+
+==Biology==
+[[File:Ash Oshawott Razor Shell.png|thumb|250px|Oshawott using {{m|Razor Shell}} with its [[scalchop]]]]
+Oshawott is a bipedal sea otter-like {{OBP|Pokémon|species}}. It has a spherical white head with small, triangular dark blue ears on the sides. Oshawott's eyes are black, and its dark orange nose is shaped like a horizontal oval. Several freckles cover its cheeks which may be premature whiskers, and two pointed teeth can be seen when it opens its mouth. The turquoise fur on its body forms bubble shapes around its neck. Its arms are white and rounded, while its feet are dark blue with three toes each. It also possesses a rudder-like dark blue tail. It carries a pale yellow seashell called a "[[Scalchop and seamitar|scalchop]]" on its belly.
+
+This shell is made of the same material as its claws and is used for both battles and cracking hard [[Berry|berries]]. Oshawott wields the shell like a knife. It uses the scalchop to block the moves of its enemies before slashing back at them in swift retaliation. Oshawott learned to how maintain its scalchop with riverbed stones by copying the humans it observes using whetstones. If the scalchop is heavily damaged or lost, Oshawott can grow a new one from its navel.<ref>{{game|Black and White|s}}: "The extremely hard shell that forms over Oshawott's navel can be used as a tool." —''Oshawott Anatomy'', [[Nacrene Gym]]</ref><ref>[[Pokémon Adventures]], [[PS470]]</ref> It has been recently seen living in the [[Terarium]] of [[Blueberry Academy]].
+
+===Evolution===
+Oshawott evolves into {{p|Dewott}}, which evolves into {{p|Samurott}}.
+
+In [[Hisui]], it evolves into Dewott, which evolves into {{rf|Hisuian}} Samurott.
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox/2branch2
+|type1=Water
+|no1=0501
+|name1=Oshawott
+|type1-1=Water
+|evo1=
+|no2=0502
+|name2=Dewott
+|type1-2=Water
+|evo2a=
+|no3a=0503
+|name3a=Samurott
+|type1-3a=Water
+|evo2b=
+|no3b=0503
+|name3b=Samurott
+|art3b=0503Samurott-Hisui
+|type1-3b=Water
+|type2-3b=Dark
+|form3b=Hisuian Form}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Water}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=007}}
+{{Dex/Entry1|v=Black|t=FFF|entry=It fights using the scalchop on its stomach. In response to an attack, it retaliates immediately by slashing.}}
+{{Dex/Entry1|v=White|entry=The scalchop on its stomach is made from the same elements as claws. It detaches the scalchop for use as a blade.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=The scalchop on its stomach isn't just used for battle--it can be used to break open hard berries as well.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=The scalchop on its stomach isn't just used for battle--it can be used to break open hard berries as well.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It fights using the scalchop on its stomach. In response to an attack, it retaliates immediately by slashing.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=The scalchop on its stomach isn't just used for battle—it can be used to break open hard berries as well.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It fights using the scalchop on its stomach. In response to an attack, it retaliates immediately by slashing.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=007}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword, Shield]], [[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, and Shining Pearl]]}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=This Pokémon from the Unova region uses the shell on its belly as a weapon to cut down its foes. Thus, I've conferred upon this shell the name "scalchop."}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=206|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It wields the scalchop on its stomach like a knife, blocking the moves of its enemies before slashing back at them in swift retaliation.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It’s said that Oshawott learned to maintain its scalchop with riverbed stones by mimicking humans it saw using whetstones.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{water color dark}}; background:#{{water color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{water color light}}; background:#{{water color light}} | [[File:Pokédex Image Oshawott SV Blueberry.png|x200px]]
+|-
+| Oshawott in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Water}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area=[[First partner Pokémon]] from [[Professor Juniper]] in [[Nuvema Town]]}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[First partner Pokémon]] from [[Bianca]] in [[Aspertia City]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2/None|v=X|v2=Y}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[List of in-game event Pokémon in Pokémon Omega Ruby and Alpha Sapphire#Oshawott|Received]] from [[Professor Birch]] on {{rt|101|Hoenn}} after completing the [[Delta Episode]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area={{pkmn|breeding|Breed}} {{p|Samurott}}}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Jubilife Village]]:''' [[First partner Pokémon]] from [[Professor Laventon]], [[List of in-game event Pokémon in Pokémon Legends: Arceus#Oshawott|Received]] from Professor Laventon (after completing [[Task (Legends: Arceus)|Mission]] 18, if the {{player}} did not choose Oshawott)<br>'''[[Alabaster Icelands]]:''' ([[Space-time distortion]]s (after completing Mission 18), massive [[mass outbreak]]s after completing Request 102)}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]], {{pkmn|breeding|Breed}} {{p|Samurott}} or {{rf|Hisuian}} Samurott}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Polar Biome]] (after {{DL|League Club Room|Terarium Club|boosting biodiversity}} in the Polar Biome)}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Water}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Beach: [[Seabreeze Trail]], [[Echo Valley]], [[Rugged Flats]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Fontaine]]}}
+{{Availability/Entry1|1|v=MD GTI|link=Pokémon Mystery Dungeon: Gates to Infinity|color={{silver color}}|area=[[Hero Pokémon]], {{mdc|Partner Pokémon}}, [[Silent Tundra]] (Uncharted Road), [[Dreamy Island]] (Uncharted Road), [[Scalchop Beach]] (1F-14F)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Variety Battle#Get 1,000 Combos!|Variety Battle: Get 1,000 Combos!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Colossal Forest#Stage 1|Colossal Forest: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[White Ruins (Rumble World)#Seabreeze Trail|White Ruins: Seabreeze Trail]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|color={{gold color}}|link=Pokémon Super Mystery Dungeon|area=[[Hero Pokémon]], [[Partner Pokémon (Mystery Dungeon)|Partner Pokémon]]}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 01|Area 01: Stage 03]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Mewtwo Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Nacht Carnival|Nacht Carnival: Stage 537]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Hilbert|Oshawott}}}}
+{{Availability/Entry1|1|v=Café ReMix|color={{café color}}|area=Complete Gossifleur Combo Plate recipe}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====In-game events=====
+{{eventAvail/h|type=Water|lochide=yes}}
+{{eventAvail|{{gameabbrevss|HOME}}|HOME Max EV Oshawott|Worldwide|hide|5|May 18, 2022 onwards|link=List of game-based Pokémon distributions in Generation VIII#Oshawott}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Water}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Oran Berry|35|Spoiled Apricorn|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===Stats===
+====Base stats====
+{{Base stats
+|type=Water
+|HP=55
+|Attack=55
+|Defense=45
+|SpAtk=63
+|SpDef=45
+|Speed=45
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Water
+|Normal=100
+|Fighting=100
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=50
+|Grass=200
+|Electric=200
+|Psychic=100
+|Ice=50
+|Dragon=100
+|Dark=100
+|Fairy=100}}
+
+===Learnset===
+Oshawott is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Oshawott|Water|Water|5}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|5|Tail Whip|Normal|Status|—|100|30}}
+{{learnlist/level9|7|Water Gun|Water|Special|40|100|25||'''}}
+{{learnlist/level9|11|Soak|Water|Status|—|100|20}}
+{{learnlist/level9|13|Focus Energy|Normal|Status|—|—|30}}
+{{learnlist/level9|17|Razor Shell|Water|Physical|75|95|10||'''}}
+{{learnlist/level9|19|Fury Cutter|Bug|Physical|40|95|20}}
+{{learnlist/level9|23|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/level9|25|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/level9|29|Aqua Jet|Water|Physical|40|100|20||'''}}
+{{learnlist/level9|31|Encore|Normal|Status|—|100|5}}
+{{learnlist/level9|35|Aqua Tail|Water|Physical|90|90|10||'''}}
+{{learnlist/level9|37|Retaliate|Normal|Physical|70|100|5}}
+{{learnlist/level9|41|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/level9|43|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/levelf/9|Oshawott|Water|Water|5}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Oshawott|Water|Water|5}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM011|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||''}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10||''}}
+{{learnlist/tm9|TM046|Avalanche|Ice|Physical|60|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM052|Snowscape|Ice|Status|—|—|10}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10}}
+{{learnlist/tm9|TM057|False Swipe|Normal|Physical|40|100|40}}
+{{learnlist/tm9|TM065|Air Slash|Flying|Special|75|95|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM077|Waterfall|Water|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM105|X-Scissor|Bug|Physical|80|100|15}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10||'''}}
+{{learnlist/tm9|TM122|Encore|Normal|Status|—|100|5}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10}}
+{{learnlist/tm9|TM142|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5}}
+{{learnlist/tm9|TM145|Water Pledge|Water|Special|80|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20||''}}
+{{learnlist/tm9|TM196|Flip Turn|Water|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM208|Whirlpool|Water|Special|35|85|15||'''}}
+{{learnlist/tmf/9|Oshawott|Water|Water|5}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Oshawott|Water|Water|5}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Air Slash|Flying|Special|75|95|15|grid=8}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Aqua Cutter|Water|Physical|70|100|20||'''|grid=8}}
+{{learnlist/breed9|{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0448|Lucario}}|Copycat|Normal|Status|—|—|20|grid=8}}
+{{learnlist/breed9|{{MSP/H|0255|Torchic}}{{MSP/H|0256|Combusken}}{{MSP/H|0257|Blaziken}}{{MSP/H|0335|Zangoose}}{{MSP/H|0448|Lucario}}{{MSP/H|0619|Mienfoo}}{{MSP/H|0620|Mienshao}}|Detect|Fighting|Status|—|—|5|grid=8}}
+{{learnlist/breed9|{{MSP/H|0232|Donphan}}{{MSP/H|0570|Zorua}}{{MSP/H|0570-Hisui|Zorua}}{{MSP/H|0571|Zoroark}}{{MSP/H|0571-Hisui|Zoroark}}{{MSP/H|0810|Grookey}}{{MSP/H|0811|Thwackey}}{{MSP/H|0812|Rillaboom}}{{MSP/H|0908|Meowscarada}}{{MSP/H|0944|Shroodle}}{{MSP/H|0945|Grafaiai}}|Knock Off|Dark|Physical|65|100|20||''|grid=8}}
+{{learnlist/breed9|{{MSP/H|0051|Dugtrio}}{{MSP/H|0051-Alola|Dugtrio}}{{MSP/H|0052-Alola|Meowth}}{{MSP/H|0053-Alola|Persian}}{{MSP/H|0335|Zangoose}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0461|Weavile}}{{MSP/H|0571|Zoroark}}{{MSP/H|0908|Meowscarada}}|Night Slash|Dark|Physical|70|100|15||''|grid=8}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Sacred Sword|Fighting|Physical|90|100|15|grid=8}}
+{{learnlist/breed9|{{MSP/H|0023|Ekans}}{{MSP/H|0024|Arbok}}{{MSP/H|0052|Meowth}}{{MSP/H|0052-Alola|Meowth}}{{MSP/H|0052-Galar|Meowth}}{{MSP/H|0053|Persian}}{{MSP/H|0053-Alola|Persian}}{{MSP/H|0863|Perrserker}}{{MSP/H|0054|Psyduck}}{{MSP/H|0055|Golduck}}{{MSP/H|0056|Mankey}}{{MSP/H|0057|Primeape}}{{MSP/H|0979|Annihilape}}{{MSP/H|0190|Aipom}}{{MSP/H|0424|Ambipom}}{{MSP/H|0197|Umbreon}}{{MSP/H|0206|Dunsparce}}{{MSP/H|0982|Dudunsparce}}{{MSP/H|0215|Sneasel}}{{MSP/H|0215-Hisui|Sneasel}}{{MSP/H|0461|Weavile}}{{MSP/H|0903|Sneasler}}{{MSP/H|0336|Seviper}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0448|Lucario}}{{MSP/H|0810|Grookey}}{{MSP/H|0811|Thwackey}}{{MSP/H|0812|Rillaboom}}|Screech|Normal|Status|—|85|40|grid=8}}
+{{learnlist/breedf/9|Oshawott|Water|Water|5}}
+
+===Side game data===
+{{Spindata/Head|type=Water}}
+{{Spindata/PSMD|col=6|type=Water|ndex=501
+|coset=1
+|conto={{p|Totodile}}, {{p|Snivy}}, {{p|Tepig}}, {{p|Dewott}}
+|recruitment=Talk to in [[Baram Town]]
+|P1=The [[Scalchop and seamitar|scalchop]] on my stomach is really useful! How would I survive without it?
+|P2=Oh gosh, it's rough...
+|protag=1
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Water
+|att=2
+|def=1
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Water|ndex=501
+|walk=2.08
+|hp=49
+|attack=69
+|defense=46
+|speed=60
+}}
+|-
+{{Spindata/Conquest|col=6|type=Water|ndex=501
+|HP=2
+|atk=2
+|def=1
+|spd=2
+|range=3
+|move=Water Gun
+|ability1=Torrent
+|ability2=Wave Rider
+|ability3=Parry
+|evo=Evolves into {{p|Dewott}} when its Attack is 54 or higher
+|link=[[Chikayasu]] and [[Morichika]]
+}}
+|-
+{{Spindata/Picross|col=6|type=Water|pokemon=Oshawott
+|skill=Blue Force
+|maxsize=10
+|rank=Normal
+|activation=Anytime
+|recovery=00:05
+|effect=It changes the color of hint numbers to blue on rows with confirmable squares.
+|uses=1
+|duration=180 sec
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Water|ndex=501
+|power=1
+}}
+|-
+{{Spindata/Shuffle|col=3|type=Water|ndex=501|num=264
+|min=50
+|max=120
+|raisemaxlevel=15
+|skill=Whirlpool
+|skilldesc=Delays your opponent's disruptions.
+|swapper={{sk|Final Effort}}
+|amelia=1
+}}
+{{Spindata/Shuffle|col=3|type=Water|ndex=501Winking|num=264
+|form=Winking
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Flash Mob
+|skilldesc=Increases damage when there are more Pokémon with the same type in the puzzle area.
+|swapper={{sk|Hammering Streak}}
+|amelia=1
+|psb=[[Great Challenge#Week 18|Great Challenge (Week 18)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Water|ndex=501
+|hatch=2 km
+|buddy=3
+|candy=Oshawott
+|evocandy=25
+|stamina=146
+|attack=117
+|defense=85
+|fast={{m|Tackle}}, {{m|Water Gun}}
+|special={{m|Aqua Tail}}, {{m|Water Pulse}}, {{m|Night Slash}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+{{Evobox/2branch2
+|type1=Water
+|no1=0501
+|name1=Oshawott
+|type1-1=Water
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 17}}
+|no2=0502
+|name2=Dewott
+|type1-2=Water
+|evo2a={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 36}}<br>outside of {{color2|000|Hisui}}
+|no3a=0503
+|name3a=Samurott
+|type1-3a=Water
+|evo2b={{bag/s|Rare Candy|SV}} + [[File:Hisui Ribbon IX.png|40px|link=Hisui]]<br>{{color2|000|Level|Level 36}}<br>in {{color2|000|Hisui}}
+|no3b=0503
+|name3b=Samurott
+|art3b=0503Samurott-Hisui
+|type1-3b=Water
+|type2-3b=Dark
+|form3b=Hisuian Form
+}}
+
+===Sprites===
+{{Spritebox/Header|type=Water}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=501}}
+{{Spritebox/6|ndex=501|crop=50}}
+{{Spritebox/7|ndex=501|crop=49}}
+{{Spritebox/8/LA|ndex=501|LAcrop=126}}
+<!--{{Spritebox/9|ndex=0501}}-->
+{{Spritebox/HOME|ndex=0501}}
+{{Spritebox/Footer|501|Oshawott}}
+
+==In animation==
+===Main series===
+[[File:Ann Oshawott.png|thumb|250px|Oshawott in {{aniseries|HZ}}]]
+====Major appearances====
+=====[[Ash's Oshawott]]=====
+Oshawott debuted in ''[[BW001|In The Shadow of Zekrom!]]'', initially under the ownership of [[Professor Juniper]]. He began to admire {{Ash}} and decided to leave the lab and follow him wherever he went. He then rescued Ash and {{an|Iris}} from {{TRT}} in ''[[BW002|Enter Iris and Axew!]]''. In ''[[BW003|A Sandile Gusher of Change!]]'', he officially joined Ash's [[party]].
+
+=====Other=====
+In ''[[BW126|Crowning the Scalchop King!]]'', multiple {{pkmn|Trainer}}s' Oshawott were taking part in the [[Scalchop King Competition]] at [[Scalchop Island]] in the [[Decolore Islands]].
+
+In ''[[JNS01|The Arceus Chronicles (Part 1)]]'', {{an|Dawn}} temporarily caught an Oshawott while visiting the [[Sinnoh Festival]] in [[Canalave City]].
+
+An Oshawott appeared in ''[[HZ001|The Pendant That Starts It All (Part One)]]'', where [[Ann]] chose it as her [[List of characters' first Pokémon|first Pokémon]] at [[Indigo Academy]]. In ''[[HZ046|Welcome to Naranja Academy!]]'', it was revealed to have evolved into a {{p|Dewott}}.
+
+====Minor appearances====
+In ''[[BW019|A Connoisseur's Revenge!]]'', multiple Trainers' Oshawott were some of the Pokémon at a [[Poké Mart]] near [[Castelia City]]. A flashback of [[Burgundy]]'s Dewott as an Oshawott was also shown, after it had been beaten by [[Cilan's Pansage]] in a [[Gym]] {{pkmn|battle}}.
+
+In ''[[BW109|New Places... Familiar Faces!]]'', Professor Juniper offered an Oshawott for [[Nanette]] as a [[first partner Pokémon]]. However, she chose {{p|Tepig}} instead.
+
+An Oshawott appeared in a fantasy in ''[[BW120|Ash and N: A Clash of Ideals!]]''.
+
+A Trainer's Oshawott appeared in ''[[M20|I Choose You!]]''.
+
+A Trainer's Oshawott appeared in the [[Poké Problem]] segment of ''[[SM043|When Regions Collide!]]''.
+
+In ''[[SM086|I Choose Paradise!]]'', two Trainers' Oshawott were at the [[Pokémon Paradise Resort]].
+
+A Trainer's Oshawott appeared in the Poké Problem segment of ''[[SM095|Sparking Confusion!]]''.
+
+A Trainer's Oshawott appeared in ''[[SM130|Battling Besties!]]''.
+
+A Trainer's Oshawott appeared in ''[[SM146|Thank You, Alola! The Journey Continues!]]''.
+
+A Trainer's Oshawott appeared in ''[[JN030|Betrayed, Bothered, and Beleaguered!]]''.
+
+An Oshawott appeared in a fantasy alongside the other [[first partner Pokémon]] in ''[[JN046|Getting More Than You Battled For!]]''.
+
+A Trainer's Oshawott appeared in ''[[JN060|Beyond Chivalry… Aiming to be a Leek Master!]]''.
+
+A young boy's Oshawott appeared in ''[[JN099|Battling Turned Up to Eleven!]]''.
+
+A Trainer's Oshawott appeared in ''[[HZ058|Food Fit for a Kingambit!]]''.
+
+A Student's Oshawott appeared in ''[[HZ090|Eyes to the Skies Once Again (Part One)]]''.
+
+Two Oshawott appeared in ''[[HZ130|Hamber's Moonlight Battle]]'', under the ownership of two Trainer's.
+
+A Trainer's Oshawott appeared in ''[[HZ136|Stellar Finale]]''.
+
+An Oshawott appeared in [[HZ138]].
+
+====Pokédex entries====
+{{Animedexheader|Unova}}
+{{Animedexbody|BW003|Oshawott|Ash's Pokédex|Oshawott, the Sea Otter Pokémon. Oshawott attacks and defends using the [[Scalchop and seamitar|scalchop]] that can be removed from its stomach.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+===Pokémon Mystery Dungeon Animated Shorts===
+[[File:Lass Oshawott Evolutions.png|thumb|250px|Oshawott in [[Pokémon Evolutions]]]]
+In the [[Pokémon Mystery Dungeon Animated Shorts]], an Oshawott was the protagonist along with a {{p|Pikachu}}.
+
+===GOTCHA!===
+An Oshawott briefly appeared in [[GOTCHA!]].
+
+===Pokémon Evolutions===
+An Oshawott briefly appeared in ''[[PE04|The Plan]]'', under the ownership of a {{tc|Lass}} who was listening to [[Ghetsis]]'s speech in [[Accumula Town]].
+{{-}}
+
+==In the manga==
+[[File:Bianca Oshawott Adventures.png|thumb|220px|Oshawott in [[Pokémon Adventures]]]]
+===Be the Best! Pokémon B+W===
+{{main|Bianca's Oshawott}}
+Oshawott is [[Bianca]]'s [[first partner Pokémon]] in [[Be the Best! Pokémon B+W]].
+
+===Movie adaptations===
+{{main|Ash's Oshawott}}
+{{Ash}} owns an Oshawott in the manga adaptations of the {{aniseries|BW}} movies.
+
+===Pocket Monsters B2 W2 ~ A New Legend ~===
+[[Arata]] chose Oshawott as his [[first partner Pokémon]] when it battled [[Roxie]]'s {{p|Koffing}}. It evolved into {{p|Dewott}} and then into {{p|Samurott}}.
+
+===Pocket Monsters BW===
+An Oshawott appeared in [[PMBW01]].
+
+===Pocket Monsters BW: Good Partners===
+An Oshawott appeared in a fantasy in [[BWGP01]].
+
+===Pocket Monsters BW: Meetings with the Legends===
+{{OBP|Touya|MWL}} chose Oshawott as his first partner Pokémon.
+
+===Pokémon Adventures===
+{{main|Bianca's Oshawott}}
+Oshawott, along with {{p|Tepig}} and {{p|Snivy}}, appear when {{adv|Black}} accidentally drops his box containing the Pokémon. When [[Tep]] and {{TP|Cheren|Snivy}} begin fighting, Oshawott attempts to break them up, only to get hurt in the process. After getting annoyed, he attacks them and sends Tep running off. He was later chosen by {{adv|Bianca}} because she thought he was cute. He first appeared in ''[[PS461|Fussing and Fighting]]''.
+
+An Oshawott appeared in a fantasy in ''[[PS473|Battle at the Museum]]''.
+
+[[Cedric Juniper]] originally had one that was supposed to be given to new Trainers, but he decided to keep it after {{adv|N}} failed to liberate it. It appeared in a flashback in ''[[PS510|A Wretched Reunion]]''.
+
+===Pokémon Try Adventure===
+An Oshawott first appeared in [[TA39]].
+
+==In the TCG==
+{{main|Oshawott (TCG)}}
+
+==Other appearances==
+[[File:Oshawott 3DS trophy SSB4.png|thumb|150px|Oshawott trophy in Super Smash Bros. for 3DS]]
+===[[Super Smash Bros. for Nintendo 3DS/Wii U]]===
+Oshawott appears as a {{i|Poké Ball}} summon. It behaves similarly to Piplup in ''Brawl''.
+
+Oshawott also appears as a trophy in both versions of the game.
+
+====Trophy information====
+'''NA''': ''Oshawott carries a little weapon on its stomach known as a scalchop, which can be used to either defend or attack. Its Surf move can knock opponents off the stage, but if you use a reflecting move at just the right moment, you can turn the tide against it!''
+
+'''PAL''': ''Oshawott carries a little shell on its stomach known as a scalchop, which can either be used as a weapon or to defend against attacks. Its Surf move can knock you right off the stage, but if you reflect it just at the right moment, that could really turn the tide back in your favour. ''
+
+===[[Super Smash Bros. Ultimate]]===
+Oshawott returns as a Pokémon summoned from the Poké Ball, retaining its behavior from the previous game. It also appears as a {{sbw|Spirits (characters)|Spirit}}.
+{{-}}
+
+===[[PokéPark 2: Wonders Beyond]]===
+[[File:PP2 Oshawott.png|thumb|160px|Oshawott in PokéPark 2: Wonders Beyond]]
+Oshawott appears as one of the [[player character]]s in [[PokéPark 2: Wonders Beyond]]. He's a self-proclaimed investigator for the [[Cove Area]]. At first, he is suspicious of {{OBP|Pikachu|PokéPark}} and attempts to interrogate him until {{OBP|Piplup|PokéPark}} tells Oshawott that Pikachu is a friend. Oshawott later chases after Pikachu and Piplup after they enter the [[Wish Park]] and narrowly escapes from {{p|Cofagrigus}} with Pikachu. Oshawott's boss and mentor, {{p|Samurott}}, then orders Oshawott to work together with Pikachu to investigate the Wish Park and anyone involved and to rescue Piplup. His special skill is to swim across bodies of water.
+
+==={{g|Mystery Dungeon series}}===
+Oshawott is also playable in {{g|Mystery Dungeon: Gates to Infinity}} and {{g|Super Mystery Dungeon}}. The player may choose to be transformed into Oshawott, or have the {{OBP|Partner Pokémon|Mystery Dungeon|partner}} be one.
+{{-}}
+
+==Trivia==
+[[File:PokéSun May09 10.png|thumb|250px|The three silhouettes on [[Pokémon Sunday]]]]
+* Oshawott and its fellow [[Unova first partner Pokémon]] were first revealed as silhouettes on the May 9, 2010 episode of [[Pokémon Sunday]]. They were later revealed in full in the June 2010 issue of [[CoroCoro]].
+* Oshawott's evolutionary line is the only Water-type first partner Pokémon evolutionary line that is not part of the {{egg3|Water 1}}.
+* Oshawott has the lowest base stat total of all {{type|Water}} first partner Pokémon.
+* In {{game|Black and White|s}}, Oshawott, along with {{p|Snivy}} and {{p|Tepig}}, has the lowest [[experience]] yield of all Pokémon, with a base value of 28. This was done specifically for the first two battles of the games, so the player's first partner Pokémon wouldn't level up after defeating [[Bianca]] and thus have a level advantage over [[Cheren]].
+** From {{B2W2}} onward, their base experience yield was raised to 62 to bring them in line with the other [[first partner Pokémon]] in the series.
+* Oshawott is the only first partner Pokémon in {{pkmn|Legends: Arceus}} to not have either of its Evolution levels changed, as they were already 17 and 36, which the other two first partner Pokémon changed to in order to match.
+* Oshawott and its Evolutions are the only pre-[[Generation VIII]] Pokémon in Legends: Arceus to have not been available in previous Generation VIII games.
+{{-}}
+
+===Concept and development===
+[[File:Oshawott BW concept art.jpg|thumb|200px|[[:a:Category:Concept art from Pokémon Black and White|Concept art]] featuring Oshawott from {{game|Black and White|s}}]]
+Oshawott and its Evolutions were designed by [[Yusuke Ohmura]].<ref>[http://raim2005.blog18.fc2.com/blog-entry-911.html Pokémon Peer interview] [http://pokebeach.com/2010/09/pokemon-peer-interview-translations (Translation by Pokebeach)]</ref><ref name=ND201 /> 
+
+Oshawott was the last [[Generation V]] first partner Pokémon to be created, with the staff noting that they always have some difficulty coming up with concepts for the Water-type first partner Pokémon.<ref name=ND201>''Nintendo Dream'' Vol. 201, January 2011 ([http://lavacutcontent.com/ken-sugimori-nintendo-dream-3/ Translation by Dr. Lava])</ref>
+
+According to [[Ken Sugimori]] in an interview, Oshawott's Japanese name was originally ラッコマル ''Rakkomaru''.<ref name=NintendoInt>[http://web.archive.org/web/20101230153448/http://www.nintendo.co.jp/ds/interview/irbj/sp/index5.html Page 5 of interview with Game Freak, hosted on Nintendo's official website] (Japanese, archived)</ref> The name may be a combination of ラッコ ''rakko'' (sea otter) and 丸 ''maru'' (a common suffix in male Japanese names).
+
+Oshawott's evolutionary line as a whole is based on the lifespan of a samurai: from a child (Oshawott), to a young samurai ({{p|Dewott}}), to a military commander ({{p|Samurott}}).<ref name=NintendoInt/> {{p|Snivy}}, {{p|Tepig}}, and Oshawott's evolutionary lines are collectively based on Western, Chinese, and Japanese culture respectively, to represent the diversity of the [[Unova]] region.<ref name=ND201/>
+
+===Merchandise===
+* Oshawott was featured as a bobblehead in the [[2011 McDonald's promotional Pokémon toys]].
+* Oshawott was featured as the Water Cannon in the [[Jollibee]] Pokémon toys.
+* Oshawott was featured as a [[Pokémon Trading Card Game|TCG]] card in the [[2021 McDonald's promotional Pokémon toys]].
+
+===Origin===
+{{bulbanews|Pokémon Pia information begins to surface}}
+Oshawott is based on a {{wp|sea otter}} pup and {{wp|samurai}}.<ref name=ND201 /><ref name=NintendoInt /> Sea otters are known for {{wp|Tool use by sea otters|using tools}}, including clam shells, with their forelimbs; the placement of Oshawott's [[Scalchop and seamitar|scalchop]] is reminiscent of the way a sea otter looks when cracking open its prey against the tool on its stomach. This scalchop also holds similarities with {{wp|Japanese war fan}}s, which were often used by samurai for defensive purposes.
+
+====Name origin====
+Oshawott may be a combination of ''ocean'', ''shell'', ''water'', ''wash'', and ''{{wp|otter}}''.
+
+Mijumaru may be a combination of [[wiktionary:水#Japanese|水]] ''mizu'' (water) or [[wiktionary:未熟#Japanese|未熟]] ''mijuku'' (naive or immature) and [[wiktionary:丸#Japanese|丸]] ''maru'' (round; a common suffix in male Japanese names). According to Ken Sugimori, suffixes such as ''-maru'' or ''-suke'' were considered for Oshawott's Japanese name to make it sound more typically Japanese.<ref name=NintendoInt /> ''Miju'' may also refer to an otter named ''Mijbil'', the subject of an autobiographical novel and movie called ''{{wp|Ring of Bright Water}}''.
+
+==In other languages==
+{{Other languages|type=Water|type2=Water
+|ja=ミジュマル ''Mijumaru''|jameaning=From 水 ''mizu'' (water) or 未熟 ''mijuku'' (naive or immature) and 丸 ''maru'' (round; common suffix in male Japanese names)
+|fr=Moustillon|frmeaning=From ''moussaillon'' (ship's boy) and ''{{wp|Mustelidae|mustélidé}}''
+|es=Oshawott|esmeaning=Same as English name
+|de=Ottaro|demeaning=From ''Otter'' and 太郎 ''tarō'' (common suffix in male Japanese names)
+|it=Oshawott|itmeaning=Same as English name
+|ko=수댕이 ''Sudaengi''|komeaning=From 수 (水) ''su'' (water), 수달 (水獺) ''sudal'' (otter), and ～이 ''-i'' (noun suffix commonly used in animal names)
+|zh_cmn=水水獺 / 水水獭 ''Shuǐshuǐtà / Shuǐshuǐtǎ''|zh_cmnmeaning=From 水 ''shuǐ'' (water) and 水獺 / 水獭 ''shuǐtà / shuǐtǎ'' (otter)
+|zh_yue=水水獺 ''Séuiséuichaat''|zh_yuemeaning=From 水 ''séui'' (water) and 水獺 ''séuichaat'' (otter)
+|pt_br=Oshawott|pt_brmeaning=Same as English name
+|hi=ममोलू ''Mamoloo''|himeaning=
+|ru=Ошавотт ''Oshavott''|rumeaning=Transcription of English name
+|th=มิจูมารุ ''Michumaru''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+
+==See also==
+* [[Ash's Oshawott]]
+* [[Bianca's Oshawott]]
+* [[First partner Pokémon]]
+* [[Partner Pokémon (Mystery Dungeon)]]
+* [[Weaponry in the Pokémon world]]
+* [[Scalchop Island]]
+
+==References==
+<references />
+
+==External links==
+{{Links/5|ndex=0501|name=Oshawott|url=oshawott}}
+
+{{First partner trios|Water}}
+{{Smash Bros.}}{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0500|prev=Emboar|nextnum=0502|next=Dewott}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:First partner Pokémon|501]]
+[[Category:Animation characters' first Pokémon|Oshawott]]
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Ottaro]]
+[[es:Oshawott]]
+[[fr:Moustillon]]
+[[it:Oshawott]]
+[[ja:ミジュマル]]
+[[zh:水水獭]]

@@ -1,0 +1,555 @@
+{{#seo:|image=0877Morpeko.png}}
+{{PokémonPrevNext/Head|type=Electric|type2=Dark}}
+{{PokémonPrevNext/GO|species=Morpeko}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0876|prev=Indeedee|nextnum=0878|next=Cufant|round=none}}
+{{PokémonPrevNext/Disambig|species=Morpeko}}
+|}
+{{Pokémon Infobox
+|name=Morpeko
+|jname=モルペコ
+|jtranslit=Morupeko
+|tmname=Morpeko
+|forme=2
+|form1=Full Belly Mode
+|form2=Hangry Mode
+|image=0877Morpeko-Full.png
+|image2=0877Morpeko-Hangry.png
+|ndex=0877
+|type1=Electric
+|type2=Dark
+|category=Two-Sided
+|height-ftin=1'00"
+|height-m=0.3
+|weight-lbs=6.6
+|weight-kg=3.0
+|abilitylayout=1
+|ability1=Hunger Switch
+|egggroupn=2
+|egggroup1=Field
+|egggroup2=Fairy
+|eggcycles=10
+|evtotal=2
+|evsp=2
+|expyield=153
+|lv100exp=1,000,000
+|gendercode=127
+|color=Yellow
+|formcolors=yes
+|catchrate=180
+|body=12
+|generation=8
+|friendship=50
+}}
+'''Morpeko''' ([[List of Japanese Pokémon names|Japanese]]: '''モルペコ''' ''Morpeko'') is a dual-type {{2t|Electric|Dark}} {{OBP|Pokémon|species}} introduced in [[Generation VIII]].
+
+While it is not known to [[Evolution|evolve]] into or from any other Pokémon, Morpeko can change [[#Form data|forms]] with its {{a|Hunger Switch}} [[Ability]], which also changes the [[type]] of its [[signature move]], {{m|Aura Wheel}}.
+* When Morpeko enters a {{pkmn|battle}} for the first time, it is in its '''Full Belly Mode''' and Aura Wheel is {{type|Electric}}.
+* At the end of each turn, Morpeko changes into its '''Hangry Mode''' and Aura Wheel becomes {{type|Dark}}.
+
+==Biology==
+Morpeko is a short, chubby rodent {{OBP|Pokémon|species}} with two forms. The features shared between its forms are short, stubby arms and feet, a pair of pink circular cheek pouches, a very tiny nose, two almond-shaped ears with a single fur tuft under each, and a primary body color separating two areas of fur which cover the arms, ears, cheeks, and eyes, and zigzag inward towards its face, stopping at the waistline. These fur patches form pockets that it can store seeds in. On the back of its body is a pattern resembling a {{p|Pikachu}}'s tail that extends from the bottom half of its fur.
+
+Morpeko is the [[Signature move|only known Pokémon]] capable of successfully using the [[move]] {{m|Aura Wheel}}. It is also the [[Signature Ability|only known Pokémon]] that can have {{a|Hunger Switch}} as an [[Ability]].
+
+===Forms===
+Morpeko has two forms: Full Belly Mode and Hangry Mode.
+
+<div class="scrollbox">
+{| style="margin:auto; text-align:center; font-size:80%; background: #{{electric color}}; {{roundy|10px}} border: 3px solid #{{dark color dark}}"
+|-
+| {{color|000|Full Belly Mode}}
+| {{color|000|Hangry Mode}}
+|-
+| style="{{roundy|96px}} border: 2px solid #{{dark color dark}}; background: #{{electric color light}}; width:96px; height:96px"| [[File:0877Morpeko-Full.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{dark color dark}}; background: #{{electric color light}}; width:96px; height:96px"| [[File:0877Morpeko-Hangry.png|100px]]
+|}
+</div>
+
+====Full Belly Mode====
+In its Full Belly Mode, Morpeko's body is a creamy yellow, and its eyes are circular and black with large white pupils. The fur on the left side of its body is black, and on the right side, it is brown. A single bucktooth can be seen protruding from its smiling mouth.
+
+Morpeko carries around [[Berry]] seeds that have been electrically roasted in its pockets. It treats the seeds with care as if they were precious treasures until it eats them as a snack. The seeds it stores keep Morpeko's hunger at bay due to its small stomach. Unless Morpeko continues to eat its stored seeds, it will become instantly hungry. However, as seen in the {{aniseries|JN}} episode ''[[JN047|Crowning the Chow Crusher!]]'', once Morpeko is fully fed, it will refuse to eat more food and attack anyone who tries to feed it.
+
+====Hangry Mode====
+While in its Hangry Mode, Morpeko's primary body color turns purple, its eyes become downward-slanting red semi-circles, and its right-hand patch of fur turns from brown to black so that it matches the other side. Its mouth is also constantly formed into an angry snarl.
+
+Morpeko generates electricity with its cheek sacs, which consumes a lot of energy and causes it to become hungry no matter how much it eats. By experiencing prolonged hunger, the hormones in Morpeko shift in balance, and its fur color changes. As a result of intense hunger, Morpeko becomes aggressive, driven into committing all kinds of evil deeds and enacting extreme violence until their hunger is satisfied. The energy within its cheeks also changes from {{type|Electric}} to {{type|Dark}}.<ref>[https://swordshield.pokemon.com/en-us/pokemon-galar-region/morpeko/ Morpeko | Pokémon Sword and Pokémon Shield]</ref>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Electric|type2=Dark}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=344|reg2=Isle of Armor|num2=104|reg3=Crown Tundra|num3=157|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and {{pkmn|Legends: Arceus}}}}
+{{Dex/Form|Full Belly Mode}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=As it eats the seeds stored up in its pocket-like pouches, this {{OBP|Pokémon|species}} is not just satisfying its constant hunger. It's also generating electricity.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=It carries electrically roasted seeds with it as if they're precious treasures. No matter how much it eats, it always gets hungry again in short order.}}
+{{Dex/Form|Hangry Mode}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Intense hunger drives it to extremes of violence, and the electricity in its cheek sacs has converted into a {{type|Dark}} energy.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Hunger hormones affect its temperament. Until its hunger is appeased, it gets up to all manner of evil deeds.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=95|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=070}}
+{{Dex/Form|Full Belly Mode}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Morpeko eats seeds constantly to keep its hunger at bay. If it's hungry for too long, it grows wild and brutish.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It has a small stomach. If it isn't constantly eating the seeds it keeps in its pockets, it will get hungry immediately.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=This Pokémon is always hungry. It generates electricity by eating seeds it has stored up in its pocket-like pouches.}}
+{{Dex/Form|Hangry Mode}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Even after using up all its dark energy, this violent ruffian will keep running riot until its hunger is appeased.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Hunger has disrupted this Pokémon's hormonal balance. The {{type|Electric}} energy stored in its cheek sacs has turned into Dark-type energy.}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Intense hunger drives it to extremes of violence, and the electricity in its cheek sacs has converted into a Dark-type energy.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{dark color dark}}; background:#{{electric color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{electric color light}}; background:#{{electric color light}} | [[File:Pokédex Image Morpeko SV Kitakami.png|x200px]]
+|-
+| Morpeko in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Electric|type2=Dark}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Route]]s {{rtn|7|Galar}} and {{rtn|9|Galar}}, [[Lake of Outrage]]<br>[[Giant's Mirror/Dens|Giant's Mirror]], [[Motostoke Riverbank/Dens|Motostoke Riverbank]], [[Lake of Outrage/Dens|Lake of Outrage]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Challenge Beach]], [[Ballimere Lake]]<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1/None|v=The Hidden Treasure of Area Zero (Scarlet)|color={{scarlet color dark}}|t={{scarlet color dark}}|link=The Hidden Treasure of Area Zero |area=[[Union Circle]]<br>[[Tera Raid Battle|Tera Raid Battle Search]] ({{DL|List of 4★ Tera Raid Battles (Kitakami)|Morpeko|4★}}, {{DL|List of 6★ Tera Raid Battles (Kitakami)|Morpeko|6★}})}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero (Violet)|color={{violet color dark}}|t=fff|link=The Hidden Treasure of Area Zero |area=[[Apple Hills]], [[Reveler's Road]], [[Oni Mountain]], [[Oni's Maw]], [[Wistful Fields]], [[Paradise Barrens]]<br>[[Tera Raid Battle]]s ({{DL|List of 4★ Tera Raid Battles (Kitakami)|Morpeko|4★}}, {{DL|List of 6★ Tera Raid Battles (Kitakami)|Morpeko|6★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (3★ [[List of Electric-type hyperspace wild zones|Electric-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Electric|type2=Dark}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Poké Fair [[sync pair scout]]: {{sync|Marnie|Morpeko}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Electric|type2=Dark|lochide=yes}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|No|hide|17, 30, 40, 50, 60|October 1 to 31, 2020|link=Wild Area News#October 1 to 31, 2020}}
+|}
+
+===[[Stat]]s===
+====[[Base stat]]s====
+{{Stats
+|type=Electric
+|type2=Dark
+|HP=58
+|Attack=95
+|Defense=58
+|SpAtk=70
+|SpDef=58
+|Speed=97
+}}
+
+===[[Type]] effectiveness===
+{{TypeEffectiveness
+|type1=Electric
+|type2=Dark
+|Normal=100
+|Fighting=200
+|Flying=50
+|Poison=100
+|Ground=200
+|Rock=100
+|Bug=200
+|Ghost=50
+|Steel=50
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=50
+|Psychic=0
+|Ice=100
+|Dragon=100
+|Dark=50
+|Fairy=200
+|notes=yes
+|dark=yes
+|newpsychic=1
+}}
+
+===Learnset===
+Morpeko is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+ and {{pkmn|Legends: Z-A}} Version 2.0.0+.
+====By [[Level|leveling up]]====
+{{gameabbrev9|SV}}
+{{learnlist/levelh/9|Morpeko|Electric|Dark|8}}
+{{learnlist/level9|1|Thunder Shock|Electric|Special|40|100|30||'''}}
+{{learnlist/level9|1|Tail Whip|Normal|Status|—|100|30||}}
+{{learnlist/level9|5|Leer|Normal|Status|—|100|30||}}
+{{learnlist/level9|10|Power Trip|Dark|Physical|20|100|10||'''}}
+{{learnlist/level9|15|Quick Attack|Normal|Physical|40|100|30||}}
+{{learnlist/level9|20|Flatter|Dark|Status|—|100|15||}}
+{{learnlist/level9|25|Bite|Dark|Physical|60|100|25||'''}}
+{{learnlist/level9|30|Spark|Electric|Physical|65|100|20||'''}}
+{{learnlist/level9|35|Torment|Dark|Status|—|100|15||}}
+{{learnlist/level9|40|Agility|Psychic|Status|—|—|30||}}
+{{learnlist/level9|45|Bullet Seed|Grass|Physical|25|100|30||}}
+{{learnlist/level9|50|Crunch|Dark|Physical|80|100|15||'''}}
+{{learnlist/level9|55|Aura Wheel|Electric|Physical|110|100|10||'''}}
+{{learnlist/level9|60|Thrash|Normal|Physical|120|100|10}}
+{{learnlist/levelf/9|Morpeko|Electric|Dark|8}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/levelh/ZA|Morpeko|Electric|Dark|8}}
+{{learnlist/levelZA|1|10|Tail Whip|Normal|Status|—|7}}
+{{learnlist/levelZA|1|10|Thunder Shock|Electric|Special|40|6||'''}}
+{{learnlist/levelZA|5|8|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|7|10|Swagger|Normal|Status|—|10}}
+{{learnlist/levelZA|12|15|Quick Attack|Normal|Physical|30|3}}
+{{learnlist/levelZA|18|21|Bite|Dark|Physical|60|6||'''}}
+{{learnlist/levelZA|25|28|Charge|Electric|Status|—|10}}
+{{learnlist/levelZA|30|33|Spark|Electric|Physical|65|6||'''}}
+{{learnlist/levelZA|33|36|Parting Shot|Dark|Status|—|12}}
+{{learnlist/levelZA|38|41|Super Fang|Normal|Physical|—|9}}
+{{learnlist/levelZA|40|43|Torment|Dark|Status|—|12}}
+{{learnlist/levelZA|44|47|Agility|Psychic|Status|—|12}}
+{{learnlist/levelZA|48|51|Bullet Seed|Grass|Physical|15|6}}
+{{learnlist/levelZA|52|55|Crunch|Dark|Physical|80|8||'''}}
+{{learnlist/levelZA|57|60|Aura Wheel|Electric|Physical|110|15||'''}}
+{{learnlist/levelf/9|Morpeko|Electric|Dark|8}}
+
+====By [[TM]]====
+{{gameabbrev9|SV}}
+{{learnlist/tmh/9|Morpeko|Electric|Dark|8}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM003|Fake Tears|Dark|Status|—|100|20||}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30||}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15||}}
+{{learnlist/tm9|TM009|Thunder Fang|Electric|Physical|65|95|15||'''}}
+{{learnlist/tm9|TM010|Ice Fang|Ice|Physical|65|95|15||}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||'''}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM030|Snarl|Dark|Special|55|95|15||'''}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM048|Volt Switch|Electric|Special|70|100|20||'''}}
+{{learnlist/tm9|TM056|Bullet Seed|Grass|Physical|25|100|30||}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15||}}
+{{learnlist/tm9|TM062|Foul Play|Dark|Physical|95|100|15||'''}}
+{{learnlist/tm9|TM063|Psychic Fangs|Psychic|Physical|85|100|10||}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||}}
+{{learnlist/tm9|TM072|Electro Ball|Electric|Special|—|100|10||'''}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20||}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10||}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20||}}
+{{learnlist/tm9|TM094|Dark Pulse|Dark|Special|80|100|15||'''}}
+{{learnlist/tm9|TM096|Eerie Impulse|Electric|Status|—|100|15||}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||'''}}
+{{learnlist/tm9|TM132|Baton Pass|Normal|Status|—|—|40||}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15||}}
+{{learnlist/tm9|TM136|Electric Terrain|Electric|Status|—|—|10||}}
+{{learnlist/tm9|TM140|Nasty Plot|Dark|Status|—|—|20||}}
+{{learnlist/tm9|TM147|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/tm9|TM156|Outrage|Dragon|Physical|120|100|10||}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM173|Charge|Electric|Status|—|—|20||}}
+{{learnlist/tm9|TM177|Spite|Ghost|Status|—|100|10||}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20||'''}}
+{{learnlist/tm9|TM183|Super Fang|Normal|Physical|—|90|10||}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10||}}
+{{learnlist/tm9|TM199|Lash Out|Dark|Physical|75|100|5||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM211|Electroweb|Electric|Special|55|95|15||'''}}
+{{learnlist/tmf/9|Morpeko|Electric|Dark|8}}
+
+{{gameabbrev9|ZA}}
+{{learnlist/tmh/ZA|Morpeko|Electric|Dark|8}}
+{{learnlist/tmZA|TM008|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/tmZA|TM010|Brick Break|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM014|Fire Fang|Fire|Physical|65|6}}
+{{learnlist/tmZA|TM015|Ice Fang|Ice|Physical|65|6}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM021|Thunder Fang|Electric|Physical|65|6||'''}}
+{{learnlist/tmZA|TM023|Thunder Punch|Electric|Physical|75|7||'''}}
+{{learnlist/tmZA|TM025|Crunch|Dark|Physical|80|8||'''}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM040|Bullet Seed|Grass|Physical|15|6}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10||'''}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/tmZA|TM066|Volt Switch|Electric|Special|70|12||'''}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8||'''}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM086|Wild Charge|Electric|Physical|90|8||'''}}
+{{learnlist/tmZA|TM090|Dark Pulse|Dark|Special|80|8||'''}}
+{{learnlist/tmZA|TM093|Outrage|Dragon|Physical|120|15}}
+{{learnlist/tmZA|TM095|Taunt|Dark|Status|—|12}}
+{{learnlist/tmZA|TM101|Electroweb|Electric|Special|55|7||'''}}
+{{learnlist/tmZA|TM106|Thunder|Electric|Special|110|10||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM121|Torment|Dark|Status|—|12}}
+{{learnlist/tmZA|TM124|Psychic Fangs|Psychic|Physical|85|8}}
+{{learnlist/tmZA|TM128|Seed Bomb|Grass|Physical|35|7}}
+{{learnlist/tmZA|TM130|Charge Beam|Electric|Special|50|6||'''}}
+{{learnlist/tmZA|TM139|Swagger|Normal|Status|—|10}}
+{{learnlist/tmZA|TM141|Fake Out|Normal|Physical|40|3}}
+{{learnlist/tmZA|TM146|Skull Bash|Normal|Physical|150|12}}
+{{learnlist/tmf/9|Morpeko|Electric|Dark|8}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Morpeko|Electric|Dark|8}}
+{{learnlist/breed9|{{MSP/H|0179|Mareep}}{{MSP/H|0180|Flaaffy}}{{MSP/H|0181|Ampharos}}{{MSP/H|0311|Plusle}}{{MSP/H|0312|Minun}}{{MSP/H|0403|Shinx}}{{MSP/H|0404|Luxio}}{{MSP/H|0405|Luxray}}{{MSP/H|0522|Blitzle}}{{MSP/H|0523|Zebstrika}}{{MSP/H|0702|Dedenne}}{{MSP/H|0921|Pawmi}}{{MSP/H|0922|Pawmo}}{{MSP/H|0923|Pawmot}}|Charge|Electric|Status|—|—|20||}}
+{{learnlist/breed9|{{MSP/H|0052|Meowth}}{{MSP/H|0052|Meowth|form=-Alola}}{{MSP/H|0052|Meowth|form=-Galar}}{{MSP/H|0053|Persian}}{{MSP/H|0053|Persian|form=-Alola}}{{MSP/H|0863|Perrserker}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0619|Mienfoo}}{{MSP/H|0620|Mienshao}}{{MSP/H|0677|Espurr}}{{MSP/H|0678|Meowstic}}{{MSP/H|0859|Impidimp}}{{MSP/H|0860|Morgrem}}{{MSP/H|0861|Grimmsnarl}}|Fake Out|Normal|Physical|40|100|10}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Parting Shot|Dark|Status|—|100|20||}}
+{{learnlist/breed9|{{MSP/H|0053-Alola|Persian}}{{MSP/H|0765|Oranguru}}|Quash|Dark|Status|—|100|15||}}
+{{learnlist/breed9|{{MSP/H|0027|Sandshrew}}{{MSP/H|0027-Alola|Sandshrew}}{{MSP/H|0028|Sandslash}}{{MSP/H|0028-Alola|Sandslash}}{{MSP/H|0232|Donphan}}{{MSP/H|0324|Torkoal}}{{MSP/H|0529|Drilbur}}{{MSP/H|0530|Excadrill}}{{MSP/H|0775|Komala}}{{MSP/H|0967|Cyclizar}}|Rapid Spin|Normal|Physical|50|100|40||}}
+{{learnlist/breed9|{{MSP/H|0417|Pachirisu}}{{MSP/H|0702|Dedenne}}{{MSP/H|0734|Yungoos}}{{MSP/H|0735|Gumshoos}}{{MSP/H|0819|Skwovet}}{{MSP/H|0820|Greedent}}|Super Fang|Normal|Physical|—|90|10||}}
+{{learnlist/breed9|{{MSP/H|0052-Galar|Meowth}}{{MSP/H|0863|Perrserker}}{{MSP/H|0056|Mankey}}{{MSP/H|0057|Primeape}}{{MSP/H|0979|Annihilape}}{{MSP/H|0128|Tauros}}{{MSP/H|0128-Paldea Combat|Tauros}}{{MSP/H|0128-Paldea Blaze|Tauros}}{{MSP/H|0128-Paldea Aqua|Tauros}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0289|Slaking}}{{MSP/H|0336|Seviper}}{{MSP/H|0393|Piplup}}{{MSP/H|0394|Prinplup}}{{MSP/H|0395|Empoleon}}{{MSP/H|0403|Shinx}}{{MSP/H|0404|Luxio}}{{MSP/H|0405|Luxray}}{{MSP/H|0551|Sandile}}{{MSP/H|0552|Krokorok}}{{MSP/H|0553|Krookodile}}{{MSP/H|0559|Scraggy}}{{MSP/H|0560|Scrafty}}{{MSP/H|0614|Beartic}}{{MSP/H|0725|Litten}}{{MSP/H|0726|Torracat}}{{MSP/H|0727|Incineroar}}{{MSP/H|0859|Impidimp}}{{MSP/H|0860|Morgrem}}{{MSP/H|0861|Grimmsnarl}}{{MSP/H|0942|Maschiff}}{{MSP/H|0943|Mabosstiff}}|Swagger|Normal|Status|—|85|15||}}
+{{learnlist/breed9|{{MSP/H|0190|Aipom}}{{MSP/H|0424|Ambipom}}{{MSP/H|0572|Minccino}}{{MSP/H|0573|Cinccino}}|Tickle|Normal|Status|—|100|20}}
+{{learnlist/breedf/9|Morpeko|Electric|Dark|8}}
+
+===Side game data===
+====Full Belly Mode====
+{{Spindata/Head|type=Electric|type2=Dark}}
+{{Spindata/GO|col=6|type=Electric|ndex=0877
+|egg=N/A
+|buddy=3
+|candy=Morpeko
+|evolution=N/A
+|stamina=151
+|attack=192
+|defense=121
+|fast={{m|Charge Beam}}, {{m|Bite}}, {{m|Thunder Shock}}
+|special={{m|Seed Bomb}}, {{m|Outrage}}, {{m|Aura Wheel}} (Electric), {{m|Psychic Fangs}}
+}}
+|}
+
+====Hangry Mode====
+{{Spindata/Head|type=Electric|type2=Dark}}
+{{Spindata/GO|col=6|type=Electric|ndex=0877H
+|egg=N/A
+|buddy=3
+|candy=Morpeko
+|evolution=N/A
+|stamina=151
+|attack=192
+|defense=121
+|fast={{m|Charge Beam}}, {{m|Bite}}, {{m|Thunder Shock}}
+|special={{m|Seed Bomb}}, {{m|Outrage}}, {{m|Aura Wheel}} (Dark), {{m|Psychic Fangs}}
+}}
+|}
+Morpeko changes forms every time it uses a Charged Attack. If it is switched out and back in again, it will always start in Full Belly Mode.
+
+===Form data===
+Morpeko has two forms that it switches between with its {{a|Hunger Switch}} [[Ability]]: Full Belly Mode and Hangry Mode. It starts {{pkmn|battle}}s in Full Belly Mode and switches between forms at the end of every turn while it is sent out. It is always in Full Belly Mode outside of battle. Its [[signature move]], {{m|Aura Wheel}}, is {{type|Electric}} when it is in Full Belly Mode and {{type|Dark}} when it is in Hangry Mode. Due to {{g|Legends: Z-A}} not featuring Abilities, Morpeko changes between its forms after using Aura Wheel instead.
+
+In {{g|Sword and Shield}}, Morpeko uses the generic form change animation. However, in {{g|Scarlet and Violet}} and Pokémon Legends: Z-A, it has unique form change animations that show its tummy rumbling (when switching from Full Belly Mode to Hangry Mode) or it eating a seed (when switching from Hangry Mode to Full Belly Mode).
+
+{{Evobox/Formes
+|loc1=<br>Default
+|sprite1=0877Morpeko-Full
+|name1=Morpeko
+|type1-1=Electric
+|type2-1=Dark
+|forme1=Full Belly Mode
+|loc2=Activate<br>{{acolor|Hunger Switch|000}}
+|sprite2=0877Morpeko-Hangry
+|forme2=Hangry Mode
+|item1=Turn end
+|itemlink1=Pokémon battle
+|itemfile1=Bag Metronome SV Sprite.png
+|itemsize1=40px}}
+
+===[[Evolution]] data===
+<div style="float:center; display:flex; flex-flow:row wrap;">{{Evobox-1
+|type1=Electric
+|type2=Dark
+|pictype=sprite
+|no1=0877Morpeko-Full
+|name1=Morpeko
+|type1-1=Electric
+|type2-1=Dark
+}}</div>
+
+===Sprites===
+{{Spritebox/Header|type=Electric|type2=Dark}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8/2Forms|ndex=877|form1=H}}
+<!--{{Spritebox/9|ndex=0877}}-->
+{{Spritebox/HOME/2Forms|ndex=0877|form1=H}}
+{{Spritebox/Footer|877|Morpeko}}
+
+==In animation==
+===Main series===
+[[File:James Morpeko Full Belly Mode.png|thumb|left|250px|Full Belly Mode Morpeko in {{aniseries|JN}}]]
+[[File:James Morpeko Hangry Mode.png|thumb|250px|Hangry Mode Morpeko in {{aniseries|JN}}]]
+====Major appearances====
+=====[[James's Morpeko]]=====
+Morpeko debuted in both of its modes in ''[[JN028|Sobbing Sobble!]]'', where it stole {{TRT}}'s food and fled while they were in the [[Galar]] region. It later encountered Team Rocket again and sent them blasting off with {{m|Aura Wheel}}. It lived with the trio in their secret base until ''[[JN070|Take My Thief! Please!]]'', where it was {{pkmn2|caught}} by [[James]].
+
+=====Other=====
+A Morpeko appeared in its Full Belly Mode in ''[[JN099|Battling Turned Up to Eleven!]]'', under the ownership of [[Marnie]].
+
+====Minor appearances====
+A {{pkmn|Trainer}}'s Morpeko appeared in its Full Belly Mode in ''[[HZ019|The Bittersweet Truth]]''. Another Trainer's Full Belly Mode Morpeko appeared during a flashback.
+
+Three wild Morpeko appeared in their Full Belly Mode in ''[[HZ070|Tinkatink's Hammer Wasn't Made in a Day]]''.
+
+A Trainer's Morpeko appeared in its Full Belly Mode in ''[[HZ075|The Wonders of the World!]]'', during a flashback.
+
+====Pokédex entries====
+{{Animedexheader|Galar}}
+{{Animedexbody|JN028|Morpeko|Team Rocket's Rotom Phone|A Morpeko. Honestly... I'm just not feeling it today...}}
+{{Animedexbody|JN070|Morpeko|Goh's Rotom Phone|Morpeko, the Two-Sided Pokémon. An {{t|Electric}} and {{t|Dark}} type. Morpeko satisfies its constant hunger and generates electricity by eating seeds from a pocket-like pouch.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===Pokémon: Twilight Wings===
+[[File:Lass Munchlax Morpeko Twilight Wings.png|thumb|250px|Full Belly Mode Morpeko (right) in the [[Pokémon: Twilight Wings]]]]
+A Morpeko appeared in its Full Belly Mode in ''[[TW03|Buddy]]'', under the ownership of a {{tc|Lass}}.
+
+A Morpeko appeared in its Full Belly Mode in ''[[TW04|Early-Evening Waves]]'', under the ownership of [[Marnie]]. It was seen alongside its {{pkmn|Trainer}} inside the [[Battle Café]]. It reappeared in ''[[TW07|Sky]]'' and in both of its modes in ''[[TW08|The Gathering of Stars]]''.
+
+===GOTCHA!===
+A Morpeko briefly appeared in its Full Belly Mode in [[GOTCHA!]], under the ownership of [[Marnie]].
+
+===Pokémon Evolutions===
+A Morpeko briefly appeared in its Full Belly Mode in ''[[PE03|The Champion]]'', under the ownership of [[Marnie]].
+{{-}}
+
+==In the manga==
+[[File:Marnie Morpeko Adventures.png|thumb|150px|Full Belly Mode Morpeko in [[Pokémon Adventures]]]]
+[[File:Marnie Morpeko Hangry Adventures.png|thumb|left|150px|Hangry Mode Morpeko in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+Morpeko debuted in ''[[PASS06|Watch Out!! Strong Rivals]]'', under the ownership of [[Marnie]].
+{{-}}
+
+==In the TCG==
+{{main|Morpeko (TCG)}}
+
+==Other appearances==
+[[File:UNITE Morpeko.png|thumb|150px|Morpeko in Pokémon UNITE]]
+===[[Super Smash Bros. Ultimate]]===
+Morpeko appears as a {{sbw|Spirit}}.
+
+=== [[Pokémon UNITE]] ===
+{{main|Morpeko (UNITE)}}
+Morpeko is playable through obtaining a Unite License. It is a melee Speedster.
+{{-}}
+
+==Trivia==
+* No other {{OBP|Pokémon|species}} has the same [[List of Pokémon with unique type combinations|type combination]] as Morpeko.
+* Morpeko ties with {{rf|Alolan}} {{p|Rattata}} for being the [[List of Pokémon by height|shortest]] {{type|Dark}} Pokémon.
+* Morpeko is the [[List of Pokémon with unique base stat totals|only Pokémon]] with a [[base stat]] total of 436.
+* Morpeko and [[Stonjourner]], from the {{TCG|Sword & Shield|Sword & Shield set}}, were the first [[Dynamax Pokémon]] to be {{TCG ID|Sword & Shield|Morpeko VMAX|80|featured in}} the [[Pokémon Trading Card Game]].
+
+===Origin===
+Morpeko may be based on the {{wp|golden hamster}} with some elements of a {{wp|guinea pig}}. Like Morpeko, hamsters are known for biting and exhibiting violent {{wp|Territory (animal)|territorial behavior}} if left untreated, {{wp|Hoarding (animal behavior)|hoarding food}}, and having incredibly high {{wp|metabolism}}s, hence its Dark-type and [[Hunger Switch (Ability)|Hangry Mode]]. It may also be based on the Norway lemming, as it shares similar color scheme and similar behavior. Its [[Signature move|signature move]] {{m|Aura Wheel}} may be a reference to {{wp|hamster wheel}}s. Its color scheme may be inspired by the broken color pattern found in many {{wp|List of guinea pig breeds|guinea pig breeds}}. The pockets it stores seeds in probably reference the cheek pouches many rodents have, including hamsters. The fact that is known as the Two-Sided Pokémon and can change into two forms, one of which is violent and evil, may be a reference to {{wp|Dr. Jekyll and Mr. Hyde (character)|Dr. Jekyll and Mr. Hyde}}, a character written by Scottish author Robert Louis Stevenson.
+
+====Name origin====
+Morpeko may be a combination of モルモット ''morumotto'' ({{wp|guinea pig}}) and 腹ペコ ''hara peko'' (hungry, starving). The "Hangry" in Morpeko's Hangry Mode may be a combination of ''hungry'' and ''angry''.
+
+==In other languages==
+{{Other languages|type=Electric|type2=Dark
+|ja=モルペコ ''Morpeko''|jameaning=From モルモット ''morumotto'' (guinea pig) and 腹ペコ ''hara peko'' (hungry, starving)
+|fr=Morpeko|frmeaning=Same as English/Japanese name
+|es=Morpeko|esmeaning=Same as English/Japanese name
+|de=Morpeko|demeaning=Same as English/Japanese name
+|it=Morpeko|itmeaning=Same as English/Japanese name
+|ko=모르페코 ''Morpeko''|komeaning=Same as English/Japanese name
+|zh_cmn=莫魯貝可 / 莫鲁贝可 ''Mòlǔbèikě''|zh_cmnmeaning=Transcription of its Japanese name
+|zh_yue=莫魯貝可 ''Mohklóuhbuihó''|zh_yuemeaning=Mandarin-based transcription of Japanese name
+|pt_br=Morpeko|pt_brmeaning=Same as English/Japanese name
+|hi=मोरपेको ''Morpeko''|himeaning=Transcription of English/Japanese name
+|ru=Морпеко ''Morpeko''|rumeaning=Transcription of its English name
+|th=โมรุเปโกะ ''Morupeko''|thmeaning=Transcription of Japanese name
+}}
+{{-}}
+<div style="display:inline-block">
+''Full Belly Mode''
+{{langtable|color={{electric color}}|bordercolor={{electric color dark}}
+|ja=まんぷくもよう ''Full Stomach Mode''
+|zh_yue=滿腹花紋 ''{{tt|Múhnfūk Fāmàhn|Full Stomach Mode}}''
+|zh_cmn=滿腹花紋 / 满腹花纹 ''{{tt|Mǎnfù Huāwén|Full Stomach Mode}}''
+|fr=Mode Rassasié
+|de=Pappsattmuster
+|hi=फ़ुल-बेली मोड ''Full-Belly Mode''
+|it=Motivo Panciapiena
+|ko=배부른 모양 ''{{tt|Baebureun Moyang|Full Mode}}''
+|pt_br=Modo Pancinha Cheia <small>({{pkmn|UNITE}})</small><br>Forma Saciada <small>({{pkmn|GO}})</small>
+|ru=Форма Полный Живот ''Forma Polnyy Zhivot''
+|es=Forma Saciada
+|th=ร่างอิ่ม
+|tr=Karnı Tok Modu
+}}</div>
+<div style="display:inline-block">
+''Hangry Mode''
+{{langtable|color={{dark color}}|bordercolor={{dark color dark}}
+|ja=はらぺこもよう ''Hungry Mode''
+|zh_yue=空腹花紋 ''{{tt|Hūngfūk Fāmàhn|Empty Stomach Mode}}''
+|zh_cmn=空腹花紋 / 空腹花纹 ''{{tt|Kōngfù Huāwén|Empty Stomach Mode}}''
+|fr=Mode Affamé
+|de=Kohldampfmuster
+|hi=हंग्री मोड ''Hungry Mode''
+|it=Motivo Panciavuota
+|ko=배고픈 모양 ''{{tt|Baegopeun Moyang|Hungry Mode}}''
+|pt_br=Modo Fominha Furiosa <small>({{pkmn|UNITE}})</small><br>Forma Voraz <small>({{pkmn|GO}})</small>
+|ru=Форма Злоголодная ''Forma Zlogolodnaya''
+|es=Forma Voraz
+|th=ร่างหิว
+|tr=Obur Modu
+}}</div>
+
+==Related articles==
+* [[Morpeko (UNITE)]]
+* [[James's Morpeko]]
+* [[List of Pokémon with form differences]]
+* [[Electric rodents]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/8|ndex=0877|name=Morpeko|url=morpeko}}
+{{Electric rodents}}
+{{PokémonPrevNext/Head|type=Electric|type2=Dark}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0876|prev=Indeedee|nextnum=0878|next=Cufant}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Galar Pokédex]]
+[[Category:Purple-colored Pokémon]]<!--Hangry Mode-->
+[[Category:Pokémon with universal names]]
+
+[[de:Morpeko]]
+[[es:Morpeko]]
+[[fr:Morpeko]]
+[[it:Morpeko]]
+[[ja:モルペコ]]
+[[zh:莫鲁贝可]]

@@ -1,0 +1,515 @@
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/GO|species=Patrat}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0503|prev=Samurott|nextnum=0505|next=Watchog|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Patrat
+|jname=ミネズミ
+|tmname=Minezumi
+|category=Scout
+|typebox=1
+|type1=Normal
+|abilityn=d
+|ability1=Run Away
+|ability2=Keen Eye
+|abilityd=Analytic
+|ndex=0504
+|height-ftin=1'08"
+|height-m=0.5
+|weight-lbs=25.6
+|weight-kg=11.6
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=15
+|expyield=51
+|evtotal=1
+|evat=1
+|lv100exp=1,000,000
+|gendercode=127
+|color=Brown
+|catchrate=255
+|body=08
+|generation=5
+|friendship=70
+}}
+'''Patrat''' ([[List of Japanese Pokémon names|Japanese]]: '''ミネズミ''' ''Minezumi'') is a {{type|Normal}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It [[Evolution|evolve]]s into {{p|Watchog}} starting at [[level]] 20.
+
+==Biology==
+Patrat is a rodent-like {{OBP|Pokémon|species}} that resembles a {{wp|chipmunk}}. It is mostly brown with a tan stomach and face. It has a large pointed tooth that sticks out of its mouth. Patrat has a flat face, and its cheeks are very round. Patrat has cheek pouches that it uses to store food. Its ears are small and pointed. Its head has a black band that covers the eyes, which have red irises with a yellow ring and black pupils. Its feet are small and black with three toes. Its long tail has a scruffy white tip and is usually standing up straight. This tail is used for communication; its tail is raised when it sees an enemy. Patrat is very conscious and wary regarding its surroundings and is always on guard. The {{aniseries|BW}} episode ''[[BW018|Sewaddle and Burgh in Pinwheel Forest!]]'' depicts Patrat living in tunnels.
+
+===Evolution===
+Patrat evolves into {{p|Watchog}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">{{evobox-2
+|pictype=art
+|type1=Normal
+|no1=0504
+|name1=Patrat
+|type1-1=Normal
+|evo1=
+|no2=0505
+|name2=Watchog
+|type1-2=Normal}}</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Normal}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=010}}
+{{Dex/Entry1|v=Black|t=FFF|entry=Using food stored in cheek pouches, they can keep watch for days. They use their tails to communicate with others.}}
+{{Dex/Entry1|v=White|entry=Extremely cautious, they take shifts to maintain a constant watch of their nest. They feel insecure without a lookout.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Extremely cautious, one of them will always be on the lookout, but it won't notice a foe coming from behind.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=046|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Using food stored in cheek pouches, they can keep watch for days. They use their tails to communicate with others.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Extremely cautious, one of them will always be on the lookout, but it won't notice a foe coming from behind.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Using food stored in cheek pouches, they can keep watch for days. They use their tails to communicate with others.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Extremely cautious, one of them will always be on the lookout, but it won't notice a foe coming from behind.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Generation VIII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=027|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Using food stored in cheek pouches, they can keep watch for days. They use their tails to communicate with others.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area=[[Route]]s {{rtn|1|Unova}}, {{rtn|2|Unova}}, and {{rtn|3|Unova}}, [[Dreamyard]]}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[Route]]s {{rtn|19|Unova}} and {{rtn|20|Unova}}, [[Floccesy Ranch]], [[Virbank Complex]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{pkmn|breeding|Breed}} {{p|Watchog}}}}
+{{Availability/Entry2/None||v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Vert District]]:''' [[Vert Sector 1]], [[Vert Sector 3]], [[Vert Sector 4]], [[Vert Sector 8]], [[Vert Sector 9]], [[Wild Zone 2]]<br>'''[[Bleu District]]:''' [[Aymlis Park]], [[Bleu Sector 5]], [[Bleu Sector 7]], [[Bleu Sector 8]], [[The Sewers]]<br>'''[[Magenta District]]:''' [[Magenta Sector 2]], [[Magenta Sector 6]], [[Magenta Sector 8]]<br>'''[[Rouge District]]:''' [[Académie Étoile]], [[Rouge Sector 1]], [[Rouge Sector 3]], [[Rouge Sector 6]], [[Wild Zone 4]]{{Sup/t|N}}<br>'''[[Jaune District]]:''' [[Jaune Street]], [[Jaune Sector 4]], [[Jaune Sector 8]], [[Jaune Sector 9]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (1★ & 2★ [[List of Normal-type hyperspace wild zones|Normal-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Meadow: [[Trailhead Field]], [[Challenger's Ground]]; Field: [[Trailhead Field]]}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Cove Area]]}}
+{{Availability/Entry1|1|v=MD GTI|link=Pokémon Mystery Dungeon: Gates to Infinity|color={{silver color}}|area=[[Moonlit Forest]] (Uncharted Road), [[Rusty Mountain]] (Uncharted Road, Gilded Hall), [[Jaws of the Abyss]] (Gilded Hall), [[Smoking Mountain]] (Gilded Hall), [[Kecleon Bazaar]] (1F-20F)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Dream Gate#Wet and Wild Battle|Dream Gate: Wet and Wild Battle]], [[Adventure Area#Unexpected Land|Adventure Area: Unexpected Land]],<br>[[Variety Battle#Get 1,000 Combos!|Variety Battle: Get 1,000 Combos!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Saturday Stage 1|Safari Jungle: Stage 1]]{{dotw|Sa}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[White Ruins (Rumble World)#Trailhead Field|White Ruins: Trailhead Field]] <small>(All Areas)</small>, [[Starlight Islands#Surveillance Dunes|Starlight Islands: Surveillance Dunes]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Gengar Sea]], [[Aegislash Sea]], [[Buzzwole Sea]], [[Buzzwole Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Violeta Palace|Violeta Palace: Stage 378]]}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+
+===Stats===
+====Base stats====
+{{Base stats
+|HP=45
+|Attack=55
+|Defense=39
+|SpAtk=35
+|SpDef=39
+|Speed=42
+|type=Normal
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Normal
+|Normal=100
+|Flying=100
+|Fighting=200
+|Ground=100
+|Rock=100
+|Bug=100
+|Poison=100
+|Ghost=0
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|normal=yes
+|newghost=1}}
+
+===Learnset===
+Patrat is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Patrat|Normal|Normal|5}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4||'''}}
+{{learnlist/levelZA|3|6|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|6|9|Bite|Dark|Physical|60|6}}
+{{learnlist/levelZA|11|14|Detect|Fighting|Status|—|13}}
+{{learnlist/levelZA|16|19|Crunch|Dark|Physical|80|8}}
+{{learnlist/levelZA|18|21|Hypnosis|Psychic|Status|—|10}}
+{{learnlist/levelZA|21|24|Super Fang|Normal|Physical|—|9}}
+{{learnlist/levelZA|26|29|Focus Energy|Normal|Status|—|10}}
+{{learnlist/levelZA|28|31|Work Up|Normal|Status|—|15}}
+{{learnlist/levelZA|33|36|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/levelf/9|Patrat|Normal|Normal|5}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Patrat|Normal|Normal|5}}
+{{learnlist/tmZA|TM007|Toxic|Poison|Status|—|10}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM025|Crunch|Dark|Physical|80|8}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM032|Double Team|Normal|Status|—|15}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM040|Bullet Seed|Grass|Physical|15|6}}
+{{learnlist/tmZA|TM046|Mud Shot|Ground|Special|55|6}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM083|Nasty Plot|Dark|Status|—|15}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM100|Gunk Shot|Poison|Physical|120|10}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7||'''}}
+{{learnlist/tmZA|TM128|Seed Bomb|Grass|Physical|35|7}}
+{{learnlist/tmf/9|Patrat|Normal|Normal|5}}
+
+===Side game data===
+{{Spindata/Head|type=Normal}}
+{{Spindata/PSMD|col=6|type=Normal|ndex=504
+|coset=5
+|conto={{p|Stantler}}, {{p|Tranquill}}
+|recruitment=Rescue
+|P1=My cheek pouches can store lots of food! But I'd rather others keep their food separately.
+|P2=A life like this is too hard...
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Normal
+|att=1
+|def=1
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Normal|ndex=504
+|walk=2.08
+|hp=46
+|attack=65
+|defense=45
+|speed=60
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Normal|ndex=504
+|pad=They patrol the [[Cove Area]], but they mostly just wander around. They sometimes fail to observe what they are supposed to see.
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Normal|ndex=504
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Normal|ndex=504|num=530
+|min=30
+|max=85
+|raisemaxlevel=5
+|skill=Eject
+|skilldesc=Removes one non-Support Pokémon icon without fail.
+}}
+|-
+{{Spindata/GO|col=6|type=Normal|ndex=504
+|hatch=2 km
+|buddy=1
+|candy=Patrat
+|evocandy=50
+|stamina=128
+|attack=98
+|defense=73
+|fast={{m|Tackle}}, {{m|Bite}}
+|special={{m|Dig}}, {{m|Hyper Fang}}, {{m|Grass Knot}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+{{evobox-2
+|pictype=art
+|type1=Normal
+|no1=0504
+|name1=Patrat
+|type1-1=Normal
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 20}}
+|no2=0505
+|name2=Watchog
+|type1-2=Normal}}
+
+===Sprites===
+{{Spritebox/Header|type=Normal}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=504|no_v2=y}}
+{{Spritebox/6|ndex=504|crop=56}}
+{{Spritebox/7|ndex=504|crop=56}}
+{{Spritebox/NA|gen=VIII|is=yes}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0504}}
+{{Spritebox/Footer|504|Patrat}}
+
+==In animation==
+===Main series===
+[[File:Snap Boys Patrat.png|thumb|250px|Patrat in {{aniseries|HZ}}]]
+====Major appearances====
+Patrat debuted in ''[[BW001|In The Shadow of Zekrom!]]''. They reappeared in ''[[BW002|Enter Iris and Axew!]]''.
+
+In ''[[BW024|Emolga the Irresistible!]]'', three male Patrat were gathering apples, but their harvest was stolen by a {{TP|Iris|gluttonous Emolga|Emolga}} who tricked them with {{m|Attract}}.
+
+In ''[[XY035|The Forest Champion!]]'', a Patrat, a {{p|Sentret}}, and a {{p|Pachirisu}} were gathering food, only to be scared off by an {{p|Ursaring}}. They were then saved by the forest champion {{AP|Hawlucha}}.
+
+In a flashback in ''[[XY088|A Trip Down Memory Train!]]'', a Patrat befriended [[Clemont's Bunnelby]] when it was still wild.
+
+Three Patrat appeared in ''[[HZ042|Transform! Hero of the Seas, Palafin]]'', under the ownership of the [[Snap Boys]].
+
+====Minor appearances====
+In ''[[BW003|A Sandile Gusher of Change!]]'', multiple Patrat, {{p|Pidove}}, and {{p|Deerling}} needed help from {{Ash}} and {{ashfr}}.
+
+A Patrat appeared in ''[[BW005|Triple Leaders, Team Threats!]]''.
+
+A {{pkmn|Trainer}}'s Patrat appeared in ''[[BW006|Dreams by the Yard Full!]]''.
+
+Two Patrat appeared in ''[[BW018|Sewaddle and Burgh in Pinwheel Forest!]]''. [[Burgh]] was able to heal one when it fell sick.
+
+In ''[[BW019|A Connoisseur's Revenge!]]'', multiple Trainers' Patrat were at the [[Poké Mart]] near [[Castelia City]].
+
+A Patrat appeared in ''[[BW023|Battling for the Love of Bug-Types!]]''.
+
+In a flashback in ''[[BW033|Iris and Excadrill Against the Dragon Buster!]]'', a Patrat was one of {{an|Iris}}'s Pokémon friends when she was little in the [[Village of Dragons]].
+
+Two Patrat appeared in ''[[BW034|Gotta Catch A Roggenrola!]]''.
+
+A Patrat appeared in ''[[BW037|A Fishing Connoisseur in a Fishy Competition!]]'', under the ownership of a participant in a [[fishing]] competition.
+
+In ''[[BW039|Reunion Battles In Nimbasa!]]'', {{OBP|Omega|BW039}} used a Patrat for the [[Club Battle]] tournament. However, they lost to [[Dino]] and his {{p|Deerling}} in the first round. Another Patrat also appeared in the same episode.
+
+Multiple Patrat appeared in [[M14|''White—Victini and Zekrom'' and ''Black—Victini and Reshiram'']].
+
+A Patrat appeared in ''[[BW047|Crisis from the Underground Up!]]''.
+
+Multiple Patrat appeared in ''[[BW051|Lost at the Stamp Rally!]]''.
+
+Multiple Patrat appeared in ''[[BW052|Ash Versus the Champion!]]''.
+
+Multiple Patrat appeared in ''[[BW053|A Maractus Musical!]]''.
+
+A Patrat appeared in ''[[BW057|The Mighty Accelguard to the Rescue!]]'', under the ownership of a shopper at the {{DL|Driftveil City|Market|Driftveil Market}}.
+
+Multiple Patrat appeared in ''[[BW059|Stopping the Rage of Legends! Part 1]]''.
+
+In ''[[BW065|Battling the Bully!]]'', [[Sean]]'s father loaned a Patrat to his son and [[Glenn]] to use in a practice battle.
+
+Multiple Patrat appeared in ''[[BW069|Climbing the Tower of Success!]]'', with one under the ownership of a Trainer and the rest {{pkmn2|wild}}.
+
+A Patrat appeared in ''[[BW071|Search for the Clubultimate!]]''.
+
+In ''[[BW080|Clash of the Connoisseurs!]]'', a Patrat was living in [[Stonesthrow Town]].
+
+Two Patrat appeared in ''[[BW083|Rocking the Virbank Gym! Part 1]]''.
+
+A Patrat appeared in ''[[BW085|All for the Love of Meloetta!]]''.
+
+In ''[[M15|Kyurem VS. The Sword of Justice]]'', the {{OBP|Swords of Justice|M15}} legend featured multiple Patrat.
+
+A Trainer's Patrat appeared in ''[[BW090|Jostling for the Junior Cup!]]''.
+
+A Patrat appeared in ''[[BW092|Ash, Iris, and Trip: Then There Were Three!]]''.
+
+In ''[[BW100|A Village Homecoming!]]'', the {{OBP|elder|Village of Dragons}}'s flashback featured a Patrat.
+
+In ''[[BW101|Drayden Versus Iris: Past, Present, and Future!]]'', one of Iris's flashbacks featured a Patrat.
+
+Two Patrat appeared in ''[[BW103|Curtain Up, Unova League!]]'', both under the ownership of a Trainer.
+
+A Trainer's Patrat appeared in ''[[BW104|Mission: Defeat Your Rival!]]''.
+
+A Trainer's Patrat appeared in ''[[BW105|Lost at the League!]]''.
+
+A Trainer's Patrat appeared in ''[[BW106|Strong Strategy Steals the Show!]]''.
+
+A Patrat appeared in ''[[BW112|Team Plasma's Pokémon Power Plot!]]''.
+
+A Patrat appeared in ''[[BW114|Saving Braviary!]]''.
+
+In ''[[BW118|Secrets From Out of the Fog!]]'', multiple Patrat were living at [[N's hideout]].
+
+A Patrat appeared in ''[[BW119|Meowth, Colress and Team Rivalry!]]''.
+
+In ''[[BW125|Cilan and the Case of the Purrloin Witness!]]'', a Trainer's Patrat was on the cruise ship.
+
+In ''[[BW127|The Island of Illusions!]]'', a Patrat was living at [[Grand Spectrala Islet]].
+
+A Patrat appeared in a flashback in ''[[BW131|The Path That Leads to Goodbye!]]''.
+
+A Patrat appeared in ''[[BW132|Searching for a Wish!]]''.
+
+A Patrat appeared in a fantasy or a flashback in ''[[BW134|The Journalist from Another Region!]]''.
+
+In ''[[BW137|Celebrating the Hero's Comet!]]'', a Patrat was living on an {{OBP|unnamed island|BW137}} in the [[Decolore Islands]].
+
+A Patrat appeared in a flashback in ''[[BW140|Survival of the Striaton Gym!]]''.
+
+A Patrat appeared in ''[[XY008|Grooming Furfrou!]]''.
+
+In ''[[PK27|Pikachu and the Pokémon Music Squad]]'', a Patrat was living in the forest.
+
+A Trainer's Patrat appeared in ''[[XY111|Unlocking Some Respect!]]''.
+
+In ''[[XY119|A Full-Strength Battle Surprise!]]'', three Patrat fled from [[Team Flare]] as they conducted an experiment.
+
+In ''[[M19|Volcanion and the Mechanical Marvel]]'', a Patrat was living at the [[Nebel Plateau]].
+
+A Trainer's Patrat appeared in ''[[XY137|Battling With a Clean Slate!]]''.
+
+Two Trainers' Patrat appeared in ''[[XY138|The First Day of the Rest of Your Life!]]''.
+
+In ''[[JN024|A Little Rocket R & R!]]'', a Trainer's Patrat was captured by the [[Matori Matrix]] but freed by Ash and his friends.
+
+In ''[[JN046|Getting More Than You Battled For!]]'', a Patrat was living on [[Cero Island]]. It reappeared in ''[[JN136|This Could be the Start of Something Big!]]''.
+
+A Patrat appeared in ''[[JN137|The Road Most Traveled!]]''.
+
+===Pokémon Black 2 and White 2 Animated Trailer===
+In the [[Pokémon Black Version 2 and Pokémon White Version 2 Animated Trailer]], a Patrat was living in [[Aspertia City]].
+
+==In the manga==
+[[File:Lenora Patrat Adventures.png|thumb|200px|Patrat in [[Pokémon Adventures]]]]
+===Be the Best! Pokémon B+W===
+Two Patrat appeared in ''[[PBW1|Advance Toward the Path of the Strongest!]]''. [[Monta]] {{pkmn2|caught}} one of them.
+
+===Pokémon Journeys===
+A Patrat appeared in ''[[JNM15|Getting More than You Battled For!]]''.
+
+===Pocket Monsters BW===
+A Patrat appeared in {{OBP|Pocket Monsters BW|Kosaku Anakubo}}.
+
+===Pocket Monsters BW: Good Partners===
+A Patrat appeared in [[BWGP01]], under the ownership of a {{tc|Backpacker}}.
+
+===Pocket Monsters HGSS===
+A Patrat appeared in [[PMHGSS23]].
+
+===Pokémon Adventures===
+The [[BW Agency]] have three Patrat hired to appear in different media such as advertising and movies, one of them is named Alain. They first appeared in ''[[PS465|Lights, Camera...Action]]'', where they did a [[Xtransceiver]] commercial with a girl.
+
+A Patrat appeared in a fantasy in ''[[PS466|An Odd Speech]]''.
+
+[[Lenora]] has a Patrat, which she used against {{adv|Black}} in ''[[PS472|Wheeling and Dealing]]''.
+
+A Patrat appeared in ''[[PS483|Special Delivery]]'' as one of the Pokémon competing in {{ci|Nimbasa}}'s [[Pokémon Musical]].
+
+[[Shoko]]'s four Patrat first appear in ''[[PS506|A Week to Go and Old Wounds]]''. Later, they are seen rescuing the [[Gym Leader]]s captured by [[Team Plasma]].
+
+Two Patrat appeared in a fantasy in ''[[PS507|A Misunderstanding]]''.
+
+==In the TCG==
+{{main|Patrat (TCG)}}
+
+==Trivia==
+* Patrat shares its {{pkmn|category}} with {{p|Sentret}} and {{rf|Hisuian}} {{p|Growlithe}}. They are all known as the Scout Pokémon.
+* Patrat has the lowest base stat total of all {{OBP|Pokémon|species}} introduced in [[Generation V]].
+* Patrat is the only Pokémon to weigh 25.6&nbsp;lbs. (11.6&nbsp;kg).
+
+===Merchandise===
+[[File:Patrat Yellow Battle Chess.png|thumb|Patrat in Pokémon Battle Chess]]
+* Patrat appears in {{DL|Pokémon Battle Chess|Pokémon Battle Chess BW Version}}. It acts like a pawn piece in chess, but can also move one square horizontally.
+
+===Origin===
+Patrat appears to be based on a {{wp|prairie dog}}, {{wp|chipmunk}}, or {{wp|meerkat}}. The way it always look out for danger seems to be based on {{wp|scout}}s and doing reconnaissance.
+
+====Name origin====
+Coincidentally, Patrat's name and etymology is the same in both the English and Czech versions. In the Czech language, ''pátrat'' is a verb that means "to search" or "to scout."
+
+Patrat may be a combination of ''patrol'' and ''rat'', as well as a play on ''{{wp|pack rat}}''.
+
+Minezumi may be a combination of 見 ''mi'' (looking) and 鼠 ''nezumi'' (mouse).
+
+==In other languages==
+{{Other languages|type=Normal|type2=Normal
+|ja=ミネズミ ''Minezumi''|jameaning=From 見 ''mi'' (looking) and 鼠 ''nezumi'' (mouse)
+|fr=Ratentif|frmeaning=From ''rat'' and ''attentif'' (careful)
+|es=Patrat|esmeaning=Same as English name
+|de=Nagelotz|demeaning=From ''Nager'' (rodent) and ''glotzen'' (to gawk)
+|it=Patrat|itmeaning=Same as English name
+|ko=보르쥐 ''Borujwi''|komeaning=From 볼 ''bol'' (looking) and 쥐 ''jwi'' (mouse)
+|zh_cmn=探探鼠 ''Tàntànshǔ''|zh_cmnmeaning=From 探 ''tàn'' (to scout) and 鼠 ''shǔ'' (rat)
+|zh_yue=探探鼠 ''Tāamtāamsyú''|zh_yuemeaning=From 探 ''tāam'' (to scout) and 鼠 ''syú'' (rat)
+|pt_br=Patrat|pt_brmeaning=Same as English name
+|cs=Patrat|csmeaning=Same as English name and ''pátrat (to search; to scout)
+|hi=मूष्काउट ''Mooshkout''|himeaning=From मूषक ''mooshak'' (rodent) and ''lookout''
+|ru=Патрат ''Patrat''|rumeaning=Transcription of English name
+|th=มิเนซูมิ ''Minesumi''|thmeaning=Transcription of Japanese name
+}}
+==References==
+<references/>
+==External links==
+{{Links/5|ndex=0504|name=Patrat|url=patrat}}
+
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0503|prev=Samurott|nextnum=0505|next=Watchog}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Nagelotz]]
+[[es:Patrat]]
+[[fr:Ratentif]]
+[[it:Patrat]]
+[[ja:ミネズミ]]
+[[zh:探探鼠]]

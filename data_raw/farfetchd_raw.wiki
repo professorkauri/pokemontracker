@@ -1,0 +1,1038 @@
+{{PokémonPrevNext/Head|type=Normal|type2=Flying}}
+{{PokémonPrevNext/GO|species=Farfetch'd}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0082|prev=Magneton|nextnum=0084|next=Doduo|round=none}}
+{{PokémonPrevNext/Disambig|species=Farfetch'd}}
+|}
+{{Pokémon Infobox
+|name=Farfetch'd
+|jname=カモネギ
+|tmname=Kamonegi
+|forme=2
+|form2=Galarian Form
+|image2=0083Farfetch'd-Galar.png
+|ndex=0083
+|type1=Normal
+|type2=Flying
+|form2type1=Fighting
+|category=Wild Duck
+|height-ftin=2'07"
+|height-m=0.8
+|weight-lbs=33.1
+|weight-kg=15.0
+|weight-lbs2=92.6
+|weight-kg2=42.0
+|abilitylayout=2+2
+|ability1=Keen Eye
+|ability2=Inner Focus
+|abilityd=Defiant
+|abilitydcaption=Farfetch'd
+|ability2-1=Steadfast
+|abilityd2=Scrappy
+|abilityd2caption=Galarian Form
+|egggroupn=2
+|egggroup1=Flying
+|egggroup2=Field
+|eggcycles=20
+|evtotal=1
+|evat=1
+|expyield=132<!--123 in Gen V-VI-->
+|oldexp=94
+|lv100exp=1,000,000
+|gendercode=127
+|color=Brown
+|catchrate=45
+|body=09
+|generation=1
+|friendship=70
+}}
+'''Farfetch'd''' ([[List of Japanese Pokémon names|Japanese]]: '''カモネギ''' ''Kamonegi'') is a dual-type {{2t|Normal|Flying}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+In [[Galar]], Farfetch'd has a {{type|Fighting}} [[regional form]], '''{{rf|Galarian}} Farfetch'd'''. Galarian Farfetch'd [[Evolution|evolves]] into {{p|Sirfetch'd}} after landing three [[critical hit]]s in a single {{pkmn|battle}} (without [[Escape|escaping]] or losing).
+
+Regular Farfetch'd is not known to evolve into or from any other Pokémon.
+
+==Biology==
+Farfetch'd is an avian {{OBP|Pokémon|species}} that resembles a light brown duck with a white underbelly. It has a flat, yellow beak, brown eyes, a V-shaped black marking on its forehead (similar to a {{wp|unibrow}}), and a three-feather crest on top of its head. Its wings are as big as its body and appear to be {{wp|prehensility|prehensile}} enough to substitute for hands. It has yellow legs with webbed feet and a stubby tail.
+
+Farfetch'd is always seen carrying a leek stalk or spring onion. It carries this sprig in its wings, but sometimes chooses to hold it in its beak or feet instead. Unable to live without its stick, Farfetch'd will defend it with its life. Losing the stalk can leave Farfetch'd defenseless, and it will seek out a new one to replace it. Known uses for the stick include use as a weapon, nesting material, and emergency food source. When using the stalk to attack, Farfetch'd wields and uses it like a sword to cut through things. There are several different fighting styles involving Farfetch'd's leek. It is selective about which sticks it will use and has been known to fight over good ones. As mentioned in [[Sleep style|Sleep Style Dex]], Farfetch'd will always hold onto its stalk, even when sleeping on its back in a defenseless position. Farfetch'd has four different sleep styles it sleeps in: ''Sprawled Sleep'', ''Plant-Stalk-at-the-Ready Sleep'', ''Plant-Stalk-Nibbling Sleep'', and ''Atop-Belly Sleep''.
+
+Farfetch'd is found in {{DL|List of Pokémon by habitat|Grassland Pokémon|temperate grasslands}} where reedy plants grow, guarding the plants from anyone trying to disturb them. However, Farfetch'd is rarely seen, and thus it is thought that its numbers are decreasing, and that it is at risk of extinction. According to sources such as ''[[Pokémon the Series]]'' and the [[Pocket Monsters Encyclopedia]], its population decline is caused by {{DL|Pokémon predation|Humans eating Pokémon|humans who hunted it down for food}}; one popular recipe suggested cooking it with its own leek. There have been attempts at {{pkmn|breeding}} in order to increase the Farfetch'd population. In the [[Pikachu short]] ''[[PK01|Pikachu's Vacation]]'', Farfetch'd are shown to be able to swim like real-life ducks.
+
+Farfetch'd and {{p|Sirfetch'd}} are the only known Pokémon capable of using the [[Leek]] item.
+
+===Forms===
+Farfetch'd has a [[regional form]]: {{rf|Galarian}} Farfetch'd.
+
+In [[Galar]], Farfetch'd is a deeper shade of brown, with a more prominent black mark on its head and a much more unfriendly look on its face. The leek it carries with its wings is much larger in Galar than the leeks that Farfetch'd use in other regions, although whether it is related to the [[Large Leek]] used as a [[curry]] ingredient is unknown. 
+
+Galarian Farfetch'd's body has developed a much stronger frame that gives it the strength required to carry its leek. However, this sheer mass makes it hard for it to fly. It is renowned for its courage in battle and can use its leek like swords or javelins. Galarian Farfetch'd is known to bet everything on a single destructive blow to defeat its opponents. As a result of surviving and experiencing many different battles, Galarian Farfetch'd develops the ability to evolve into {{p|Sirfetch'd}}. As seen in ''[[JN056|Searching for Chivalry!]]'', Galarian Farfetch'd are capable of flying.
+
+===Evolution===
+{{rf|Galarian}} Farfetch'd evolves into {{p|Sirfetch'd}}. Kantonian Farfetch'd is not known to evolve.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="display: flex; flex-wrap: wrap; justify-content: space-evenly">
+
+<div style="max-width:100%; text-align:center;">
+'''Galarian Farfetch'd'''
+{{Evobox-2
+|type1=Fighting
+|pictype=sprite
+|no1=0083Farfetch'd-Galar
+|name1=Farfetch'd
+|form1=Galarian Form
+|type1-1=Fighting
+|evo1=
+|no2=0865Sirfetch'd
+|name2=Sirfetch'd
+|type1-2=Fighting}}
+</div>
+</div>
+
+==Game data==
+===NPC appearances===
+* {{3v2|Gold|Silver|Crystal}}: The charcoal makers of [[Azalea Town]] own a Farfetch'd. However, it won't listen to the apprentice and runs off in the [[Ilex Forest]]. Herding it back to him earns the player an {{HM|01|Cut}}.
+* [[Pokémon Super Mystery Dungeon]]: Farfetch'd is one of the teachers at the school in [[Serene Village]]. He is serious about what he does, but his lessons are frequently interrupted. During summer vacation, he goes missing due to some mischievous {{p|Litwick|ghosts}}, but he is returned without being harmed.
+
+===Pokédex entries===
+{{Dex/Header|type=Normal|type2=Flying}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=083}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=The sprig of green onions it holds is its weapon. It is used much like a metal sword.}}
+{{Dex/Entry1|v=Yellow|entry=Lives where reedy plants grow. They are rarely seen, so it's thought their numbers are decreasing.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=Always carries the stalk of an unidentified plant. The stalk is said to be used for making a nest or as a weapon.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=158}}
+{{Dex/Entry1|v=Gold|entry=If anyone tries to disturb where the essential plant sticks grow, it uses its own stick to thwart them.}}
+{{Dex/Entry1|v=Silver|entry=If it eats the plant stick it carries as emergency rations, it runs off in search of a new stick.}}
+{{Dex/Entry1|v=Crystal|entry=In order to prevent their extinction, more people have made an effort to breed these {{ScPkmn}}.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=If anyone tries to disturb where the essential plant sticks grow, it uses its own stick to thwart them. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>If it eats the plant stick it carries as emergency rations, it runs off in search of a new stick. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto|num2=083}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Farfetch'd</sc> is always seen with a stick from a plant of some sort. Apparently, there are good sticks and bad sticks. This {{ScPkmn}} has been known to fight with others over sticks.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=It is always seen with a stick from a plant. Apparently, there are good sticks and bad sticks. This {{ScPkmn}} occasionally fights with others over choice sticks.}}
+{{Dex/Entry1|v=FireRed|entry=It always walks about with a plant stalk clamped in its beak. The stalk is used for building its nest.}}
+{{Dex/Entry1|v=LeafGreen|entry=The plant stalk it holds is its weapon. The stalk is used like a sword to cut all sorts of things.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=160}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=It can't live without the stalk it holds. That's why it defends the stalk from attackers with its life.}}
+{{Dex/Entry1|v=HeartGold|entry=If anyone tries to disturb where the essential plant stalks grow, it uses its own stalk to thwart them.}}
+{{Dex/Entry1|v=SoulSilver|entry=If it eats the plant stalk it carries as emergency rations, it runs off in search of a new stalk.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It can't live without the stalk it holds. That's why it defends the stalk from attackers with its life.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It can't live without the stalk it holds. That's why it defends the stalk from attackers with its life.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=061|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=The plant stalk it holds is its weapon. The stalk is used like a sword to cut all sorts of things.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It always walks about with a plant stalk clamped in its beak. The stalk is used for building its nest.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Farfetch'd is always seen with a stalk from a plant of some sort. Apparently, there are good stalks and bad stalks. This Pokémon has been known to fight with others over stalks.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto|num2=083}}
+{{Dex/NE|[[Pokémon Sun and Moon|Sun, Moon]], [[Pokémon Ultra Sun and Ultra Moon|Ultra Sun, and Ultra Moon]]}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=They live where reedy plants grow. Farfetch'd are rarely seen, so it's thought their numbers are decreasing.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=218|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|{{pkmn|Legends: Arceus}}}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=The stalk this Pokémon carries in its wings serves as a sword to cut down opponents. In a dire situation, the stalk can also serve as food.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=They use a plant stalk as a weapon, but not all of them use it in the same way. Several distinct styles of stalk fighting have been observed.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It can't live without the stalk it holds. That's why it defends the stalk from attackers with its life.}}
+{{Dex/Form|Galarian Form}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=The Farfetch'd of the Galar region are brave warriors, and they wield thick, tough leeks in battle.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=The stalks of leeks are thicker and longer in the Galar region. Farfetch'd that adapted to these stalks took on a unique form.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace|num5=007}}
+{{Dex/NE|{{pkmn|Scarlet and Violet}}}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=The plant stalk it holds is also its beloved weapon. Farfetch'd can swing the stalk like a katana to cut all sorts of things.}}
+{{Dex/Form|Galarian Form}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Wielding a thick, heavy leek has strengthened its body. In battle, it bets everything on a single destructive blow.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=090}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=It always walks about with a plant stalk clamped in its beak. The stalk is used for building its nest.}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Normal|type2=Flying}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry2|v=Red|v2=Blue|t2=fff|area=[[In-game trade#Red and Blue|Trade]] {{p|Spearow}} in [[Vermilion City]]}}
+{{Availability/Entry1|v=Blue|ex=(Japan)|t=fff|link=Pokémon Blue Version (Japanese)|area=[[In-game trade#Blue (Japan)|Trade]] {{p|Pidgey}} in [[Vermilion City]]}}
+{{Availability/Entry1|v=Yellow|area=[[Route]]s {{rtn|12|Kanto}} and {{rtn|13|Kanto}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Route]]s {{rtn|38|Johto}} and {{rtn|39|Johto}}{{sup/t|M}}{{sup/t|D}}}}
+{{Availability/Entry1|v=Crystal|area={{rt|43|Johto}}{{sup/t|M}}{{sup/t|D}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1/None|v=Emerald}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[In-game trade#FireRed and LeafGreen|Trade]] {{p|Spearow}} in [[Vermilion City]]}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Citadark Isle]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area={{rt|221|Sinnoh}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry1|v=Platinum|area={{rt|221|Sinnoh}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Route]]s {{rtn|38|Johto}}, {{rtn|39|Johto}}, {{rtn|47|Johto}}, and {{rtn|48|Johto}}{{sup/t|M}}{{sup/t|D}}<br/>{{safari|Johto}} (tall grass in Wetland, default{{sup/t|M}}{{sup/t|D}} and with 3 Forest points)}}
+{{Availability/Entry1|v=Pal Park|color=A2E0A3|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Field}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{rt|1|Unova}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area={{rt|1|Unova}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Pleasant Forest}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[In-game trade#X and Y|Trade]] {{p|Bunnelby}} in [[Santalune City]]<br>{{rt|22|Kalos}}, [[Friend Safari]] ([[Friend Safari#Flying-type Safari|Flying]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area=[[Route]]s {{rtn|12|Kanto}} and {{rtn|13|Kanto}}}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|2|v=Sword|t=FFF|area=[[Trade]]<sup>Version 1.2.0+</sup> <small>('''Kantonian Form''')</small><br>{{rt|5|Galar}}, [[Giant's Mirror]] <small>('''Galarian Form''')</small><br>[[Dusty Bowl/Dens|Dusty Bowl]], [[North Lake Miloch/Dens|North Lake Miloch]], [[Stony Wilderness/Dens|Stony Wilderness]] ([[Max Raid Battle]]) <small>('''Galarian Form''')</small>}}
+{{Availability/Entry1/None|2|v=Shield|area=[[Trade]], [[Wild Area News]]}}
+{{Availability/Entry1|2|v=Sword Expansion Pass|color={{sword color dark}}|t=fff|link=Pokémon Sword and Shield Expansion Pass|area=[[In-game trade#The Isle of Armor|Trade]] {{rf|Galarian}} Farfetch'd with Regina on [[Isle of Armor]] <small>('''Kantonian Form''')</small><br>[[Frostpoint Field/Dens|Frostpoint Field]], [[Snowslide Slope/Dens|Snowslide Slope]], [[Giant's Bed/Dens|Giant's Bed]], [[Frigid Sea/Dens|Frigid Sea]], [[Ballimere Lake/Dens|Ballimere Lake]] ([[Max Raid Battle]]) <small>('''Galarian Form''')</small>}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area={{rt|221|Sinnoh}} ([[Mass outbreak|Swarm]]) <small>('''Kantonian Form''')</small><br>[[Grand Underground]] - [[Spacious Cave]], [[Grassland Cave]], [[Fountainspring Cave]], [[Sunlit Cavern]] (After obtaining the [[National Pokédex]]) <small>('''Kantonian Form''')</small><br>Unobtainable <small>('''Galarian Form''')</small>}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=[[Trade]]<sup>Version 2.0.0+</sup>}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (2★ [[List of Normal-type hyperspace wild zones|Normal-type wild zones]] <small>('''Kantonian Form''')</small> and 3★ [[List of Fighting-type hyperspace wild zones|Fighting-type wild zones]] <small>('''Galarian Form''')</small>)}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Normal|type2=Flying}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Red Field]]: [[Vermilion City|Vermilion City Seaside]] <br> [[Blue Field]]: [[Vermilion City|Vermilion City Streets]]}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry1|1|v=Stadium 2|color=000|t=FFF|area=Defeat {{ga|Silver|Rival}} at the end of Round 1}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Secret Storage 6]], Trozei Battle, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Silent Chasm]] (B1F-B3F), [[Pitfall Valley]] (B1F-B6F), [[Joyous Tower]] (23F-27F), [[Remains Island]] (B1F-B6F)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Steam Cave]] (1F-8F, Upper Steam Cave 1F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Steam Cave]] (1F-8F, Upper Steam Cave 1F)}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Windy Prairie]] <small>(Normal Mode C & B)</small>}}
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Lava Zone]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Beach: [[Rugged Flats]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Verdant Plaza#Four Seasons in the Forest|Verdant Plaza: Four Seasons in the Forest]], [[Chill Battle#Fever!|Chill Battle: Fever!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Island of Haste#Stage 5|Island of Haste: Stage 5]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Diamond Crater#Thorny Heath|Diamond Crater: Thorny Heath]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=[[Serene Village]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Charizard Sea]]<sup>2019</sup>, [[Snorlax Sea]], [[Aegislash Sea]], [[Bulbasaur Sea]], [[Charizard Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Silent Chasm]] (3F-5F), [[Pitfall Valley]] (1F-6F), [[Joyous Tower]] (23F-27F), [[Purity Forest]] (23F-28F)<br/>Fainted Pokémon: [[Sinister Woods]]<br/>Mystery House: [[Sky Tower]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Master 3)<br>[[Cyan Beach]] (from Ultra 5)<br>[[Old Gold Power Plant]] (from Ultra 1)<br>[[Greengrass Isle]]<sup>Expert</sup> (from Great 3) <small>('''Kantonian Form''')</small>}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Daily Pokémon#The Daily Pokémon (#2)|The Daily Pokémon (#2)]]''}}
+{{Availability/Entry1|1|v=GO|color={{GO color}}|t=FFF|area={{wp|East Asia}}}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area={{sync/player|egg|Farfetch'd}} <small>('''Kantonian Form''')</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Normal|type2=Flying}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Fury Cutter Farfetch'd|English|United States|5|August 30 to September 26, 2002|link=List of PCNY event Pokémon distributions in Generation II#Fury Cutter Farfetch'd}}
+{{eventAvail|{{gameabbrev3|FRLG}}|Pokémon Center New York Wish Egg Farfetch'd|English|United States|5|December 16, 2004 to January 2, 2005|link=List of PCNY event Pokémon distributions in Generation III#Farfetch'd}}
+|}
+
+=====In-game events=====
+{{eventAvail/h|type=Normal|type2=Flying|lochide=yes}}
+{{eventAvail|{{gameabbrev2|GSC}}|Baton Pass Farfetch'd|Japanese|hide|5|December 14, 2000 onwards|link=List of game-based Pokémon distributions in Generation II#Baton Pass Farfetch'd 2}}
+{{eventAvail|{{gameabbrev2|GSC}}|Baton Pass Farfetch'd|English|hide|5|March 28, 2001 onwards|link=List of game-based Pokémon distributions in Generation II#Baton Pass Farfetch'd}}
+{{eventAvail|{{gameabbrev2|GSC}}|Baton Pass Farfetch'd|French|hide|5|October 10, 2001 onwards|link=List of game-based Pokémon distributions in Generation II#Baton Pass Farfetch'd}}
+{{eventAvail|{{gameabbrev2|GSC}}|Baton Pass Farfetch'd|German|hide|5|October 10, 2001 onwards|link=List of game-based Pokémon distributions in Generation II#Baton Pass Farfetch'd}}
+{{eventAvail|{{gameabbrev2|GSC}}|Baton Pass Farfetch'd|Italian|hide|5|October 10, 2001 onwards|link=List of game-based Pokémon distributions in Generation II#Baton Pass Farfetch'd}}
+{{eventAvail|{{gameabbrev2|GSC}}|Baton Pass Farfetch'd|Spanish|hide|5|October 10, 2001 onwards|link=List of game-based Pokémon distributions in Generation II#Baton Pass Farfetch'd}}
+|}
+
+=====[[Wild Area News]]=====
+;Galarian Farfetch'd
+{{eventAvail/h|Gigantamax|type=Fighting|lochide=yes}}
+{{eventAvail|{{gameabbrev8|Sh}}|Wild Area News|No|hide|30, 40|March 19 to 25, 2020|link=Wild Area News/2020#March 19 to 25, 2020}}
+|}
+
+===Held items===
+====Farfetch'd====
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+{{HeldItems/header|type=Normal|type2=Flying}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Bitter Berry|100|rows=2|image=None.png}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+{{HeldItems/Games2|Gold|Silver|Pokémon Ruby and Sapphire Versions}}
+{{HeldItems/Items1|Stick|2|rows=2}}
+{{HeldItems/Games1|Crystal|Pokémon Emerald Version}}
+{{HeldItems/Games2|FireRed|LeafGreen|Pokémon FireRed and LeafGreen Versions}}
+{{HeldItems/Items1|Stick|100|availNote=[[In-game trade]],&#32;}}
+{{HeldItems/Games1|XD|tcolor=fff|Pokémon XD: Gale of Darkness}}
+{{HeldItems/Items1|Stick|100}}
+{{HeldItems/Games2|Diamond|Pearl|Pokémon Diamond and Pearl Versions}}
+{{HeldItems/Items1|Stick|5|rows=6}}
+{{HeldItems/Games1|Platinum|Pokémon Platinum Version}}
+{{HeldItems/Games2|HeartGold|SoulSilver|Pokémon HeartGold and SoulSilver Versions}}
+{{HeldItems/Games2|Black|White|tcolor1=FFF|Pokémon Black and White Versions}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=FFF|Pokémon Black and White Versions 2}}
+{{HeldItems/Games2|X|Y|tcolor1=FFF|tcolor2=FFF|Pokémon X and Y}}
+{{HeldItems/Games2|Brilliant Diamond|Shining Pearl|Pokémon Brilliant Diamond and Shining Pearl}}
+{{HeldItems/Items1|Leek|5}}
+|}
+
+====Galarian Farfetch'd====
+{{HeldItems/header|type=Fighting}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2={{shield color}}|gcolor2=fff|Pokémon Sword and Shield}}
+{{HeldItems/Items1|Leek|50}}
+|}
+
+===Stats===
+====Base stats====
+=====Farfetch'd=====
+======Generations I-VI======
+{{Stats
+|type=Normal
+|type2=Flying
+|HP=52
+|Attack=65
+|Defense=55
+|SpAtk=58
+|SpDef=62
+|Speed=60
+|Special=58
+}}
+
+======Generation VII onwards======
+{{Stats
+|type=Normal
+|type2=Flying
+|HP=52
+|Attack=90
+|Defense=55
+|SpAtk=58
+|SpDef=62
+|Speed=60
+}}
+
+=====Galarian Farfetch'd=====
+{{Stats
+|type=Fighting
+|HP=52
+|Attack=95
+|Defense=55
+|SpAtk=58
+|SpDef=62
+|Speed=55
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Normal
+|type2=Flying
+|Speed=2
+|SpeedMax=3
+|Power=2
+|PowerMax=4
+|Technique=2
+|TechniqueMax=3
+|Stamina=3
+|StaminaMax=3
+|Jump=3
+|JumpMax=4
+}}
+
+===Type effectiveness===
+====Farfetch'd====
+{{TypeEffectiveness
+|type1=Normal
+|type2=Flying
+|Normal=100
+|Fighting=100
+|Flying=100
+|Poison=100
+|Ground=0
+|Rock=200
+|Bug=50
+|Ghost=0
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=50
+|Electric=200
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|flying=yes
+|newground=1
+|normal=yes
+|newghost=1
+}}
+
+====Galarian Farfetch'd====
+{{TypeEffectiveness
+|type1=Fighting
+|Normal=100
+|Fighting=100
+|Flying=200
+|Poison=100
+|Ground=100
+|Rock=50
+|Bug=50
+|Ghost=100
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=200
+|Ice=100
+|Dragon=100
+|Dark=50
+|Fairy=200
+}}
+
+===Learnset===
+Farfetch'd and Galarian Farfetch'd are available in {{pkmn|Legends: Z-A}} Version 2.0.0+.
+
+====By [[Level|leveling up]]====
+=====Farfetch'd=====
+{{learnlist/levelh/ZA|Farfetch'd|Normal|Flying|1}}
+{{learnlist/levelZA|1|10|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Peck|Flying|Physical|35|6||'''}}
+{{learnlist/levelZA|10|13|Gust|Flying|Special|40|6||'''}}
+{{learnlist/levelZA|12|15|Steel Wing|Steel|Physical|70|7}}
+{{learnlist/levelZA|16|19|Aerial Ace|Flying|Physical|60|9||'''}}
+{{learnlist/levelZA|20|23|Knock Off|Dark|Physical|65|10}}
+{{learnlist/levelZA|22|25|Quick Attack|Normal|Physical|30|3||'''}}
+{{learnlist/levelZA|24|27|Brutal Swing|Dark|Physical|60|6}}
+{{learnlist/levelZA|25|28|False Swipe|Normal|Physical|40|6||'''}}
+{{learnlist/levelZA|27|30|Focus Energy|Normal|Status|—|10}}
+{{learnlist/levelZA|30|33|Slash|Normal|Physical|70|7||'''}}
+{{learnlist/levelZA|34|37|Swords Dance|Normal|Status|—|15}}
+{{learnlist/levelZA|36|39|Feather Dance|Flying|Status|—|10}}
+{{learnlist/levelZA|40|43|Air Slash|Flying|Special|75|7||'''}}
+{{learnlist/levelZA|42|45|Leaf Blade|Grass|Physical|90|8}}
+{{learnlist/levelZA|47|50|Agility|Psychic|Status|—|12}}
+{{learnlist/levelZA|55|58|Brave Bird|Flying|Physical|120|10||'''}}
+{{learnlist/levelf/9|Farfetch'd|Normal|Flying|1}}
+
+=====Galarian Farfetch'd=====
+{{learnlist/levelh/ZA|Farfetch'd|Fighting|Fighting|8}}
+{{learnlist/levelZA|1|10|Leer|Normal|Status|—|6}}
+{{learnlist/levelZA|1|10|Peck|Flying|Physical|35|6}}
+{{learnlist/levelZA|1|10|Detect|Fighting|Status|—|13}}
+{{learnlist/levelZA|10|13|Rock Smash|Fighting|Physical|40|6||'''}}
+{{learnlist/levelZA|12|15|Steel Wing|Steel|Physical|70|7}}
+{{learnlist/levelZA|16|19|Aerial Ace|Flying|Physical|60|9}}
+{{learnlist/levelZA|20|23|Knock Off|Dark|Physical|65|10}}
+{{learnlist/levelZA|22|25|Quick Attack|Normal|Physical|30|3}}
+{{learnlist/levelZA|24|27|Brutal Swing|Dark|Physical|60|6}}
+{{learnlist/levelZA|25|28|False Swipe|Normal|Physical|40|6}}
+{{learnlist/levelZA|27|30|Focus Energy|Normal|Status|—|10}}
+{{learnlist/levelZA|30|33|Slash|Normal|Physical|70|7}}
+{{learnlist/levelZA|34|37|Swords Dance|Normal|Status|—|15}}
+{{learnlist/levelZA|36|39|Feather Dance|Flying|Status|—|10}}
+{{learnlist/levelZA|40|43|Brick Break|Fighting|Physical|75|7||'''}}
+{{learnlist/levelZA|42|45|Leaf Blade|Grass|Physical|90|8}}
+{{learnlist/levelZA|47|50|Agility|Psychic|Status|—|12}}
+{{learnlist/levelZA|55|58|Brave Bird|Flying|Physical|120|10}}
+{{learnlist/levelf/9|Farfetch'd|Fighting|Fighting|8}}
+
+====By [[TM]]====
+=====Farfetch'd=====
+{{learnlist/tmh/ZA|Farfetch'd|Normal|Flying|1}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM022|Aerial Ace|Flying|Physical|60|9||'''}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5||'''}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8||'''}}
+{{learnlist/tmZA|TM034|Night Slash|Dark|Physical|70|7}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM043|Fly|Flying|Physical|90|12||'''}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM068|Heat Wave|Fire|Special|95|9}}
+{{learnlist/tmZA|TM077|Poison Jab|Poison|Physical|80|8}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM087|Iron Tail|Steel|Physical|100|10}}
+{{learnlist/tmZA|TM091|Curse|Ghost|Status|—|15}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM107|Close Combat|Fighting|Physical|120|12}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7||'''}}
+{{learnlist/tmZA|TM115|Trailblaze|Grass|Physical|40|6}}
+{{learnlist/tmZA|TM122|False Swipe|Normal|Physical|40|6}}
+{{learnlist/tmZA|TM134|Dual Wingbeat|Flying|Physical|45|6||'''}}
+{{learnlist/tmZA|TM142|First Impression|Bug|Physical|90|6}}
+{{learnlist/tmZA|TM145|Razor Wind|Normal|Special|40|12||'''}}
+{{learnlist/tmZA|TM152|Solar Blade|Grass|Physical|125|12}}
+{{learnlist/tmZA|TM153|Sky Attack|Flying|Physical|140|10||'''}}
+{{learnlist/tmf/9|Farfetch'd|Normal|Flying|1}}
+
+=====Galarian Farfetch'd=====
+{{learnlist/tmh/ZA|Farfetch'd|Fighting|Fighting|8}}
+{{learnlist/tmZA|TM004|Rock Smash|Fighting|Physical|40|6||'''}}
+{{learnlist/tmZA|TM010|Brick Break|Fighting|Physical|75|7||'''}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM022|Aerial Ace|Flying|Physical|60|9}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5}}
+{{learnlist/tmZA|TM030|Swords Dance|Normal|Status|—|15}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8}}
+{{learnlist/tmZA|TM034|Night Slash|Dark|Physical|70|7}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM043|Fly|Flying|Physical|90|12}}
+{{learnlist/tmZA|TM045|Knock Off|Dark|Physical|65|10}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10}}
+{{learnlist/tmZA|TM077|Poison Jab|Poison|Physical|80|8}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM087|Iron Tail|Steel|Physical|100|10}}
+{{learnlist/tmZA|TM091|Curse|Ghost|Status|—|15}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM107|Close Combat|Fighting|Physical|120|12||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7}}
+{{learnlist/tmZA|TM122|False Swipe|Normal|Physical|40|6}}
+{{learnlist/tmZA|TM134|Dual Wingbeat|Flying|Physical|45|6}}
+{{learnlist/tmZA|TM142|First Impression|Bug|Physical|90|6}}
+{{learnlist/tmZA|TM145|Razor Wind|Normal|Special|40|12}}
+{{learnlist/tmZA|TM150|Vacuum Wave|Fighting|Special|40|3||'''}}
+{{learnlist/tmZA|TM152|Solar Blade|Grass|Physical|125|12}}
+{{learnlist/tmZA|TM153|Sky Attack|Flying|Physical|140|10}}
+{{learnlist/tmf/9|Farfetch'd|Fighting|Fighting|8}}
+
+===Side game data===
+====Farfetch'd====
+{{Spindata/Head|type=Normal|type2=Flying}}
+{{Spindata/Pinball|col=3|type=Normal|ndex=083|acquisition=Catch}}
+{{Spindata/Trozei|col=3|type=Normal|ndex=083|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Normal|ndex=083
+|body=1
+|rate=7.2
+|area=Wild Plains
+|P1=This stalk I bear... It's not just for looks.
+|P2=You should know... My health is half gone.
+|P3=Sorry, friend. This looks like it for me...
+|PL=Leveled up, I did.
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Normal|ndex=083
+|body=1
+|rate=6.4
+|IQ=G
+}}
+|-
+{{Spindata/PSMD|col=6|type=Normal|ndex=083
+|coset=3
+|conto={{p|Simipour}}
+|recruitment=Talk to in [[Serene Village]]
+|P1=I guess I should go on an adventure from time to time.
+|P2=I'm getting tired. Sorry…
+}}
+|-
+{{Spindata/Rumble|col=3|type=Normal
+|att=2
+|def=2
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Normal
+|att=2
+|def=2
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Normal|ndex=083
+|walk=2.08
+|hp=49
+|attack=73
+|defense=50
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Normal|ndex=083
+|Pad=Farfetch'd works for {{p|Blaziken}} in the [[Lava Zone]]. He challenged you to a battle, remember? He's a first-class player when it comes to {{DL|Attraction (PokéPark)|Blaziken's Boulder Bash}}.
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Flying|ndex=083
+|power=1
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Flying|ndex=083|num=166
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Quirky
+|skilldesc=Sometimes erases one extra matching Pokémon elsewhere.
+|swapper={{sk|Power of 4+}}
+}}
+|-
+{{Spindata/GO|col=6|type=Normal|ndex=083
+|hatch=5 km
+|buddy=3
+|candy=Farfetch'd
+|evolution=N/A
+|stamina=141
+|attack=124
+|defense=115
+|fast={{m|Air Slash}}, {{m|Fury Cutter}}, {{m|Cut}}{{tt|†|Prior to February 16, 2017}}
+|special={{m|Aerial Ace}}, {{m|Air Cutter}}, {{m|Leaf Blade}}
+}}
+|-
+{{Spindata/CaféReMix
+|col=6
+|type=Normal
+|pkmn=Farfetch'd
+|name=Farfetch'd
+|rarity=gold
+|icon=0083
+|cookie=Farfetch'd
+|specialty=Small plates
+|hearts=-
+|deliveryrate=
+|puzzlescorelv1=110
+|puzzlescorelv25=302
+|linkslv1=35
+|linkslv25=32
+|skillgauge=70
+|skillicon1=Café ReMix Skill Replace Lowercase Y
+|skilldescription1=Clears Pokémon icons and gimmicks in a y pattern, then replaces surrounding Pokémon icons with icons of the most common Pokémon.
+|skillicon2=Café ReMix Skill Replace Lowercase Y Combined
+|skilldescription2=Clears more Pokémon icons and gimmicks in a y pattern, then replaces many surrounding Pokémon icons with icons of the most common Pokémon.
+|spgimmicklv3=Ice Cube
+|spgimmicklv3desc1=Take up to 2
+|spgimmicklv3desc2=to their next stage by making a combo next to them. <small>(Up to 10 by Lv.25)</small>
+|spgimmicklv5=Gummy
+|spgimmicklv5desc1=Clear up to 2
+|spgimmicklv5desc2=by making a combo next to them. <small>(Up to 10 by Lv.25)</small>
+|spgimmicklv15=Jelly
+|spgimmicklv15desc1=Clear up to 2
+|spgimmicklv15desc2=by making a combo next to them. <small>(Up to 5 by Lv.25)</small>
+|outfitgrade1=Puzzle score +5%
+|outfitgrade2=Puzzle score +5%
+|outfitgrade3=Puzzle score +5%
+|outfitgrade4=Puzzle score +5%
+|grade4gimmick=Gummy
+|grade4score=1
+|alternate=Yes
+|customer=Farfetch'd
+|alt1=Farfetch'd Stylish pine
+|alt1name=Stylish pine
+}}
+|-
+{{Spindata/CaféReMix
+|col=6
+|type=Normal
+|pkmn=Farfetch'd Jaunty retro
+|name=Jaunty retro
+|rarity=rainbow
+|icon=0083JauntyRetro
+|cookie=Farfetch'd
+|specialty=Drinks
+|hearts=-
+|deliveryrate=1
+|puzzlescorelv1=130
+|puzzlescorelv25=400
+|linkslv1=35
+|linkslv25=32
+|skillgauge=70
+|skillicon1=Café ReMix Skill Megaphone Lowercase Y
+|skilldescription1=Clears Pokémon icons and gimmicks in a y pattern, then replaces very few surrounding icons with megaphones. 
+|skillicon2=Café ReMix Skill Megaphone Lowercase Y Combined
+|skilldescription2=Clears more Pokémon icons and gimmicks in a y pattern, then replaces a few surrounding icons with megaphones.
+|spgimmicklv3=Gummy
+|spgimmicklv3desc1=Clear up to 2
+|spgimmicklv3desc2=by making a combo next to them. <small>(Up to 5 by Lv.25)</small>
+|spgimmicklv5=Jelly
+|spgimmicklv5desc1=Clear up to 2
+|spgimmicklv5desc2=by making a combo next to them. <small>(Up to 10 by Lv.25)</small> 
+|spgimmicklv15=Soda Bottle
+|spgimmicklv15desc1=Clear up to 2
+|spgimmicklv15desc2=without creating any [[File:Café ReMix Bubbles.png|20px]] by making a combo next to them. <small>(Up to 10 by Lv.25)</small>
+|outfitgrade1=Puzzle score +3%
+|outfitgrade2=Puzzle score +3%
+|outfitgrade3=Puzzle score +3%
+|outfitgrade4=Puzzle score +3%
+|grade4gimmick=Jelly
+|grade4score=2
+|alternate=No
+}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0083
+|sleeptype=Slumbering
+|type=Flying
+|dexentry=It's said Farfetch'd can't live without the plant stalk it holds. It never lets go of the stalk, even while sleeping, defenseless, on its back.
+|sleepstyle1=Sprawled Sleep
+|sleepstyle2=Plant-Stalk-at-the-Ready Sleep
+|sleepstyle3=Plant-Stalk-Nibbling Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=16
+|specialty=Ingredients
+|pokemon=Farfetch'd
+|berry=Pamtre
+|ingredient1=Large Leek
+|ingredient2=Bean Sausage
+|ingredient3=Warming Ginger
+|carrylimit=18
+|skillname=Charge Strength S
+|skilldesc=Increases Snorlax's Strength by 400.
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Normal
+|type2=Flying
+|ndex=0083
+|dex=Default
+|pokodex=090
+|specialty1=Chop
+|specialty2=Build
+|habitatdex=Default
+|habitat1=080
+|habitat1name=All packed up
+|idealhabitat=Warm
+|flavor=Spicy
+|favorite1=Soft stuff
+|favorite2=Nice breezes
+|favorite3=Wooden stuff
+|favorite4=Slender objects
+|favorite5=Exercise
+}}
+|}
+
+====Galarian Farfetch'd====
+{{Spindata/Head|type=Fighting}}
+{{Spindata/GO|col=6|type=Fighting|ndex=083G
+|egg=7
+|buddy=3
+|candy=Farfetch'd
+|evolution={{candy|Farfetch'd}}50<br>+ [[File:GO Buddy icon.png|20px|link=Buddy Pokémon]] Make 10 Excellent Throws
+|stamina=141
+|attack=174
+|defense=114
+|fast={{m|Rock Smash}}, {{m|Fury Cutter}}
+|special={{m|Brick Break}}, {{m|Brave Bird}}, {{m|Leaf Blade}}
+}}
+|}
+
+===Evolution data===
+====Farfetch'd====
+{{Evobox-1
+|type1=Normal
+|type2=Flying
+|pictype=art
+|no1=0083
+|name1=Farfetch'd
+|type1-1=Normal
+|type2-1=Flying}}
+
+====Galarian Farfetch'd====
+{{Evobox-2
+|type1=Fighting
+|pictype=sprite
+|no1=0083Farfetch'd-Galar
+|name1=Farfetch'd
+|form1=Galarian Form
+|type1-1=Fighting
+|evo1=[[File:Dream Stick Sprite.png|36px|link=Leek]] {{bag/s|Dire Hit|SV}}<br>Land three {{color2|000|critical hit|critical hits}}<br>in one battle
+|no2=0865Sirfetch'd
+|name2=Sirfetch'd
+|type1-2=Fighting}}
+
+===Sprites===
+{{Spritebox/Header|type=Normal|type2=Flying}}
+{{Spritebox/1|ndex=083}}
+{{Spritebox/2|ndex=083}}
+{{Spritebox/3|ndex=083}}
+{{Spritebox/4|ndex=083}}
+{{Spritebox/5|ndex=083|no_v2=y}}
+{{Spritebox/6|ndex=083|crop=51}}
+{{Spritebox/7/PE|ndex=083|crop=51|PEcrop=107}}
+{{Spritebox/8/2Forms|ndex=083|form1=G}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME/2Forms|ndex=0083|form1=G}}
+{{Spritebox/Footer|083|Farfetch'd}}
+
+==In animation==
+===Main series===
+[[File:Farfetch'd anime.png|thumb|250px|Farfetch'd in {{aniseries|JN}}]]
+[[File:Ash Farfetch'd.png|thumb|250px|{{rf|Galarian}} Farfetch'd in {{aniseries|JN}}]]
+====Major appearances====
+=====[[Goh's Farfetch'd]]=====
+In ''[[JN020|Dreams Are Made of These!]]'', a Farfetch'd proved hard for [[Goh]] to catch, hitting Goh's {{i|Poké Ball}} back at him twice before getting caught on the third attempt.
+
+=====[[Ash's Farfetch'd]]=====
+In ''[[JN027|Toughing It Out!]]'', {{Ash}} {{pkmn2|caught}} a {{rf|Galarian}} Farfetch'd that he encountered while in [[Wyndon]]. In ''[[JN060|Beyond Chivalry… Aiming to be a Leek Master!]]'', it evolved into {{p|Sirfetch'd}} during a battle against [[Rinto]].
+
+=====Other=====
+Fafetch'd debuted in ''[[EP049|So Near, Yet So Farfetch'd]]'', under the ownership of {{OBP|Keith|EP049}}, who used it to help steal other {{pkmn|Trainer}}s' Pokémon, including {{an|Misty}}'s and {{TRT}}'s. It was used in a battle against Ash and battled {{AP|Bulbasaur}} before losing to Misty and her {{TP|Misty|Psyduck}}.
+
+In ''[[EP098|A Way Off Day Off]]'', multiple Farfetch'd lived on [[Unnamed island (EP098)|a deserted island]], which is the home of many different fruit trees.
+
+In ''[[EP145|A Farfetch'd Tale]]'', {{OBP|Sylvester|EP145}} was trying to learn to make [[Charcoal]] by using his Farfetch'd's {{m|Cut}} attack.
+
+In ''[[HS15|Putting the Air Back in Aerodactyl!]]'', seven Farfetch'd would appear whenever {{OBP|Crystal|HS15}} whistles.
+
+In ''[[DP052|Smells Like Team Spirit!]]'', [[Holly]] used a Farfetch'd against {{Ash}} and [[Paul]] during the [[Hearthome City Tag Battle Competition]]. Farfetch'd teamed up with {{TP|Brock|Croagunk}} and battled {{AP|Staravia}} and {{TP|Paul|Torterra}}, but it was knocked out by {{p|Torterra}}'s {{m|Hyper Beam}}.
+
+In ''[[DP124|To Thine Own Pokémon Be True!]]'', [[Wilkinson]] entered the [[Pokémon Ping Pong Tournament]] with his Farfetch'd.
+
+In ''[[XY050|Pathways to Performance Partnering!]]'', [[Nini]] was revealed to own a Farfetch'd that she uses with her {{p|Smoochum}} in [[Pokémon Showcase]]s.
+
+====Minor appearances====
+In ''[[PK01|Pikachu's Vacation]]'', a Farfetch'd was at the [[Pokémon Theme Park]].
+
+A Farfetch'd appeared in the Japanese credits of ''[[PK04|Pikachu's Rescue Adventure]]''.
+
+In ''[[EP146|Tricks of the Trade]]'', a Farfetch'd was at the [[Pokémon Swap Meet]] in [[Palmpona]].
+
+A Farfetch'd appeared in ''[[M08|Lucario and the Mystery of Mew]]''.
+
+In ''[[AG151|Weekend Warrior]]'', a {{pkmn|Coordinator}}'s Farfetch'd competed in the {{ka|Silver Town}} [[Pokémon Contest]].
+
+In ''[[AG168|Three Jynx and a Baby!]]'', five Farfetch'd lived in a lake.
+
+Five Farfetch'd appeared in ''[[AG170|Second Time's the Charm!]]''.
+
+A Coordinator's Farfetch'd appeared in ''[[AG181|Thinning the Hoard!]]''.
+
+Multiple Farfetch'd made a brief cameo in ''[[M11|Giratina and the Sky Warrior]]''.
+
+A Farfetch'd appeared in ''[[DP145|A Rivalry to Gible On!]]''.
+
+A Farfetch'd appeared in ''[[XY005|A Blustery Santalune Gym Battle!]]''.
+
+A Farfetch'd appeared in ''[[XY016|A Jolting Switcheroo!]]''.
+
+In ''[[XY026|A Battle by Any Other Name!]]'', a Trainer's Farfetch'd competed in the [[Poké Puff Contest]].
+
+A Farfetch'd appeared in ''[[XY029|Heroes - Friends and Faux Alike!]]''.
+
+A Farfetch'd appeared in ''[[M17|Diancie and the Cocoon of Destruction]]''.
+
+A Farfetch'd appeared in ''[[XY047|Dreaming a Performer's Dream!]]''.
+
+A Trainer's Farfetch'd appeared in ''[[XY136|Forming a More Perfect Union!]]''.
+
+A Farfetch'd appeared in ''[[M20|I Choose You!]]''.
+
+Two Farfetch'd appeared in a flashback in ''[[JN001|Enter Pikachu!]]''.
+
+In ''[[JN018|Destination: Coronation!]]'', six Farfetch'd jumped out of a bush near the [[Cerise Laboratory]], followed by a {{p|Psyduck}}.
+
+In ''[[JN033|Trade, Borrow, and Steal!]]'', a {{tc|Gentleman}} [[trade]]d his Farfetch'd, [[nickname]]d Dux, for a {{p|Spearow}} nicknamed Speary.
+
+A Trainer's Farfetch'd appeared in ''[[JN070|Take My Thief! Please!]]''.
+
+A Farfetch'd appeared in ''[[JN135|Heroes Unite!]]''.
+
+A Trainer's Farfetch'd appeared in ''[[HZ095|The Strong Sphere]]''. It reappeared in a flashback in ''[[HZ129|Destiny of the Black Rayquaza]]''.
+
+A Trainer's Farfetch'd appeared in [[HZ141]].
+
+====Pokédex entries====
+{{Animedexheader|Kanto}}
+{{Animedexbody|EP049|Farfetch'd|Ash's Pokédex|Farfetch'd, a Wild Duck Pokémon. Farfetch'd makes a delicious meal, especially when cooked with leek. Because of this, Farfetch'd is nearly extinct.}}
+{{Animedexfooter/Pokémon|Kanto}}
+{{Animedexheader|Orange}}
+{{Animedexbody|EP098|Farfetch'd|Ash's Pokédex|Farfetch'd, the Wild Duck Pokémon. This extremely rare Pokémon can always be found holding a [[leek]], or green onion, which it uses to build its nest.}}
+{{Animedexfooter/Pokémon|Orange}}
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP052|Farfetch'd|Dawn's Pokédex|Farfetch'd, the Wild Duck Pokémon. Using the green onion that it holds like a sword, Farfetch'd can slice through a variety of objects.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY050|Farfetch'd|Serena's Pokédex|Farfetch'd, the Wild Duck Pokémon. Farfetch'd uses the stalk it holds as a weapon, wielding it like a sword to cut a variety of objects.}}
+{{Animedexfooter/Pokémon|Kalos}}
+{{Animedexheader|Galar}}
+{{Animedexbody|JN027|Farfetch'd|Goh's Rotom Phone|Farfetch'd, the Wild Duck Pokémon. A {{t|Fighting}} type. Farfetch'd always carries a leek that is twice as long and heavy as its own body and never lets go. This is the [[Galarian form]] of Farfetch'd.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===POKÉTOON===
+[[File:Farfetch'd POKÉTOON.png|thumb|250px|Farfetch'd in [[POKÉTOON]]]]
+A Farfetch'd appeared in ''[[PT04|Wait for Me, Magikarp!]]''.
+
+===Pokémon Evolutions===
+In ''[[PE07|The Show]]'', a Farfetch'd briefly appeared under the ownership of a {{pkmn|Trainer}} watching the [[Kimono Girl]]s' performance in [[Ecruteak City]].
+{{-}}
+
+==In the manga==
+[[File:Bill Farfetch'd.png|thumb|200px|Farfetch'd in [[Pokémon Adventures]]]]
+[[File:Henry Lancelot Farfetch'd.png|thumb|left|150px|Galarian Farfetch'd in Pokémon Adventures]]
+===Pocket Monsters DP===
+A Farfetch'd appeared in [[PMDP29]].
+
+===Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon===
+A Farfetch'd appeared in [[Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon]].
+
+===Pokémon Adventures===
+{{main|Lancelot}}
+Farfetch'd debuted in ''[[PS039|Just a Spearow Carrier]]'', under the ownership of a {{pkmn|Trainer}}. They were seen together at the [[Indigo Plateau]].
+
+In ''[[PS063|Extricated from Exeggutor]]'', a {{pkmn2|wild}} Farfetch'd was saved by {{adv|Yellow}} after getting attacked by a group of {{p|Exeggutor}} while it was trying to find its nest. Afterward, Yellow helped it try to find its nest and it later helped Yellow escape from the Exeggutor and {{p|Oddish}}. Later, it finally found its nest with the help of Yellow and bade farewell to her and [[Pika]].
+
+A Farfetch'd appeared in ''[[PS103|You Ain't Nothin' but a Houndour]]'', under the ownership of a boy living in [[Azalea Town]]. Both the boy and Farfetch'd fell victim to the onslaught of the [[Masked Man]]'s Pokémon in the depths of [[Ilex Forest]].
+
+In ''[[PS119|A Flaaffy Kerfuffle]]'', {{adv|Bill}} was seen using a Farfetch'd as a mode of transport. It later helped Bill escape from Staryu, but it got trapped with him. They were later rescued by {{adv|Crystal}} in ''[[PS120|Surrounded by Staryu]]''.
+
+In ''[[PS179|The Last Battle XIII]]'', a Farfetch'd was sent to participate in the fight in [[Ilex Forest]].
+
+In ''[[PS306|Pinsir Me, I Must Be Dreaming]]'', {{adv|Emerald}} used a Farfetch'd during his {{gdis|Battle Factory|III}} challenge.
+
+The Battle Factory rented a Farfetch'd, which was stolen by [[Guile Hideout]] in ''[[PS315|Skirting Around Surskit I]]''.
+
+A Farfetch'd appeared in ''[[PS442|Out-Odding Oddish]]'', under the ownership of a [[Pokéathlon]] participant.
+
+A Farfetch'd appeared in a fantasy in ''[[PASS01|Ray of Light!! Through the Crack in the Sky!]]''.
+
+[[Henry Sword|Henry]]'s {{p|Sirfetch'd}}, Lancelot, was caught as a {{rf|Galarian}} Farfetch'd, as revealed in a flashback in ''[[PASS05|Ooh Shiny!! Legendary Equipment]]''.
+
+====Pokédex entries====
+{{Mangadexheader}}
+{{Mangadexbody|Pokémon Adventures|[[PS103]]|Defends areas where leeks grow. Uses stalks in battle.}}
+{{Mangadexfooter}}
+
+===Pokémon Gold & Silver: The Golden Boys===
+A Farfetch'd appeared in ''[[GB08|For Pikachu's Sake!! The Search For The Missing Farfetch'd]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+[[Shu]]'s [[rival]] [[Ryoma]] owns a Farfetch'd, which first appeared in ''[[GDZ08|A Farfetch'd Fencing Match!]]''.
+
+A Farfetch'd appeared in a background collage in ''[[GDZ09|Catch the Poliwag!]]''.
+
+===Pokémon Journeys===
+{{main|Ash's Sirfetch'd}}
+{{Ash}}'s {{rf|Galarian}} Farfetch'd first appeared in ''[[JNM11|Solitary and Menacing!]]''. It later evolved into {{p|Sirfetch'd}}.
+
+===Pokémon Pocket Monsters===
+A Farfetch'd appeared in ''[[PM021|Fierce Competition at the Pokémon Baseball Tournament!]]'', where it was one of the Pokémon that took part in a [[baseball]] match.
+
+==In the TCG==
+{{main|Farfetch'd (TCG)}}
+
+==Other appearances==
+===[[Super Smash Bros. Ultimate]]===
+Farfetch'd appears as a {{sbw|Spirit}}. The Spirit Battle is against {{sbw|Falco Lombardi|Falco}}, who has {{sbw|Lip's Stick}} equipped. The battle is set on {{sbw|Golden Plains}}, albeit with the stage's typical scrolling and coin-collecting deactivated.
+
+==Trivia==
+* Farfetch'd and Sirfetch'd are the only Pokémon with an apostrophe in their names.
+** Due to this, it is impossible to return a [[nickname]]d Farfetch'd to its species name in the English, Spanish, or Italian versions of the [[Generation I]] and {{gen|II}} games. This is because the apostrophe is not available as a character for nicknames.
+** Due to a [[List of glitches in Pokémon HOME|bug]] with how {{g|HOME}} handles punctuation, Farfetch'd and {{P|Sirfetch'd}} without [[nickname]]s transferred from Pokémon Bank or Pokémon GO will act as though they have nicknames, and cannot be re-nicknamed after being moved into a game. This is due to HOME assigning the incorrect apostrophe, the species name being "Farfetch’d" or "Sirfetch’d" and the nickname being assigned as "Farfetch'd" or "Sirfetch'd" instead.
+* Farfetch'd is the only Pokémon with a base stat total of 377. Prior to the Attack increase it received in [[Pokémon X and Y]], it was instead the only Pokémon with a base stat total of 352.
+* Galarian Farfetch'd can be seen as a parallel to Galarian {{p|Corsola}}. They are both [[regional form]]s with a single type and can evolve once, while their original forms do not evolve. At the [[Stow-on-Side Stadium]] and during the [[Champion Cup]] Finals, [[Bea]] in Pokémon Sword uses Galarian Farfetch'd's Evolution, Sirfetch'd, in her team, while [[Allister]] in Pokémon Shield uses Galarian Corsola's Evolution, {{p|Cursola}}, in his team.
+* Due to changes to the critical-hit formula in [[Generation VI]], if Farfetch'd holds its signature item, the [[Leek]], and uses a move with an increased critical-hit ratio, the move will always land as a critical hit.
+* In {{game|Emerald}}, Farfetch'd can learn {{m|Fury Cutter}} via leveling up, but not via [[Move Tutor]]. This was fixed in {{v2|Platinum}}.
+* {{pkmn2|Wild}} Galarian Farfetch'd will not evolve if they land three critical hits on the player's Pokémon and are then caught.<ref>https://www.smogon.com/forums/threads/sword-shield-battle-mechanics-research.3655528/page-64#post-9207497</ref>
+* In {{g|GO}}, Farfetch'd is a [[List of Pokémon by availability in Pokémon GO#Region-exclusive Pokémon|region-exclusive]] Pokémon generally found in {{wp|East Asia}}.
+* Galarian Farfetch'd was released in [[Pokémon GO]] on June 17, 2020, shortly after Galarian {{p|Meowth}} and {{p|Zigzagoon}}. Although the latter two could evolve into {{p|Perrserker}} and {{p|Obstagoon}} upon release, respectively, Galarian Farfetch'd couldn't evolve into Sirfetch'd at the time. Sirfetch'd was later added to coincide with the release of [[The Crown Tundra]] for the [[Pokémon Sword and Shield Expansion Pass]] on October 22, 2020.
+
+===Concept and development===
+In the [[Pokémon Red and Green beta]], Farfetch'd was originally known in English as ''Fowler''.
+
+[[File:Spr 2d 228.png|thumb|150px|right|Early design of Farfetch'd's Evolution]]
+In the [[Spaceworld '97 demo]], Farfetch'd appears to have had an Evolution known as ''Madāmu'' (マダーム). It resembled a swan-like Pokémon holding a leek and was scrapped in the final release of the games. {{g|Sword and Shield}} director [[Shigeru Ohmori]] has stated in an interview that {{p|Sirfetch'd}}'s design is not inspired by this scrapped Evolution, but is instead a new one fitting for the [[Galar]] region, which is based on the {{wp|United Kingdom}}.<ref>Tapsell, Chris (October 24, 2019). "[https://www.eurogamer.net/pokemon-sword-and-shield-junichi-masuda-shigeru-ohmori-interview Game Freak's Junichi Masuda and Shigeru Ohmori talk inspiration, Sirfetch'd, and pressure from Pokémon fans]." ''Eurogamer''.</ref>
+
+===Origin===
+{{Bulbanews|On the Origin of Species: Farfetch'd}}
+Farfetch'd seems to be based on a {{wp|duck}}. It may be inspired by the Japanese saying 「{{tt|鴨が葱を背負って来る|Kamo ga negi wo shotte kuru}}」, literally translating to "a duck comes bearing {{wp|Welsh onion|spring onions}}". As a saying, it means "easy target" or "golden opportunity". The phrase can be shortened to 「{{tt|鴨葱|Kamo negi}}」, which is transliterated the same as Farfetch'd's Japanese name (Kamonegi).
+
+{{rf|Galarian}} Farfetch'd was inspired by leeks in the United Kingdom growing larger and thicker than leeks in Japan.<ref>[https://www.polygon.com/interviews/2019/10/24/20929597/game-freak-explains-the-1000-staff-missing-creatures-and-leek-size-of-pokemon-sword-and-shield Game Freak explains the 1,000 staff, missing creatures, and leek size of Pokémon Sword and Shield] - Polygon</ref> The leek it carries resembles the Giant Musselburgh, a larger variant of the spring onion that was first bred in {{wp|Scotland}}, and the {{wp|wild leek}}, one of the {{wp|National symbols of Wales|national symbols}} of {{wp|Wales}}. Galarian Farfetch'd itself may be inspired by English knights, famous for using two handed weapons (hence the large leek in comparison to the regular Farfetch'd) as well as a {{wp|hammer throw}} athlete given the way it wields its leek, such as swinging it in a circular motion during its attacks. It may also be based on a {{wp|javelin throw}}er. Similar to the knight example, its serious disposition and how it holds its leek over its shoulder is typical of the lone {{wp|samurai}} archetype in modern Japanese fiction; the leek thus could be a stand-in for the {{wp|ōdachi}} as well as the European Greatweapon, which are large traditional Japanese swords such that samurai carrying them had to haul them over their backs.
+
+====Name origin====
+Farfetch'd may be derived from ''far-fetched'', meaning ''unbelievable'', perhaps relating to Farfetch'd's rarity or the "far-fetched" theme of its Japanese name.
+
+Kamonegi may be a combination of 鴨 ''kamo'' (duck) and 葱 ''negi'' ({{wp|Welsh onion|spring onion}}) that forms the expression 鴨葱 ''kamo negi'', an abbreviation of the proverb 「鴨が葱を背負って来る」 ''kamo ga negi o shottekuru'' (literally "a duck comes bearing spring onions") that means "easy target" or "golden opportunity".
+
+==In other languages==
+{{Other languages|type=Normal|type2=Flying
+|ja=カモネギ ''Kamonegi''|jameaning=From 鴨 ''kamo'' (duck) and 葱 ''negi'' (spring onion), as well as the expression 鴨葱 ''kamo negi'' (easy target; golden opportunity)
+|fr=Canarticho|frmeaning=From ''canard'' (duck; hoax) and ''artichaut'' (artichoke)
+|es=Farfetch'd|esmeaning=Same as English name
+|de=Porenta|demeaning=From ''Porree'' (leek) and ''Ente'' (duck)
+|it=Farfetch'd|itmeaning=Same as English name
+|ko=파오리 ''Paori''|komeaning=From 파 ''pa'' (scallion) and 오리 ''ori'' (duck)
+|zh_cmn=大蔥鴨 / 大葱鸭 ''Dàcōngyā''|zh_cmnmeaning=From 大蔥 / 大葱 ''dàcōng'' (spring onion) and 鴨 / 鸭 ''yā'' (duck)
+|zh_yue=大蔥鴨 ''Daaihchūng'aap''{{tt|*|Games}}<br>火蔥鴨 ''Fóchūng'aap''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 大蔥 ''daaihchūng'' (spring onion) and 鴨 ''aap'' (duck)<br>From 火蔥 ''fóchūng'' (shallot) and 鴨 ''aap'' (duck)
+|pt_br=Farfetch'd|pt_brmeaning=Same as English name
+|hi=फ़ारफ़ेच ''Farfetch''|himeaning=Similar to English name
+|ru=Фарфетчд ''Farfetchd''|rumeaning=Transcription of English name
+|th=คาโมเนกิ ''Khamoneki''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+
+==See also==
+* [[Ash's Farfetch'd]]
+* [[Goh's Farfetch'd]]
+* [[Lancelot]]
+* [[Regional form]]
+* [[Weaponry in the Pokémon world]]
+
+==References==
+<references />
+
+==External links==
+{{Links/1|ndex=0083|name=Farfetch'd|url=farfetchd}}
+{{Galarian forms}}
+{{PokémonPrevNext/Head|type=Normal|type2=Flying}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0082|prev=Magneton|nextnum=0084|next=Doduo}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon that evolve through a unique method]]
+[[Category:Shadow Pokémon in Pokémon XD]]
+[[Category:Pokémon whose base stats changed in Generation VII]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Super Smash Bros. spirits]]
+
+[[de:Porenta]]
+[[es:Farfetch’d]]
+[[fr:Canarticho]]
+[[it:Farfetch'd]]
+[[ja:カモネギ]]
+[[zh:大葱鸭]]

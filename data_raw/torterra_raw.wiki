@@ -1,0 +1,684 @@
+{{PokémonPrevNext/Head|type=Grass|type2=Ground}}
+{{PokémonPrevNext/GO|species=Torterra}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0388|prev=Grotle|nextnum=0390|next=Chimchar|round=none}}
+{{PokémonPrevNext/Disambig|species=Torterra}}
+|}
+{{Pokémon Infobox
+|name=Torterra
+|jname=ドダイトス
+|jtranslit=Dodaitosu
+|tmname=Dodaitose
+|ndex=0389
+|typebox=1
+|type1=Grass
+|type2=Ground
+|category=Continent
+|height-ftin=7'03"
+|height-m=2.2
+|weight-lbs=683.4
+|weight-kg=310.0
+|abilityn=d
+|ability1=Overgrow
+|abilityd=Shell Armor
+|egggroupn=2
+|egggroup1=Monster
+|egggroup2=Grass
+|eggcycles=20
+|evtotal=3
+|evat=2
+|evde=1
+|expyield=236
+|oldexp=208
+|lv100exp=1,059,860
+|gendercode=31
+|color=Green
+|catchrate=45
+|body=08
+|generation=4
+|friendship=70
+}}
+'''Torterra''' ([[List of Japanese Pokémon names|Japanese]]: '''ドダイトス''' ''Dodaitose'') is a dual-type {{2t|Grass|Ground}} {{OBP|Pokémon|species}} introduced in [[Generation IV]].
+
+It [[Evolution|evolves]] from {{p|Grotle}} starting at [[level]] 32. It is the final form of {{p|Turtwig}}.
+
+==Biology==
+[[File:Pokécology Torterra.png|thumb|left|200px|Smaller Pokémon nesting on Torterra's shell<ref>[[Pokécology]] [https://www.shogakukan.co.jp/pr/pokecology/ official website] (Japanese)</ref>]]
+Torterra is a tall, bulky, quadrupedal {{OBP|Pokémon|species}} resembling a {{wp|tortoise}}, with a large shell covering its back. There is a single, oak-like tree and three triangular, stony extensions resembling mountain peaks on the top of the shell. There is a patch of brown, resembling soil, next to the tree. A white rim surrounds the shell and forms a diamond-shaped continuation on the front. Torterra's body appears sectioned, with the upper half being green and the lower half brown. Its mouth is jagged, which gives it the appearance of a snapping turtle. It also has a black nose. Its lower jaw is green and there are two large spikes protruding from its cheeks. Torterra's small, red eyes are encircled by a black ring. Its legs are thick and they have four toes each, which appear as if they are actually jagged stones. There are three toes on the front and one on the heel.
+
+Torterra's large and clean shell supports the lives of many small Pokémon, which occasionally gather and {{wp|commensalism|build their nests upon the shell}}. Some are even born and spend their entire lives there. Torterra migrates in groups, searching for clean water, creating the illusion of moving forests. However, it is typically immobile. Torterra is believed to possess unmatched physical strength. Ancient people believed the ground contained a gigantic Torterra living underneath. As mentioned in [[Sleep style|Sleep Style Dex]], Torterra has been observed experiencing a tickling sensation while it sleeps. It is believed that Torterra thinks that something is moving on its back.<ref>[[Sleep style|Sleep Style Dex]]</ref>
+
+===Evolution===
+Torterra evolves into {{p|Grotle}} and is the final form of {{p|Turtwig}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Grass
+|type2=Ground
+|pictype=art
+|no1=0387
+|name1=Turtwig
+|type1-1=Grass
+|evo1=
+|no2=0388
+|name2=Grotle
+|type1-2=Grass
+|evo2=
+|no3=0389
+|name3=Torterra
+|type1-3=Grass
+|type2-3=Ground}}
+</div>
+
+==Game data==
+
+=== NPC appearances ===
+
+==== In the core series ====
+
+* These notable Trainers all use Torterra:
+** If the player chose {{p|Piplup}}, the player's [[rival]], {{ga|Barry}}, will pick {{p|Turtwig}} in {{game|Diamond and Pearl|s}}, as well as {{game|Platinum}} and {{pkmn|Brilliant Diamond and Shining Pearl}}. This Turtwig will eventually evolve into Torterra. Additionally, in the {{si|Battle Tower}} in Brilliant Diamond and Shining Pearl, he may use a Torterra during a [[Double Battle]] with [[Palmer]] against the player, regardless of which Pokémon was chosen at the beginning of the game.
+** In Pokémon Platinum and Brilliant Diamond and Shining Pearl, [[Gardenia]] will use a Torterra in rematches during the post game. She will also use a Torterra during the [[Sinnoh Leaders Tournament]] of the [[Pokémon World Tournament]] in {{B2W2}}. Additionally, in the Battle Tower in Brilliant Diamond and Shining Pearl, she may use a Torterra during a Double Battle with [[Fantina]] against the player.
+** In Pokémon Platinum, [[Pokémon HeartGold and SoulSilver Versions|HeartGold, and SoulSilver]], during a Multi Battle challenge in the Battle Tower, one of the Pokémon that [[Cheryl]] can select to help the player is a Torterra.
+** {{ga|Lucas}}/{{ga|Dawn}} will use a Torterra, evolved from their Turtwig, in Pokémon Brilliant Diamond and Shining Pearl during post game battles against them, if the player chose {{P|Chimchar}}.
+** In {{g|Scarlet and Violet}}: [[The Indigo Disk]], [[Rika]] of the [[Paldea]] [[Elite Four]] will use a Torterra during rematches against her in the [[League Club Room]].
+
+===In the side series games===
+* In {{G|Battle Revolution}}, during the Masters Battle Set 1, [[Joe (Battle Revolution)|Joe]] will use a Torterra as part of his team.
+
+===Pokédex entries===
+{{Dex/Header|type=Grass|type2=Ground}}
+{{Dex/NA|gen=IV}}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=003|reg2=Johto}}
+{{Dex/Entry1|v=Diamond|entry=Small Pokémon occasionally gather on its unmoving back to begin building their nests.}}
+{{Dex/Entry1|v=Pearl|entry=Groups of this Pokémon migrating in search of water have been mistaken for "moving forests."}}
+{{Dex/Entry1|v=Platinum|entry=Some Pokémon are born on a <sc>Torterra</sc>'s back and spend their entire life there.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=Ancient people imagined that beneath the ground, a gigantic <sc>Torterra</sc> dwelled.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=Some Pokémon are born on a Torterra's back and spend their entire life there.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Some Pokémon are born on a Torterra's back and spend their entire life there.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Ancient people imagined that beneath the ground, a gigantic Torterra dwelled.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Small Pokémon occasionally gather on its unmoving back to begin building their nests.}}
+{{Dex/Entry1|v=Omega Ruby|t=fff|entry=Ancient people imagined that beneath the ground, a gigantic Torterra dwelled.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Small Pokémon occasionally gather on its unmoving back to begin building their nests.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|num4=003|reg5=Hisui|num5=132}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword and Shield]]}}
+{{Dex/Entry1|v=Brilliant Diamond|entry=Small Pokémon occasionally gather on its unmoving back to begin building their nests.}}
+{{Dex/Entry1|v=Shining Pearl|entry=Groups of this Pokémon migrating in search of water have been mistaken for moving forests.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=This remarkable, large-bodied Pokémon would serve beautifully as borrowed scenery for a garden, and its strength is peerless. Torterra roams the wilderness in search of clean water.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=193|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Ancient people imagined that beneath the ground dwelt a gigantic Torterra.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Some Pokémon are born on a Torterra’s back and spend their entire life there.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia (Dazzling)|num1=012}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=Ancient people imagined that beneath the ground dwelt a gigantic Torterra.}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{ground color dark}}; background:#{{grass color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{ground color dark}}; background:#{{grass color light}}; {{roundy|5px}};" | [[File:Pokédex Image Torterra SV Blueberry.png|x200px]]
+|-
+| Torterra in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Grass|type2=Ground}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Grotle}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Grotle}}}}
+{{Availability/Entry2/None|v=HeartGold|v2=SoulSilver}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2/None|v=Black|v2=White|area=[[Evolution|Evolve]] from the [[List of Pokémon Global Link promotions/Pokémon#Turtwig|Global Link event]] {{p|Turtwig}}}}
+{{Availability/Entry2/None|v=Black 2|v2=White 2|area=[[Evolution|Evolve]] from the [[List of Pokémon Global Link promotions/Pokémon#Turtwig|Global Link event]] {{p|Turtwig}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2/None|v=X|v2=Y}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Grotle}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Grotle}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Grotle}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Crimson Mirelands]]:''' [[Holm of Trials]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]], massive [[mass outbreak]]s}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>, [[#Poké Portal News|Poké Portal News]]}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Evolution|Evolve]] {{p|Grotle}}}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Grass|type2=Ground}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Mystifying Forest]] (1F-13F), {{OBP|Mystery Jungle|Explorers of Time, Darkness, and Sky}} (1F-29F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Mystifying Forest]] (1F-13F), [[Sky Peak Mountain Path|Sky Peak]] (1st Station Pass 1F-6th Station Pass 3F), {{OBP|Mystery Jungle|Explorers of Time, Darkness, and Sky}} (1F-29F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Vien Forest]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Silent Forest]] Advanced Mode A & S}}
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Meadow Zone]]}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Rand's House]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Desert: [[Sunny Seashore]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Adventure Area#Grab and Go!|Adventure Area: Grab and Go!]] <small>(Boss)</small>, [[Variety Battle#A Battle in the Tower|Variety Battle: A Battle in the Tower]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Mysterious Fountain#Stage 5|Mysterious Fountain: Stage 5]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dark Land#Boundless Prairie|Dark Land: Boundless Prairie]] <small>(Back Boss)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 24|Area 24: Stage 10]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Garchomp Sea]], [[Arceus Sea]], [[Garchomp Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Florio Nature Park]]<sup><span style="color:#3A546B;">Night</span></sup>, [[Secret Side Path]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Master 7)<br>[[Taupe Hollow]] (from Master 3)<br>[[Lapis Lakeside]] (from Master 1)<br>[[Greengrass Isle]]<sup>Expert</sup> (from Ultra 2)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Marron Trail|Marron Trail: Stage 690]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Evolution]]: {{sync|Dawn|Grotle}}<br>Mix [[sync pair scout]]: {{sync|Lucas|Torterra}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Grass|type2=Ground}}
+{{eventAvail|{{gameabbrev5|BWB2W2}}|Pokémon Center 15th Anniversary Torterra|Japanese|Japan|100|June 5 to 11, 2013;<br>July 3 to 7, 2013|link=List of local Japanese event Pokémon distributions in Generation V#Torterra}}
+|}
+
+=====[[Poké Portal News]]=====
+{{eventAvail/h|Tera Type|type=Grass|type2=Ground|lochide=yes}}
+{{eventAvail|{{gameabbrev9|SV}}|Torterra the Unrivaled|Ground|hide|100|November 15 to 17, 2024<br>November 22 to 24, 2024<br>March 13 to 19, 2026|link=Poké Portal News/2024#November 15 to 17, 2024 & November 22 to 24}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Grass|type2=Ground}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Sitrus Berry|35|King's Leaf|15|Exp. Candy L|100|Seed of Mastery|40}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Grass
+|type2=Ground
+|HP=      95
+|Attack= 109
+|Defense=105
+|SpAtk=   75
+|SpDef=   85
+|Speed=   56}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Grass
+|type2=Ground
+|Speed=1
+|SpeedMax=2
+|Power=5
+|PowerMax=5
+|Technique=3
+|TechniqueMax=3
+|Stamina=5
+|StaminaMax=5
+|Jump=2
+|JumpMax=2
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Grass
+|type2=Ground
+|Normal=  100
+|Fighting=100
+|Flying=  200
+|Poison=  100
+|Ground=   50
+|Rock=     50
+|Bug=     200
+|Ghost=   100
+|Steel=   100
+|Fire=    200
+|Water=   100
+|Grass=   100
+|Electric=  0
+|Psychic= 100
+|Ice=     400
+|Dragon=  100
+|Dark=    100
+|Fairy=   100
+|notes=yes
+|ground=yes
+|newelectric=½}}
+
+===Learnset===
+Torterra is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Torterra|Grass|Ground|4}}
+{{learnlist/level9|1|Wood Hammer|Grass|Physical|120|100|15||'''}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35||}}
+{{learnlist/level9|1|Withdraw|Water|Status|—|—|40||}}
+{{learnlist/level9|1|Absorb|Grass|Special|20|100|25||'''}}
+{{learnlist/level9|1|Razor Leaf|Grass|Physical|55|95|25||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Earthquake|Ground|Physical|100|100|10||'''}}
+{{learnlist/level9|17|Curse|Ghost|Status|—|—|10||}}
+{{learnlist/level9|22|Bite|Dark|Physical|60|100|25||}}
+{{learnlist/level9|27|Mega Drain|Grass|Special|40|100|15||'''}}
+{{learnlist/level9|33|Leech Seed|Grass|Status|—|90|10||}}
+{{learnlist/level9|39|Synthesis|Grass|Status|—|—|5||}}
+{{learnlist/level9|45|Crunch|Dark|Physical|80|100|15||}}
+{{learnlist/level9|51|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/level9|57|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/level9|63|Headlong Rush|Ground|Physical|120|100|5||'''}}
+{{learnlist/levelf/8|Torterra|Grass|Ground|4}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Torterra|Grass|Ground|4}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10||'''}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM033|Magical Leaf|Grass|Special|60|—|20||'''}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15||'''}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15||}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm9|TM051|Sandstorm|Rock|Status|—|—|10||}}
+{{learnlist/tm9|TM056|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15||}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM074|Reflect|Psychic|Status|—|—|20||}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30||}}
+{{learnlist/tm9|TM076|Rock Blast|Rock|Physical|25|90|10||}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10||}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM089|Body Press|Fighting|Physical|80|100|10||}}
+{{learnlist/tm9|TM099|Iron Head|Steel|Physical|80|100|15||}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15||}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15||}}
+{{learnlist/tm9|TM111|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm9|TM116|Stealth Rock|Rock|Status|—|—|20||}}
+{{learnlist/tm9|TM117|Hyper Voice|Normal|Special|90|100|10||}}
+{{learnlist/tm9|TM119|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tm9|TM121|Heavy Slam|Steel|Physical|—|100|10||}}
+{{learnlist/tm9|TM128|Amnesia|Psychic|Status|—|—|20||}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10||'''}}
+{{learnlist/tm9|TM137|Grassy Terrain|Grass|Status|—|—|10||}}
+{{learnlist/tm9|TM146|Grass Pledge|Grass|Special|80|100|10||'''}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||'''}}
+{{learnlist/tm9|TM150|Stone Edge|Rock|Physical|100|80|5||}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5||}}
+{{learnlist/tm9|TM155|Frenzy Plant|Grass|Special|150|90|5||'''}}
+{{learnlist/tm9|TM156|Outrage|Dragon|Physical|120|100|10||}}
+{{learnlist/tm9|TM159|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5||}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM172|Roar|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM176|Sand Tomb|Ground|Physical|35|85|15||'''}}
+{{learnlist/tm9|TM179|Smack Down|Rock|Physical|50|100|15||}}
+{{learnlist/tm9|TM186|High Horsepower|Ground|Physical|95|95|10||'''}}
+{{learnlist/tm9|TM194|Grassy Glide|Grass|Physical|55|100|20||'''}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM215|Scorching Sands|Ground|Special|70|100|10||'''}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tm9|TM225|Hard Press|Steel|Physical|—|100|10}}
+{{learnlist/tmf/9|Torterra|Grass|Ground|4}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Torterra|Grass|Ground|4}}
+{{learnlist/breed9|{{MSP/H|0191|Sunkern}}{{MSP/H|0192|Sunflora}}{{MSP/H|0712|Bergmite}}{{MSP/H|0713|Avalugg}}{{MSP/H|0713-Hisui|Avalugg}}|Double-Edge|Normal|Physical|120|100|15||}}
+{{learnlist/breed9|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0043|Oddish}}{{MSP/H|0044|Gloom}}{{MSP/H|0045|Vileplume}}{{MSP/H|0182|Bellossom}}{{MSP/H|0069|Bellsprout}}{{MSP/H|0070|Weepinbell}}{{MSP/H|0103|Exeggutor}}{{MSP/H|0103-Alola|Exeggutor}}{{MSP/H|0191|Sunkern}}{{MSP/H|0192|Sunflora}}{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0285|Shroomish}}{{MSP/H|0286|Breloom}}{{MSP/H|0331|Cacnea}}{{MSP/H|0332|Cacturne}}{{MSP/H|0357|Tropius}}{{MSP/H|0495|Snivy}}{{MSP/H|0496|Servine}}{{MSP/H|0497|Serperior}}{{MSP/H|0546|Cottonee}}{{MSP/H|0547|Whimsicott}}{{MSP/H|0590|Foongus}}{{MSP/H|0591|Amoonguss}}{{MSP/H|0708|Phantump}}{{MSP/H|0709|Trevenant}}{{MSP/H|0753|Fomantis}}{{MSP/H|0754|Lurantis}}{{MSP/H|0764|Comfey}}{{MSP/H|0841|Flapple}}{{MSP/H|0842|Appletun}}{{MSP/H|1011|Dipplin}}{{MSP/H|1019|Hydrapple}}{{MSP/H|0928|Smoliv}}{{MSP/H|0929|Dolliv}}{{MSP/H|0930|Arboliva}}{{MSP/H|0948|Toedscool}}{{MSP/H|0949|Toedscruel}}{{MSP/H|0951|Capsakid}}{{MSP/H|0952|Scovillain}}|Growth|Normal|Status|—|—|20||}}
+{{learnlist/breed9|{{MSP/H|0007|Squirtle}}{{MSP/H|0008|Wartortle}}{{MSP/H|0009|Blastoise}}|Shell Smash|Normal|Status|—|—|15}}
+{{learnlist/breed9|{{MSP/H|0071|Victreebel}}|Spit Up|Normal|Special|—|100|10||}}
+{{learnlist/breed9|{{MSP/H|0071|Victreebel}}{{MSP/H|0143|Snorlax}}|Stockpile|Normal|Status|—|—|20||}}
+{{learnlist/breed9|{{MSP/H|0158|Totodile}}{{MSP/H|0159|Croconaw}}{{MSP/H|0160|Feraligatr}}|Superpower|Fighting|Physical|120|100|5||}}
+{{learnlist/breed9|{{MSP/H|0071|Victreebel}}{{MSP/H|0143|Snorlax}}|Swallow|Normal|Status|—|—|10||}}
+{{learnlist/breed9|{{MSP/H|0158|Totodile}}{{MSP/H|0159|Croconaw}}{{MSP/H|0160|Feraligatr}}{{MSP/H|0246|Larvitar}}{{MSP/H|0247|Pupitar}}{{MSP/H|0248|Tyranitar}}|Thrash|Normal|Physical|120|100|10||}}
+{{learnlist/breed9|{{MSP/H|0270|Lotad}}|Tickle|Normal|Status|—|100|20|*|}}
+{{learnlist/breed9|{{MSP/H|0357|Tropius}}{{MSP/H|0411|Bastiodon}}{{MSP/H|0713|Avalugg}}{{MSP/H|0713-Hisui|Avalugg}}|Wide Guard|Rock|Status|—|—|10||}}
+{{learnlist/breed9|{{MSP/H|0001|Bulbasaur}}{{MSP/H|0002|Ivysaur}}{{MSP/H|0003|Venusaur}}{{MSP/H|0102|Exeggcute}}{{MSP/H|0103|Exeggutor}}{{MSP/H|0103-Alola|Exeggutor}}{{MSP/H|0191|Sunkern}}{{MSP/H|0192|Sunflora}}{{MSP/H|0286|Breloom}}{{MSP/H|0906|Sprigatito}}{{MSP/H|0907|Floragato}}{{MSP/H|0908|Meowscarada}}{{MSP/H|0952|Scovillain}}|Worry Seed|Grass|Status|—|100|10||}}
+{{learnlist/breedf/9|Torterra|Grass|Ground|4}}
+
+====By a prior [[Evolution]]====
+{{Learnlist/prevoh/9|Torterra|Grass|Ground|4}}
+{{Learnlist/prevo8null}}
+{{Learnlist/prevof/9|Torterra|Grass|Ground|4}}
+
+===Side game data===
+{{Spindata/Head|type=Grass|type2=Ground}}
+{{Spindata/MDTDS|col=6|type=Grass|ndex=389
+|body=1
+|rate=-12
+|IQ=E
+}}
+|-
+{{Spindata/PSMD|col=6|type=Grass|ndex=389
+|coset=1
+|conto={{p|Turtwig}}, {{p|Infernape}}, {{p|Empoleon}}
+|recruitment=Talk to in [[Serene Village]] or [[Lively Town]]
+|P1=We live with the forest and move as slowly as the forest.
+|P2=Oh no... I'm losing the power of the forest...
+|protag=1
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Grass
+|group=Grass
+|assist=Grass
+|field=Tackle
+|fieldpower=4
+|num=054
+|browser=It attacks by scattering leaves and shooting seeds.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Grass
+|group=Grass
+|assist=Grass
+|field=Tackle
+|fieldpower=4
+|past=NA
+|num=141
+|browser=It shoots leaves and grows vines to attack.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Grass
+|att=3
+|def=4
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Grass
+|att=3
+|def=4
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Grass|ndex=389
+|walk=1.11
+|hp=58
+|attack=80
+|defense=58
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Grass|ndex=389
+|Pad=Torterra came to see the [[Meadow Zone]]. His favorite Attraction is {{DL|Attraction (PokéPark)|Rhyperior's Bumper Burn}}!
+}}
+|-
+{{Spindata/Picross|col=6|type=Grass|pokemon=Torterra
+|skill=Auto Fix
+|maxsize=15
+|rank=Expert
+|activation=Automatic
+|recovery=01:00
+|effect=It automatically fixes squares when you incorrectly fill them in.
+|squares=15
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Grass|ndex=389
+|power=3
+|skill=True Strength
+|skilldesc=Increases damage dealt when energy levels are half or less.
+}}
+{{Spindata/Shuffle|col=3|type=Grass|ndex=389|num=358
+|min=70
+|max=110
+|raisemaxlevel=5
+|skill=Cross Attack+
+|skilldesc=Deals even more damage when making a + shaped match.
+|amelia=2
+}}
+|-
+{{Spindata/GO
+| col = 6
+| type = Grass
+| ndex = 0389
+| hatch = N/A
+| buddy = 3
+| candy = Turtwig
+| evolution = N/A
+| stamina = 216
+| attack = 202
+| defense = 188
+| fast = {{m|Bite}}, {{m|Razor Leaf}}, {{m|Mud-Slap}}{{tt|*|From September 2, 2025 onward}}
+| special = {{m|Stone Edge}}, {{m|Solar Beam}}, {{m|Earthquake}}, {{m|Sand Tomb}}{{tt|*|From December 11, 2019 onward}}, {{m|Frenzy Plant}}{{tt|†|Event-exclusive from Turtwig Community Day}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Grass|ndex=389|pdex=019
+|dex=Torterra live in groups deep in the forest. Small Pokémon seem to feel safe on their broad backs, which are densely covered with trees and other plant life.}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0389
+|sleeptype=Slumbering
+|type=Ground
+|dexentry=Small Pokémon sometimes live on Torterra's large, sturdy back. At times, while sleeping, Torterra seems to have a ticklish sensation. Maybe it feels something moving on its back.
+|sleepstyle1=Robust Sleep
+|sleepstyle2=Foot Stomp Sleep
+|sleepstyle3=Back-Nesting Sleep
+|friendpoints=20
+|specialty=Skills
+|candyNum=<!--N/A-->
+|pokemon=<!--N/A-->
+|evolution=<!--N/A-->
+|berry=Figy
+|ingredient1=Tasty Mushroom
+|ingredient2=Soft Potato
+|ingredient3=Warming Ginger
+|carrylimit=17
+|skillname=Energy for Everyone S
+|skilldesc=Restores 5 Energy to each helper Pokémon on your team.
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Grass
+|type2=Ground
+|ndex=0389
+|dex=Dazzling
+|pokodex=012
+|specialty1=Grow
+|specialty2=Bulldoze
+|habitatdex=Dazzling
+|habitat1=016
+|habitat1name=Wabi-sabi zone
+|idealhabitat=Humid
+|flavor=Dry
+|favorite1=Lots of nature
+|favorite2=Wooden stuff
+|favorite3=Lots of dirt
+|favorite4=Lots of water
+|favorite5=Construction
+}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Grass
+|type2=Ground
+|pictype=art
+|no1=0387
+|name1=Turtwig
+|type1-1=Grass
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 18}}
+|no2=0388
+|name2=Grotle
+|type1-2=Grass
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 32}}
+|no3=0389
+|name3=Torterra
+|type1-3=Grass
+|type2-3=Ground}}
+
+===Sprites===
+{{Spritebox/Header|type=Grass|type2=Ground}}
+{{Spritebox/NA|gen=IV}}
+{{Spritebox/4|ndex=389}}
+{{Spritebox/5|ndex=389|no_v2=y}}
+{{Spritebox/6|ndex=389|crop=108}}
+{{Spritebox/7|ndex=389|crop=112}}
+{{Spritebox/8/LA|ndex=389|LAcrop=174}}
+<!--{{Spritebox/9|ndex=0389}}-->
+{{Spritebox/HOME|ndex=0389}}
+{{Spritebox/Footer|389|Torterra}}
+
+====Other sprites====
+{| style="margin:auto; text-align:center; font-size: 80%; {{roundy|20px}} border: 2px solid #{{ground color dark}}; background: #{{grass color}};"
+|-
+| style="{{roundy|25px}} border: 2px solid #{{ground color dark}}; background: #{{grass color light}}; width:160px"| [[File:Spr 4p Torterra intro.png]]
+|-
+| Platinum intro sprite
+|}
+
+==In animation==
+[[File:Ash Torterra.png|thumb|250px|Torterra in {{aniseries|JN}}]]
+===Major appearances===
+====[[Paul's Torterra]]====
+Torterra made its animated series debut in ''[[DP040|Top-Down Training!]]'', where it was revealed to be [[Paul]]'s [[first partner Pokémon]]. It later helped [[Ash's Grotle]] cope with his reduced {{stat|speed}} in ''[[DP100|Aiding the Enemy!]]''.
+
+====[[Ash's Torterra]]====
+{{Ash}}'s Grotle evolved into Torterra in ''[[DP166|The Fleeing Tower of Sunyshore!]]'', during a battle against {{TRT}}.
+
+====Other====
+Torterra debuted in ''[[M10|The Rise of Darkrai]]'', under the ownership of a {{pkmn|Coordinator}} named [[Maury]]. It battled against [[Ash's Pikachu]], and also tried to stop {{OBP|Darkrai|M10}}. It was later used in the [[Contest Battle|Battle Stage]] of the {{to|Alamos}} {{pkmn|Contest}}, where it faced off against {{OBP|Kai|M10}}'s {{p|Empoleon}}.
+
+===Minor appearances===
+A Torterra appeared in ''[[JN058|Eyes on the Goal!]]'', under the ownership of the [[Shell Sage]].
+
+Three Torterra appeared in ''[[HZ085|The Pokémon Paradise of Laqua!]]'', among the Pokémon living in [[Laqua]].
+
+A Torterra appeared in ''[[HZ089|Where the Adventure Leads]]''.
+
+Two Torterra appeared in ''[[HZ136|Stellar Finale]]'', during a flashback.
+
+===Pokédex entries===
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP040|Torterra|Ash's Pokédex|Torterra, the Continent Pokémon. Torterra is the final evolved form of {{p|Turtwig}}. Sometimes small Pokémon will gather to make their nests on Torterra's back.}}
+{{Animedexbody|DP166|Torterra|Dawn's Pokédex|Torterra, the Continent Pokémon. Its large back and sanitary nature offer an ideal place for smaller Pokémon to build their nests.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+
+==In the manga==
+[[File:Tru Torterra.png|thumb|230px|Torterra in [[Pokémon Adventures]]]]
+===Pocket Monsters DP===
+A Torterra appeared in [[PMDP07]].
+
+===Pokémon Adventures===
+{{main|Tru}}
+In ''[[PS359|Stunning Staravia & Stinky Skuntank II]]'', {{adv|Diamond}}'s {{p|Grotle}}, [[nickname]]d [[Tru]], evolved into a Torterra in [[Veilstone City]] alongside {{adv|Pearl}}'s [[Chimler]].
+
+===Pokémon Diamond and Pearl Adventure!===
+Torterra is the final form of {{OBP|Jun|DPA}}'s [[first partner Pokémon]], {{p|Turtwig}}. It made its debut in this form in ''[[DPA24|Hareta's Heart's Desire]]''.
+{{-}}
+
+==In the TCG==
+{{main|Torterra (TCG)}}
+
+==Other appearances==
+[[File:Torterra Detective Pikachu.jpeg|thumb|250px|Torterra in {{DetPikMov}}]]
+==={{DetPikMov}}===
+Multiple Torterra appeared in {{DetPikMov}}. They were genetically modified by scientists at the [[Pokémon Comprehensive Laboratory|PCL]] for their growing. Many normal-sized Torterra live in the facility, but [[Giant Pokémon|gigantic ones]], who are as big as mountains, lay dormant nearby.
+{{-}}
+
+==Trivia==
+* Torterra shares its {{pkmn|category}} with {{p|Groudon}}. They are both known as the Continent Pokémon.
+* Torterra's {{stat|Speed}} stat of 56 is the lowest base stat of any fully evolved first partner Pokémon, excluding [[Mega Evolution]].
+* When walking to the right in [[Amity Square]] in {{game|Platinum}}, Torterra's sprite erroneously shows its left side.
+
+===Origin===
+{{Bulbanews|On the Origin of Species: Turtwig, Grotle and Torterra}}
+Torterra appears to be based on a {{wp|Chelydridae|snapping turtle}} and an {{wp|Ankylosauria|ankylosaur}}, which is an armored dinosaur. Its large features and spikes may also be inspired by extinct ''{{wp|Meiolania}}'' and ''{{wp|Proganochelys}}'' turtles. In concept, it may be based on the {{wp|World Turtle}} from various mythologies that carried the world upon its back.
+
+====Name origin====
+Torterra may be a combination of ''{{wp|tortoise}}'' and ''[[wiktionary:terra|terra]]'' (Latin for "earth").
+
+Dodaitose may be a combination of [[wiktionary:土#Japanese|土]] ''do'' (earth or ground), [[wiktionary:大#Japanese|大]] ''dai'' (large), [[wiktionary:土台#Noun|土台]] ''dodai'' ({{wp|Foundation (engineering)|foundation}}), and ''tortoise''.
+
+==In other languages==
+{{Other languages|type=Grass|type2=Ground
+|ja=ドダイトス ''Dodaitose''|jameaning=From 土 ''do'' (earth, ground), 大 ''dai'' (large), 土台 ''dodai'' (foundation), and ''tortoise''
+|fr=Torterra|frmeaning=Same as English name
+|es=Torterra|esmeaning=Same as English name
+|de=Chelterrar|demeaning=From the genus ''{{wp|Chelonia}}'' and ''terra'' (Latin for "earth")
+|it=Torterra|itmeaning=Same as English name
+|ko=토대부기 ''Todaibugi''|komeaning=From 토 (土) ''to'' (earth, ground), 대 (大) ''dae'' (large), 토대 (土臺) ''todae'' (foundation), and 거북이 ''geobugi'' (turtle)
+|zh_cmn=土台龜 / 土台龟 ''Tǔtáiguī''|zh_cmnmeaning=From 土 ''tǔ'' (earth, ground), 台 ''tái'' (terrace), and 龜 / 龟 ''guī'' (turtle)
+|zh_yue=土台龜 ''Tóutòihgwāi''|zh_yuemeaning=From 土 ''tóu'' (earth, ground), 台 ''tòih'' (terrace), and 龜 ''gwāi'' (turtle)
+|pt_br=Torterra|pt_brmeaning=Same as English name
+|el=Τορτέρα ''Tortéra''|elmeaning=Transcription of English name
+|hi=धराटॉइस ''Dharatoise''|himeaning=From धरातल ''dharatal'' (earth/surface) or धरती ''dharti'' (earth) and ''tortoise''
+|th=โดไดโทส ''Dodaithot''|thmeaning=Transcription of Japanese name
+|bg=Тортера ''Torterra''|bgmeaning=Transcription of English name
+}}
+{{left clear}}
+
+==Related articles==
+* [[Ash's Torterra]]
+* [[Paul's Torterra]]
+* [[Tru]]
+* [[First partner Pokémon]]
+
+==References==
+<references/>
+
+==External links==
+{{Links/4|ndex=0389|name=Torterra|url=torterra}}
+
+{{PokémonPrevNext/Head|type=Grass|type2=Ground}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0388|prev=Grotle|nextnum=0390|next=Chimchar}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Lental Photodex]]
+
+
+[[de:Chelterrar]]
+[[es:Torterra]]
+[[fr:Torterra]]
+[[it:Torterra]]
+[[ja:ドダイトス]]
+[[zh:土台龟]]

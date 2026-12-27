@@ -1,0 +1,433 @@
+{{PokémonPrevNext/Head|type=Fairy}}
+{{PokémonPrevNext/GO|species=Milcery}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=0867|prev=Runerigus|nextnum=0869|next=Alcremie|round=none}}
+{{PokémonPrevNext/Disambig|species=Milcery}}
+|}
+{{Pokémon Infobox
+|name=Milcery
+|jname=マホミル
+|jtranslit=Mahomiru
+|tmname=Mahomil
+|ndex=0868
+|type1=Fairy
+|category=Cream
+|height-ftin=0'08"
+|height-m=0.2
+|weight-lbs=0.7
+|weight-kg=0.3
+|abilityn=d
+|ability1=Sweet Veil
+|abilityd=Aroma Veil
+|egggroupn=2
+|egggroup1=Fairy
+|egggroup2=Amorphous
+|eggcycles=20
+|evtotal=1
+|evsd=1
+|expyield=54
+|lv100exp=1,000,000
+|gendercode=254
+|color=White
+|catchrate=200
+|body=01
+|generation=8
+|friendship=50
+}}
+'''Milcery''' ([[List of Japanese Pokémon names|Japanese]]: '''マホミル''' ''Mahomil'') is a {{type|Fairy}} {{OBP|Pokémon|species}} introduced in [[Generation VIII]].
+
+It [[Evolution|evolves]] into {{p|Alcremie}} while holding a [[Sweet]] when the {{player}} spins and strikes a pose or gets dizzy. The [[Alcremie (Pokémon)#Form data|form]] it evolves into depends on the {{DL|Time|Time-based Evolutions|time}} of day, the length of the spin, and whether the Trainer was spinning clockwise or counterclockwise. Its appearance is further determined by the type of Sweet that is held.
+
+<!--Do NOT change the order of the forms, this is the official order.-->
+Milcery evolves into:
+* '''Vanilla Cream''' Alcremie after spinning clockwise for less than 5 seconds during the day.
+* '''Ruby Cream''' Alcremie after spinning counterclockwise for less than 5 seconds during the day.
+* '''Matcha Cream''' Alcremie after spinning clockwise for less than 5 seconds at night.
+* '''Mint Cream''' Alcremie after spinning counterclockwise for more than 5 seconds at night.
+* '''Lemon Cream''' Alcremie after spinning clockwise for more than 5 seconds at night.
+* '''Salted Cream''' Alcremie after spinning counterclockwise for less than 5 seconds at night.
+* '''Ruby Swirl''' Alcremie after spinning counterclockwise for more than 5 seconds during the day.
+* '''Caramel Swirl''' Alcremie after spinning clockwise for more than 5 seconds during the day.
+* '''Rainbow Swirl''' Alcremie after spinning in either direction for more than 10 seconds during the evening.
+(Refer to [[#Evolution data|Game data&rarr;Evolution data]] for more details.)
+
+==Biology==
+Milcery is a small cream-colored {{OBP|Pokémon|species}} that resembles a splash of milk. It has a droplet-shaped body composed of cream, with two arms and a crown of six protrusions. These protrusions are made out of that same cream with droplets constantly jumping from them. It has completely white eyes. 
+
+Milcery is born from sweet-smelling particles in the air. When a Milcery absorbs sweet aromas, its body begins to swell. Milcery will start to deflate when its energy level begins to drop. When Milcery is attacked, it will tackle the foe first before covering them in cream. Once the opponent is either blinded or astonished by delicious cream, Milcery will then flee. It is rumored that patisseries visited by Milcery are guaranteed success and good fortune. It is a female-only species.
+
+===Evolution===
+Milcery evolves into one of nine forms of {{p|Alcremie}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{evobox-2
+|type1=Fairy
+|pictype=art
+|no1=0868
+|name1=Milcery
+|type1-1=Fairy
+|evo1=
+|no2=0869
+|name2=Alcremie
+|type1-2=Fairy}}</div>
+
+Alcremie's flavor and color are wildly variable and dependent on the time of day, slight vibrations, direction, and duration for which it was swirled while it was a Milcery.
+
+{| style="margin:auto; text-align:center; font-size:80%; background: #{{fairy color}}; {{roundy|10px}} border: 3px solid #{{fairy color dark}}"
+|-
+| Vanilla Cream
+| Ruby Cream
+| Matcha Cream
+| Mint Cream
+| Lemon Cream
+| Salted Cream
+| Ruby Swirl
+| Caramel Swirl
+| Rainbow Swirl
+|-
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869RuC.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869MaC.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869MiC.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869LeC.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869SaC.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869RuS.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869CaS.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869RaS.png|100px]]
+|-
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|
+|-
+| colspan=9 | Each form has seven further minor forms.<br>For more details on Alcremie's appearance, see its {{color2|000|Alcremie (Pokémon)#Form data|forms}} section 
+|}
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Fairy}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=185|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=This Pokémon was born from sweet-smelling particles in the air. Its body is made of cream.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=They say that any patisserie visited by Milcery is guaranteed success and good fortune.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=42|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=The more sweet aromas it absorbs, the more its body swells. Milcery will deflate when its energy level drops.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=When attacked, it tackles its foe and covers them in cream. With its foe either blinded or astonished by deliciousness, Milcery flees.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia (Dazzling)|num1=018}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=This Pokémon was born from sweet-smelling particles in the air. Its body is made of cream.}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{fairy color dark}}; background:#{{fairy color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{fairy color light}}; background:#{{fairy color light}} | [[File:Pokédex Image Milcery SV Blueberry.png|x200px]]
+|-
+| Milcery in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Fairy}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Route]] {{rtn|4|Galar}}, [[Bridge Field]], [[Giant's Mirror]]<br>[[Bridge Field/Dens|Bridge Field]], [[Lake of Outrage/Dens|Lake of Outrage]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 3.0.0+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Chargestone Cavern]], [[Polar Biome]]<br>[[Tera Raid Battle]]s ({{DL|List of 2★ Tera Raid Battles (Blueberry Academy)|Milcery|2★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+<!--====In side games====-->
+
+====In events====
+{{eventAvail/h|Region|type=Fairy}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Japan Pokémon Center Birthday Milcery|All|Japan|5|November 1, 2020 to January 31, 2022|link=List of event Pokémon distributions in Pokémon Sword and Shield#Japan Pokémon Center Birthday Milcery}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Singapore Pokémon Center Birthday Milcery|All|Singapore|5|November 6, 2020 to January 31, 2022|link=List of event Pokémon distributions in Pokémon Sword and Shield#Singapore Pokémon Center Birthday Milcery}}
+|}
+
+=====[[Poké Portal News]]=====
+{{eventAvail/h|Tera Type|type=Fairy|lochide=yes}}
+{{eventAvail|{{gameabbrev9|SV}}|Milcery Spotlight|Various|hide|75|February 14 to 16, 2025|link=Poké Portal News/2025#February 14 to 16, 2025}}
+|}
+
+===Held items===
+{{HeldItems
+|type=Fairy
+|event1=Ribbon Sweet|event1type=None|event1rar=100
+|event2=Star Sweet|event2type=None|event2rar=100
+}}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Fairy
+|HP=45
+|Attack=40
+|Defense=40
+|SpAtk=50
+|SpDef=61
+|Speed=34
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Fairy
+|Normal=100
+|Fighting=50
+|Flying=100
+|Poison=200
+|Ground=100
+|Rock=100
+|Bug=50
+|Ghost=100
+|Steel=200
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=0
+|Dark=50
+|Fairy=100
+|notes=yes
+|fairy=yes
+|newdragon=1
+}}
+
+===Learnset===
+Milcery is available in {{pkmn|Scarlet and Violet}} Version 3.0.0+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Milcery|Fairy|Fairy|8}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|1|Aromatic Mist|Fairy|Status|—|—|20}}
+{{learnlist/level9|5|Sweet Kiss|Fairy|Status|—|75|10}}
+{{learnlist/level9|10|Sweet Scent|Normal|Status|—|100|20}}
+{{learnlist/level9|15|Draining Kiss|Fairy|Special|50|100|10||'''}}
+{{learnlist/level9|20|Charm|Fairy|Status|—|100|20}}
+{{learnlist/level9|25|Attract|Normal|Status|—|100|15}}
+{{learnlist/level9|30|Acid Armor|Poison|Status|—|—|20}}
+{{learnlist/level9|35|Dazzling Gleam|Fairy|Special|80|100|10||'''}}
+{{learnlist/level9|40|Recover|Normal|Status|—|—|5}}
+{{learnlist/level9|45|Misty Terrain|Fairy|Status|—|—|10}}
+{{learnlist/level9|50|Entrainment|Normal|Status|—|100|15}}
+{{learnlist/levelf/9|Milcery|Fairy|Fairy|8}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Milcery|Fairy|Fairy|8}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM037|Draining Kiss|Fairy|Special|50|100|10||'''}}
+{{learnlist/tm9|TM041|Stored Power|Psychic|Special|20|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM079|Dazzling Gleam|Fairy|Special|80|100|10||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM139|Misty Terrain|Fairy|Status|—|—|10}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tmf/9|Milcery|Fairy|Fairy|8}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Milcery|Fairy|Fairy|8}}
+{{learnlist/breed9|{{MSP/H|0778|Mimikyu}}|Baby-Doll Eyes|Fairy|Status|—|100|30|grid=8}}
+{{learnlist/breed9|{{MSP/H|0209|Snubbull}}{{MSP/H|0210|Granbull}}{{MSP/H|0311|Plusle}}{{MSP/H|0312|Minun}}{{MSP/H|0417|Pachirisu}}{{MSP/H|0876|Indeedee}}{{MSP/H|0886|Drakloak}}{{MSP/H|0887|Dragapult}}|Last Resort|Normal|Physical|140|100|5|grid=8}}
+{{learnlist/breedf/9|Milcery|Fairy|Fairy|8}}
+
+===Side game data===
+{{Spindata/Head|type=Fairy}}
+{{Spindata/GO|col=6|type=Fairy|ndex=0868
+|hatch=N/A
+|buddy=3
+|candy=Milcery
+|evocandy=50
+|stamina=128
+|attack=90
+|defense=97
+|fast={{m|Charm}}, {{m|Tackle}}
+|special={{m|Dazzling Gleam}}
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Fairy
+|ndex=0868
+|dex=Dazzling
+|pokodex=018
+|specialty1=Litter
+|habitatdex=Dazzling
+|habitat1=017
+|habitat1name=Sweets overload
+|idealhabitat=Bright
+|flavor=Sweet
+|favorite1=Cute stuff
+|favorite2=Soft stuff
+|favorite3=Shiny stuff
+|favorite4=Looks like food
+|favorite5=Glass stuff
+}}
+|}
+
+===Evolution data===
+Milcery [[Evolution|evolves]] into {{p|Alcremie}} while holding a [[Sweet]] when the {{player}} spins and strikes a pose (in {{g|Sword and Shield}}) or gets dizzy (in {{g|Scarlet and Violet}}). The {{fd|Alcremie|form}} it evolves into depends on the {{DL|Time|Time-based Evolutions|time}} of day, the length of the spin, and whether the Trainer was spinning clockwise or counterclockwise. Its appearance is further determined by the type of Sweet that is held.
+
+<!--Do NOT change the order of the forms, this is the official order.-->
+Milcery evolves into:
+* Vanilla Cream Alcremie after spinning clockwise for less than 5 seconds during the day.
+* Ruby Cream Alcremie after spinning counterclockwise for less than 5 seconds during the day.
+* Matcha Cream Alcremie after spinning clockwise for less than 5 seconds at night.
+* Mint Cream Alcremie after spinning counterclockwise for more than 5 seconds at night.
+* Lemon Cream Alcremie after spinning clockwise for more than 5 seconds at night.
+* Salted Cream Alcremie after spinning counterclockwise for less than 5 seconds at night.
+* Ruby Swirl Alcremie after spinning counterclockwise for more than 5 seconds during the day.
+* Caramel Swirl Alcremie after spinning clockwise for more than 5 seconds during the day.
+* Rainbow Swirl Alcremie after spinning in either direction for more than 10 seconds during the evening (between 7:00 and 7:59PM in real time in {{g|Sword and Shield}}).
+<br>
+{{evobox-2
+|type1=Fairy
+|pictype=art
+|no1=0868
+|name1=Milcery
+|type1-1=Fairy
+|evo1={{bag/s|Strawberry Sweet|SV}}{{bag/s|Berry Sweet|SV}}{{bag/s|Love Sweet|SV}}{{bag/s|Star Sweet|SV}}<br>{{bag/s|Clover Sweet|SV}}{{bag/s|Flower Sweet|SV}}{{bag/s|Ribbon Sweet|SV}}<br>Spin<br>holding a {{color2|000|Sweet}}
+|no2=0869
+|name2=Alcremie
+|type1-2=Fairy}}
+
+{| style="margin:auto; text-align:center; font-size:80%; background: #{{fairy color}}; {{roundy|10px}} border: 3px solid #{{fairy color dark}}"
+|-
+| Vanilla Cream
+| Ruby Cream
+| Matcha Cream
+| Mint Cream
+| Lemon Cream
+| Salted Cream
+| Ruby Swirl
+| Caramel Swirl
+| Rainbow Swirl
+|-
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869RuC.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869MaC.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869MiC.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869LeC.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869SaC.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869RuS.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869CaS.png|100px]]
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{fairy color light}}; width:96px; height:96px"| [[File:HOME0869RaS.png|100px]]
+|-
+| Spin clockwise for less than 5 seconds during the {{color2|000|Time|day}}.
+| Spin counterclockwise for less than 5 seconds during the {{color2|000|Time|day}}.
+| Spin clockwise for less than 5 seconds at {{color2|000|Time|night}}.
+| Spin counterclockwise for more than 5 seconds at {{color2|000|Time|night}}.
+| Spin clockwise for more than 5 seconds at {{color2|000|Time|night}}.
+| Spin counterclockwise for less than 5 seconds at {{color2|000|Time|night}}.
+| Spin counterclockwise for more than 5 seconds during the {{color2|000|Time|day}}.
+| Spin clockwise for more than 5 seconds during the {{color2|000|Time|day}}.
+| Spin in either direction for more than 10 seconds during the {{color2|000|Time|evening}}.
+|-
+| colspan=9 | Each form has seven further minor forms based on the {{color2|000|Evolution item|Sweet}} used to evolve it.<br>For more details on Alcremie's appearance, see its {{color2|000|Alcremie (Pokémon)#Form data|forms}} section
+|}
+
+===Sprites===
+{{Spritebox/Header|type=Fairy}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8|ndex=868}}
+<!--{{Spritebox/9|ndex=0868}}-->
+{{Spritebox/HOME|ndex=0868}}
+{{Spritebox/Footer|868|Milcery}}
+
+==In animation==
+===Main series===
+[[File:Murdock Milcery.png|thumb|250px|Milcery in {{aniseries|HZ}}]]
+====Major appearances====
+====[[Murdock's Milcery]]====
+[[Murdock]]'s Alcremie appeared as a Milcery in ''[[HZ019|The Bittersweet Truth]]'' during a flashback where she was shown evolving.
+
+=====Other=====
+Milcery debuted in ''[[JN082|The Sweet Taste of Battle!]]'', where [[List of Goh's Pokémon#Alcremie|one]] was {{pkmn2|caught}} by [[Goh]]. She evolved into a {{DL|List of Pokémon with form differences|Vanilla Cream}} {{p|Alcremie}} almost immediately afterwards when he placed a [[Strawberry Sweet]] on her and spun her around.
+
+====Minor appearances====
+
+====Pokédex entries====
+{{Animedexheader|Galar}}
+{{Animedexbody|JN082|Milcery|Goh's Rotom Phone|Milcery, the Cream Pokémon. A {{t|Fairy}} type. Milcery's body is made of cream, cream that forms when sweet-smelling particles travel on the wind and gather together.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===Pokémon: Twilight Wings===
+A Milcery appeared in ''[[TW04|Early-Evening Waves]]'', under the ownership of a {{tc|Café Master}}. She and an Alcremie assisted him in the [[Battle Café]].
+
+==In the manga==
+[[File:Rampaging Dynamax Pokémon Adventures.png|thumb|250px|Milcery in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+A [[Dynamax]]ed Milcery appeared in ''[[PASS27|Shock!! Chairman Rose's Plan]]'' during the [[Darkest Day]].
+{{-}}
+
+==In the TCG==
+{{main|Milcery (TCG)}}
+==Trivia==
+
+===Origin===
+Milcery appears to be based on a drop of milk or a blob of cream.
+
+====Name origin====
+Milcery may be a combination of ''milk'' and ''sorcery''.
+
+Mahomil may be a combination of 魔法 ''mahō'' (magic) and ''milk''.
+
+==In other languages==
+{{Other languages|type=Fairy|type2=Fairy
+|ja=マホミル ''Mahomil''|jameaning=From 魔法 ''mahō'' (magic) and ''milk''
+|fr=Crèmy|frmeaning=From ''{{wp|Whipped cream#Crème Chantilly|crème Chantilly}}'' and ''baby''
+|es=Milcery|esmeaning=Same as English name
+|de=Hokumil|demeaning=From ''{{wp|Hocus pocus (magic)|Hokuspokus}}'' and ''Milch'' (milk)
+|it=Milcery|itmeaning=Same as English name
+|ko=마빌크 ''Mabilk''|komeaning=From 마법 ''mabeop'' (magic) and ''milk''
+|zh_cmn=小仙奶 ''Xiǎoxiānnǎi''|zh_cmnmeaning=From 小仙子 ''xiǎoxiānzi'' (fairy) and 鮮奶 / 鲜奶 ''xiānnǎi'' (fresh milk)
+|zh_yue=小仙奶 ''Síusīnnáaih''|zh_yuemeaning=From 小仙子 ''síusīnjí'' (fairy) and 鮮奶 ''sīnnáaih'' (fresh milk)
+|pt_br=Milcery|pt_brmeaning=Same as English name
+|hi=मैजीशीर ''Magisheer''|himeaning=From ''magic'' and शीर ''śhīr'' (uncommon word for milk)
+|th=มาโฮมิล ''Mahomin''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Murdock's Milcery]]
+<!--==References==
+<references/>-->
+
+==External links==
+{{Links/8|ndex=0868|name=Milcery|url=milcery}}
+{{PokémonPrevNext/Head|type=Fairy}}
+{{PokémonPrevNext/Pokémon|type=Fairy|prevnum=0867|prev=Runerigus|nextnum=0869|next=Alcremie}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon that evolve through a unique method]]
+[[Category:Pokémon that evolve through held items]]
+[[Category:Pokémon that evolve based on time]]
+
+[[de:Hokumil]]
+[[es:Milcery]]
+[[fr:Crèmy]]
+[[it:Milcery]]
+[[ja:マホミル]]
+[[zh:小仙奶]]

@@ -1,0 +1,435 @@
+{{PokémonPrevNext/Head|type=Electric|type2=Normal}}
+{{PokémonPrevNext/GO|species=Heliolisk}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0694|prev=Helioptile|nextnum=0696|next=Tyrunt|round=none}}
+{{PokémonPrevNext/Disambig|species=Heliolisk}}
+|}
+{{Pokémon Infobox
+|name=Heliolisk
+|jname=エレザード
+|tmname=Elezard
+|jtranslit=Erezādo
+|category=Generator
+|typebox=1
+|type1=Electric
+|type2=Normal
+|abilityn=d
+|ability1=Dry Skin
+|ability2=Sand Veil
+|abilityd=Solar Power
+|ndex=0695
+|height-ftin=3'03"
+|height-m=1.0
+|weight-lbs=46.3
+|weight-kg=21.0
+|egggroupn=1
+|egggroup1=Monster
+|egggroup2=Dragon
+|eggcycles=20
+|lv100exp=1,000,000
+|gendercode=127
+|expyield=168
+|evtotal=2
+|evsp=1
+|evsa=1
+|color=Yellow
+|catchrate=75
+|body=06
+|generation=6
+|friendship=70
+}}
+'''Heliolisk''' ([[List of Japanese Pokémon names|Japanese]]: '''エレザード''' ''Elezard'') is a dual-type {{2t|Electric|Normal}} {{OBP|Pokémon|species}} introduced in [[Generation VI]].
+
+It [[Evolution|evolves]] from {{p|Helioptile}} when exposed to a [[Sun Stone]].
+
+==Biology==
+Heliolisk is a bipedal {{OBP|Pokémon|species}} that resembles a yellow lizard. Its head is mostly black with a yellow lower jaw. It has blue eyes with a pointed spike over each. Covering its neck is a black frill with orange spikes around the rim. This frill can be raised to frame its head if needed. Its hands and feet are black with three digits each and there is an orange band with triangular markings around each leg. It has a long, tapering tail that is orange and then black at the tip.
+
+Heliolisk can generate sufficient electricity to power a skyscraper, simply by flaring open its frill. When its frill is flared while it basks in the sun, it can generate enough electricity to power an entire city. This electricity can be used to stimulate its muscles, which boosts the strength in its legs. This allows it to sprint a hundred yards in five seconds, even being capable of running on water without breaking surface tension, as shown in [[New Pokémon Snap]] and in the [[TCG]]. A now-ruined desert kingdom in an unknown region once cherished Heliolisk. Heliolisk first came to [[Galar]] alongside treasure from this kingdom.
+
+Prior to [[Generation VIII]], Heliolisk and its pre-evolved form, {{p|Helioptile}}, were the [[signature move|only known Pokémon]] capable of learning the move {{m|Electrify}}.
+
+<gallery heights="200">
+HelioliskTeamUp50.jpg|Heliolisk opening its frill to generate electricity
+File:HelioliskTwilightMasquerade177.jpg|Heliolisk "running" on water
+</gallery>
+
+===Evolution===
+Heliolisk evolves from {{p|Helioptile}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=electric
+|type2=normal
+|pictype=art
+|no1=0694
+|name1=Helioptile
+|type1-1=Electric
+|type2-1=Normal
+|evo1=
+|no2=0695
+|name2=Heliolisk
+|type1-2=Electric
+|type2-2=Normal}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Electric|type2=Normal}}
+{{Dex/NA|gen=VI}}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=047|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=They flare their frills and generate energy. A single Heliolisk can generate sufficient electricity to power a skyscraper.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It stimulates its muscles with electricity, boosting the strength in its legs and enabling it to run 100 yards in five seconds.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=They flare their frills and generate energy. A single Heliolisk can generate sufficient electricity to power a skyscraper.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It stimulates its muscles with electricity, boosting the strength in its legs and enabling it to run 100 yards in five seconds.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=319|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=A now-vanished desert culture treasured these Pokémon. Appropriately, when Heliolisk came to the Galar region, treasure came with them.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=One Heliolisk basking in the sun with its frill outspread is all it would take to produce enough electricity to power a city.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=203|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=They flare their frills and generate energy. A single Heliolisk can generate sufficient electricity to power a skyscraper.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=electric|type2=normal}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Helioptile}}}}
+{{Availability/Entry2/None||v=Omega Ruby|v2=Alpha Sapphire}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Trade]]}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Ultra Space Wilds]] ({{DL|Ultra Space Wilds|Rocky World}})}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Rolling Fields/Dens|Rolling Fields]], [[East Lake Axewell/Dens|East Lake Axewell]], [[Lake of Outrage/Dens|Lake of Outrage]], [[Giant's Mirror/Dens|Giant's Mirror]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Centrico Plaza]]:''' [[Wild Zone 20]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (4★ [[List of Electric-type hyperspace wild zones|Electric-type]] & [[List of Normal-type hyperspace wild zones|Normal-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Electric|type2=Normal}}
+{{Availability/NA|gen=VI}}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Renegade Meadow#Stage 6|Renegade Meadow: Stage 6]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[White Ruins (Rumble World)#Rumbling Hall|White Ruins: Rumbling Hall]] <small>(All Areas, Entrance Boss)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 08|Area 08: Stage 02]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Greninja Sea]], [[Jirachi Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Sweltering Sands]]<sup><span style="color:#F05D31;">Day</span></sup>}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Graucus Hall|Graucus Hall: Stage 491]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Clemont|Heliolisk}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Electric
+|type2=Normal
+|HP=62
+|Attack=55
+|Defense=52
+|SpAtk=109
+|SpDef=94
+|Speed=109
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Electric
+|type2=Normal
+|Normal=100
+|Fighting=200
+|Flying=50
+|Poison=100
+|Ground=200
+|Rock=100
+|Bug=100
+|Ghost=0
+|Steel=50
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=50
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|normal=yes
+|newghost=1
+|dryskin=maybe
+|newfire=1¼
+}}
+
+===Learnset===
+Heliolisk is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Heliolisk|Electric|Normal|6}}
+{{learnlist/levelZA|{{tt|Rem.|Can only be learned via Move Reminder}}{{tt|*|Version 2.0.0 onwards}}|10|Shed Tail|Normal|Status|—|12}}
+{{learnlist/levelZA|1|10|Tail Whip|Normal|Status|—|7}}
+{{learnlist/levelZA|1|10|Thunder Shock|Electric|Special|40|6||'''}}
+{{learnlist/levelZA|1|10|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/levelZA|12|15|Quick Attack|Normal|Physical|30|3||'''}}
+{{learnlist/levelZA|15|18|Swift|Normal|Special|60|5||'''}}
+{{learnlist/levelZA|20|23|Parabolic Charge|Electric|Special|65|9||'''}}
+{{learnlist/levelZA|24|27|Bulldoze|Ground|Physical|60|6}}
+{{learnlist/levelZA|28|31|Volt Switch|Electric|Special|70|12||'''}}
+{{learnlist/levelZA|30|33|Breaking Swipe|Dragon|Physical|60|9}}
+{{learnlist/levelZA|32|35|Morning Sun|Normal|Status|—|15}}
+{{learnlist/levelZA|36|39|Thunderbolt|Electric|Special|90|8||'''}}
+{{learnlist/levelZA|42|45|Charge|Electric|Status|—|10}}
+{{learnlist/levelZA|50|53|Thunder|Electric|Special|110|10||'''}}
+{{learnlist/levelf/9|Heliolisk|Electric|Normal|6}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Heliolisk|Electric|Normal|6}}
+{{learnlist/tmZA|TM008|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/tmZA|TM012|Rock Slide|Rock|Physical|75|7}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM023|Thunder Punch|Electric|Physical|75|7||'''}}
+{{learnlist/tmZA|TM027|Swift|Normal|Special|60|5||'''}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12}}
+{{learnlist/tmZA|TM029|Fire Punch|Fire|Physical|75|7}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM036|Rock Tomb|Rock|Physical|60|10}}
+{{learnlist/tmZA|TM039|Discharge|Electric|Special|80|8||'''}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20||'''}}
+{{learnlist/tmZA|TM047|Agility|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20||'''}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM066|Volt Switch|Electric|Special|70|12||'''}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8||'''}}
+{{learnlist/tmZA|TM071|Hyper Voice|Normal|Special|90|8||'''}}
+{{learnlist/tmZA|TM073|Surf|Water|Special|90|8}}
+{{learnlist/tmZA|TM075|Dragon Pulse|Dragon|Special|85|8}}
+{{learnlist/tmZA|TM078|Bulldoze|Ground|Physical|60|6}}
+{{learnlist/tmZA|TM082|U-turn|Bug|Physical|70|12}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM086|Wild Charge|Electric|Physical|90|8||'''}}
+{{learnlist/tmZA|TM087|Iron Tail|Steel|Physical|100|10}}
+{{learnlist/tmZA|TM090|Dark Pulse|Dark|Special|80|8}}
+{{learnlist/tmZA|TM101|Electroweb|Electric|Special|55|7||'''}}
+{{learnlist/tmZA|TM102|Focus Blast|Fighting|Special|120|12}}
+{{learnlist/tmZA|TM106|Thunder|Electric|Special|110|10||'''}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7||'''}}
+{{learnlist/tmZA|TM113|Low Sweep|Fighting|Physical|65|6}}
+{{learnlist/tmZA|TM128|Seed Bomb|Grass|Physical|35|7}}
+{{learnlist/tmZA|TM130|Charge Beam|Electric|Special|50|6||'''}}
+{{learnlist/tmZA|TM143|Scale Shot|Dragon|Physical|15|6}}
+{{learnlist/tmZA|TM145|Razor Wind|Normal|Special|40|12||'''}}
+{{learnlist/tmf/9|Heliolisk|Electric|Normal|6}}
+
+===Side game data===
+{{Spindata/Head|type=Electric|type2=Normal}}
+{{Spindata/PSMD|col=6|type=Electric|ndex=695
+|coset=9
+|conto={{p|Aerodactyl}}
+|recruitment=Introduced by {{p|Aerodactyl}}
+|P1=I generate electricity with my frills! I can feel power surging!
+|P2=Gah… It's revoltingly hard…
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Electric|ndex=695
+|walk=1.67
+|hp=51
+|attack=79
+|defense=54
+|speed=70
+}}
+|-
+{{Spindata/Picross|col=6|type=Electric|pokemon=Heliolisk
+|skill=Slow Time
+|maxsize=15
+|rank=Expert
+|activation=Automatic
+|recovery=01:00
+|effect=It makes the time slow down.
+|intensity=Weak (0.80×)
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Electric|ndex=695
+|power=2
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Electric|ndex=695|num=632
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=T-Boost
+|skilldesc=Increases damage when making a T-shaped match.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Electric|ndex=695
+|hatch=N/A
+|buddy=3
+|evolution=N/A
+|stamina=158
+|attack=219
+|defense=168
+|fast= {{m|Volt Switch}}, {{m|Quick Attack}}, {{m|Mud-Slap}} 
+|special={{m|Parabolic Charge}}, {{m|Thunderbolt}}, {{m|Bulldoze}}, {{m|Grass Knot}}, {{m|Breaking Swipe}}{{tt|*|From September 1, 2023 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Electric|ndex=695|pdex=133
+|dex=Heliolisk uses electricity to stimulate its leg muscles, allowing it to move so fast it can run on water! It can generate more electricity at once if it spreads its frill.}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=electric
+|type2=normal
+|pictype=art
+|no1=0694
+|name1=Helioptile
+|type1-1=Electric
+|type2-1=Normal
+|evo1={{Bag/s|Sun Stone|SV}}<br>{{color2|000|Sun Stone}}
+|no2=0695
+|name2=Heliolisk
+|type1-2=Electric
+|type2-2=Normal}}
+
+===Sprites===
+{{Spritebox/Header|type=electric|type2=normal}}
+{{Spritebox/NA|gen=VI}}
+{{Spritebox/6|ndex=695|crop=95}}
+{{Spritebox/7|ndex=695|crop=79}}
+{{Spritebox/8|ndex=695}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0695}}
+{{Spritebox/Footer|695|Heliolisk}}
+
+==In animation==
+===Main series===
+[[File:Clemont Heliolisk.png|thumb|250px|Heliolisk in {{aniseries|XY}}]]
+====Major appearances====
+=====[[Clemont's Heliolisk]]=====
+{{an|Clemont}} owns a Heliolisk that he mainly uses for Gym battles. Instead of taking it with him on his {{pkmn|journey}}, he left it with [[Clembot]] so it could use it for [[Gym]] {{pkmn|battle}}s while he is away. It debuted in ''[[XY009|Clemont's Got a Secret!]]''.
+
+====Minor appearances====
+A Heliolisk appeared in a fantasy in ''[[XY020|Breaking Titles at the Chateau!]]''.
+
+A Heliolisk appeared in ''[[XY031|The Cave of Trials!]]'', evolving from a {{p|Helioptile}} using a [[Sun Stone]].
+
+A Heliolisk appeared in ''[[XY060|A Showcase Debut!]]'', under the ownership of a [[Pokémon Performer]] competing in the [[Coumarine City]] [[Pokémon Showcase]].
+
+A Heliolisk appeared in ''[[XY073|A Fashionable Battle!]]''.
+
+A Heliolisk appeared in ''[[XY078|Lights! Camera! Pika!]]'', under the ownership of [[Frank]]. Frank used Heliolisk alongside {{p|Swirlix}} and {{p|Magnemite}} to provide the lighting whilst filming his movies.
+
+A Heliolisk appeared in ''[[XY105|Party Dancecapades!]]'', under the ownership of a Pokémon Performer attending [[Monsieur Pierre]]'s dance party.
+
+Two Heliolisk appeared in ''[[XY138|The First Day of the Rest of Your Life!]]'', each under the ownership of a different Trainer.
+
+An image of a Heliolisk appeared on {{Ash}}'s {{an|Rotom Dex}} in ''[[SM007|That's Why the Litten is a Scamp!]]''.
+
+A Trainer's Heliolisk appeared in ''[[HZ112|Mega Evolution - Roy]]''.
+
+====Pokédex entries====
+{{Animedexheader|Kalos}}
+{{Animedexbody|XY009|Heliolisk|Ash's Pokédex|Heliolisk, the Generator Pokémon and the evolved form of Helioptile. Heliolisk produces enough electricity to power a large building and recharges by spreading its frills.}}
+{{Animedexfooter/Pokémon|Kalos}}
+
+===GOTCHA!===
+====[[Clemont's Heliolisk]]====
+A Heliolisk briefly appeared in [[GOTCHA!]], under the ownership of [[Clemont]].
+
+==In the manga==
+[[File:Clemont Heliolisk Adventures.png|thumb|100px|Heliolisk in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+{{main|Clemont's Heliolisk}}
+[[Clemont]]'s Heliolisk was kept hostage by [[Xerosic]] in ''[[PS573|Gathering Klefki]]''.{{-}}
+
+==In the TCG==
+{{main|Heliolisk (TCG)}}
+
+==Trivia==
+* Heliolisk is the first Pokémon to have more than five hangul characters in its Korean name.
+* Heliolisk and its pre-evolved form are the only Pokémon to have three possible {{Abilities}} ({{a|Dry Skin}}, {{a|Sand Veil}}, and {{a|Solar Power}}) that are affected by three different weather conditions ({{weather|rain}}, {{weather|sandstorm}}, and {{weather|harsh sunlight}}, respectively).
+* Heliolisk and its pre-Evolution are the only {{type|Electric}} Pokémon in the {{egg3|Dragon}}.
+* Heliolisk is the only non-{{type|Grass}} Pokémon to [[Evolution|evolve]] by using a [[Sun Stone]].
+* In 2026, Heliolisk and its pre-Evolution Helioptile were assigned to the Japanese association football club [[wp:Kashiwa Reysol|Kashiwa Reysol]] as part of a collaboration between [[The Pokémon Company]] and [[wp:J1 League|J1 League]]<ref>https://x.com/JapaneseFbl/status/2074063139881021715?lang=en</ref>.
+
+===Origin===
+Heliolisk is likely based on the {{wp|frilled lizard}}, because of its notable ability to expand its frill. With its frill fully expanded, Heliolisk also resembles the {{wp|sun}} itself when viewed from the front; its black coloration may possibly be a reference to {{wp|solar eclipse}}s. It may also be based on the {{wp|spotted salamander}}, a salamander that has the ability to {{wp|photosynthesize}}. Its English name, bipedal stance, and ability to learn Surf (and run on water in [[New Pokémon Snap]] and in the [[TCG]]) are likely inspired by the {{wp|common basilisk}}. Heliolisk's ability to convert solar energy into electricity along with its title as the Generator Pokémon suggests that it may have been inspired by the {{wp|solar power generation system}}. Its French name suggests it may be based on the {{wp|iguana}}. Additionally, it shares few resemblances to the {{wp|leopard gecko}} and the {{wp|Dilophosaurus|Dilophosaurus}}, a genus of theropod with two crests on its head, commonly yet inaccurately depicted with a frill on its neck. Its {{Shiny}} variant's red coloration may be a reference to {{wp|sunburn}}.
+
+====Name origin====
+Heliolisk may be a combination of [[Wiktionary:ἥλιος|ἥλιος]] ''hḗlios'' (Ancient&nbsp;Greek for "sun"), ''{{wp|basilisk}}'', and possibly ''{{wp|obelisk}}'' (ancient Egyptian monument that represented a ray of sunlight piercing the clouds and hitting the ground at a ninety-degree angle). It may also incorporate Ἥλιος (''{{wp|Helios}}'', the god in ancient Greek religion who personifies the sun).
+
+Elezard may be a combination of ''{{wp|elekiter}}'' or ''[[Wiktionary:electric|electric]]'', [[Wiktionary:襟巻蜥蜴|襟巻蜥蜴]] ''erimaki&nbsp;tokage'' ({{wp|Chlamydosaurus kingii|frilled&nbsp;lizard}}), and ''[[Wiktionary:lézard#Noun|lézard]]'' (French for "{{wp|lizard}}").
+
+==In other languages==
+{{Other languages|type=electric|type2=normal
+|ja=エレザード ''Elezard''|jameaning=From ''{{wp|elekiter}}'', 襟巻蜥蜴 ''erimaki tokage'' (frill-necked lizard), and ''lézard'' (French for "lizard")
+|fr=Iguolta|frmeaning=From ''iguane'' (iguana) and ''{{wp|Alessandro Volta|Volta}}''
+|es=Heliolisk|esmeaning=Same as English name
+|de=Elezard|demeaning=Same as Japanese name
+|it=Heliolisk|itmeaning=Same as English name
+|ko=일레도리자드 ''Eledorizard''|komeaning=From 일(日) ''il'' (day, sun), ''electric'', ''elekiter'', 목도리도마뱀 ''mokdori domabaem'' (frilled-neck lizard), and ''lizard'' (리자드)
+|zh_cmn=光電傘蜥 / 光电伞蜥 ''Guāngdiànsǎnxī''{{tt|*|Games, post-Gen VII media}}<br>電傘查特 ''Diànsǎnchátè''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 光電 / 光电 ''guāngdiàn'' (photoelectricity) and 傘蜥蜴 / 伞蜥裼 ''sǎnxīyì'' (frilled-neck lizard)<br>From 電 ''diàn'' (electricity), 傘蜥蜴 ''sǎnxīyì'' (frilled-neck lizard), and a partial transcription of Japanese name
+|zh_yue=光電傘蜥 ''Gwōngdihnsaansīk''{{tt|*|Games, post-Gen VII media}}<br>電傘查特 ''Dihnsaanchàhdahk''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 光電 ''gwōngdihn'' (photoelectricity) and 傘蜥蜴 ''saansīkjihk '' (frilled-neck lizard)<br>From 電 ''dihn'' (electricity), 傘蜥蜴 ''saansīkjihk '' (frilled-neck lizard), and a partial transcription of Japanese name
+|pt_br=Heliolisk|pt_brmeaning=Same as English name
+|hi=छिपलेक्ट्रिक ''Chhiplectric''|himeaning=From छिपकली ''chhipkalī'' (lizard) and ''electric''
+|ru=Хелиолиск ''Kheliolisk''|rumeaning=Transcription of English name
+|th=เอเลซาร์ด ''Elesat''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Clemont's Heliolisk]]
+
+==External links==
+{{Links/6|ndex=0695|name=Heliolisk|url=heliolisk}}
+
+{{PokémonPrevNext/Head|type=Electric|type2=Normal}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0694|prev=Helioptile|nextnum=0696|next=Tyrunt}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Elezard]]
+[[es:Heliolisk]]
+[[fr:Iguolta]]
+[[it:Heliolisk]]
+[[ja:エレザード]]
+[[zh:光电伞蜥]]

@@ -1,0 +1,794 @@
+{{PokémonPrevNext/Head|type=Water|type2=Fighting}}
+{{PokémonPrevNext/GO|species=Poliwrath}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0061|prev=Poliwhirl|nextnum=0063|next=Abra|round=none}}
+{{PokémonPrevNext/Disambig|species=Poliwrath}}
+|}
+{{Pokémon Infobox
+|name=Poliwrath
+|jname=ニョロボン
+|tmname=Nyorobon
+|ndex=0062
+|type1=Water
+|type2=Fighting
+|category=Tadpole
+|height-ftin=4'03"
+|height-m=1.3
+|weight-lbs=119.0
+|weight-kg=54.0
+|abilitylayout=2
+|ability1=Water Absorb
+|ability2=Damp
+|abilityd=Swift Swim
+|egggroupn=1
+|egggroup1=Water 1
+|eggcycles=20
+|evtotal=3
+|evde=3
+|expyield=230<!--225 in Gen V-VI-->
+|oldexp=185
+|lv100exp=1,059,860
+|gendercode=127
+|color=Blue
+|catchrate=45
+|body=12
+|generation=1
+|friendship=70
+}}
+'''Poliwrath''' ([[List of Japanese Pokémon names|Japanese]]: '''ニョロボン''' ''Nyorobon'') is a dual-type {{2t|Water|Fighting}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+It [[Evolution|evolves]] from {{p|Poliwhirl}} when exposed to a [[Water Stone]]. It is one of {{p|Poliwag}}'s final forms, the other being {{p|Politoed}}.
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.)
+
+==Biology==
+Poliwrath is a blue, bipedal {{wp|amphibian}} {{OBP|Pokémon|species}} with a round body and muscular arms. It has bulbous eyes that protrude from the top of its head and its belly is covered by a white and black swirl. There appear to be white gloves on its hands, and it has rounded, digit-less feet.
+
+Poliwrath's body is almost entirely muscle, and the muscles in its arms and legs never tire. It also has zero percent body-fat. When it swims, it uses all of the muscles in its body and is able to swim vast distances with minimal breathing. It is even capable of briefly running on the water's surface. It can also smash through ice and plow forward using its strong arms. Poliwrath is capable of out-swimming even world-class swimmers. Poliwrath is also skilled at martial arts. It can launch powerful square punches capable of crushing boulders into dust. Many children learn how to swim by replicating Poliwrath's movement. It is one of the most gifted swimmers of all {{type|Water}} Pokémon.
+
+Being the result of an Evolution via [[Evolution stone]], Poliwrath is rarely found in the wild. When found, it is usually seen living on dry land {{DL|List of Pokémon by habitat|Water's-edge Pokémon|near the water's edge}}, despite it being an excellent swimmer. In [[Alola]], Poliwrath are strong enough to use the breaststroke while swimming.
+
+===Evolution===
+Poliwrath evolves from {{p|Poliwhirl}} and is one of the final forms of {{p|Poliwag}}, the other being {{p|Politoed}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Water
+|type2=Fighting
+|pictype=art
+|no1=0060
+|name1=Poliwag
+|type1-1=Water
+|evo1=
+|no2=0061
+|name2=Poliwhirl
+|type1-2=Water
+|evo2=
+|no3=0062
+|name3=Poliwrath
+|type1-3=Water
+|type2-3=Fighting}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Super Mystery Dungeon}}: Three Poliwrath brothers, along with a {{p|Poliwag}}, appear as the bosses of [[Poliwrath River]].
+
+===Pokédex entries===
+{{Dex/Header|type=water|type2=fighting}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=062}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=An adept swimmer at both the {{wp|front crawl}} and {{wp|breaststroke|breast stroke}}. Easily overtakes the best human swimmers.}}
+{{Dex/Entry1|v=Yellow|entry=Swims powerfully using all the muscles in its body. It can even overtake champion swimmers.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=A strong swimmer, it is faster than a human champ in an individual medley. It can go far and fast with minimal breathing.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=074}}
+{{Dex/Entry1|v=Gold|entry=This strong and skilled swimmer is even capable of crossing the {{wp|Pacific Ocean}} just by kicking.}}
+{{Dex/Entry1|v=Silver|entry=Although an energetic, skilled swimmer that uses all of its muscles, it lives on dry land.}}
+{{Dex/Entry1|v=Crystal|entry=It can use its well-developed arms and legs to run on the surface of the water for a split second.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=This strong and skilled swimmer is even capable of crossing the Pacific Ocean just by kicking. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Although an energetic, skilled swimmer that uses all of its muscles, it lives on dry land. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto|num2=062}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=<sc>Poliwrath</sc>'s highly developed, brawny muscles never grow fatigued, however much it exercises. It is so tirelessly strong, this {{ScPkmn}} can swim back and forth across the Pacific Ocean without effort.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=Its highly developed muscles never grow fatigued, however much it exercises. This {{ScPkmn}} can swim back and forth across the Pacific Ocean without effort.}}
+{{Dex/Entry1|v=FireRed|entry=An adept swimmer, it knows the front crawl, butterfly, and more. It is faster than the best human swimmers.}}
+{{Dex/Entry1|v=LeafGreen|entry=A swimmer adept at both the front crawl and breaststroke. Easily overtakes the best human swimmers.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=074}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=With its extremely tough muscles, it can keep swimming in the Pacific Ocean without resting.}}
+{{Dex/Entry1|v=HeartGold|entry=This strong and skilled swimmer is even capable of crossing the Pacific Ocean just by kicking.}}
+{{Dex/Entry1|v=SoulSilver|entry=Although an energetic, skilled swimmer that uses all of its muscles, it lives on dry land.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=With its extremely tough muscles, it can keep swimming in the Pacific Ocean without resting.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=With its extremely tough muscles, it can keep swimming in the Pacific Ocean without resting.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=035|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=With its extremely tough muscles, it can keep swimming in the Pacific Ocean without resting.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=A swimmer adept at both the front crawl and breaststroke. Easily overtakes the best human swimmers.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=Poliwrath's highly developed, brawny muscles never grow fatigued, however much it exercises. It is so tirelessly strong, this Pokémon can swim back and forth across the ocean without effort.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=151|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=184|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto|num3=062}}
+{{Dex/Entry1|v=Sun|entry=Poliwrath in the [[Alola]] region are strong swimmers that use the breaststroke. Many children learn to swim by imitating Poliwrath.}}
+{{Dex/Entry1|v=Moon|entry=Its percentage of body fat is nearly zero. Its body is entirely muscle, which makes it heavy and forces its swimming prowess to develop.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=It's quite a gifted swimmer, even among Water-type Pokémon, but it normally spends its time on land.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=The muscles it has developed through swimming are thick and powerful. When it lands a square punch, it can turn huge boulders to dust.}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=Swims powerfully using all the muscles in its body. It can even overtake world-class swimmers.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|num2=144|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Its body is solid muscle. When swimming through cold seas, Poliwrath uses its impressive arms to smash through drift ice and plow forward.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Poliwrath is skilled at both swimming and martial arts. It uses its well-trained arms to dish out powerful punches.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=With its extremely tough muscles, it could keep swimming in the Pacific Ocean without resting.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=41|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Although it's skilled in a style of dynamic swimming that uses all its muscles, for some reason it lives on dry land.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It can use its well-developed arms and legs to run on the surface of the water for a split second.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=211}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=The muscles it has developed through swimming are thick and powerful. When it lands a square punch, it can turn huge boulders to dust.}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{fighting color dark}}; background:#{{water color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="{{roundy|20px}} border:2px solid #{{fighting color dark}}; background:#{{water color light}};" | [[File:Pokédex Image Poliwrath SM.png|x200px]]
+| style="border:2px solid #{{fighting color dark}}; background:#{{water color light}}; {{roundy|5px}};" | [[File:Pokédex Image Poliwrath SV Kitakami.png|x200px]]
+|-
+| Poliwrath in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Poliwrath in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=water|type2=fighting}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry2|v=Red|v2=Blue|t2=fff|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1|v=Blue|ex=(Japan)|t=fff|link=Pokémon Blue Version (Japanese)|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1|v=Yellow|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1|v=Crystal|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1/None|v=Emerald}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|2|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Citadark Isle]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1|v=Pal Park|color=9DB7F5|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Pond}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area=[[Wellspring Cave]], [[Challenger's Cave]], {{OBP|Victory Road|Black and White}}, and [[Giant Chasm]] ([[Fishing]] in {{DL|Phenomenon|rippling water}})}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area={{rt|23|Unova}}, [[Relic Passage]], [[Clay Tunnel]], [[Wellspring Cave]], [[Giant Chasm]], and {{OBP|Victory Road|Black 2 and White 2}}{{tt|*|Cave and entrance}} ([[Fishing]] in {{DL|Phenomenon|rippling water}})}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{kal|Victory Road}} ([[Super Rod]])}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Malie Garden]] ([[SOS Battle]] in {{weather|rain}}){{sup/t|D}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Malie Garden]] ([[SOS Battle]] in {{weather|rain}}){{sup/t|D}}}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area=[[Cerulean Cave]] ([[Secret Technique|Sea Skim]])}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.2.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Brawlers' Cave]] ([[Wanderer]])<br>[[Fields of Honor/Dens|Fields of Honor]], [[Soothing Wetlands/Dens|Soothing Wetlands]], [[Courageous Cavern/Dens|Courageous Cavern]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Kitakami)|Poliwrath|5★}}, {{DL|List of 6★ Tera Raid Battles (Kitakami)|Poliwrath|6★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Water|type2=Fighting}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 9, Forever Level 58, Pair Trozei, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Evolution|Evolve]] {{p|Poliwhirl}}}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Jungle Relic]], [[Panula Cave]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Lake Afar]] (B13F-B24F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Lake Afar]] (B13F-B24F)}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Bright Beach]] <small>(Normal Mode A &S )</small>}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Lake: [[Everspring Valley]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Magical Lake#Let's Sing a Song|Magical Lake: Let's Sing a Song]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Saturday Stage 3|Safari Jungle: Stage 3]]{{dotw|Sa}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Gold Plateau#Purifying Pond|Gold Plateau: Purifying Pond]] <small>(Back Boss)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Interact with the [[Pokémon Nexus]] once ready to raise {{DL|Rank (Mystery Dungeon)|Expedition Rank}} to Gold}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Charizard Sea]]<sup>2019</sup>, [[Castform Sea]], [[Bulbasaur Sea]], [[Charizard Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD red color}}|area=[[Northwind Field]] (23F-28F), [[Murky Cave]] (17F-19F), [[Waterfall Pond]] (16F-18F)<br/>Mystery House: [[Mt. Faraway]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Expert Stages|Expert Stage: Stage EX42]]<br>Event: ''[[Special Challenge|Poliwrath Appears]]''}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Sync pair scout]]: {{sync|Chuck|Poliwrath}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=Water|type2=Fighting}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Berry (item){{!}}Berry|100|rows=2|image=None.png}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+{{HeldItems/Games2|Black|White|tcolor1=FFF|Pokémon Black and White Versions}}
+{{HeldItems/Items1|King's Rock|5|rows=5}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=FFF|Pokémon Black and White Versions 2}}
+{{HeldItems/Games2|X|Y|tcolor1=FFF|tcolor2=FFF|Pokémon X and Y}}
+{{HeldItems/Games2|Sun|Moon|Pokémon Sun and Moon}}
+{{HeldItems/Games2|Ultra Sun|Ultra Moon|tcolor1=FFF|tcolor2=FFF|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Items1|King's Rock|5|availNote=[[Pokémon Sword and Shield Expansion Pass|Expansion Pass]] required,&#32;}}
+|}
+
+===Stats===
+====Base stats====
+======Generations I-V======
+{{Stats
+|type=Water
+|type2=Fighting
+|HP=90
+|Attack=85
+|Defense=95
+|SpAtk=70
+|SpDef=90
+|Speed=70
+|Special=70
+}}
+
+======Generation VI onward======
+{{Stats
+|type=Water
+|type2=Fighting
+|HP=90
+|Attack=95
+|Defense=95
+|SpAtk=70
+|SpDef=90
+|Speed=70
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Water
+|type2=Fighting
+|Speed=1
+|SpeedMax=2
+|Power=5
+|PowerMax=5
+|Technique=3
+|TechniqueMax=4
+|Stamina=4
+|StaminaMax=5
+|Jump=2
+|JumpMax=2
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=water
+|type2=fighting
+|Normal=100
+|Fighting=100
+|Flying=200
+|Poison=100
+|Ground=100
+|Rock=50
+|Bug=50
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=50
+|Grass=200
+|Electric=200
+|Psychic=200
+|Ice=50
+|Dragon=100
+|Dark=50
+|Fairy=200
+|notes=yes
+|waterabsorb=maybe}}
+
+===Learnset===
+Poliwrath is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Poliwrath|Water|Fighting|1}}
+{{learnlist/level9|1|Bubble Beam|Water|Special|65|100|20||'''}}
+{{learnlist/level9|1|Body Slam|Normal|Physical|85|100|15||}}
+{{learnlist/level9|1|Hypnosis|Psychic|Status|—|60|20||}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Pound|Normal|Physical|40|100|35}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Water Gun|Water|Special|40|100|25||'''}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Belly Drum|Normal|Status|—|—|10}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Earth Power|Ground|Special|90|100|10}}
+{{learnlist/level9|{{tt|Rem.|Can only be learned via Move Reminder}}|Circle Throw|Fighting|Physical|60|90|10||'''}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Dynamic Punch|Fighting|Physical|100|50|5||'''}}
+{{learnlist/levelf/9|Poliwrath|Water|Fighting|1}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Poliwrath|Water|Fighting|1}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10||}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM011|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20||'''}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20||}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15||}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15||}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15||}}
+{{learnlist/tm9|TM039|Low Sweep|Fighting|Physical|65|100|20||'''}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10||}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10||}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM064|Bulk Up|Fighting|Status|—|—|20||}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15||}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM073|Drain Punch|Fighting|Physical|75|100|10||'''}}
+{{learnlist/tm9|TM077|Waterfall|Water|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM080|Metronome|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM083|Poison Jab|Poison|Physical|80|100|20||}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10||}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20||}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10||'''}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10||}}
+{{learnlist/tm9|TM122|Encore|Normal|Status|—|100|5||}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tm9|TM128|Amnesia|Psychic|Status|—|—|20||}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM132|Baton Pass|Normal|Status|—|—|40||}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10||}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15||'''}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10||}}
+{{learnlist/tm9|TM142|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5||}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5||}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5||'''}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5||}}
+{{learnlist/tm9|TM167|Close Combat|Fighting|Physical|120|100|5||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM174|Haze|Ice|Status|—|—|30||}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20||}}
+{{learnlist/tm9|TM184|Vacuum Wave|Fighting|Special|40|100|30||'''}}
+{{learnlist/tm9|TM186|High Horsepower|Ground|Physical|95|95|10||}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20||'''}}
+{{learnlist/tm9|TM193|Weather Ball|Normal|Special|50|100|10||}}
+{{learnlist/tm9|TM203|Psych Up|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM208|Whirlpool|Water|Special|35|85|15||'''}}
+{{learnlist/tm9|TM209|Muddy Water|Water|Special|90|85|10||'''}}
+{{learnlist/tm9|TM213|Coaching|Fighting|Status|—|—|10}}
+{{learnlist/tm9|TM221|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM229|Upper Hand|Fighting|Physical|65|100|15||'''}}
+{{learnlist/tmf/9|Poliwrath|Water|Fighting|1}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Poliwrath|Water|Fighting|2}}
+{{learnlist/breed9|{{MSP/H|0258|Mudkip}}{{MSP/H|0259|Marshtomp}}{{MSP/H|0260|Swampert}}{{MSP/H|0341|Corphish}}{{MSP/H|0342|Crawdaunt}}|Endeavor|Normal|Physical|—|100|5||}}
+{{learnlist/breed9|{{MSP/H|0131|Lapras}}{{MSP/H|0194|Wooper}}{{MSP/H|0195|Quagsire}}{{MSP/H|0270|Lotad}}{{MSP/H|0271|Lombre}}{{MSP/H|0272|Ludicolo}}{{MSP/H|0278|Wingull}}{{MSP/H|0279|Pelipper}}{{MSP/H|0283|Surskit}}{{MSP/H|0393|Piplup}}{{MSP/H|0394|Prinplup}}{{MSP/H|0395|Empoleon}}{{MSP/H|0875|Eiscue}}|Mist|Ice|Status|—|—|30||}}
+{{learnlist/breed9|{{MSP/H|0194|Wooper}}{{MSP/H|0195|Quagsire}}{{MSP/H|0258|Mudkip}}{{MSP/H|0259|Marshtomp}}{{MSP/H|0260|Swampert}}{{MSP/H|0422|Shellos}}{{MSP/H|0423|Gastrodon}}{{MSP/H|0692|Clauncher}}{{MSP/H|0693|Clawitzer}}|Muddy Water|Water|Special|90|85|10||'''}}
+{{learnlist/breed9|{{MSP/H|0349|Feebas}}{{MSP/H|0350|Milotic}}{{MSP/H|0692|Clauncher}}{{MSP/H|0693|Clawitzer}}|Splash|Normal|Status|—|—|40||}}
+{{learnlist/breed9|{{MSP/H|0007|Squirtle}}{{MSP/H|0008|Wartortle}}{{MSP/H|0009|Blastoise}}{{MSP/H|0054|Psyduck}}{{MSP/H|0055|Golduck}}{{MSP/H|0079|Slowpoke}}{{MSP/H|0079|Slowpoke|form=-Galar}}{{MSP/H|0080|Slowbro}}{{MSP/H|0080|Slowbro|form=-Galar}}{{MSP/H|0199|Slowking}}{{MSP/H|0199|Slowking|form=-Galar}}{{MSP/H|0116|Horsea}}{{MSP/H|0117|Seadra}}{{MSP/H|0230|Kingdra}}{{MSP/H|0131|Lapras}}{{MSP/H|0258|Mudkip}}{{MSP/H|0259|Marshtomp}}{{MSP/H|0260|Swampert}}{{MSP/H|0278|Wingull}}{{MSP/H|0279|Pelipper}}{{MSP/H|0350|Milotic}}{{MSP/H|0422|Shellos}}{{MSP/H|0423|Gastrodon}}{{MSP/H|0580|Ducklett}}{{MSP/H|0581|Swanna}}{{MSP/H|0594|Alomomola}}{{MSP/H|0656|Froakie}}{{MSP/H|0657|Frogadier}}{{MSP/H|0658|Greninja}}{{MSP/H|0690|Skrelp}}{{MSP/H|0691|Dragalge}}{{MSP/H|0692|Clauncher}}{{MSP/H|0693|Clawitzer}}{{MSP/H|0816|Sobble}}{{MSP/H|0817|Drizzile}}{{MSP/H|0818|Inteleon}}{{MSP/H|0913|Quaxwell}}{{MSP/H|0914|Quaquaval}}|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/breedf/9|Poliwrath|Water|Fighting|1}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Poliwrath|Water|Fighting|1}}
+{{learnlist/prevo8null}}
+{{learnlist/prevof/9|Poliwrath|Water|Fighting|1}}
+
+===Side game data===
+{{Spindata/Head|type=Water|type2=Fighting}}
+{{Spindata/Pinball|col=3|type=Water|ndex=062|acquisition=Evolve|evolved=yes}}
+{{Spindata/Trozei|col=3|type=Water|ndex=062|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Water|ndex=062
+|body=1
+|rate=Evolve
+|area=Tadpole Pond
+|P1=My swimming is world class!
+|P2=Half my HP's gone. This feels unpleasant.
+|P3=Do something... I don't have the energy left to swim...
+|PL=I leveled up! What a glorious feeling it is!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Water|ndex=062
+|body=1
+|rate=-4.5
+|IQ=F
+}}
+|-
+{{Spindata/PSMD|col=6|type=Water|ndex=062
+|coset=12
+|conto={{p|Poliwag}}
+|recruitment=Raise the {{DL|Rank (Mystery Dungeon)|Expedition Rank}} to Gold
+|P1=I'm Poliwrath! I'm the boss of [[Poliwrath River]]!
+|P2=So rough...
+}}
+|-
+{{Spindata/Ranger|col=6|type=Water
+|group=Water
+|assist=Water
+|fieldpower=3
+|field=Soak
+|loop=11
+|MinEXP=60
+|MaxEXP=90
+|num=054
+|browser=Poliwrath blasts surging jets of water with tremendous force.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Water
+|att=3
+|def=4
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Water
+|att=3
+|def=4
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Water|ndex=062
+|walk=1.42
+|hp=57
+|attack=79
+|defense=58
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Water|ndex=062
+|power=3
+}}
+{{Spindata/Shuffle|col=3|type=Water|ndex=062|num=593
+|min=70
+|max=125
+|raisemaxlevel=10
+|skill=Eject+
+|skilldesc=Sometimes removes three non-Support Pokémon icons.
+|swapper={{sk|Big Wave}}
+|amelia=2
+}}
+|-
+{{Spindata/GO|col=6|type=Water|ndex=062
+|hatch=N/A
+|buddy=3
+|candy=Poliwag
+|evolution=N/A
+|stamina=207
+|attack=182
+|defense=184
+|fast={{m|Bubble}}, {{m|Rock Smash}}{{tt|*|From February 16, 2017 onward}}, {{m|Mud Shot}}{{tt|*|Prior to February 16, 2017 and from December 11, 2019 onward}}, {{m|Counter}}{{tt|†|Event-exclusive from Poliwag Community Day}}
+|special={{m|Hydro Pump}}, {{m|Dynamic Punch}}{{tt|*|From February 16, 2017 onward}}, {{m|Ice Punch}}, {{m|Power-Up Punch}}{{tt|*|From March 5, 2019 onward}}, {{m|Scald}}{{tt|*|From August 30, 2021 onward}}, {{m|Icy Wind}}{{tt|*|From December 1, 2023 onward}}, {{m|Submission}}{{tt|†|Prior to February 16, 2017}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Water
+|type2=Fighting
+|ndex=0062
+|dex=Default
+|pokodex=211
+|specialty1=Water
+|specialty2=Build
+|habitatdex=Default
+|habitat1=178
+|habitat1name=Dojo training
+|habitat2=156
+|habitat2name=Sewer-hole inspection
+|idealhabitat=Humid
+|flavor=Spicy
+|favorite1=Lots of water
+|favorite2=Cleanliness
+|favorite3=Construction
+|favorite4=Exercise
+|favorite5=Group activities
+}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Water
+|type2=Fighting
+|pictype=art
+|no1=0060
+|name1=Poliwag
+|type1-1=Water
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 25}}
+|no2=0061
+|name2=Poliwhirl
+|type1-2=Water
+|evo2={{Bag/s|Water Stone|SV}}<br>{{color2|000|Water Stone}}
+|no3=0062
+|name3=Poliwrath
+|type1-3=Water
+|type2-3=Fighting}}
+
+===Sprites===
+{{Spritebox/Header|type=Water|type2=Fighting}}
+{{Spritebox/1|ndex=062}}
+{{Spritebox/2|ndex=062}}
+{{Spritebox/3|ndex=062}}
+{{Spritebox/4|ndex=062}}
+{{Spritebox/5|ndex=062|no_v2=y}}
+{{Spritebox/6|ndex=062|crop=77}}
+{{Spritebox/7/PE|ndex=062|crop=70|PEcrop=138}}
+{{Spritebox/8|ndex=062}}
+<!--{{Spritebox/9|ndex=0062}}-->
+{{Spritebox/HOME|ndex=0062}}
+{{Spritebox/Footer|062|Poliwrath}}
+
+==In animation==
+===Main series===
+[[File:Poliwrath anime.png|thumb|250px|Poliwrath in {{aniseries|SM}}]]
+====Major appearances====
+In ''[[EP105|Charizard Chills]]'', [[Tad]] used a Poliwrath in his {{pkmn|battle}} against {{Ash}}. It was able to defeat both {{AP|Pikachu}} and {{AP|Charizard}} easily. Later, Charizard managed to defeat Poliwrath in a [[rematch]]. It reappeared in a flashback in ''[[BW116|The Fires of a Red-Hot Reunion!]]''.
+
+In ''[[EP168|Hook, Line, and Stinker]]'', [[Andreas]]'s Poliwrath participated in a {{p|Seaking}} Catching contest. It later battled [[Misty's Poliwhirl]] to decide who would win the contest and was defeated.
+
+In ''[[EP209|Machoke, Machoke Man]]'', [[Chuck]] used a Poliwrath during his [[Gym]] battle against Ash. It quickly defeated Pikachu with {{m|Double Slap}}, but then lost to {{AP|Bayleef}}'s {{m|Body Slam}}. After a long absence, it reappeared in ''[[JN039|Octo-Gridlock at the Gym!]]'', where it battled [[Bea]]'s {{p|Grapploct}}.
+
+In ''[[EP247|Outrageous Fortunes]]'', [[Delaney]]'s Poliwrath upheld an excelling winning streak, prompting an impressed {{TRT}} to target it.
+
+In ''[[SM081|A Young Royal Flame Ignites!]]'', the [[Revengers]] own a Poliwrath. It helped [[Viren]] during his [[Battle Royal]] by distracting {{TP|Professor Kukui|Incineroar}}.
+
+In ''[[JN017|Kicking It from Here Into Tomorrow!]]'', [[James]] pulled a Poliwrath from the [[Rocket Prize Master]]. It was used to battle Ash and [[Goh]] when the latter intruded on Team Rocket's base, but it was soon defeated.
+
+====Minor appearances====
+Poliwrath debuted in ''[[EP029|The Punchy Pokémon]]'', where one was seen competing in the [[P1 Grand Prix]].
+
+In ''[[EP040|The Battling Eevee Brothers!]]'', a Poliwrath evolved from a Poliwhirl during the Evolution party in [[Stone Town]].
+
+A Poliwrath was depicted in the Pokémon League entrance exam in the dubbed version of ''[[EP056|The Ultimate Test]]''.
+
+A Poliwrath appeared in ''[[EP057|The Breeding Center Secret]]''.
+
+In ''[[PK01|Pikachu's Vacation]]'', a Poliwrath was at the [[Pokémon Theme Park]].
+
+In ''[[EP069|Lights, Camera, Quack-tion]]'', a Poliwrath was part of the cast for the movie "{{DL|Movies in the Pokémon world|Pokémon in Love}}".
+
+A Poliwrath appeared in {{OBP|Marina|EP091}}'s fantasy in ''[[EP091|Bye Bye Psyduck]]''.
+
+In ''[[M02|The Power of One]]'', multiple Poliwrath sensed the disturbance caused by [[Lawrence III]].
+
+In ''[[EP140|Wired for Battle!]]'', a Poliwrath was in [[Muramasa]]'s dojo.
+
+In ''[[EP194|Ring Masters]]'', a Poliwrath competed in [[Rikishii Town]]'s [[Sumo Conference]].
+
+In ''[[EP207|Got Miltank?]]'', a Poliwrath lived at a Pokémon-exclusive oasis.
+
+A Poliwrath appeared in ''[[EP228|Extreme Pokémon!]]'', under the ownership of a participant in the [[Extreme Pokémon Race]].
+
+In ''[[EP265|Pop Goes The Sneasel]]'', a {{pkmn|Trainer}}'s Poliwrath was knocked out off-screen after training near the place where the Sacred Fire of {{p|Ho-Oh}} was kept.
+
+A Poliwrath appeared in ''[[M05|Pokémon Heroes: Latios & Latias]]'', under the ownership of a competitor in the [[Tour de Alto Mare]].
+
+In ''[[HS14|Journey to the Starting Line!]]'', a Poliwrath was at [[Professor Oak's Laboratory]].
+
+Multiple Poliwrath appeared in ''[[AG071|A Six Pack Attack!]]''.
+
+In ''[[DP091|One Team, Two Team, Red Team, Blue Team!]]'', the [[Pokémon Summer Academy]] temporarily lent a Poliwrath to one of the students for the second leg of the [[Pokémon Triathlon]].
+
+A Poliwrath appeared in a flashback or a fantasy in ''[[XY035|The Forest Champion!]]''.
+
+In ''[[SM129|Battle Royal 151!]]'', a Trainer's Poliwrath competed in the [[Battle Royal]] preliminary round of the [[Manalo Conference]] but was defeated by [[Ash's Pikachu]].
+
+In ''[[JN021|Caring for a Mystery!]]'', a Poliwrath battled a wild {{AP|Riolu}} after it attacked it.
+
+A Trainer's Poliwrath appeared in ''[[JN025|A Festival Reunion!]]''.
+
+A Poliwrath appeared in ''[[JN120|Infinite Possibilities!]]''.
+
+A Poliwrath appeared in ''[[JN136|This Could be the Start of Something Big!]]''.
+
+A Poliwrath appeared during a flashback in ''[[HZ062|A New Song for Fuecoco]]'', under the ownership of [[Roy's parents|Roy's mother]].
+
+====Pokédex entries====
+{{Animedexheader|Orange}}
+{{Animedexbody|EP105|Poliwrath|Ash's Pokédex|Poliwrath, the Tadpole Pokémon. Poliwrath is an excellent swimmer and its powerful muscles make its attacks extremely effective.}}
+{{Animedexfooter/Pokémon|Orange}}
+
+===GOTCHA!===
+A Poliwrath briefly appeared in [[GOTCHA!]], under the ownership of [[Chuck]].
+
+===Pokémon Evolutions===
+A Poliwrath appeared in ''[[PE08|The Discovery]]'', briefly disrupting {{ga|Green}} and her {{p|Blastoise}} in [[Cerulean Cave]].
+
+==In the manga==
+[[File:Poli.png|200px|thumb|Poliwrath in [[Pokémon Adventures]]]]
+===Pocket Monsters DP===
+A Poliwrath appeared in [[PMDP16]].
+
+===Pokémon Adventures===
+{{main|Poli}}
+Poliwrath debuted in ''[[PS011|Buzz Off, Electabuzz!]]'' when {{adv|Red}}'s Poliwhirl Poli evolved into it to save his {{pkmn|Trainer}} from drowning. His Evolution wasn't explained until the {{MangaArc|Yellow}}, where it was revealed there were four Evolution stones that could be used without any limit.
+
+A Poliwrath appeared in {{adv|Gold}}'s fantasy after seeing [[Polibo]] evolved into Politoed in ''[[PS109|Ampharos Amore]]''.
+
+[[Chuck]], Blue's own master, owns a Poliwrath, as seen in ''[[PS124|Scrappy Skarmory]]''. It was first seen {{pkmn|training}} with him and his {{p|Primeape}}. Together with Primeape, it used {{m|Dynamic Punch}} to reveal {{p|Suicune}}'s presence in the ocean off the {{ci|Cianwood}} coast, but the Gym Leader was defeated in the end, even after being joined by a {{adv|Walker|friend}}.
+
+A Poliwrath appeared alongside a {{p|Venusaur}} in [[PSs1]], kidnapping [[Pibu]].
+
+[[Magnus]]'s Poliwrath first appeared in ''[[PS443|Attaway, Aipom!]]''.
+
+A Trainer's Poliwrath appeared in ''[[PS446|Weavile Wobbles But It Won't Fall Down]]'' as one of the Pokémon seen at the {{safari|Johto}}.
+
+A Trainer's Poliwrath appeared in ''[[PASM19|Truth and the Mastermind Behind Team Skull]]''.
+
+===Pokémon Battle Frontier===
+A Poliwrath appeared in ''[[CBF2|Aim for the Top!]]''.
+
+===Pokémon Gold & Silver: The Golden Boys===
+A Poliwrath first appeared in ''[[GB21|The Secret Of The Fighting Type Pokémon]]'', under the ownership of [[Chuck]].
+
+A Poliwrath appeared in a flashback in ''[[GB23|Let's Fight For The Future!!]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+A Poliwrath appeared in [[GDZ36]].
+
+A Poliwrath appeared in [[GDZ51]].
+
+===Pokémon Journeys===
+In ''[[JNM06|Kicking It from Here into Tomorrow!]]'', a Poliwrath was used by {{TRT}} through the [[Rocket Prize Master]], like in the animated series.
+
+A Poliwrath appeared in ''[[JNM08|Caring for a Mystery!]]''.
+
+===Pokémon Pocket Monsters===
+{{PPM|Green}}'s Poliwrath debuted in ''[[PM002|The Big Battle In The Viridian Forest!!]]''.
+
+A Poliwrath appeared in ''[[PM022|Part-Time Job At The Swimming Pool!!]]''.
+
+One of {{PPM|Giovanni}}'s Poliwhirl appeared in ''[[PM029|The Thrill of a Perfect Score, Big Rampage at the Amusement Park!]]'', where it evolved into a Poliwrath in order to get rid of {{PPM|Red}} and his {{TP|Red|Clefairy}} and {{PPM|Red's Pikachu|Pikachu}} when they went to the amusement park that he built.
+
+{{PPM|Professor Oak}} owns a Poliwrath, which debuted in ''[[PM040|Save the Pokémon Zoo!!]]''.
+
+==In the TCG==
+{{main|Poliwrath (TCG)}}
+
+==Merchandise==
+Poliwrath was featured as:
+* a squirter in the [[1999 Burger King promotional Pokémon toys]].
+
+==Trivia==
+* Poliwrath shares its {{pkmn|category}} with {{p|Poliwag}}, Poliwhirl, and {{p|Tympole}}. They are all known as the Tadpole Pokémon.
+* In [[Generation II]] and {{game|HeartGold and SoulSilver|s}}, a man in [[Celadon City]] with a Poliwrath says that he hopes that it will evolve into a frog Pokémon one day. Although the Pokémon he was thinking of is most likely {{p|Politoed}}, it is too late, as it is {{p|Poliwhirl}}, not Poliwrath, that evolves into Politoed when traded while holding a [[King's Rock]].
+* Prior to [[Generation VI]], Poliwrath and its [[Branched Evolution|evolutionary counterpart]] {{p|Politoed}} shared the same base stat total. This changed in Generation VI when Poliwrath received a ten-point increase to its Attack, but Politoed did not receive a stat increase. It shares this counterpart difference with {{p|Beautifly}}.
+* Poliwrath is the only Generation 1 Pokémon who is not a pure Fighting-type.
+
+===Design variations===
+{{main|Pokémon controversies#Four-fingered hands|Pokémon controversies → Four-fingered hands}}
+Poliwrath was originally depicted with four fingers on each hand instead of three. This could be seen in its front [[#Sprites|sprite]] in {{game|Red and Green|s}} and its artwork for {{game|Red and Blue|s}}. This is also present in its {{g|Stadium}} model, which was reused for several subsequent [[side series]] games, namely {{g|Colosseum}}, {{g|XD: Gale of Darkness}}, and {{g|Battle Revolution}}.
+
+Furthermore, Poliwrath's skin has been depicted as both blue and dark blue. The lighter blue is used in most media, with the darker blue appearing primarily in the [[Pokémon animated series]] prior to ''[[Pokémon Journeys: The Series]]''.<gallery>
+File:Spr 1g 062.png|Poliwrath's {{game|Red and Green|s|Red and Green}} sprite
+File:062Poliwrath RG.png|link=|Poliwrath's [[Pokémon Red and Green Versions|Red and Green]] art
+File:062Poliwrath RB.png|Poliwrath's {{game|Red and Blue|s|Red and Blue}} art
+File:Bandai Poliwrath card.jpg|link=|Poliwrath's [[Pocket Monsters Carddass Trading Cards|Bandai Card]]
+File:Stadium062.png|Poliwrath's {{pkmn|Stadium}} model
+File:0062Poliwrath.png|Poliwrath's key art
+File:Delaney Poliwrath.png|link=|Poliwrath from ''[[EP247|Outrageous Fortunes]]''
+File:Chuck Poliwrath.png|link=|Poliwrath from ''[[JN039|Octo-Gridlock at the Gym!]]''
+</gallery>
+
+===Concept and development===
+[[File:Nyosuka.png|thumb|200px|right|[[List of unused Pokémon and character designs|Early design]] of Poliwrath]]
+An early design of Poliwrath revealed on [[Game Freak]]'s official Japanese website circa 1997 depicts it wearing a crown, similar to the [[King's Rock]], which is required to [[Evolution|evolve]] {{p|Poliwhirl}} into {{p|Politoed}}. The design had the name, ''Nyōsuka''.
+
+In the [[Pokémon Red and Green beta]], Poliwrath was originally known in English as ''Aquamar''.
+
+===Origin===
+Poliwrath may be based on a {{wp|tadpole}} and a {{wp|frog}}. The spiral pattern on its belly is supposed to represent how the organs of tadpoles and of most {{wp|glass frog}} genera can sometimes be seen through their transparent abdominal skin. It also resembles a hypnotic spiral which is the likely reason why it learns the move {{m|Hypnosis}}. It may also be based on amphibian {{wp|neoteny}}, as it stays in tadpole form and does not {{wp|Metamorphosis#Amphibians|metamorphose}} into a {{wp|frog}}. 
+
+Its brawny body and newfound {{t|Fighting}} typing could be an interpretation of mature frogs' bulky bodies and vastly heightened muscle mass and strength in comparison to the tadpole. It might also be a reference to the physical prowess of {{wp|Swimming (sport)|swimming athletes}}.
+
+====Name origin====
+Poliwrath may be a combination of ''{{wp|tadpole|polliwog}}'' (outdated term for tadpole) and ''wrath''.
+
+Nyorobon may be a combination of ニョロニョロ ''nyoronyoro'' (onomatopoeia for wriggling) and 坊 ''bon'' (boy).
+
+==In other languages==
+{{Other languages|type=water|type2=fighting
+|ja=ニョロボン ''Nyorobon''|jameaning=From ニョロニョロ ''nyoronyoro'' (onomatopoeia for wriggling) and 坊 ''bon'' (boy)
+|fr=Tartard|frmeaning=From {{wp|Tartary#Geography_and_history|''Tartares'' (Tartars}}), ''tarte'' (slap) and ''têtard'' (tadpole)
+|es=Poliwrath|esmeaning=Same as English name
+|de=Quappo|demeaning=From ''Kaulquappe'' (tadpole)
+|it=Poliwrath|itmeaning=Same as English name
+|ko=강챙이 ''Gangchaengi''|komeaning=From 강 (江) ''gang'' (river) or 강 (強) ''gang'' (strong) and 올챙이 ''olchaeng-i'' (tadpole)
+|zh_cmn=蚊香泳士 ''Wénxiāngyǒngshì''{{tt|*|Games}}<br>快泳蛙 ''Kuàiyǒngwā''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 蚊香 ''{{wp|Mosquito coil|wénxiāng}}'', 泳 ''yǒng'' (to swim), and 勇士 ''yǒngshì'' (warrior)<br>From 快 ''kuài'' (fast), 泳 ''yǒng'' (to swim), and 蛙 ''wā'' (frog)
+|zh_yue=蚊香泳士 ''Mānhēungwihngsih''{{tt|*|Games}}<br>大力蛙 ''Daaihlihkwā''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 蚊香 ''mānhēung'' (mosquito coil), 泳 ''wihng'' (to swim), and 勇士 ''yúhngsih'' (warrior)<br>From 大力 ''daaihlihk'' (vigorous) and 蛙 ''wā'' (frog)
+|pt_br=Poliwrath|pt_brmeaning=Same as English name
+|hi=बैंगचिबॉस ''Bangchiboss''|himeaning=From {{tt|बैंग/बेँग ''bang|uncommonly used word for frog}}'' and ''boss''
+|lt=Polivratas|ltmeaning=From English name
+|ru=Поливрат ''Polivrat''|rumeaning=Transcription of English name
+|th=เนียวโรบอน ''Niaorobon''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Poli]]
+
+==External links==
+{{Links/1|ndex=0062|name=Poliwrath|url=poliwrath}}
+
+{{PokémonPrevNext/Head|type=Water|type2=Fighting}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0061|prev=Poliwhirl|nextnum=0063|next=Abra}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Shadow Pokémon in Pokémon XD]]
+[[Category:F.E.A.R.-compatible Pokémon]]
+[[Category:Pokémon whose base stats changed in Generation VI]]
+
+[[de:Quappo]]
+[[es:Poliwrath]]
+[[fr:Tartard]]
+[[it:Poliwrath]]
+[[ja:ニョロボン]]
+[[zh:蚊香泳士]]

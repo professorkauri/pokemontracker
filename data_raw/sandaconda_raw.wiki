@@ -1,0 +1,415 @@
+{{PokémonPrevNext/Head|type=Ground}}
+{{PokémonPrevNext/GO|species=Sandaconda}}
+{{PokémonPrevNext/Pokémon|type=Ground|prevnum=0843|prev=Silicobra|nextnum=0845|next=Cramorant|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Sandaconda
+|jname=サダイジャ
+|tmname=Sadaija
+|forme=2
+|form2=Gigantamax
+|image2=0844Sandaconda-Gigantamax.png
+|ndex=0844
+|type1=Ground
+|category=Sand Snake
+|height-ftin=12'06"
+|height-m=3.8
+|height-ftin2=72'02"+
+|height-m2=22.0+
+|weight-lbs=144.4
+|weight-kg=65.5
+|weight-lbs2=????.?
+|weight-kg2=???.?
+|abilityn=d
+|ability1=Sand Spit
+|ability2=Shed Skin
+|abilityd=Sand Veil
+|egggroupn=2
+|egggroup1=Field
+|egggroup2=Dragon
+|eggcycles=20
+|evtotal=2
+|evde=2
+|expyield=179
+|lv100exp=1,000,000
+|gendercode=127
+|color=Green
+|catchrate=120
+|body=02
+|generation=8
+|friendship=50
+}}
+'''Sandaconda''' ([[List of Japanese Pokémon names|Japanese]]: '''サダイジャ''' ''Sadaija'') is a {{type|Ground}} {{OBP|Pokémon|species}} introduced in [[Generation VIII]].
+
+It [[Evolution|evolves]] from {{p|Silicobra}} starting at [[level]] 36.
+
+Sandaconda can [[Gigantamax]] into '''Gigantamax Sandaconda''' if it has the {{DL|Gigantamax|Gigantamax Factor}}.
+
+==Biology==
+Sandaconda is a tan serpent {{OBP|Pokémon|species}} with a black and brown pattern all over its body, resembling cracked earth. Around its neck is a dark greenish brown ring, which is its neck pouch. Its long body is coiled in a spiral shape. It has lime green eyes with red bags underneath them and a snout with two prominent nostrils and two fangs.
+
+Sandaconda uses its inflated sand pouch to protect its head from harm. The pouch can store over 220 pounds (100 kilograms) of sand, and is very elastic and thick to the point where a {{p|Durant}}'s pincers cannot harm it. Sandaconda can contract its body to spray the sand stored in the pouch through its nose with tremendous force, and its unique method of coiling allows it to blast its sand more efficiently. Some of the sand is combined with Sandaconda's own saliva to form sharp pieces of gravel, making it so dangerous that just coming in contact with it will cause lacerations. While Sandaconda may act tough and confident, it will become timid and cowardly the moment it runs out of sand.<ref>[https://swordshield.pokemon.com/en-us/pokemon-galar-region/sandaconda/ Sandaconda | Official Website | Pokémon Sword and Pokémon Shield]</ref> Sandaconda is known to eat {{p|Durant}} eggs.
+
+Sandaconda and its pre-Evolution, {{p|Silicobra}}, are the [[Signature Ability|only known Pokémon]] that can have {{a|Sand Spit}} as an [[Ability]].
+
+===Forms===
+Sandaconda has a [[Gigantamax]] form.
+
+As [[Gigantamax]] Sandaconda, it becomes larger and stands on its tail like a cobra. Its body, decorated by brown and black diamond markings, has coiled in a spiral that resembles a tornado, with its head and neck in the middle. Masses of mottled brown sand overflows from its neck pouch and swirls around it, exceeding 1,000,000 tons in weight. Three red clouds float above its head and its eye color changes to bright red. Gigantamax Sandaconda attacks by spinning its body at high speeds, causing the sand to move at incredible speeds and inflicting massive damage to anything that touches it, even a skyscraper.<ref>[https://swordshield.pokemon.com/en-us/pokemon-galar-region/gigantamax-sandaconda/ Gigantamax Sandaconda | Official Website | Pokémon Sword and Pokémon Shield]</ref>
+
+Gigantamax Sandaconda is the [[Signature move|only known Pokémon]] capable of using the [[G-Max Move]] {{m|G-Max Sandblast}}.
+
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{ground color}}; {{roundy|10px}} border: 3px solid #{{ground color dark}}"
+|-
+| {{color2|000|Gigantamax|Gigantamax }} Sandaconda
+|-
+| style="{{roundy|96px}} border: 2px solid #{{ground color dark}}; background: #{{ground color light}}; width:96px; height:96px"| [[File:0844Sandaconda-Gigantamax.png|100px]]
+|}
+|}
+
+===Evolution===
+Sandaconda evolves from {{p|Silicobra}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Ground
+|pictype=art
+|no1=0843
+|name1=Silicobra
+|type1-1=Ground
+|evo1=
+|no2=0844
+|name2=Sandaconda
+|type1-2=Ground}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Ground}}
+{{Dex/NA|gen=VIII}}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=313|reg2=Isle of Armor|num2=175|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=When it contracts its body, over {{tt|220 pounds|100 kilograms}} of sand sprays from its nose. If it ever runs out of sand, it becomes disheartened.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Its unique style of coiling allows it to blast sand out of its sand sac more efficiently.}}
+{{Dex/Form|Gigantamax}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Its sand pouch has grown to tremendous proportions. More than 1,000,000 tons of sand now swirl around its body.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Sand swirls around its body with such speed and power that it could pulverize a skyscraper.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=271|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It will expand its body as much as it can and then contract itself, blasting out sand with enough force to wash away a dump truck.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=The sand it spews contains sharp, pointy gravel, which is actually just sand that Sandaconda's saliva has hardened into irregular shapes.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{ground color dark}}; background:#{{ground color}}; font-size:80%; border-radius: 10px"
+|-
+|style="border:2px solid #{{ground color light}}; background:#{{ground color light}} | [[File:Pokédex Image Sandaconda SV.png|x200px]]
+|-
+| Sandaconda in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Ground}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area={{rt|8|Galar}}, [[Lake of Outrage]]<br>[[Dusty Bowl]] ([[Wanderer]])<br>[[Dusty Bowl/Dens|Dusty Bowl]] ([[Max Raid Battle]])<br>[[Dusty Bowl/Dens|Dusty Bowl]] ([[Max Raid Battle]]) <small>('''{{DL|Gigantamax|Gigantamax Factor}}''')</small>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Max Lair]] ([[Dynamax Adventure]]) <small>('''{{DL|Gigantamax|Gigantamax Factor}}''')</small>}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=West Province: [[Asado Desert]]<br>[[Tera Raid Battle]]s ({{DL|List of 4★ Tera Raid Battles (Paldea)|Sandaconda|4★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Ground}}
+{{Availability/NA|gen=VIII}}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=GO|color={{GO color}}|t=FFF|area={{wp|Desert}}-{{wp|biome}}}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=Seasonal [[sync pair scout]]: {{sync|Raihan|Sandaconda|New Year's 2025}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+=====[[Wild Area News]]=====
+{{eventAvail/h|Gigantamax|type=Ground|lochide=yes}}
+{{eventAvail|{{gameabbrev8|Sw}}|Wild Area News|No|hide|40, 50, 60|November 15 to December 4, 2019|link=Wild Area News#November 15 to December 4, 2019}}
+{{eventAvail|{{gameabbrev8|Sw}}|Wild Area News|Yes|hide|40, 50, 70|November 15 to December 4, 2019|link=Wild Area News#November 15 to December 4, 2019}}
+{{eventAvail|{{gameabbrev8|Sw}}|Wild Area News|Yes|hide|40, 50, 70|December 4, 2019 to January 9, 2020|link=Wild Area News#December 4 to January 9, 2020}}
+{{eventAvail|{{gameabbrev8|Sw}}|Wild Area News|Yes|hide|40, 50, 70|December 20 to 25, 2019|link=Wild Area News#December 20 to 25, 2019}}
+{{eventAvail|{{gameabbrev8|Sw}}|Wild Area News|Yes|hide|40, 50, 70|December 31, 2019 to January 3, 2020|link=Wild Area News#December 31, 2019 to January 3, 2020}}
+{{eventAvail|{{gameabbrev8|Sh}}|Wild Area News|Yes|hide|40|June 2 to 29, 2020|link=Wild Area News#June 2 to 29, 2020}}
+{{eventAvail|{{gameabbrev8|Sh}}|Wild Area News|Yes|hide|40|June 17 to 28, 2020|link=Wild Area News#June 17 to June 28, 2020}}
+{{eventAvail|{{gameabbrev8|SwSh}}|Wild Area News|Yes|hide|40, 50, 60|August 1 to 31, 2020|link=Wild Area News#August 1 to 31, 2020}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Ground
+|HP=72
+|Attack=107
+|Defense=125
+|SpAtk=65
+|SpDef=70
+|Speed=71
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Ground
+|Normal=100
+|Fighting=100
+|Flying=100
+|Poison=50
+|Ground=100
+|Rock=50
+|Bug=100
+|Ghost=100
+|Steel=100
+|Fire=100
+|Water=200
+|Grass=200
+|Electric=0
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|ground=yes
+|newelectric=1
+}}
+
+===Learnset===
+Sandaconda is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Sandaconda|Ground|Ground|8}}
+{{learnlist/level9|1|Wrap|Normal|Physical|15|90|20}}
+{{learnlist/level9|1|Sand Attack|Ground|Status|—|100|15}}
+{{learnlist/level9|1|Minimize|Normal|Status|—|—|10}}
+{{learnlist/level9|1|Brutal Swing|Dark|Physical|60|100|20}}
+{{learnlist/level9|15|Bulldoze|Ground|Physical|60|100|20||'''}}
+{{learnlist/level9|20|Headbutt|Normal|Physical|70|100|15}}
+{{learnlist/level9|25|Glare|Normal|Status|—|100|30}}
+{{learnlist/level9|30|Dig|Ground|Physical|80|100|10||'''}}
+{{learnlist/level9|35|Sandstorm|Rock|Status|—|—|10}}
+{{learnlist/level9|42|Slam|Normal|Physical|80|75|20}}
+{{learnlist/level9|49|Coil|Poison|Status|—|—|20}}
+{{learnlist/level9|51|Sand Tomb|Ground|Physical|35|85|15||'''}}
+{{learnlist/levelf/9|Sandaconda|Ground|Ground|8}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Sandaconda|Ground|Ground|8}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM005|Mud-Slap|Ground|Special|20|100|10||'''}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM008|Fire Fang|Fire|Physical|65|95|15}}
+{{learnlist/tm9|TM009|Thunder Fang|Electric|Physical|65|95|15}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM026|Poison Tail|Poison|Physical|50|100|25}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15||'''}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM051|Sandstorm|Rock|Status|—|—|10}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10||'''}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM076|Rock Blast|Rock|Physical|25|90|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10}}
+{{learnlist/tm9|TM089|Body Press|Fighting|Physical|80|100|10}}
+{{learnlist/tm9|TM099|Iron Head|Steel|Physical|80|100|15}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15}}
+{{learnlist/tm9|TM106|Drill Run|Ground|Physical|80|95|10||'''}}
+{{learnlist/tm9|TM116|Stealth Rock|Rock|Status|—|—|20}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10||'''}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||'''}}
+{{learnlist/tm9|TM150|Stone Edge|Rock|Physical|100|80|5}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM156|Outrage|Dragon|Physical|120|100|10}}
+{{learnlist/tm9|TM160|Hurricane|Flying|Special|110|70|10}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM176|Sand Tomb|Ground|Physical|35|85|15||'''}}
+{{learnlist/tm9|TM186|High Horsepower|Ground|Physical|95|95|10||'''}}
+{{learnlist/tm9|TM200|Scale Shot|Dragon|Physical|25|90|20}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM215|Scorching Sands|Ground|Special|70|100|10||'''}}
+{{learnlist/tm9|TM219|Skitter Smack|Bug|Physical|70|90|10}}
+{{learnlist/tmf/9|Sandaconda|Ground|Ground|8}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Sandaconda|Ground|Ground|8}}
+{{learnlist/breed9|{{MSP/H|0023|Ekans}}{{MSP/H|0024|Arbok}}{{MSP/H|0326|Grumpig}}{{MSP/H|0336|Seviper}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0819|Skwovet}}{{MSP/H|0820|Greedent}}{{MSP/H|0916|Oinkologne}}|Belch|Poison|Special|120|90|10}}
+{{learnlist/breed9|{{MSP/H|0147|Dratini}}{{MSP/H|0148|Dragonair}}{{MSP/H|0149|Dragonite}}{{MSP/H|0206|Dunsparce}}{{MSP/H|0982|Dudunsparce}}{{MSP/H|0329|Vibrava}}{{MSP/H|0330|Flygon}}{{MSP/H|0443|Gible}}{{MSP/H|0444|Gabite}}{{MSP/H|0445|Garchomp}}{{MSP/H|0633|Deino}}{{MSP/H|0634|Zweilous}}{{MSP/H|0635|Hydreigon}}{{MSP/H|0841|Flapple}}{{MSP/H|0886|Drakloak}}{{MSP/H|0887|Dragapult}}{{MSP/H|0967|Cyclizar}}|Dragon Rush|Dragon|Physical|100|75|10}}
+{{learnlist/breed9|{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0190|Aipom}}{{MSP/H|0424|Ambipom}}{{MSP/H|0209|Snubbull}}{{MSP/H|0210|Granbull}}{{MSP/H|0231|Phanpy}}{{MSP/H|0417|Pachirisu}}{{MSP/H|0572|Minccino}}{{MSP/H|0573|Cinccino}}{{MSP/H|0886|Drakloak}}{{MSP/H|0887|Dragapult}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}|Last Resort|Normal|Physical|140|100|5}}
+{{learnlist/breed9|{{MSP/H|0050|Diglett}}{{MSP/H|0050-Alola|Diglett}}{{MSP/H|0051|Dugtrio}}{{MSP/H|0051-Alola|Dugtrio}}{{MSP/H|0206|Dunsparce}}{{MSP/H|0982|Dudunsparce}}{{MSP/H|0220|Swinub}}{{MSP/H|0221|Piloswine}}{{MSP/H|0473|Mamoswine}}{{MSP/H|0328|Trapinch}}{{MSP/H|0329|Vibrava}}{{MSP/H|0330|Flygon}}{{MSP/H|0529|Drilbur}}{{MSP/H|0530|Excadrill}}{{MSP/H|0734|Yungoos}}{{MSP/H|0735|Gumshoos}}{{MSP/H|0749|Mudbray}}{{MSP/H|0750|Mudsdale}}{{MSP/H|0968|Orthworm}}|Mud-Slap|Ground|Special|20|100|10||'''}}
+{{learnlist/breed9|{{MSP/H|0194-Paldea|Wooper}}{{MSP/H|0980|Clodsire}}{{MSP/H|0336|Seviper}}{{MSP/H|0690|Skrelp}}{{MSP/H|0691|Dragalge}}{{MSP/H|0706|Goodra}}|Poison Tail|Poison|Physical|50|100|25}}
+{{learnlist/breedf/9|Sandaconda|Ground|Ground|8}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Sandaconda|Ground|Ground|8}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Sandaconda|Ground|Ground|8}}
+
+===Side game data===
+<!--====Sandaconda====-->
+{{Spindata/Head|type=Ground}}
+{{Spindata/GO|col=6|type=Ground|ndex=0844
+|hatch=N/A
+|buddy=3
+|candy=Silicobra
+|evolution=N/A
+|stamina=176
+|attack=202
+|defense=207
+|fast={{m|Mud-Slap}}, {{m|Mud Shot}}
+|special={{m|Dig}}, {{m|Bulldoze}}, {{m|Earth Power}}, {{m|Wrap}}
+}}
+|}<!--
+
+====Gigantamax Sandaconda====
+{{Spindata/Head|type=Ground}}
+{{Spindata/GO|col=6|type=Ground|ndex=0844GMax
+|hatch=N/A
+|buddy=3
+|evolution=N/A
+|stamina=176
+|attack=202
+|defense=207
+|fast=N/A
+|special= {{m|G-Max Sandblast}}
+}}
+|}-->
+
+===Form data===
+====Gigantamax====
+{{Evobox/Formes
+|sprite1=0844Sandaconda
+|name1=Sandaconda
+|type1-1=Ground
+|forme1=Sandaconda
+|sprite2=0844Sandaconda-Gigantamax
+|forme2=Gigantamax Sandaconda
+|loc1=[[File:Frienda Dynamax icon.png|link=Gigantamax|32px]]<br>{{color2|000|Gigantamax|Gigantamax Factor}}
+|loc2=Lasts for three turns
+|item1=Dynamax Band
+|itemfile1=Sword Shield Dynamax Band.png
+|itemsize1=40px
+}}
+
+===Evolution data===
+{{Evobox-2
+|type1=Ground
+|pictype=art
+|no1=0843
+|name1=Silicobra
+|type1-1=Ground
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 36}}
+|no2=0844
+|name2=Sandaconda
+|type1-2=Ground}}
+
+===Sprites===
+{{Spritebox/Header|type=Ground}}
+{{Spritebox/NA|gen=VIII}}
+{{Spritebox/8/2Forms|ndex=844|form1=Gi}}
+<!--{{Spritebox/9|ndex=0844}}-->
+{{Spritebox/HOME/2Forms|ndex=0844|form1=Gi}}
+{{Spritebox/Footer|844|Sandaconda}}
+
+==In animation==
+===Main series===
+[[File:Lyla Sandaconda Sterling Runerigus.png|thumb|250px|Sandaconda in {{aniseries|JN}}]]
+====Major appearances====
+Sandaconda debuted in ''[[JN113|Chasing to the Finish!]]'', under the ownership of [[Lyla]]. It was used to battle [[Goh]] and {{Gary}}, alongside [[Sterling]]'s {{p|Runerigus}}, before being defeated by {{TP|Gary|Blastoise}} and {{TP|Goh|Cinderace}}.
+
+====Minor appearances====
+{{-}}
+
+==In the manga==
+[[File:Raihan Sandaconda Adventures.png|thumb|200px|Sandaconda in [[Pokémon Adventures]]]]
+[[File:Gigantamax Orbeetle Sandaconda Adventures.png|thumb|left|200px|Gigantamax Sandaconda in Pokémon Adventures]]
+===Pokémon Adventures===
+Sandaconda debuted in ''[[PASS12|Thump!! The Gazing Sage]]'', under the ownership of [[Raihan]]. He used it in an unofficial battle against {{Henry}}'s [[Lancelot|Sirfetch'd]] and won.
+
+A Gigantamaxed Sandaconda appeared in ''[[PASS41|Shing!! Final Form]]'', being one of many Pokémon to suddenly Gigantamax.
+{{-}}
+
+==In the TCG==
+{{main|Sandaconda (TCG)}}
+==Trivia==
+* Sandaconda is the only {{type|Ground}} Pokémon to have a [[Gigantamax]] form.
+* Sandaconda's {{Shiny}} coloration may be a reference to {{wp|axanthism}}, a type of coloration commonly bred for in snakes.
+* In {{g|GO}}, {{p|Silicobra}} and Sandaconda are {{DL|List of Pokémon by availability in Pokémon GO|biome-dependent Pokémon}} generally found in {{wp|desert}}-like biomes.
+
+===Origin===
+Sandaconda appears to be based on an {{wp|anaconda}}, though it may also be based on various desert-dwelling {{wp|snake}}s, such as the {{wp|Crotalus cerastes|sidewinder}}, a snake that uses coiling and rippling motions to travel across sandy dunes. As its [[Pokédex entry|Pokédex entries]] state that it blasts sand out of its nose, it also may be based on a double-barreled gun. Sandaconda may also be based on the {{wp|ball python}}, a snake that gets its name from its tendency to curl into a ball to hide its head.
+
+With its ability to shoot sand from its nostrils as a defense mechanism, Sandaconda may take inspiration from {{wp|spitting cobra}}s, which spit venom out of their fangs in much the same way.
+
+Its Gigantamax form may be based on a {{wp|dust devil}}.
+
+====Name origin====
+Sandaconda may be a combination of ''sand'' and ''{{wp|anaconda}}''.
+
+Sadaija may be a combination of 沙 ''sa'' (sand) and 大蛇 ''daija'' (serpent).
+
+==In other languages==
+{{Other languages|type=Ground|type2=Ground
+|ja=サダイジャ ''Sadaija''|jameaning=From 沙 ''sa'' (sand) and 大蛇 ''daija'' (serpent)
+|fr=Dunaconda|frmeaning=From ''dune'' and ''anaconda''
+|es=Sandaconda|esmeaning=Same as English name
+|de=Sanaconda|demeaning=From ''Sand'' and ''Anakonda'' (anaconda)
+|it=Sandaconda|itmeaning=Same as English name
+|ko=사다이사 ''Sadaisa''|komeaning=From 사 (沙) ''sa'' (sand), 사 (蛇) ''sa'' (serpent), and a partial transliteration of Japanese name
+|zh_cmn=沙螺蟒 ''Shāluómǎng''|zh_cmnmeaning=From 沙 ''shā'' (sand), 螺 ''luó'' (conch; spiral), and 蟒 ''mǎng'' (python)
+|zh_yue=沙螺蟒 ''Sālòhmóhng''|zh_yuemeaning=From 沙 ''sā'' (sand), 螺 ''lòh'' (conch; spiral), and 蟒 ''móhng'' (python)
+|pt_br=Sandaconda|pt_brmeaning=Same as English name
+|hi=अजगरेत ''Ajgaret''|himeaning=From अजगर ''ajgar'' (python (also generally used to refer to large snakes like anaconda, boa constrictors, etc.)) and रेत ''ret'' (sand)
+|ru=Сандаконда ''Sandakonda''|rumeaning=From English name
+|th=ซาไดจา ''Sadaicha''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Gigantamax]]
+==References==
+<references/>
+
+==External links==
+{{Links/8|ndex=0844|name=Sandaconda|url=sandaconda}}
+{{Gigantamax}}{{PokémonPrevNext/Head|type=Ground}}
+{{PokémonPrevNext/Pokémon|type=Ground|prevnum=0843|prev=Silicobra|nextnum=0845|next=Cramorant}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Sanaconda]]
+[[es:Sandaconda]]
+[[fr:Dunaconda]]
+[[it:Sandaconda]]
+[[ja:サダイジャ]]
+[[zh:沙螺蟒]]

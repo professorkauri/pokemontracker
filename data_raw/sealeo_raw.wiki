@@ -1,0 +1,714 @@
+{{PokémonPrevNext/Head|type=Ice|type2=Water}}
+{{PokémonPrevNext/GO|species=Sealeo}}
+{{PokémonPrevNext/Pokémon|type=Ice|prevnum=0363|prev=Spheal|nextnum=0365|next=Walrein|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Sealeo
+|jname=トドグラー
+|jtranslit=Todogurā
+|tmname=Todoggler
+|ndex=0364
+|typebox=1
+|type1=Ice
+|type2=Water
+|category=Ball Roll
+|height-ftin=3'07"
+|height-m=1.1
+|weight-lbs=193.1
+|weight-kg=87.6
+|abilityn=d
+|ability1=Thick Fat
+|ability2=Ice Body
+|ability2note=<sup>{{color2|000|Generation IV|Gen IV+}}</sup>
+|abilityd=Oblivious
+|color=Blue
+|egggroupn=2
+|egggroup1=Water 1
+|egggroup2=Field
+|eggcycles=20
+|evtotal=2
+|evhp=2
+|expyield=144
+|oldexp=128
+|lv100exp=1,059,860
+|gendercode=127
+|catchrate=120
+|body=03
+|generation=3
+|friendship=70
+}}
+'''Sealeo''' ([[List of Japanese Pokémon names|Japanese]]: '''トドグラー''' ''Todoggler'') is a dual-type {{2t|Ice|Water}} {{OBP|Pokémon|species}} introduced in [[Generation III]].
+
+It [[Evolution|evolves]] from {{p|Spheal}} starting at [[level]] 32 and evolves into {{p|Walrein}} starting at level 44.
+
+==Biology==
+Sealeo is a bright-blue, pinniped {{OBP|Pokémon|species}}. Its throat and chest are beige with speckling around the edges. There are two short tusks protruding from its upper jaw, and it has dark brown, oval eyes. It has a powerful pair of front flippers, which are able to crush ice. Additionally, it has a short, flipper-like tail. On the sides of its blunt muzzle are thick, white whiskers. Sealeo's white whiskers are described as being super sensitive.
+
+When a Sealeo encounters new objects, they are placed on its nose and rolled around to test its smell and texture. The reason is to determine if it likes the object or not. As mentioned in the [[Sleep style|Sleep Style Dex]], Sealeo can sense the environment even when it sleeps. It has also been known to roll {{p|Spheal}} or [[Poké Ball]]s on its nose. The reason Sealeo does this to Spheal is to check its scent and ensure it is still healthy. This Pokémon lives in the {{DL|List of Pokémon by habitat|Sea Pokémon|sea}} and on drift ice. Sealeo dives underwater to hunt for prey five times a day. It searches for the prey by its scent. 
+
+Prior to [[Generation VI]], {{m|Ice Ball}} was its [[signature move]], but other Pokémon could still inherit it via {{pkmn|breeding}}.
+
+===Evolution===
+Sealeo evolves from {{p|Spheal}} and evolves into {{p|Walrein}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Ice
+|type2=Water
+|pictype=art
+|no1=0363
+|name1=Spheal
+|type1-1=Ice
+|type2-1=Water
+|evo1=
+|no2=0364
+|name2=Sealeo
+|type1-2=Ice
+|type2-2=Water
+|evo2=
+|no3=0365
+|name3=Walrein
+|type1-3=Ice
+|type2-3=Water}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Pinball: Ruby & Sapphire}}: Sealeo stars in the Bonus Field {{p|Whiscash}} or {{p|Pelipper}} takes the player to. They will bounce the Poké Ball or a {{p|Spheal}} into the basket to earn the points of the round. Hitting a Sealeo while it is bouncing a Spheal will cause it to drop the Pokémon and miss out on the points for it.
+
+===Pokédex entries===
+{{Dex/Header|type=Ice|type2=Water}}
+{{Dex/NA|gen=III}}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|num1=174|reg2=Kanto}}
+{{Dex/Entry1|v=Ruby|t=FFF|entry=<sc>Sealeo</sc> has the habit of always juggling on the tip of its nose anything it sees for the first time. This {{ScPkmn}} occasionally entertains itself by balancing and rolling a <sc>Spheal</sc> on its nose.}}
+{{Dex/Entry1|v=Sapphire|t=FFF|entry=<sc>Sealeo</sc> often balances and rolls things on the tip of its nose. While the {{ScPkmn}} is rolling something, it checks the object's aroma and texture to determine whether it likes the object or not.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=<sc>Sealeo</sc> live in herds on ice floes. Using its powerful flippers, it shatters ice. It dives into the sea to hunt prey five times a day.}}
+{{Dex/Entry2|v=FireRed|v2=LeafGreen|entry=It touches new things with its nose to test for smell and feel. It plays by spinning <sc>Spheal</sc> on its nose.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=It habitually spins things on its nose. By doing so, it learns textures and odors.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=It has a very sensitive nose. It touches new things with its nose to examine them.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=244|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It habitually spins things on its nose. By doing so, it learns textures and odors.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Be it Spheal or Poké Ball, it will spin any round object on its nose with the greatest of ease.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn|num4=183}}
+{{Dex/Entry1|v=X|t=FFF|entry=It has a very sensitive nose. It touches new things with its nose to examine them.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Be it Spheal or Poké Ball, it will spin any round object on its nose with the greatest of ease.}}
+{{Dex/Entry1|t=FFF|v=Omega Ruby|entry=Sealeo has the habit of always juggling on the tip of its nose anything it sees for the first time. This Pokémon occasionally entertains itself by balancing and rolling a Spheal on its nose.}}
+{{Dex/Entry1|t=FFF|v=Alpha Sapphire|entry=Sealeo often balances and rolls things on the tip of its nose. While the Pokémon is rolling something, it checks the object's aroma and texture to determine whether it likes the object or not.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|num3=160|reg4=Sinnoh|reg5=Hisui|num5=144}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Sealeo live on top of drift ice. They go swimming when they're on the hunt, seeking out their prey by scent.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=This Pokémon has a habit of spinning round things on its nose, whether those things are Poké Balls or Spheal.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It habitually spins things on its nose. By doing so, it learns textures and odors.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Its white whiskers are very sensitive. Sealeo will balance Spheal on the tip of its nose, checking its scent and its feel to be sure the Spheal is healthy.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Ice|type2=Water}}
+{{Availability/NA|gen=III}}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Spheal}}}}
+{{Availability/Entry1|v=Emerald|t=FFF|area=[[Evolution|Evolve]] {{p|Spheal}}}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Evolution|Evolve]] {{p|Spheal}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry1/None|v=Diamond}}
+{{Availability/Entry1|v=Pearl|area=[[Route]]s {{rtn|226|Sinnoh}} and {{rtn|230|Sinnoh}}}}
+{{Availability/Entry1|v=Platinum|area={{rt|230|Sinnoh}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{safari|Johto}} (Mountain with 49 Waterside points and 21 Peak points)}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|ocean}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Sea}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area=[[Undella Bay]] ({{m|Surf}}ing in {{DL|Phenomenon|rippling water}}){{sup/s|W}}}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[Undella Bay]] ({{m|Surf}}ing in {{DL|Phenomenon|rippling water}}){{sup/s|W}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Spheal}}}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[Shoal Cave]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Spheal}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Spheal}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.3.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Frigid Sea]] ([[Wanderer]])<br>[[Giant's Bed/Dens|Giant's Bed]], [[Frigid Sea/Dens|Frigid Sea]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry1|v=Brilliant Diamond|area=[[Evolution|Evolve]] {{p|Spheal}}}}
+{{Availability/Entry1|v=Shining Pearl|area=[[Route]]s {{rtn|226|Sinnoh}} and {{rtn|230|Sinnoh}}<br>[[Grand Underground]] - [[Icy Cave]], [[Whiteout Cave]], [[Glacial Cavern]] (After obtaining the [[National Pokédex]])}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Obsidian Fieldlands]]:''' massive [[mass outbreak]]s<br>'''[[Cobalt Coastlands]]:''' [[Hideaway Bay]], [[Islespy Shore]], massive mass outbreaks}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Ice|type2=Water}}
+{{Availability/NA|gen=III}}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Pinball: R&S|link=Pokémon Pinball: Ruby & Sapphire|color={{ruby color}}|t=fff|area=[[Evolution|Evolve]] {{p|Spheal}}}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=Endless Level 12, Endless Level 29, Forever Level 61, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Stormy Sea]] (34F-39F), [[Silver Trench]] (26F-33F), [[Far-off Sea]] (35F-44F)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Craggy Coast]] (B6F-B9F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Craggy Coast]] (B6F-B9F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|color={{SoA color}}|link=Pokémon Ranger: Shadows of Almia|area=[[Crysta Cave]], [[Hia Valley]]}}
+<!--{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=}}-->
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Mt. Sorbet]], [[Ice Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Glacier: [[World Axle - B2F]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Nixtorm]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Frenzy Square#Race against the Clock|Frenzy Square: Race against the Clock]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Infinite Ruins#Stage 2|Infinite Ruins: Stage 2]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dark Land#Ice Floe Island|Dark Land: Ice Floe Island]] <small>(All Areas)</small>, [[Plasma Tundra#Frosty Alps|Plasma Tundra: Frosty Alps]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Zapdos Sea]], [[Jirachi Sea]], [[Rayquaza Sea]], [[Jirachi Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Stormy Sea]] (35F-39F), [[Silver Trench]] (35F-44F), [[Far-Off Sea]] (35F-44F)<br/>Fainted Pokémon: [[Northwind Field]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry1|v=Sleep|1|color={{slumbering color light}}|link=Pokémon Sleep|area=[[Greengrass Isle]] (from Great 2)<small>(Holiday events only)</small><br>[[Snowdrop Tundra]] (from Basic 2)<br>[[Greengrass Isle]]<sup>Expert</sup> (from Basic 5)}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Desert Umbra|Desert Umbra: Stage 317]]}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Ice|type2=Water}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Plump Beans|35|Spoiled Apricorn|15|Exp. Candy M|100|Seed of Mastery|20}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Ice
+|type2=Water
+|HP=     90
+|Attack= 60
+|Defense=70
+|SpAtk=  75
+|SpDef=  70
+|Speed=  45}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Ice
+|type2=Water
+|Speed=2
+|SpeedMax=4
+|Power=4
+|PowerMax=4
+|Technique=2
+|TechniqueMax=2
+|Stamina=4
+|StaminaMax=4
+|Jump=2
+|JumpMax=2
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Ice
+|type2=Water
+|Normal=  100
+|Flying=  100
+|Fighting=200
+|Ground=  100
+|Rock=    200
+|Bug=     100
+|Poison=  100
+|Ghost=   100
+|Steel=   100
+|Fire=    100
+|Water=    50
+|Grass=   200
+|Electric=200
+|Psychic= 100
+|Ice=      25
+|Dragon=  100
+|Dark=    100
+|Fairy=   100
+|notes=yes
+|thickfat=maybe
+|newfire=½
+|newice=⅛}}
+
+===Learnset===
+Sealeo is available in {{pkmn|Sword and Shield}} Version 1.3.0+, {{pkmn|Brilliant Diamond and Shining Pearl}}, and [[Pokémon Legends: Arceus]].
+
+====By [[Level|leveling up]]====
+{{gameabbrev8|SwSh}}{{gameabbrev8|BDSP}}
+{{learnlist/levelh/8|Sealeo|Ice|Water|3}}
+{{learnlist/level8|1|Swagger|Normal|Status|—|85|15}}
+{{learnlist/level8|1|Rollout|Rock|Physical|30|90|20}}
+{{learnlist/level8|1|Defense Curl|Normal|Status|—|—|40}}
+{{learnlist/level8|1|Growl|Normal|Status|—|100|40}}
+{{learnlist/level8|1|Water Gun|Water|Special|40|100|25||'''}}
+{{learnlist/level8|{{tt|Evo.|Learned upon evolving}}|Swagger|Normal|Status|—|85|15}}
+{{learnlist/level8|12|Powder Snow|Ice|Special|40|100|25||'''}}
+{{learnlist/level8|16|Rest|Psychic|Status|—|—|10}}
+{{learnlist/level8|20|Snore|Normal|Special|50|100|15}}
+{{learnlist/level8|24|Brine|Water|Special|65|100|10||'''}}
+{{learnlist/level8|28|Aurora Beam|Ice|Special|65|100|20||'''}}
+{{learnlist/level8|35|Encore|Normal|Status|—|100|5}}
+{{learnlist/level8|40|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/level8|46|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/level8|52|Blizzard|Ice|Special|110|70|5||'''}}
+{{learnlist/level8|58|Hail|Ice|Status|—|—|10}}
+{{learnlist/level8|64|Sheer Cold|Ice|Special|—|30|5}}
+{{learnlist/levelf/8|Sealeo|Ice|Water|3}}
+
+{{gameabbrev8|LA}}
+{{learnlist/levelh/LA|Sealeo|Ice|Water|3}}
+{{learnlist/levelLA|1|10|Rollout|Rock|Physical|40|50|30|90|100|20||}}
+{{learnlist/levelLA|6|15|Powder Snow|Ice|Special|40|50|30|100|100|25||'''}}
+{{learnlist/levelLA|11|20|Water Pulse|Water|Special|60|75|45|—|—|20||'''}}
+{{learnlist/levelLA|18|28|Rest|Psychic|Status|—|—|—|—|—|10||}}
+{{learnlist/levelLA|25|35|Liquidation|Water|Physical|80|100|60|100|100|10||'''}}
+{{learnlist/levelLA|34|45|Ice Beam|Ice|Special|80|100|60|100|100|10||'''}}
+{{learnlist/levelLA|43|54|Blizzard|Ice|Special|100|120|80|75|90|5||'''}}
+{{learnlist/levelf/8|Sealeo|Ice|Water|3}}
+
+====By [[TM]]/[[TR]]====
+{{gameabbrev8|SwSh}}
+{{learnlist/tmh/8|Sealeo|Ice|Water|3}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM22|Rock Slide|Rock|Physical|75|90|10}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM27|Icy Wind|Ice|Special|55|95|15||'''}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM33|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm8|TM35|Hail|Ice|Status|—|—|10}}
+{{learnlist/tm8|TM36|Whirlpool|Water|Special|35|85|15||'''}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM45|Dive|Water|Physical|80|100|10||'''}}
+{{learnlist/tm8|TM48|Rock Tomb|Rock|Physical|60|95|15}}
+{{learnlist/tm8|TM51|Icicle Spear|Ice|Physical|25|100|30||'''}}
+{{learnlist/tm8|TM55|Brine|Water|Special|65|100|10||'''}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tm8|TM81|Bulldoze|Ground|Physical|60|100|20}}
+{{learnlist/tr|TR01|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tr|TR04|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tr|TR05|Ice Beam|Ice|Special|90|100|10||'''}}
+{{learnlist/tr|TR06|Blizzard|Ice|Special|110|70|5||'''}}
+{{learnlist/tr|TR10|Earthquake|Ground|Physical|100|100|10}}
+{{learnlist/tr|TR16|Waterfall|Water|Physical|80|100|15||'''}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR30|Encore|Normal|Status|—|100|5}}
+{{learnlist/tr|TR31|Iron Tail|Steel|Physical|100|75|15}}
+{{learnlist/tmf/8|Sealeo|Ice|Water|3}}
+
+{{gameabbrev8|BDSP}}
+{{learnlist/tmh/8|Sealeo|Ice|Water|3}}
+{{learnlist/tm8|TM03|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/tm8|TM05|Roar|Normal|Status|—|—|20||}}
+{{learnlist/tm8|TM07|Hail|Ice|Status|—|—|10||}}
+{{learnlist/tm8|TM13|Ice Beam|Ice|Special|90|100|10||'''}}
+{{learnlist/tm8|TM14|Blizzard|Ice|Special|110|70|5||'''}}
+{{learnlist/tm8|TM17|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM18|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm8|TM23|Iron Tail|Steel|Physical|100|75|15||}}
+{{learnlist/tm8|TM26|Earthquake|Ground|Physical|100|100|10||}}
+{{learnlist/tm8|TM32|Double Team|Normal|Status|—|—|15||}}
+{{learnlist/tm8|TM39|Rock Tomb|Rock|Physical|60|95|15||}}
+{{learnlist/tm8|TM42|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm8|TM44|Rest|Psychic|Status|—|—|10||}}
+{{learnlist/tm8|TM45|Attract|Normal|Status|—|100|15||}}
+{{learnlist/tm8|TM55|Brine|Water|Special|65|100|10||'''}}
+{{learnlist/tm8|TM58|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM80|Rock Slide|Rock|Physical|75|90|10||}}
+{{learnlist/tm8|TM82|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM83|Bulldoze|Ground|Physical|60|100|20||}}
+{{learnlist/tm8|TM87|Swagger|Normal|Status|—|85|15||}}
+{{learnlist/tm8|TM90|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm8|TM95|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tm8|TM96|Strength|Normal|Physical|80|100|15||}}
+{{learnlist/tm8|TM98|Rock Smash|Fighting|Physical|40|100|15||}}
+{{learnlist/tm8|TM99|Waterfall|Water|Physical|80|100|15||'''}}
+{{learnlist/tmf/8|Sealeo|Ice|Water|3}}
+
+====By {{pkmn|breeding}}====
+{{gameabbrev8|SwSh}}
+{{learnlist/breedh/8|Sealeo|Ice|Water|3}}
+{{learnlist/breed8|{{MSP/8c|134|Vaporeon}}{{MSP/8c|183|Marill}}{{MSP/8c|184|Azumarill}}{{MSP/8c|222|Corsola}}{{MSP/8c|226|Mantine}}{{MSP/8c|350|Milotic}}{{MSP/8c|535|Tympole}}{{MSP/8c|536|Palpitoad}}{{MSP/8c|537|Seismitoad}}{{MSP/8c|751|Dewpider}}{{MSP/8c|752|Araquanid}}|Aqua Ring|Water|Status|—|—|20}}
+{{learnlist/breed8|{{MSP/8c|060|Poliwag}}{{MSP/8c|061|Poliwhirl}}{{MSP/8c|062|Poliwrath}}{{MSP/8c|186|Politoed}}{{MSP/8c|263|Zigzagoon}}{{MSP/8c|264|Linoone}}{{MSP/8c|554|Darumaka}}{{MSP/8c|554G|Darumaka}}{{MSP/8c|555|Darmanitan}}{{MSP/8c|555G|Darmanitan}}|Belly Drum|Normal|Status|—|—|10}}
+{{learnlist/breed8|{{MSP/8c|079|Slowpoke}}{{MSP/8c|079G|Slowpoke}}{{MSP/8c|080|Slowbro}}{{MSP/8c|080G|Slowbro}}{{MSP/8c|199|Slowking}}{{MSP/8c|199G|Slowking}}{{MSP/8c|222G|Corsola}}{{MSP/8c|864|Cursola}}{{MSP/8c|324|Torkoal}}{{MSP/8c|564|Tirtouga}}{{MSP/8c|565|Carracosta}}{{MSP/8c|771|Pyukumuku}}|Curse|Ghost|Status|—|—|10}}
+{{learnlist/breed8|{{MSP/8c|050|Diglett}}{{MSP/8c|050A|Diglett}}{{MSP/8c|051|Dugtrio}}{{MSP/8c|051A|Dugtrio}}{{MSP/8c|449|Hippopotas}}{{MSP/8c|450|Hippowdon}}{{MSP/8c|529|Drilbur}}{{MSP/8c|530|Excadrill}}{{MSP/8c|618|Stunfisk}}{{MSP/8c|618G|Stunfisk}}|Fissure|Ground|Physical|—|30|5}}
+{{learnlist/breed8|{{MSP/8c|279|Pelipper}}{{MSP/8c|303|Mawile}}{{MSP/8c|631|Heatmor}}{{MSP/8c|819|Skwovet}}{{MSP/8c|820|Greedent}}{{MSP/8c|845|Cramorant}}|Spit Up|Normal|Special|—|100|10}}
+{{learnlist/breed8|{{MSP/8c|279|Pelipper}}{{MSP/8c|303|Mawile}}{{MSP/8c|631|Heatmor}}{{MSP/8c|819|Skwovet}}{{MSP/8c|820|Greedent}}{{MSP/8c|845|Cramorant}}|Stockpile|Normal|Status|—|—|20}}
+{{learnlist/breed8|{{MSP/8c|279|Pelipper}}{{MSP/8c|303|Mawile}}{{MSP/8c|631|Heatmor}}{{MSP/8c|819|Skwovet}}{{MSP/8c|820|Greedent}}{{MSP/8c|845|Cramorant}}|Swallow|Normal|Status|—|—|10}}
+{{learnlist/breed8|{{MSP/8c|007|Squirtle}}{{MSP/8c|008|Wartortle}}{{MSP/8c|009|Blastoise}}{{MSP/8c|054|Psyduck}}{{MSP/8c|055|Golduck}}{{MSP/8c|079|Slowpoke}}{{MSP/8c|079G|Slowpoke}}{{MSP/8c|080|Slowbro}}{{MSP/8c|080G|Slowbro}}{{MSP/8c|199|Slowking}}{{MSP/8c|199G|Slowking}}{{MSP/8c|131|Lapras}}{{MSP/8c|134|Vaporeon}}{{MSP/8c|223|Remoraid}}{{MSP/8c|224|Octillery}}{{MSP/8c|226|Mantine}}{{MSP/8c|258|Mudkip}}{{MSP/8c|259|Marshtomp}}{{MSP/8c|260|Swampert}}{{MSP/8c|278|Wingull}}{{MSP/8c|279|Pelipper}}{{MSP/8c|320|Wailmer}}{{MSP/8c|321|Wailord}}{{MSP/8c|350|Milotic}}{{MSP/8c|422|Shellos}}{{MSP/8c|423|Gastrodon}}{{MSP/8c|690|Skrelp}}{{MSP/8c|691|Dragalge}}{{MSP/8c|692|Clauncher}}{{MSP/8c|693|Clawitzer}}{{MSP/8c|816|Sobble}}{{MSP/8c|817|Drizzile}}{{MSP/8c|818|Inteleon}}|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/breed8|{{MSP/8c|079|Slowpoke}}{{MSP/8c|079G|Slowpoke}}{{MSP/8c|080|Slowbro}}{{MSP/8c|080G|Slowbro}}{{MSP/8c|199|Slowking}}{{MSP/8c|199G|Slowking}}{{MSP/8c|194|Wooper}}{{MSP/8c|195|Quagsire}}{{MSP/8c|206|Dunsparce}}{{MSP/8c|230|Kingdra}}{{MSP/8c|369|Relicanth}}{{MSP/8c|449|Hippopotas}}{{MSP/8c|450|Hippowdon}}{{MSP/8c|517|Munna}}{{MSP/8c|518|Musharna}}|Yawn|Normal|Status|—|—|10}}
+{{learnlist/breedf/8|Sealeo|Ice|Water|3}}
+
+{{gameabbrev8|BDSP}}
+{{learnlist/breedh/8|Sealeo|Ice|Water|3}}
+{{learnlist/breed8|{{MSP/H|0086|Seel}}{{MSP/H|0087|Dewgong}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0183|Marill}}{{MSP/H|0184|Azumarill}}{{MSP/H|0222|Corsola}}{{MSP/H|0226|Mantine}}{{MSP/H|0350|Milotic}}{{MSP/H|0368|Gorebyss}}|Aqua Ring|Water|Status|—|—|20||}}
+{{learnlist/breed8|{{MSP/H|0060|Poliwag}}{{MSP/H|0061|Poliwhirl}}{{MSP/H|0062|Poliwrath}}{{MSP/H|0186|Politoed}}{{MSP/H|0263|Zigzagoon}}{{MSP/H|0264|Linoone}}|Belly Drum|Normal|Status|—|—|10||}}
+{{learnlist/breed8|{{MSP/H|0079|Slowpoke}}{{MSP/H|0080|Slowbro}}{{MSP/H|0199|Slowking}}{{MSP/H|0322|Numel}}{{MSP/H|0323|Camerupt}}{{MSP/H|0324|Torkoal}}{{MSP/H|0399|Bidoof}}{{MSP/H|0400|Bibarel}}|Curse|Ghost|Status|—|—|10||}}
+{{learnlist/breed8|{{MSP/H|0050|Diglett}}{{MSP/H|0051|Dugtrio}}{{MSP/H|0323|Camerupt}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}|Fissure|Ground|Physical|—|30|5||}}
+{{learnlist/breed8|{{MSP/H|0027|Sandshrew}}{{MSP/H|0028|Sandslash}}{{MSP/H|0138|Omanyte}}{{MSP/H|0139|Omastar}}{{MSP/H|0155|Cyndaquil}}{{MSP/H|0156|Quilava}}{{MSP/H|0157|Typhlosion}}{{MSP/H|0183|Marill}}{{MSP/H|0184|Azumarill}}{{MSP/H|0206|Dunsparce}}{{MSP/H|0231|Phanpy}}{{MSP/H|0232|Donphan}}{{MSP/H|0273|Seedot}}{{MSP/H|0274|Nuzleaf}}{{MSP/H|0275|Shiftry}}{{MSP/H|0363|Spheal}}{{MSP/H|0364|Sealeo}}{{MSP/H|0365|Walrein}}{{MSP/H|0399|Bidoof}}{{MSP/H|0400|Bibarel}}|Rollout|Rock|Physical|30|90|20||}}
+{{learnlist/breed8|{{MSP/H|0023|Ekans}}{{MSP/H|0024|Arbok}}{{MSP/H|0279|Pelipper}}{{MSP/H|0303|Mawile}}|Spit Up|Normal|Special|—|100|10||}}
+{{learnlist/breed8|{{MSP/H|0023|Ekans}}{{MSP/H|0024|Arbok}}{{MSP/H|0279|Pelipper}}{{MSP/H|0303|Mawile}}|Stockpile|Normal|Status|—|—|20||}}
+{{learnlist/breed8|{{MSP/H|0023|Ekans}}{{MSP/H|0024|Arbok}}{{MSP/H|0279|Pelipper}}{{MSP/H|0303|Mawile}}|Swallow|Normal|Status|—|—|10||}}
+{{learnlist/breed8|{{MSP/H|0079|Slowpoke}}{{MSP/H|0080|Slowbro}}{{MSP/H|0199|Slowking}}{{MSP/H|0194|Wooper}}{{MSP/H|0195|Quagsire}}{{MSP/H|0206|Dunsparce}}{{MSP/H|0230|Kingdra}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0287|Slakoth}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0289|Slaking}}{{MSP/H|0322|Numel}}{{MSP/H|0323|Camerupt}}{{MSP/H|0369|Relicanth}}{{MSP/H|0399|Bidoof}}{{MSP/H|0400|Bibarel}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}|Yawn|Normal|Status|—|—|10||}}
+{{learnlist/breedf/8|Sealeo|Ice|Water|3}}
+
+====By [[Move Tutor|tutoring]]====
+{{gameabbrev8|SwSh}}{{gameabbrev8|BDSP}}
+{{learnlist/tutorh/8|Sealeo|Ice|Water|3}}
+{{learnlist/tutor8|Steel Roller|Steel|Physical|130|100|5|||no|yes}}
+{{learnlist/tutorf/8|Sealeo|Ice|Water|3}}
+
+{{gameabbrev8|LA}}
+{{learnlist/tutorh/PLA|Sealeo|Ice|Water|3}}
+{{learnlist/tutorPLA|Aqua Tail|Water|Physical|85|105|65|90|100|10||'''}}
+{{learnlist/tutorPLA|Baby-Doll Eyes|Fairy|Status|—|—|—|100|100|20||}}
+{{learnlist/tutorPLA|Bulldoze|Ground|Physical|60|75|45|100|100|20||}}
+{{learnlist/tutorPLA|Ice Ball|Ice|Physical|40|50|30|90|100|20||'''}}
+{{learnlist/tutorPLA|Ice Beam|Ice|Special|80|100|60|100|100|10||'''}}
+{{learnlist/tutorPLA|Icy Wind|Ice|Special|60|75|45|95|100|20||'''}}
+{{learnlist/tutorPLA|Iron Tail|Steel|Physical|100|120|80|75|90|5||}}
+{{learnlist/tutorPLA|Rest|Psychic|Status|—|—|—|—|—|10||}}
+{{learnlist/tutorPLA|Rock Slide|Rock|Physical|75|90|60|90|100|10||}}
+{{learnlist/tutorPLA|Rock Smash|Fighting|Physical|40|50|30|100|100|20||}}
+{{learnlist/tutorPLA|Water Pulse|Water|Special|60|75|45|—|—|20||'''}}
+{{learnlist/tutorf/8|Sealeo|Ice|Water|3}}
+
+====By a prior [[Evolution]]====
+{{Learnlist/prevoh/8|Sealeo|Ice|Water|3}}
+{{Learnlist/prevo8null}}
+{{Learnlist/prevof/8|Sealeo|Ice|Water|3}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Sealeo|Ice|Water|3}}
+{{learnlist/prevgen8|Sealeo|3|Aqua Tail|Water|Physical|90|90|10||'''|IV=yes<!--tutor-->|V=yes<!--tutor,prevo-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Sealeo|3|Captivate|Normal|Status|—|100|20|IV=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sealeo|3|Charm|Fairy|Status|—|100|20|III=event<!--prevo-->}}
+{{learnlist/prevgen8|Sealeo|3|Confide|Normal|Status|—|—|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sealeo|3|Double Team|Normal|Status|—|—|15|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sealeo|3|Double-Edge|Normal|Physical|120|100|15|III=yes<!--tutor-->}}
+{{learnlist/prevgen8|Sealeo|3|Echoed Voice|Normal|Special|40|100|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sealeo|3|Frost Breath|Ice|Special|60|90|10||'''|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sealeo|3|Frustration|Normal|Physical|—|100|20|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sealeo|3|Headbutt|Normal|Physical|70|100|15|IV=yes<!--tutor-->}}
+{{learnlist/prevgen8|Sealeo|3|Hidden Power|Normal|Special|60|100|15|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sealeo|3|Ice Ball|Ice|Physical|30|90|20||'''|III=yes<!--level-->|IV=yes<!--level-->|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Sealeo|3|Mimic|Normal|Status|—|—|10|III=yes<!--tutor-->}}
+{{learnlist/prevgen8|Sealeo|3|Mud-Slap|Ground|Special|20|100|10|III=yes<!--tutor,prevo-->|IV=yes<!--tutor-->}}
+{{learnlist/prevgen8|Sealeo|3|Natural Gift|Normal|Physical|—|100|15|IV=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sealeo|3|Return|Normal|Physical|—|100|20|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sealeo|3|Roar|Normal|Status|—|—|20|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sealeo|3|Rock Smash|Fighting|Physical|40|100|15|V=yes<!--TM-->|VI=yes<!--TM,TM-->}}
+{{learnlist/prevgen8|Sealeo|3|Secret Power|Normal|Physical|70|100|20|III=yes<!--TM-->|IV=yes<!--TM-->|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Sealeo|3|Signal Beam|Bug|Special|75|100|15|IV=yes<!--breed,tutor-->|V=yes<!--breed,tutor-->|VI=yes<!--breed,tutor-->|VII=yes<!--breed,tutor-->|x=yes}}
+{{learnlist/prevgen8|Sealeo|3|Strength|Normal|Physical|80|100|15|V=yes<!--TM-->|VI=yes<!--TM-->}}
+{{learnlist/prevgen8|Sealeo|3|Super Fang|Normal|Physical|—|90|10|IV=yes<!--tutor-->|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Sealeo|3|Toxic|Poison|Status|—|90|10|III=yes<!--TM-->|IV=yes<!--TM-->|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Sealeo|3|Water Sport|Water|Status|—|—|15|III=yes<!--breed-->|IV=yes<!--breed-->|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgenf/8|Sealeo|Ice|Water|3}}
+
+===={{Trading Card Game}}-only moves====
+{| class="roundy" style="margin:auto; background: #{{tcg water color}}; border: 3px solid #{{tcg water color dark}}"
+|-
+! style="background: #{{tcg water color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{tcg water color light}}; {{roundytr|5px}}" | Card
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Skull Bash}}
+| style="background:#fff; {{roundybr|5px}}" | [[Sealeo (EX Hidden Legends 47)]]
+|}
+
+===Side game data===
+{{Spindata/Head|type=Ice|type2=Water}}
+{{Spindata/PinballRS|col=3|type=Ice|ndex=364|acquisition=Evolve|evolved=yes}}
+{{Spindata/Trozei|col=3|type=Ice|ndex=364|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Ice|ndex=364
+|body=1
+|rate=-19
+|area=Ice Floe Beach
+|P1=Do you have something for me to roll on my nose? I so want to!
+|P2=Now, hold on. My HP is in half. Better be careful.
+|P3=I'm quite finished... I want to balance something on my nose,<br>but I'm out of strength for even that.
+|PL=I've leveled up! I'll twirl more things on my nose!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Ice|ndex=364
+|body=1
+|rate=0.5
+|IQ=E
+}}
+|-
+{{Spindata/PSMD|col=6|type=Ice|ndex=364
+|coset=19
+|conto={{p|Jynx}}, {{p|Granbull}}
+|recruitment=Explore the last floor of a dungeon
+|P1=I've got the urge to spin something on the tip of my nose! I really need to give it a whirl!
+|P2=I'm getting dizzy...
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Ice
+|group=Ice
+|assist=Ice
+|field=Crush
+|fieldpower=2
+|num=198
+|browser=It attacks by blowing {{m|Powder Snow|powdered snow}} and {{m|Ice Ball|hunks of ice}} from its mouth.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Ice
+|group=Ice
+|assist=Ice
+|field=Crush
+|fieldpower=3
+|num=254
+|pastnum=143
+|browser=It causes continuous blizzards around itself that make Pokémon Stopped.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Ice
+|att=2
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Ice|ndex=364
+|walk=2.22
+|hp=57
+|attack=74
+|defense=53
+|speed=60
+}}
+|-
+{{Spindata/Conquest|col=6|type=Ice|ndex=364
+|HP=4
+|atk=2
+|def=3
+|spd=2
+|range=3
+|move=Ice Ball
+|ability1=Deep Sleep
+|ability2=Skater
+|ability3=Thick Fat
+|evo=Evolves from {{p|Spheal}} when its HP is 138 or higher<br>Evolves into {{p|Walrein}} when its HP is 195 or higher |
+|link=[[Mitsutada]] and [[Yukimasa]]
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Ice|ndex=364
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Ice|ndex=364|num=446
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Eject
+|skilldesc=Removes one non-Support Pokémon icon without fail.
+}}
+|-
+{{Spindata/GO|col=6|type=Ice|ndex=364
+|hatch=N/A
+|buddy=3
+|candy=Spheal
+|evocandy=100
+|stamina=207|attack=137|defense=132
+|fast={{m|Water Gun}}, {{m|Powder Snow}}
+|special={{m|Aurora Beam}}, {{m|Body Slam}}, {{m|Water Pulse}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]], {{m|Surf}}{{tt|*|From June 1, 2025 onward}}
+}}
+|-
+{{Spindata/Sleep|col=6
+|ndex=0364
+|sleeptype=Slumbering
+|type=Ice
+|dexentry=Sealeo's nose and the white whiskers around it are very sensitive. It's said that this Pokémon twitches its whiskers and touches them to the ground even while sleeping to sense the environment around it.
+|sleepstyle1=Ground-Tapping Sleep
+|sleepstyle2=Big-Yawn Sleep
+|sleepstyle3=Overturned Sleep
+|sleepstyle4=Atop-Belly Sleep
+|friendpoints=12
+|specialty=Berries
+|evolution=Lv. 33
+|pokemon=Spheal
+|candyNum=80
+|berry=Rawst
+|ingredient1=Pure Oil
+|ingredient2=Bean Sausage
+|ingredient3=Warming Ginger
+|carrylimit=13
+|skillname=Ingredient Magnet S
+|skilldesc=Gets you 6 ingredients chosen at random.
+}}
+|}
+
+===Evolution data===
+{{Evobox-3
+|type1=Ice
+|type2=Water
+|pictype=art
+|no1=0363
+|name1=Spheal
+|type1-1=Ice
+|type2-1=Water
+|evo1={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 32}}
+|no2=0364
+|name2=Sealeo
+|type1-2=Ice
+|type2-2=Water
+|evo2={{bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 44}}
+|no3=0365
+|name3=Walrein
+|type1-3=Ice
+|type2-3=Water}}
+
+===Sprites===
+{{Spritebox/Header|type=Ice|type2=Water}}
+{{Spritebox/NA|gen=III}}
+{{Spritebox/3|ndex=364}}
+{{Spritebox/4|ndex=364}}
+{{Spritebox/5|ndex=364|no_v2=y}}
+{{Spritebox/6|ndex=364|crop=97}}
+{{Spritebox/7|ndex=364|crop=91}}
+{{Spritebox/8/SwShLA|ndex=364|LAcrop=173}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0364}}
+{{Spritebox/Footer|364|Sealeo}}
+
+==In animation==
+===Main series===
+[[File:Sealeo anime.png|thumb|250px|Sealeo in {{aniseries|DP}}]]
+====Major appearances====
+Sealeo debuted alongside its pre-Evolution at the [[Oceanic Museum]] in [[Slateport City]] in ''[[AG036|The Spheal of Approval]]''. It was owned by [[Captain Stern]], who sent it out to battle [[Team Magma]] and their three {{p|Mightyena}}.
+
+In ''[[AG110|The Great Eight Fate!]]'', {{ci|Sootopolis}} [[Gym Leader]] [[Juan]] used a Sealeo in his [[Gym]] {{pkmn|battle}} against {{Ash}}. Sealeo battled against {{AP|Snorunt}} and {{AP|Pikachu}} alongside {{p|Seaking}} and managed to defeat {{p|Snorunt}} but were defeated by {{p|Pikachu}} and {{AP|Corphish}}.
+
+In ''[[DP089|Up Close and Personable!]]'', [[Angie]] stumbled across a Sealeo at the lake near the [[Pokémon Summer Academy]] with Ash, and she decided to sketch it.
+
+====Minor appearances====
+In ''[[M07|Destiny Deoxys]]'', multiple Sealeo were startled by the crash-landing of an asteroid containing two {{OBP|Deoxys|M07}} and fled, traumatizing [[Tory Lund]] in the process.
+
+A {{pkmn|Coordinator}}'s Sealeo appeared in ''[[AG122|Deceit and Assist]]''.
+
+In ''[[DP026|Getting the Pre-Contest Titters!]]'' and ''[[DP027|Settling a Not-So-Old Score!]]'', a Coordinator's Sealeo competed in the {{to|Floaroma}} {{pkmn|Contest}}.
+
+A Sealeo appeared in ''[[M11|Giratina and the Sky Warrior]]''.
+
+In [[PK19]], a Sealeo was living on the icy island.
+
+A Sealeo appeared in a flashback in ''[[SM125|A Timeless Encounter!]]'', where it was seen in a picture.
+
+====Pokédex entries====
+{{Animedexheader|Hoenn}}
+{{Animedexbody|AG110|Sealeo|Ash's Pokédex|Sealeo, the Ball Roll Pokémon. Sealeo is the evolved form of {{p|Spheal}}. Upon seeing something new, it tends to roll it on its snout, testing its smell and texture.}}
+{{Animedexfooter/Pokémon|Hoenn}}
+
+===Pokémon Concierge===
+[[File:Pokémon Concierge Dan Sealeo.png|thumb|250px|Sealeo in [[Pokémon Concierge]]]]
+Sealeo debuted in ''[[PC06|Is That Really the Best Option?]]'', under the ownership of [[Dan]]. He first encountered it as a {{p|Spheal}} 15 years ago and has raised it since, taking it to the [[Pokémon Resort]] with him.
+{{-}}
+
+==In the manga==
+[[File:Wallace Richard.png|thumb|110px|Sealeo in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+In ''[[PS223|I More Than Like You, Luvdisc I]]'', a Sealeo named Richard is part of [[Wallace]]'s team. Like his Trainer and the rest of his team, he is competent at both {{pkmn|battle}}s and {{pkmn|Contest}}s.
+
+===Pokémon + Nobunaga's Ambition ~ Ranse's Color Picture Scroll ~===
+A Sealeo appeared in [[PNA4]].
+
+===Pokémon Ruby-Sapphire===
+A Sealeo appeared in ''[[PMRS29|Rare Pokémon!!]]''.
+
+==In the TCG==
+{{main|Sealeo (TCG)}}
+
+==Trivia==
+* Sealeo is the only Pokémon that [[List of Pokémon that evolve at or above a certain level|evolves starting at]] level 44. 
+
+===Origin===
+Sealeo appears to be based on an {{wp|earless seal}} with elements of a {{wp|walrus}}. Sealeo's skill of balancing and rolling Spheal on its nose may be a reference to the {{wp|Pinniped#Intelligence|common trick}} performed by {{wp|Sea lion|sea lions}} with balls.
+
+====Name origin====
+Sealeo may be a combination of ''sea'' or ''seal'' and ''leo'' (Latin for "lion"), in reference to ''sea lion''.
+
+Todoggler may be a combination of 胡獱 ''todo'' ({{wp|Steller sea lion}}) and ''juggler''.
+
+==In other languages==
+{{Other languages|type=Ice|type2=Water
+|ja=トドグラー ''Todoggler''|jameaning=From 胡獱 ''todo'' (Steller sea lion) and ''juggler''
+|fr=Phogleur|frmeaning=From ''phoque'' (seal) and ''jongleur'' (juggler)
+|es=Sealeo|esmeaning=Same as English name
+|de=Seejong|demeaning=From ''Seehund'' (seal) and ''Jongleur'' (juggler)
+|it=Sealeo|itmeaning=Same as English name
+|ko=씨레오 ''Sealeo''|komeaning=Transcription of English name
+|zh_cmn=海魔獅 / 海魔狮 ''Hǎimóshī''|zh_cmnmeaning=From 海獅 / 海狮 ''hǎishī'' (sea lion) and 魔術師 / 魔术师 ''móshùshī'' (magician, juggler)
+|zh_yue=海魔獅 ''Hóimōsī''|zh_yuemeaning=From 海獅 ''hóisī'' (sea lion) and 魔術師 ''mōseuhtsī '' (magician, juggler)
+|pt_br=Sealeo|pt_brmeaning=Same as English name
+|hi=सीलियार ''Sealiyaar''|himeaning=From ''seal'' and यार ''yaar'' (buddy)
+|th=โทดอกเกลอร์ ''Thodokkloe''|thmeaning=Transcription of Japanese name
+}}
+<br clear="left">
+
+==External links==
+{{Links/3|ndex=0364|name=Sealeo|url=sealeo}}
+
+{{PokémonPrevNext/Head|type=Ice|type2=Water}}
+{{PokémonPrevNext/Pokémon|type=Ice|prevnum=0363|prev=Spheal|nextnum=0365|next=Walrein}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Seejong]]
+[[es:Sealeo]]
+[[fr:Phogleur]]
+[[it:Sealeo]]
+[[ja:トドグラー]]
+[[zh:海魔狮]]

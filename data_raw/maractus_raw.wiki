@@ -1,0 +1,442 @@
+{{PokémonPrevNext/Head|type=Grass}}
+{{PokémonPrevNext/GO|species=Maractus}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0555|prev=Darmanitan|nextnum=0557|next=Dwebble|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Maractus
+|jname=マラカッチ
+|jtranslit=Marakatchi
+|tmname=Maracacchi
+|category=Cactus
+|typebox=1
+|type1=Grass
+|abilityn=d
+|ability1=Water Absorb
+|ability2=Chlorophyll
+|abilityd=Storm Drain
+|ndex=0556
+|height-ftin=3'03"
+|height-m=1.0
+|weight-lbs=61.7
+|weight-kg=28.0
+|egggroupn=1
+|egggroup1=Grass
+|eggcycles=20
+|expyield=161
+|lv100exp=1,000,000
+|gendercode=127
+|color=Green
+|catchrate=255
+|evtotal=2
+|evsa=2
+|body=05
+|generation=5
+|friendship=70
+}}
+'''Maractus''' ([[List of Japanese Pokémon names|Japanese]]: '''マラカッチ''' ''Maracacchi'') is a {{type|Grass}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+It is not known to [[Evolution|evolve]] into or from any other Pokémon.
+
+==Biology==
+Maractus is a cactus-like {{OBP|Pokémon|species}}, with a pair of large ear-like extensions emerging from its head, reminiscent of cactus arms. These extensions feature dark green spiky arrangements at the base, yellow spikes midway up, and are topped with flowers composed of six pink petals and a yellow center. It has a yellow spike on its forehead, yellow eyes, and a spiky-looking mouth. It has two lobe-like arms resembling those of cacti, and its hands each feature three yellow spines serving as fingers. Other dark green spiky arrangements adorn its neck, wrists, and the base of its body where the green spikes are arranged in a five-pointed star.
+
+When Maractus moves its body rhythmically, it emits sounds reminiscent of maracas being played. This allows Maractus to produce up-tempo songs and dances that it can use to scare away predators. Avian Pokémon in particular may try to feed on its flower seeds. Once a year, Maractus scatters its nutrient-rich seeds across the desert, serving as a precious food source for other desert-dwelling Pokémon.
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Grass}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/2|gen=V|reg1=Unova|num1=062|label1={{gameIcon|Bl}}{{gameIcon|W}}:|reg2=Unova|num2=119|label2={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry1|v=Black|t=FFF|entry=It uses an up-tempo song and dance to drive away the bird Pokémon that prey on its flower seeds.}}
+{{Dex/Entry1|v=White|entry=Arid regions are their habitat. They move rhythmically, making a sound similar to maracas.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=When it moves rhythmically, it makes a sound similar to maracas, making the surprised Pokémon flee.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=It uses an up-tempo song and dance to drive away the bird Pokémon that prey on its flower seeds.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Arid regions are their habitat. They move rhythmically, making a sound similar to maracas.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=It uses an up-tempo song and dance to drive away the bird Pokémon that prey on its flower seeds.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Arid regions are their habitat. They move rhythmically, making a sound similar to maracas.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=296|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=With noises that could be mistaken for the rattles of maracas, it creates an upbeat rhythm, startling bird Pokémon and making them fly off in a hurry.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Once each year, this Pokémon scatters its seeds. They're jam-packed with nutrients, making them a precious food source out in the desert.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Generation IX]]}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Grass}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area=[[Desert Resort]]}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[Desert Resort]]}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Rugged Mountain}}{{tt|*|Only obtainable when using an account connected to Pokémon Black 2 or White 2}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Grass-type Safari|Grass]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[Mirage Islands|Mirage Island]] (South of {{rt|134|Hoenn}})}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2|v=Sword|v2=Shield|t=FFF|t2=FFF|area=[[Route]] {{rtn|6|Galar}}, [[Bridge Field]], [[Stony Wilderness]], [[Hammerlocke Hills]]<br>[[Dappled Grove/Dens|Dappled Grove]], [[Giant's Mirror/Dens|Giant's Mirror]] ([[Max Raid Battle]])}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Grass}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Desert: [[Rugged Flats]]}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Cove Area]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Flower Garden#The Garden at the End of Time|Flower Garden: The Garden at the End of Time]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Colossal Forest#Stage 3|Colossal Forest: Stage 3]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Starlight Islands#Surveillance Dunes|Starlight Islands: Surveillance Dunes]] <small>(All Areas, Entrance Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Garchomp Sea]]<sup>Final</sup>, [[Mimikyu Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=Event: ''[[Daily Pokémon#The Daily Pokémon (#5)|The Daily Pokémon (#5)]]''}}
+{{Availability/Entry1|1|v=GO|color={{GO color}}|t=FFF|area=Southern {{wp|United States}}, {{wp|Mexico}}, {{wp|Central America}}, the {{wp|Caribbean}}, and {{wp|South America}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Grass}}
+{{HeldItems/Games2|Black|White|tcolor1=fff|Pokémon Black and White Versions}}
+{{HeldItems/Items1|Miracle Seed|5|rows=4}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=fff|Pokémon Black and White Versions 2}}
+{{HeldItems/Games2|Omega Ruby|Alpha Sapphire|tcolor1=FFF|tcolor2=FFF|Pokémon Omega Ruby and Alpha  Sapphire}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Grass
+|HP=75
+|Attack=86
+|Defense=67
+|SpAtk=106
+|SpDef=67
+|Speed=60}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Grass
+|Normal=100
+|Fighting=100
+|Flying=200
+|Poison=200
+|Ground=50
+|Rock=100
+|Bug=200
+|Ghost=100
+|Steel=100
+|Fire=200
+|Water=50
+|Grass=50
+|Electric=50
+|Psychic=100
+|Ice=200
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|stormdrain=maybe
+|waterabsorb=maybe}}
+
+===Learnset===
+Maractus is available in {{pkmn|Sword and Shield}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/8|Maractus|Grass|Grass|5}}
+{{learnlist/level8|1|Spiky Shield|Grass|Status|—|—|10}}
+{{learnlist/level8|1|Peck|Flying|Physical|35|100|35}}
+{{learnlist/level8|1|Absorb|Grass|Special|20|100|25||'''}}
+{{learnlist/level8|1|After You|Normal|Status|—|—|15}}
+{{learnlist/level8|1|Ingrain|Grass|Status|—|—|20}}
+{{learnlist/level8|4|Growth|Normal|Status|—|—|20}}
+{{learnlist/level8|8|Mega Drain|Grass|Special|40|100|15||'''}}
+{{learnlist/level8|12|Leech Seed|Grass|Status|—|90|10}}
+{{learnlist/level8|16|Sucker Punch|Dark|Physical|70|100|5}}
+{{learnlist/level8|20|Pin Missile|Bug|Physical|25|95|20}}
+{{learnlist/level8|24|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/level8|28|Sweet Scent|Normal|Status|—|100|20}}
+{{learnlist/level8|32|Synthesis|Grass|Status|—|—|5}}
+{{learnlist/level8|36|Petal Blizzard|Grass|Physical|90|100|15||'''}}
+{{learnlist/level8|40|Cotton Spore|Grass|Status|—|100|40}}
+{{learnlist/level8|44|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/level8|48|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/level8|52|Acupressure|Normal|Status|—|—|30}}
+{{learnlist/level8|56|Petal Dance|Grass|Special|120|100|10||'''}}
+{{learnlist/level8|60|Cotton Guard|Grass|Status|—|—|10}}
+{{learnlist/levelf/8|Maractus|Grass|Grass|5}}
+
+====By [[TM]]/[[TR]]====
+{{learnlist/tmh/8|Maractus|Grass|Grass|5}}
+{{learnlist/tm8|TM07|Pin Missile|Bug|Physical|25|95|20}}
+{{learnlist/tm8|TM11|Solar Beam|Grass|Special|120|100|10||'''}}
+{{learnlist/tm8|TM16|Screech|Normal|Status|—|85|40}}
+{{learnlist/tm8|TM19|Safeguard|Normal|Status|—|—|25}}
+{{learnlist/tm8|TM21|Rest|Psychic|Status|—|—|10}}
+{{learnlist/tm8|TM24|Snore|Normal|Special|50|100|15}}
+{{learnlist/tm8|TM25|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm8|TM28|Giga Drain|Grass|Special|75|100|10||'''}}
+{{learnlist/tm8|TM31|Attract|Normal|Status|—|100|15}}
+{{learnlist/tm8|TM33|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm8|TM34|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm8|TM39|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm8|TM41|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm8|TM46|Weather Ball|Normal|Special|50|100|10}}
+{{learnlist/tm8|TM50|Bullet Seed|Grass|Physical|25|100|30||'''}}
+{{learnlist/tm8|TM52|Bounce|Flying|Physical|85|85|5}}
+{{learnlist/tm8|TM58|Assurance|Dark|Physical|60|100|10}}
+{{learnlist/tm8|TM63|Drain Punch|Fighting|Physical|75|100|10}}
+{{learnlist/tm8|TM76|Round|Normal|Special|60|100|15}}
+{{learnlist/tm8|TM88|Grassy Terrain|Grass|Status|—|—|10}}
+{{learnlist/tr|TR20|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tr|TR23|Spikes|Ground|Status|—|—|20}}
+{{learnlist/tr|TR26|Endure|Normal|Status|—|—|10}}
+{{learnlist/tr|TR27|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tr|TR35|Uproar|Normal|Special|90|100|10}}
+{{learnlist/tr|TR42|Hyper Voice|Normal|Special|90|100|10}}
+{{learnlist/tr|TR57|Poison Jab|Poison|Physical|80|100|20}}
+{{learnlist/tr|TR59|Seed Bomb|Grass|Physical|80|100|15||'''}}
+{{learnlist/tr|TR65|Energy Ball|Grass|Special|90|100|10||'''}}
+{{learnlist/tr|TR71|Leaf Storm|Grass|Special|130|90|5||'''}}
+{{learnlist/tr|TR77|Grass Knot|Grass|Special|—|100|20||'''}}
+{{learnlist/tr|TR95|Throat Chop|Dark|Physical|80|100|15}}
+{{learnlist/tmf/8|Maractus|Grass|Grass|5}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/8|Maractus|Grass|Grass|5}}
+{{learnlist/breed8|{{MSP/8c|103|Exeggutor}}{{MSP/8c|103A|Exeggutor}}{{MSP/8c|459|Snover}}{{MSP/8c|460|Abomasnow}}{{MSP/8c|708|Phantump}}{{MSP/8c|709|Trevenant}}{{MSP/8c|810|Grookey}}{{MSP/8c|811|Thwackey}}{{MSP/8c|812|Rillaboom}}|Wood Hammer|Grass|Physical|120|100|15||'''}}
+{{learnlist/breed8|{{MSP/8c|001|Bulbasaur}}{{MSP/8c|002|Ivysaur}}{{MSP/8c|003|Venusaur}}{{MSP/8c|102|Exeggcute}}{{MSP/8c|103|Exeggutor}}{{MSP/8c|103A|Exeggutor}}{{MSP/8c|315|Roselia}}{{MSP/8c|407|Roserade}}{{MSP/8c|420|Cherubi}}{{MSP/8c|421|Cherrim}}|Worry Seed|Grass|Status|—|100|10}}
+{{learnlist/breedf/8|Maractus|Grass|Grass|5}}
+
+====By [[Move Tutor|tutoring]]====
+{{learnlist/tutorh/8|Maractus|Grass|Grass|5}}
+{{learnlist/tutor8|Grassy Glide|Grass|Physical|70|100|20||'''|no|yes}}
+{{learnlist/tutorf/8|Maractus|Grass|Grass|5}}
+
+====By [[transfer]] from another generation====
+{{learnlist/prevgenh/8|Maractus|Grass|Grass|5}}
+{{learnlist/prevgen8|Maractus|5|Aerial Ace|Flying|Physical|60|—|20|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Maractus|5|Confide|Normal|Status|—|—|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Maractus|5|Double Team|Normal|Status|—|—|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Maractus|5|Endeavor|Normal|Physical|—|100|5|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Maractus|5|Frustration|Normal|Physical|—|100|20|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Maractus|5|Grass Whistle|Grass|Status|—|55|15|V=yes<!--breed-->|VI=yes<!--breed-->|VII=yes<!--breed-->|x=yes}}
+{{learnlist/prevgen8|Maractus|5|Hidden Power|Normal|Special|60|100|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Maractus|5|Knock Off|Dark|Physical|65|100|20|V=yes<!--tutor-->|VI=yes<!--tutor-->|VII=yes<!--tutor-->}}
+{{learnlist/prevgen8|Maractus|5|Nature Power|Normal|Status|—|—|20|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Maractus|5|Needle Arm|Grass|Physical|60|100|15||'''|V=yes<!--level-->|VI=yes<!--level-->|VII=yes<!--level-->|x=yes}}
+{{learnlist/prevgen8|Maractus|5|Return|Normal|Physical|—|100|20|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Maractus|5|Secret Power|Normal|Physical|70|100|20|VI=yes<!--TM-->|x=yes}}
+{{learnlist/prevgen8|Maractus|5|Swagger|Normal|Status|—|85|15|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgen8|Maractus|5|Toxic|Poison|Status|—|90|10|V=yes<!--TM-->|VI=yes<!--TM-->|VII=yes<!--TM-->}}
+{{learnlist/prevgenf/8|Maractus|Grass|Grass|5}}
+
+===Side game data===
+{{Spindata/Head|type=Grass}}
+{{Spindata/PSMD|col=6|type=Grass|ndex=556
+|coset=10
+|conto={{p|Gloom}}, {{p|Ludicolo}}, {{p|Tyrunt}}
+|recruitment=Introduced by {{p|Ludicolo}}
+|P1=Up-tempo and rhythmical! ♪ Why don't you dance with me?
+|P2=Huh? This music's got a beat I just can't match…
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Grass
+|att=3
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Grass|ndex=556
+|walk=1.33
+|hp=54
+|attack=78
+|defense=52
+|speed=60
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Grass|ndex=556
+|pad=Maractus like to dance. The three of them always have fun when they get together.
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Grass|ndex=556
+|power=2
+}}
+{{Spindata/Shuffle|col=3|type=Grass|ndex=556|num=334
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Barrier Bash
+|skilldesc=Removes one barrier-type disruption without fail.
+}}
+|-
+{{Spindata/GO|col=6|type=Grass|ndex=556
+|hatch=N/A
+|buddy=1
+|evolution=N/A
+|stamina=181
+|attack=201
+|defense=130
+|fast={{m|Bullet Seed}}, {{m|Poison Jab}}
+|special={{m|Aerial Ace}}, {{m|Petal Blizzard}}, {{m|Solar Beam}}
+}}
+|}
+
+===Evolution data===
+{{evobox-1
+|type1=Grass
+|pictype=art
+|no1=0556
+|name1=Maractus
+|type1-1=Grass}}
+
+===Sprites===
+{{Spritebox/Header|type=Grass}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=556}}
+{{Spritebox/6|ndex=556|crop=85}}
+{{Spritebox/7|ndex=556|crop=85}}
+{{Spritebox/8|ndex=556}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME|ndex=0556}}
+{{Spritebox/Footer|556|Maractus}}
+
+==In animation==
+[[File:Marra and Racca.png|thumb|250px|Maractus in {{aniseries|BW}}]]
+===Major appearances===
+Three Maractus debuted in ''[[BW053|A Maractus Musical!]]'', each one under the ownership of [[Toby]]. The three were [[nickname]]d Marra, Racca and Tussy, and performed in the [[Pokémon Performance Competition]], though they had problems with one particular performance. As a result, they were used in a [[Triple Battle]] against {{Ash}}, where they went up against {{AP|Pikachu}}, {{AP|Tepig}}, and {{AP|Snivy}} to improve their skills, but to no avail. The Maractus eventually overcame this obstacle following an attack by a {{pkmn2|wild}} {{p|Scolipede}}.
+
+===Minor appearances===
+A {{pkmn|Trainer}}'s Maractus appeared in ''[[BW069|Climbing the Tower of Success!]]''.
+
+A Maractus appeared in a fantasy in ''[[BW080|Clash of the Connoisseurs!]]''.
+
+In ''[[M15|Kyurem VS. The Sword of Justice]]'', the {{OBP|Swords of Justice|M15}} legend featured a Maractus.
+
+A Maractus appeared in ''[[BW112|Team Plasma's Pokémon Power Plot!]]''.
+
+A Maractus appeared in ''[[BW117|Team Plasma's Pokémon Manipulation!]]''.
+
+In ''[[BW125|Cilan and the Case of the Purrloin Witness!]]'', a Trainer's Maractus was a passenger on the cruise ship.
+
+In ''[[JN005|Mind-Boggling Dynamax!]]'', a Maractus was in the [[Wild Area]].
+
+In ''[[JN050|A Pinch of This, a Pinch of That!]]'', a Maractus was in the Wild Area.
+
+A Trainer's Maractus appeared in ''[[JN092|The Winding Path to Greatness!]]''.
+
+A Trainer's Maractus appeared in ''[[HZ008|The Door That Never Opens]]''.
+
+A Trainer's Maractus appeared in ''[[HZ130|Hamber's Moonlight Battle]]''.
+
+===Pokédex entries===
+{{Animedexheader|Unova}}
+{{Animedexbody|BW053|Maractus|Ash's Pokédex|Maractus, the Cactus Pokémon. When Maractus dance in rhythm, they sound like maracas shaking. They make their homes in dry desert-like areas.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+==In the manga==
+[[File:Team Plasma Maractus Adventures.png|thumb|200px|Maractus in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+A Maractus was used by a {{tc|Team Plasma Grunt}} in ''[[PS481|Sandstorm]]''. It, together with its Trainer, were easily defeated by [[Grimsley]] and his {{p|Bisharp}}.
+
+A Maractus appeared in ''[[PS483|Special Delivery]]'' as one of the Pokémon competing in {{ci|Nimbasa}}'s [[Pokémon Musical]].
+{{-}}
+
+==In the TCG==
+{{main|Maractus (TCG)}}
+
+==Trivia==
+* Maractus shares its {{pkmn|category}} with {{p|Cacnea}}. They are both known as the Cactus Pokémon.
+* Maractus is the only Pokémon with a base stat total of 461.
+* Two of Maractus's {{Abilities}} revolve around how a real-world cactus stores water with great efficiency: {{a|Water Absorb}} absorbs direct damage from {{type|Water}} moves to restore health from them as well as making it immune to them, while {{a|Storm Drain}} draws in {{type|Water}} moves directed at another target, also making it immune.
+* In {{g|GO}}, Maractus is a [[List of Pokémon by availability in Pokémon GO#Region-exclusive Pokémon|region-exclusive]] Pokémon generally found in the southern {{wp|United States}}, {{wp|Mexico}}, {{wp|Central America}}, the {{wp|Caribbean}}, and {{wp|South America}}.
+
+===Origin===
+Maractus appears to be based on a flowering cactus, most likely the {{wp|Opuntia|prickly pear}}, and a {{wp|maraca}}. It also physically resembles a {{wp|rabbit}} and may be a visual pun on the {{wp|Opuntia microdasys|bunny ears cactus}}. It also seems to be based on traditional Mexican dress styles and, due to the fact that it dances and makes maraca-like sounds, may be based on Spanish dances, possibly the Mexican version of the Cuban {{wp|son cubano}}.
+
+====Name origin====
+Maractus may be a combination of ''{{wp|maraca}}'' and ''{{wp|cactus}}''.
+
+Maracacchi may be a combination of ''maraca'', ''cactus'' and ''{{wp|mariachi}}'' (a musical genre).
+
+==In other languages==
+{{Other languages|type=Grass|type2=Grass
+|ja=マラカッチ ''Maracacchi''|jameaning=From ''maraca'', ''cactus'' and ''{{wp|mariachi}}''
+|fr=Maracachi|frmeaning=Similar to Japanese name
+|es=Maractus|esmeaning=Same as English name
+|de=Maracamba|demeaning=From ''{{wp|Maracas}}'' and ''{{wp|¡Ay, caramba!}}''
+|it=Maractus|itmeaning=Same as English name
+|ko=마라카치 ''Maracacchi''|komeaning=Transcription of Japanese name
+|zh_cmn=沙鈴仙人掌 / 沙铃仙人掌 ''Shālíngxiānrénzhǎng''{{tt|*|Games}}<br>街頭沙鈴 / 街头沙铃 ''Jiētóushālíng''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 沙鈴 / 沙铃 ''shālíng'' (maracas) and 仙人掌 ''xiānrénzhǎng'' (cactus)<br>From 墨西哥街頭樂隊 / 墨西哥街头乐队 ''Mòxīgē-jiētóuyuèduì'' (mariachi) and 沙鈴 / 沙铃 ''shālíng'' (maracas)
+|zh_yue=沙鈴仙人掌 ''Sālìhngsīnyàhnjéung''{{tt|*|Games}}<br>街頭沙鈴 ''Gāaitàuhsālìhng''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 沙鈴 ''sālìhng'' (maracas) and 仙人掌 ''sīnyàhnjéung'' (cactus)<br>From 墨西哥街頭樂隊 ''Mahksāigō-gāaitàuhngohkdéui'' (mariachi) and 沙鈴 ''sālìhng'' (maracas)
+|pt_br=Maractus|pt_brmeaning=Same as English name
+|hi=जुनजुनाची ''Junjunachi''|himeaning=From झुनझुना ''jhunjhunā'' (child's rattle) and नाच ''naach'' (dance)
+|ru=Марактус ''Maraktus''|rumeaning=Transcription of English name
+|th=มาราคัจจิ ''Marakhatchi''|thmeaning=Transcription of Japanese name
+}}
+==References==
+<references/>
+==External links==
+{{Links/5|ndex=0556|name=Maractus|url=maractus}}
+
+{{PokémonPrevNext/Head|type=Grass}}
+{{PokémonPrevNext/Pokémon|type=Grass|prevnum=0555|prev=Darmanitan|nextnum=0557|next=Dwebble}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:F.E.A.R.-compatible Pokémon]]
+
+[[de:Maracamba]]
+[[es:Maractus]]
+[[fr:Maracachi]]
+[[it:Maractus]]
+[[ja:マラカッチ]]
+[[zh:沙铃仙人掌]]

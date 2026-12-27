@@ -1,0 +1,799 @@
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/GO|species=Electabuzz}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0124|prev=Jynx|nextnum=0126|next=Magmar|round=none}}
+{{PokémonPrevNext/Disambig|species=Electabuzz}}
+|}
+{{Pokémon Infobox
+|name=Electabuzz
+|jname=エレブー
+|jtranslit=Erebū
+|tmname=Eleboo
+|ndex=0125
+|type1=Electric
+|category=Electric
+|height-ftin=3'07"
+|height-m=1.1
+|weight-lbs=66.1
+|weight-kg=30.0
+|abilityn=d
+|ability1=Static
+|abilityd=Vital Spirit
+|egggroupn=1
+|egggroup1=Human-Like
+|eggcycles=25
+|evtotal=2
+|evsp=2
+|expyield=172
+|oldexp=156
+|lv100exp=1,000,000
+|gendercode=63
+|color=Yellow
+|catchrate=45
+|body=06
+|generation=1
+|friendship=70
+}}
+'''Electabuzz''' ([[List of Japanese Pokémon names|Japanese]]: '''エレブー''' ''Eleboo'') is an {{type|Electric}} {{OBP|Pokémon|species}} introduced in [[Generation I]].
+
+It [[Evolution|evolves]] from {{p|Elekid}} starting at [[level]] 30 and evolves into {{p|Electivire}} when {{DL|Trade|Pokémon that evolve when traded|traded}} while holding an [[Electirizer]].
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.)
+
+==Biology==
+Electabuzz is a slightly {{wp|humanoid}} {{OBP|Pokémon|species}} with a few {{wp|feline}} traits. It has antennae with bulbous tips where its ears should be, two long tufts of fur on top of its head, small eyes, and two large fangs in its upper jaw. It is covered in yellow fur with many black stripes. There is a large, lightning bolt-shaped stripe on Electabuzz's chest, a V-shaped stripe on its forehead, one stripe on its side, a thick stripe down its back, two bands on each leg, several broken bands on each arm, and many rings around its long tail. There are three clawed toes on each of its feet, two in front and one in back, and five fingers on each hand.
+
+In the dark, Electabuzz will glow light blue from the electrical charges running across its body. It is constantly leaking more electricity than it consumes. Being near an Electabuzz will cause a human's hair to stand on end. Electabuzz often gather in groups around tall trees to wait for upcoming storms. During torrential thunderstorms, Electabuzz will compete to find locations likely to be struck by lightning to absorb the electric power. Electabuzz is often used as an alternative to lightning rods because of its ability to absorb electricity unharmed. It is also capable of entirely nonverbal communication via electrical currents when near another of its species. Blackouts have been known to happen when groups of Electabuzz gather to consume electricity from power plants, they often get blamed for the occurring power outages. As a result, {{type|Ground}} Pokémon are kept around power plants to keep Electabuzz away, although the blackouts are usually the fault of the electric companies, not Electabuzz. There is ongoing research on using Electabuzz to store away lightning for later use.
+
+As demonstrated in the ''[[Pokémon the Series]]'' episode ''[[EP042|Showdown at Dark City]]'', Electabuzz is sent into a rage by the color red. In battle, Electabuzz windmills its arms, apparently to add momentum to its punches. This method of battle seems ineffective, as opponents can escape in the meantime. Electabuzz typically resides near power plants, though it can also be found in {{DL|List of Pokémon by habitat|Grassland Pokémon|grasslands}}.
+
+===Evolution===
+Electabuzz evolves from {{p|Elekid}} and evolves into {{p|Electivire}}.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">{{evobox-3
+|type1=Electric
+|pictype=art
+|no1=0239
+|name1=Elekid
+|type1-1=Electric
+|breed=
+|evo1=
+|no2=0125
+|name2=Electabuzz
+|type1-2=Electric
+|evo2=
+|no3=0466
+|name3=Electivire
+|type1-3=Electric
+}}</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Electric}}
+{{Dex/Gen/1|gen=I|reg1=Kanto|num1=125}}
+{{Dex/RecycledRG}}
+{{Dex/Entry2|v=Red|v2=Blue|t2=FFF|entry=Normally found near power plants, they can wander away and cause major blackouts in cities.}}
+{{Dex/Entry1|v=Yellow|entry=If a major power outage occurs, it is certain that this {{ScPkmn}} has eaten electricity at a power plant.}}
+{{Dex/Entry1|v=Stadium|t=FFF|color=000|entry=Appear in power plants in search of electricity. They are said to cause major blackouts if they disappear.}}
+|}
+|}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=155}}
+{{Dex/Entry1|v=Gold|entry=Electricity runs across the surface of its body. In darkness, its entire body glows a whitish-blue.}}
+{{Dex/Entry1|v=Silver|entry=Its body constantly discharges electricity. Getting close to it will make your hair stand on end.}}
+{{Dex/Entry1|v=Crystal|entry=When two <sc>Electabuzz</sc> touch, they control the electric currents to communicate their feelings.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=Electricity runs across the surface of its body. In darkness, its entire body glows a whitish-blue. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Its body constantly discharges electricity. Getting close to it will make your hair stand on end. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto|num2=125}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=When a storm arrives, gangs of this {{ScPkmn}} compete with each other to scale heights that are likely to be stricken by lightning bolts. Some towns use <sc>Electabuzz</sc> in place of lightning rods.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=When a storm approaches, it competes with others to scale heights that are likely to be stricken by lightning. Some towns use <sc>Electabuzz</sc> in place of lightning rods.}}
+{{Dex/Entry1|v=FireRed|entry=It loves to feed on strong electricity. It occasionally appears around large power plants and so on.}}
+{{Dex/Entry1|v=LeafGreen|entry=Normally found near power plants, they can wander away and cause major blackouts in cities.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=198|label1={{gameIcon|Pt}}:|reg2=Johto|num2=157}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=Half of all blackouts occur when this Pokémon appears at power plants and eats electricity.}}
+{{Dex/Entry1|v=Platinum|entry=It windmills its arms to slightly boost its punches. Foes have been known to escape in the meantime.}}
+{{Dex/Entry1|v=HeartGold|entry=Electricity runs across the surface of its body. In darkness, its entire body glows a whitish-blue.}}
+{{Dex/Entry1|v=SoulSilver|entry=Its body constantly discharges electricity. Getting close to it will make your hair stand on end.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=057|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It windmills its arms to slightly boost its punches. Foes have been known to escape in the meantime.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Research is progressing on storing lightning in Electabuzz so this energy can be used at any time.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Electricity runs across the surface of its body. In darkness, its entire body glows a whitish blue.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It loves to feed on strong electricity. It occasionally appears around large power plants and so on.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=When a storm arrives, gangs of this Pokémon compete with each other to scale heights that are likely to be stricken by lightning bolts. Some towns use Electabuzz in place of lightning rods.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=227|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=296|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto|num3=125}}
+{{Dex/Entry1|v=Sun|entry=Half of all sudden blackouts are caused by Electabuzz gathering at electric power plants and gobbling up electricity.}}
+{{Dex/Entry1|v=Moon|entry=Electricity leaks from it in amounts far greater than the amount of electricity it eats.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Electricity permeates its body. It swings its arms round and round to charge up electricity before unleashing a punch.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=While it's often blamed for power outages, the truth is the cause of outages is more often an error on the part of the electric company.}}
+{{Dex/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|entry=If a major power outage occurs, it is certain that this Pokémon has eaten electricity at a power plant.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|num3=016|reg4=Sinnoh|reg5=Hisui|num5=183}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Many power plants keep Ground-type Pokémon around as a defense against Electabuzz that come seeking electricity.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=With the coming of a storm, many of these Pokémon will gather under tall trees and sit there waiting for lightning to strike.}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=Half of all blackouts occur when this Pokémon appears at power plants and eats electricity.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Feeds on electrical energy. During sudden showers beneath looming thunderclouds, one can observe Electabuzz scaling tall trees, where the Pokémon will then wait for lightning to strike.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|num3=11|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=Its body constantly discharges electricity. Getting close to it will make your hair stand on end.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Research is progressing on storing lightning in Electabuzz so this energy can be used at any time.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=104}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=Its body constantly discharges electricity. Getting close to it will make your hair stand on end.}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{electric color dark}}; background:#{{electric color}}; font-size:80%; {{roundy|5px}};"
+|-
+| style="{{roundy|20px}}; border:2px solid #{{electric color dark}}; background:#{{electric color light}};" | [[File:Pokédex Image Electabuzz SM.png|x200px]]
+| style="border:2px solid #{{electric color dark}}; background:#{{electric color light}}; {{roundy|5px}};" | [[File:Pokédex Image Electabuzz SV Blueberry.png|x200px]]
+|-
+| Electabuzz in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Electabuzz in the {{color2|000|List of Pokémon by Blueberry Pokédex number|Blueberry Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Electric}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Red|area={{FB|Kanto|Power Plant}}}}
+{{Availability/Entry1/None|1|v=Blue}}
+{{Availability/Entry1/None|1|v=Blue|ex=(Japan)|link=Pokémon Blue Version (Japanese)}}
+{{Availability/Entry1/None|1|v=Yellow}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area={{rt|10|Kanto}}}}
+{{Availability/Entry1|v=Crystal|area={{rt|10|Kanto}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1/None|v=Emerald|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|v=FireRed|area={{FB|Kanto|Power Plant}}}}
+{{Availability/Entry1/None|v=LeafGreen|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Citadark Isle]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}, [[Evolution|Evolve]] {{p|Elekid}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Elekid}}}}
+{{Availability/Entry1|v=Platinum|area={{rt|222|Sinnoh}}}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area={{rt|10|Kanto}}<br/>{{safari|Johto}} (Forest with 4 Peak points)}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|mountain}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Mountain}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1/None|1|v=Black|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|1|v=White|area=[[Evolution|Evolve]] {{p|Elekid}}}}
+{{Availability/Entry1/None|1|v=Black 2}}
+{{Availability/Entry1|1|v=White 2|area=[[Evolution|Evolve]] {{p|Elekid}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Electric-type Safari|Electric]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Elekid}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area={{rt|12|Alola}}, [[Blush Mountain]] ([[SOS Battle]])}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Blush Mountain]], [[Mount Hokulani]] ([[SOS Battle]])}}
+{{Availability/Entry2|v=Let's Go Pikachu|v2=Let's Go Eevee|area={{FB|Kanto|Power Plant}}}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.3.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Giant's Bed]], [[Old Cemetery]], [[Giant's Foot]], [[Frigid Sea]], [[Three-Point Pass]], [[Ballimere Lake]]<br>[[Giant's Bed]], [[Giant's Foot]], [[Ballimere Lake]] ([[Wanderer]])<br>[[Frostpoint Field/Dens|Frostpoint Field]], [[Giant's Bed/Dens|Giant's Bed]], [[Three-Point Pass/Dens|Three-Point Pass]], [[Frigid Sea/Dens|Frigid Sea]], [[Ballimere Lake/Dens|Ballimere Lake]] ([[Max Raid Battle]])<br>[[Max Lair]] ([[Dynamax Adventure]])}}
+{{Availability/Entry1|v=Brilliant Diamond|area=[[Evolution|Evolve]] {{p|Elekid}}}}
+{{Availability/Entry1/None|v=Shining Pearl}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Coronet Highlands]]:''' [[Cloudcap Pass]], massive [[mass outbreak]]s<br>'''[[Alabaster Icelands]]:''' [[Icebound Falls]], [[Arena's Approach]], [[Space-time distortion]]s}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 3.0.0+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Savanna Biome]], [[Canyon Biome]], [[Polar Biome]], [[Chargestone Cavern]]<br>[[Canyon Biome]] ({{t|Stellar}} {{Tera}} [[Type]]){{tt|*|After catching Terapagos}}<br>[[Tera Raid Battle]]s ({{DL|List of 4★ Tera Raid Battles (Blueberry Academy)|Electabuzz|4★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Electric}}
+{{Availability/Gen|gen=I}}
+{{Availability/Entry1|1|v=Snap|color={{electric color}}|area=[[Tunnel]]}}
+{{Availability/Entry1|1|v=Pinball|color={{red color}}|area=[[Red Field]]: [[Lavender Town]]}}
+|}
+|}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Secret Storage 7]], [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Evolution|Evolve]] {{p|Elekid}}}}
+{{Availability/Entry1|v=Ranger|link=Pokémon Ranger (video game)|area=[[Go-Rock Base]]}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Amp Plains]] (10F, Far Amp Plains 1F-9F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Amp Plains]] (10F, Far Amp Plains 1F-9F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Cargo Ship]], [[Chroma Ruins]], [[Altru Building]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area=[[Eternal Tower]] <small>(Normal Mode B & A, Advanced Mode C & S)</small>}}
+{{Availability/Entry1|v=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{electric color}}|area=[[Evolution|Evolve]] {{p|Elekid}}}}
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Haunted Zone]], [[Meeting Place]]{{tt|*|Cannot be recruited here}}}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Layuda Island]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Factory: [[Firebreathing Mountain]], [[World Axle - B2F]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Conductor Room#Rumbling Magnetic Motors|Conductor Room: Rumbling Magnetic Motors]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Distortion Island#Stage 2|Distortion Island: Stage 2]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[White Ruins (Rumble World)#Rumbling Hall|White Ruins: Rumbling Hall]] <small>(All Areas)</small>, [[Distortion Land#Electromagnetic Plant|Distortion Land: Electromagnetic Plant]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=Complete {{p|Stoutland}}'s [[Connection Orb]] mission}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Zapdos Sea]], [[Garchomp Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Bulbasaur Sea]], [[Arceus Sea]], [[Garchomp Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD Red color}}|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Mt. Thunder]] (6F-12F), [[Wish Cave]] (33F-37F), [[Purity Forest]] (33F-37F), [[Remains Island]] (7F-9F), [[Marvelous Sea]] (7F-9F), [[Fantasy Strait]] (7F-9F)<br/>Fainted Pokémon: [[Stormy Sea]], [[Northern Range]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Violeta Palace|Violeta Palace: Stage 391]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Evolution]]: {{sync/player|egg|Elekid}}}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Language/Region|type=Electric}}
+{{eventAvail|{{gameabbrev3|RSEFRLG}}|Gather More Pokémon! Third Campaign Electabuzz|Japanese|Japan|10|January 14 to 29, 2006|link=List of Gather More Pokémon! Campaign event Pokémon#Electabuzz}}
+{{eventAvail|{{gameabbrev4|P}}|Pokémon Festa 2006 Electabuzz|Japanese|Japan|30|November 25, 2006 to January 31, 2007|link=List of local Japanese event Pokémon distributions in Generation IV#Electabuzz}}
+{{eventAvail|{{gameabbrev5|BW}}|Trade for Evolution! Electabuzz|Japanese|Japan|30|October 10 to November 28, 2010|link=List of local Japanese event Pokémon distributions in Generation V#Electabuzz}}
+{{eventAvail|{{gameabbrev6|Y}}|Spring 2014 Electabuzz|PAL region|Europe, Australia, and South Africa|30|April 1 to September 30, 2014|link=List of PAL region serial code event Pokémon distributions in Generation VI#Electabuzz}}
+|}
+
+===Held items===
+Pokémon caught in [[Generation I]] must be traded to a [[Generation II]] game in order for a held item to appear.
+
+{{HeldItems/header|type=Electric}}
+{{HeldItems/Games2|Red|Blue|tcolor2=FFF|Pokémon Red and Blue Versions}}
+{{HeldItems/Items1|Bitter Berry|100|rows=2|image=None.png}}
+{{HeldItems/Games1|Yellow|Pokémon Yellow Version}}
+{{HeldItems/Games1|Platinum|Pokémon Platinum Version}}
+{{HeldItems/Items1|Electirizer|5|rows=3}}
+{{HeldItems/Games2|Sun|Moon|Pokémon Sun and Moon}}
+{{HeldItems/Games2|Ultra Sun|Ultra Moon|tcolor1=FFF|tcolor2=FFF|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Items1|Electirizer|5|availNote=[[Pokémon Sword and Shield Expansion Pass|Expansion Pass]] required,&#32;}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Cheri Berry|35|Spoiled Apricorn|15|Exp. Candy M|100|Seed of Mastery|20}}
+|}
+
+===Stats===
+====Base stats====
+{{Stats
+|type=Electric
+|HP=65
+|Attack=83
+|Defense=57
+|SpAtk=95
+|SpDef=85
+|Speed=105
+|Special=85
+}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Electric
+|Speed=3
+|SpeedMax=4
+|Power=3
+|PowerMax=4
+|Technique=3
+|TechniqueMax=4
+|Stamina=3
+|StaminaMax=4
+|Jump=3
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Electric
+|Normal=100
+|Fighting=100
+|Flying=50
+|Poison=100
+|Ground=200
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=50
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+}}
+
+===Learnset===
+Electabuzz is available in {{pkmn|Scarlet and Violet}} Version 3.0.0+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Electabuzz|Electric|Electric|1}}
+{{learnlist/level9|1|Quick Attack|Normal|Physical|40|100|30}}
+{{learnlist/level9|1|Leer|Normal|Status|—|100|30}}
+{{learnlist/level9|1|Thunder Shock|Electric|Special|40|100|30||'''}}
+{{learnlist/level9|1|Charge|Electric|Status|—|—|20}}
+{{learnlist/level9|12|Swift|Normal|Special|60|—|20}}
+{{learnlist/level9|16|Shock Wave|Electric|Special|60|—|20||'''}}
+{{learnlist/level9|20|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/level9|24|Screech|Normal|Status|—|85|40}}
+{{learnlist/level9|28|Thunder Punch|Electric|Physical|75|100|15||'''}}
+{{learnlist/level9|34|Discharge|Electric|Special|80|100|15||'''}}
+{{learnlist/level9|40|Low Kick|Fighting|Physical|—|100|20}}
+{{learnlist/level9|46|Thunderbolt|Electric|Special|90|100|15||'''}}
+{{learnlist/level9|52|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/level9|58|Thunder|Electric|Special|110|70|10||'''}}
+{{learnlist/level9|64|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/levelf/9|Electabuzz|Electric|Electric|1}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Electabuzz|Electric|Electric|1}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM039|Low Sweep|Fighting|Physical|65|100|20}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM048|Volt Switch|Electric|Special|70|100|20||'''}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm9|TM064|Bulk Up|Fighting|Status|—|—|20}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15||'''}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM072|Electro Ball|Electric|Special|—|100|10||'''}}
+{{learnlist/tm9|TM075|Light Screen|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM080|Metronome|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM096|Eerie Impulse|Electric|Status|—|100|15}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM120|Psychic|Psychic|Special|90|100|10}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||'''}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM136|Electric Terrain|Electric|Status|—|—|10}}
+{{learnlist/tm9|TM147|Wild Charge|Electric|Physical|90|100|15||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM158|Focus Blast|Fighting|Special|120|70|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM173|Charge|Electric|Status|—|—|20}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM210|Supercell Slam|Electric|Physical|100|95|15||'''}}
+{{learnlist/tm9|TM211|Electroweb|Electric|Special|55|95|15||'''}}
+{{learnlist/tm9|TM223|Metal Sound|Steel|Status|—|85|40}}
+{{learnlist/tmf/9|Electabuzz|Electric|Electric|1}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Electabuzz|Electric|Electric|2}}
+{{learnlist/breed9|{{MSP/H|0448|Lucario}}|Cross Chop|Fighting|Physical|100|80|5|*||grid=6}}
+{{learnlist/breed9|{{MSP/H|0532|Timburr}}{{MSP/H|0533|Gurdurr}}{{MSP/H|0534|Conkeldurr}}|Dynamic Punch|Fighting|Physical|100|50|5|grid=6}}
+{{learnlist/breed9|{{MSP/H|0106|Hitmonlee}}{{MSP/H|0107|Hitmonchan}}{{MSP/H|0237|Hitmontop}}{{MSP/H|0307|Meditite}}{{MSP/H|0308|Medicham}}{{MSP/H|0391|Monferno}}{{MSP/H|0392|Infernape}}{{MSP/H|0448|Lucario}}{{MSP/H|0475|Gallade}}{{MSP/H|0815|Cinderace}}|Feint|Normal|Physical|30|100|10|grid=6}}
+{{learnlist/breed9|{{MSP/H|0107|Hitmonchan}}{{MSP/H|0296|Makuhita}}{{MSP/H|0297|Hariyama}}{{MSP/H|0532|Timburr}}{{MSP/H|0533|Gurdurr}}{{MSP/H|0534|Conkeldurr}}|Focus Punch|Fighting|Physical|150|100|20|grid=6}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Follow Me|Normal|Status|—|—|20|grid=6}}
+{{learnlist/breed9|{{MSP/H|0532|Timburr}}{{MSP/H|0533|Gurdurr}}{{MSP/H|0534|Conkeldurr}}{{MSP/H|0861|Grimmsnarl}}|Hammer Arm|Fighting|Physical|100|90|10|grid=6}}
+{{learnlist/breedf/9|Electabuzz|Electric|Electric|2}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Electabuzz|Electric|Electric|2}}
+{{learnlist/prevo9null}}
+{{learnlist/prevof/9|Electabuzz|Electric|Electric|2}}
+
+===Side game data===
+{{Spindata/Head|type=Electric}}
+{{Spindata/Pinball|col=3|type=Electric|ndex=125|acquisition=Catch}}
+{{Spindata/Trozei|col=3|type=Electric|ndex=125|rarity=Rare}}
+|-
+{{Spindata/MDRB|col=6|type=Electric|ndex=125
+|body=1
+|rate=Evolve
+|area=Power Plant
+|P1=All I need is electricity! Nothing else!
+|P2=Urk! My health's halved! There's not enough electricity.
+|P3=Shoot, I'm done... There's not even a volt of electricity left.
+|PL=I leveled up! I'm buzzing with electricity!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Electric|ndex=125
+|body=1
+|rate=0.5
+|IQ=C
+}}
+|-
+{{Spindata/PSMD|col=6|type=Electric|ndex=125
+|coset=3
+|conto={{p|Stoutland}}, {{p|Zweilous}}
+|recruitment=Item delivery
+|P1=I love electricity! It's the best thing ever! Gahaha!
+|P2=I'm running out of electricity…
+}}
+|-
+{{Spindata/Ranger|col=6|type=Electric
+|group=Electric
+|assist=Electric
+|fieldpower=3
+|field=Recharge
+|loop=6
+|MinEXP=13
+|MaxEXP=13
+|num=188
+|browser=Electabuzz attacks by widely discharging power. It can also recharge the [[Capture Styler|Styler]].
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Electric
+|group=Electric
+|assist=Electric
+|field=Flash
+|fieldpower=-
+|num=071
+|browser=It discharges electricity from its body. It attacks by shooting bolts of electricity.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Electric
+|group=Electric
+|assist=Electric
+|field=Electrify
+|fieldpower=2
+|past=NA
+|num=116
+|browser=It creates waves of electricity around it that make Pokémon Stopped.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Electric
+|att=3
+|def=3
+|speed=4
+}}
+{{Spindata/RumbleBlast|col=3|type=Electric
+|att=3
+|def=3
+|speed=4
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Electric|ndex=125
+|walk=1.5
+|hp=52
+|attack=78
+|defense=53
+|speed=70
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Electric|ndex=125
+|Pad=Electabuzz are the brothers of {{p|Elekid}}, who is in the [[Haunted Zone]]. Their favorite Attractions are {{DL|Attraction (PokéPark)|Tangrowth's Swing-Along}} and {{DL|Attraction (PokéPark)|Rotom's Spooky Shoot-'em-Up}}.
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Electric|ndex=125
+|power=2
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Electric|ndex=125|num=518
+|min=60
+|max=105
+|raisemaxlevel=5
+|skill=Heavy Hitter
+|skilldesc=Sometimes increases damage.
+}}
+|-
+{{Spindata/GO|col=6|type=Electric|ndex=125
+|hatch=N/A{{tt|*|10&nbsp;km Eggs obtained prior to December 12, 2016 can hatch into Electabuzz}}
+|buddy=5
+|candy=Electabuzz
+|evocandy=100 + {{bag/GO|Sinnoh Stone}}1
+|stamina=163
+|attack=198
+|defense=158
+|fast={{m|Thunder Shock}}, {{m|Low Kick}}
+|special={{m|Thunder Punch}}, {{m|Thunderbolt}}, {{m|Thunder}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Electric
+|ndex=0125
+|dex=Default
+|pokodex=104
+|specialty1=Generate
+|habitatdex=Default
+|habitat1=072
+|habitat1name=Light-up stage
+|habitat2=064
+|habitat2name=Trash can central
+|idealhabitat=Bright
+|flavor=Spicy
+|favorite1=Electronics
+|favorite2=Glass stuff
+|favorite3=Lots of fire
+|favorite4=Sharp stuff
+|favorite5=Exercise
+}}
+|}
+
+In {{g|GO}}, Electabuzz can be obtained by completing 1/4 of the {{OBP|Ticketed event|GO|Ticketed Special Research}}, ''Electric for Electabuzz''.
+
+===Evolution data===
+Electabuzz [[Evolution|evolves]] from {{p|Elekid}} starting at [[level]] 30 and evolves into {{p|Electivire}} when {{DL|Trade|Pokémon that evolve when traded|traded}} while holding an [[Electirizer]]. Electabuzz cannot evolve into Electivire in {{LGPE}}, as Electivire is not present in those games. In {{g|Legends: Arceus}}, Electabuzz evolves into Electivire when exposed to an Electirizer.
+{{evobox-3
+|type1=Electric
+|pictype=art
+|no1=0239
+|name1=Elekid
+|type1-1=Electric
+|breed=[[File:Menu HOME Egg.png|link=Pokémon Egg|40px]]<br>{{color2|000|Pokémon breeding|Breed}}
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 30}}
+|no2=0125
+|name2=Electabuzz
+|type1-2=Electric
+|evo2=[[File:Link Trade icon SV.png|40px|link=Trade]] + {{Bag/s|Electirizer|SV}}<br>{{color2|000|Trade}}<br>holding {{color2|000|Electirizer}}
+|no3=0466
+|name3=Electivire
+|type1-3=Electric
+}}
+
+===Sprites===
+{{Spritebox/Header|type=Electric}}
+{{Spritebox/1|ndex=125}}
+{{Spritebox/2|ndex=125}}
+{{Spritebox/3|ndex=125}}
+{{Spritebox/4|ndex=125}}
+{{Spritebox/5|ndex=125|no_v2=y}}
+{{Spritebox/6|ndex=125|crop=90}}
+{{Spritebox/7/PE|ndex=125|crop=78|PEcrop=151}}
+{{Spritebox/8/SwShLA|ndex=125|LAcrop=149}}
+<!--{{Spritebox/9|ndex=0125}}-->
+{{Spritebox/HOME|ndex=0125}}
+{{Spritebox/Footer|125|Electabuzz}}
+
+==In animation==
+[[File:Tony Electabuzz.png|thumb|250px|Electabuzz in {{aniseries|JN}}]]
+===Major appearances===
+====[[Paul's Electabuzz]]====
+In ''[[DP052|Smells Like Team Spirit!]]'', Paul's {{p|Elekid}} evolved into an Electabuzz during the [[Hearthome City Tag Battle Competition]]. In ''[[DP066|Lost Leader Strategy!]]'', it was revealed that Paul had left his Electabuzz under the care of his brother, [[Reggie]]. It then returned to Paul's team after the events of ''[[DP069|Enter Galactic!]]''. It was revealed to have evolved into Electivire in ''[[DP184|Casting a Paul on Barry!]]''.
+
+====Other====
+Electabuzz debuted in ''[[EP042|Showdown at Dark City]]'', under the ownership of [[Kaz]]. It is the [[Kas Gym]]'s primary Pokémon and was used in the feuds that the Kas and [[Yas Gym]]s were having.
+
+In ''[[EP103|Misty Meets Her Match]]'', Rudy used an Electabuzz in his {{pkmn|battle}} against {{Ash}}. It went up against {{AP|Pikachu}} and won after absorbing his {{m|Thunderbolt}} to power itself up.
+
+In ''[[EP112|Enter The Dragonite]]'', {{OBP|Drake|Orange League}} used an Electabuzz in his battle against Ash. It went up against {{AP|Bulbasaur}} and {{AP|Charizard}}, defeating the former before being defeated by the latter.
+
+In ''[[EP199|Current Events]]'', an Electabuzz was the head of security in an electric company's power station. It attacked Ash and his {{AP|Chikorita}}, believing them to be intruders, but it was then captured by {{TRT}}. However, it was later freed.
+
+In ''[[EP222|A Promise is a Promise]]'', [[Dr. Namba]] used an Electabuzz. It wore a headgear that made it angry and thus increased the power of its attacks. Despite this, it was defeated by Pikachu and [[Sparky]] with a double {{m|Thunder}} attack.
+
+In ''[[EP267|Love, Pokémon Style]]'', [[Macy]] used an Electabuzz in her [[Silver Conference]] battle against Ash. She uses it to cover her {{type|Fire}} [[Party|team]]'s weakness against {{t|Water}} types, but Ash countered her strategy by using {{AP|Phanpy}} against Electabuzz, forcing Macy to recall it. It later fought against {{AP|Totodile}} and {{AP|Squirtle}}, defeating the former before losing to the latter.
+
+In ''[[AG126|Saved by the Beldum]]'', {{OBP|Jump|AG126}} used an Electabuzz during the first round of the [[Ever Grande Conference]], where it was defeated by [[Morrison]]'s newly evolved {{TP|Morrison|Metang}}.
+
+In ''[[JN030|Betrayed, Bothered, and Beleaguered!]]'', [[Steve and Tony|Tony]] used an Electabuzz to battle [[Ash's Riolu]] in the [[World Coronation Series]], but it was defeated.
+
+===Minor appearances===
+In ''[[EP058|Riddle Me This]]'', an Electabuzz performed for {{Gary}} and [[Gary's cheerleaders|his entourage]] while they stayed at one of [[Cinnabar Island]]'s hostels.
+
+A Trainer's Electabuzz appeared in ''[[M01|Mewtwo Strikes Back]]'' and ''[[M22|Mewtwo Strikes Back—Evolution]]''.
+
+In ''[[EP086|Pikachu Re-Volts]]'', an Electabuzz was controlled by [[Cassidy]] and [[Butch]] via their {{p|Drowzee}} at [[Mandarin Island North]].
+
+A {{DL|List of alternately colored Pokémon in animation|Pink Pokémon|pink}} Electabuzz appeared in {{TRT}}'s fantasy in ''[[EP088|In the Pink]]''.
+
+In ''[[M02|The Power of One]]'', multiple Electabuzz sensed the disturbance caused by [[Lawrence III]].
+
+In ''[[EP108|Pokémon Double Trouble]]'', an Electabuzz was working out at the [[Kumquat Gym]].
+
+An Electabuzz appeared in a fantasy in ''[[EP116|The Rivalry Revival]]''.
+
+An Electabuzz appeared in a fantasy in ''[[EP118|The Double Trouble Header]]''.
+
+In ''[[EP242|As Clear As Crystal]]'', an Electabuzz was affected by a crystal that gave a lake the ability to heal {{type|Electric}} Pokémon.
+
+An Electabuzz appeared in the opening sequence of ''[[M08|Lucario and the Mystery of Mew]]''.
+
+In ''[[DP171|Dawn of a Royal Day!]]'', a {{pkmn|Coordinator}}'s Electabuzz competed in the [[Contest Battle|Battle Stage]] of the {{to|Arrowroot}} {{pkmn|Contest}}.
+
+In ''[[M13|Zoroark: Master of Illusions]]'', an Electabuzz was on the Jubilife Reds team competing at the [[Pokémon Baccer World Cup]]. It briefly reappeared in ''[[M16|Genesect and the Legend Awakened]]''.
+
+A student's Electabuzz appeared in ''[[SM002|The Guardian's Challenge!]]''. It reappeared in the [[Banned episodes|banned episode]] [[SM064]].
+
+A Trainer's Electabuzz appeared in ''[[SM017|Crystal-Clear Sleuthing!]]''.
+
+A Trainer's Electabuzz appeared in ''[[SM021|One Journey Ends, Another Begins...]]''
+
+Two Trainers' Electabuzz appeared in ''[[SM027|A Glaring Rivalry!]]''. One of them reappeared in a flashback in ''[[SM047|A Masked Warning!]]''.
+
+In ''[[SM028|Pulling Out the Pokémon Base Pepper!]]'', an Electabuzz pitched in a [[Baseball|Pokémon Base]] game. It reappeared in a televised game in ''[[SM048|Night of a Thousand Poses!]]''.
+
+In ''[[M20|I Choose You!]]'', an Electabuzz fell under the control of {{OBP|Marshadow|M20}}.
+
+In ''[[SM042|Alola, Kanto!]]'', an Electabuzz had its photo taken by {{Rotom}}.
+
+A Trainer's Electabuzz appeared in ''[[SM072|Sours for the Sweet!]]''.
+
+In ''[[SM090|Securing the Future!]]'', a Trainer's Electabuzz joined the rest of [[Alola]] in showering {{an|Necrozma}} with light so it could return to its {{DL|List of Pokémon with form differences|Necrozma|normal form}}.
+
+Two Electabuzz appeared in ''[[JN040|A Crackling Raid Battle!]]''.
+
+A Trainer's Electabuzz appeared in ''[[JN136|This Could be the Start of Something Big!]]''.
+
+===Pokédex entries===
+{{Animedexheader|Kanto}}
+{{Animedexbody|EP042|Scyther and Electabuzz|Ash's Pokédex|{{p|Scyther}} and Electabuzz are both rare Pokémon. They are able to distinguish colors and become enraged by the color red.}}
+{{Animedexfooter/Pokémon|Kanto}}
+{{Animedexheader|Johto}}
+{{Animedexbody|EP199|Electabuzz|Ash's Pokédex|Electabuzz, the Electric Pokémon. Electabuzz is the [[Evolution|evolved]] form of {{p|Elekid}}. With powerful electric currents constantly coursing through its body, Electabuzz appears to glow.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP052|Electabuzz|Dawn's Pokédex|Electabuzz, the Electric Pokémon. An evolved form of {{p|Elekid}}. It appears near power generators, and because it eats electricity, it can cause blackouts.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+
+===POKÉTOON===
+A Trainer's Electabuzz appeared in ''[[PT03|Blossom's Dream]]'', where it helped protect a village from a {{p|Nidoking}} and a {{p|Nidoqueen}}.
+
+==In the manga==
+[[File:Lt Surge Electabuzz Adventures.png|right|200px|thumb|Electabuzz in [[Pokémon Adventures]]]]
+===Pokémon Ranger: The Comic – Shadows of Almia===
+{{OBP|Heath|Ranger}} controlled an Electabuzz in [[PRV3]].
+
+===The Electric Tale of Pikachu===
+[[Rudy]]'s Electabuzz was his first choice of Pokémon in his [[Gym]] {{pkmn|battle}} against {{OBP|Ash Ketchum|EToP|Ash}}.
+
+===Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon===
+An Electabuzz appears in [[Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon]].
+
+===Pocket Monsters HGSS===
+An Electabuzz appeared in [[PMHGSS11]].
+
+===Movie adaptations===
+An Electabuzz appeared in [[Pokémon the Movie: The Power of Us: Zeraora's Story]], under the ownership of [[Dr. Hawthorn]].
+
+===Pokémon Adventures===
+Electabuzz debuts in ''[[PS011|Buzz Off, Electabuzz!]]'', under the ownership of [[Lt. Surge]]. It is so vicious that even its Trainer cannot keep it in its [[Poké Ball]] and its {{m|Thunder Punch}} attack tears through ground floors like wheat. Although the most that [[Poli]] can do against it at first is freeze its feet so that Red and Poli can flee, the tables turn when Poli evolves into {{p|Poliwrath}} and throws Electabuzz and its Trainer both off the ship. Electabuzz later appears to fight [[Morty]]'s {{p|Misdreavus}}, but while its continuous {{m|Thunder}} attacks do a number of damage, the ghost's {{m|Pain Split}} and {{m|Spite}} leave it unable to attack.
+
+An Electabuzz silhouette appears when {{adv|Green}} talks about {{adv|Mew}} in ''[[PS017|The Jynx Jinx]]''.
+
+An Electabuzz is seen in {{adv|Professor Oak}}'s explanation in ''[[PS119|A Flaaffy Kerfuffle]]'' that Trainers should only have six Pokémon with them.
+
+A {{tc|Scientist}}'s Electabuzz appeared in ''[[PS418|Deprogramming Porygon-Z]]''.
+
+===Pokémon Pocket Monsters===
+An Electabuzz appeared in ''[[PM017|Regain the Deserted Power Plant!]]''.
+
+{{PPM|Giovanni}}'s Electabuzz appeared in ''[[PM047|Squirtle, the Crybaby Pokémon]]'' and ''[[PM059|Good-Bye, Pikachu?!]]''.
+
+An Electabuzz appeared in ''[[PM060|I Want to Become Popular!!]]''.
+
+===Pokémon Zensho===
+An Electabuzz appeared in [[PZ04]], under the ownership of [[Lt. Surge]].
+
+==In the TCG==
+{{main|Electabuzz (TCG)}}
+
+==Merchandise==
+Electabuzz was featured as:
+* a key chain in the [[1999 Burger King promotional Pokémon toys]].
+
+==Trivia==
+* In English, the {{pkmn|category}} "Electric Pokémon" is shared by {{p|Elekid}}, Electabuzz, and Kantonian {{p|Zapdos}}.
+** In Japanese, Elekid has the category でんきポケモン ''Denki Pokémon'' (Electric Pokémon), while the other two Pokémon share the category でんげきポケモン ''Dengeki Pokémon'' (Electric Shock Pokémon).
+* Electabuzz is the only member of its family not to have some physical relation to an {{wp|AC power plugs and sockets|AC power unit}}. Elekid's head is shaped like a power plug while Electivire's back pattern looks like a power socket.
+* Electabuzz can be seen as a counterpart to {{p|Magmar}}.
+** Both of their Japanese names contain the same two characters, ブー ''boo'', but from different origins.
+** They have similar status-inducing [[Ability|Abilities]]: {{a|Static}} and {{a|Flame Body}}, respectively, while they both have the same [[Hidden Ability]], {{a|Vital Spirit}}.
+** They have the same [[gender]] ratio of 3:1 male-to-female.
+** They are both in the {{egg|Human-Like}} Egg Group.
+** They share the same Medium Fast [[experience]] growth rate.
+** Though they have different base stat totals, they have the same base HP, {{stat|Defense}}, and {{stat|Special Defense}} stats.
+** They have the same [[File:Body06.png|32px]] [[shape]].
+** They were introduced in [[Generation I]], their pre-evolved forms were introduced in [[Generation II]], and their evolved forms were introduced in [[Generation IV]].
+*** They first evolve starting at level 30.
+*** Their final stage forms evolve by being [[trade]]d while holding an [[Evolution item]] whose name ends with the suffix "-izer": [[Electirizer]] and [[Magmarizer]], respectively.
+** Since [[Generation V]], they often learn similar moves at the same level.
+** When purified in [[Pokémon XD: Gale of Darkness]], they learn the same special moves: {{m|Follow Me}} and {{m|Cross Chop}}.
+** Electabuzz is [[Version-exclusive Pokémon|exclusive]] to {{game3|Red and Blue|Red|s}}, {{game3|FireRed and LeafGreen|FireRed|s}}, {{B2W2|White 2}}, and [[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond]], while Magmar is exclusive to Japanese Green/International Blue, LeafGreen, Black 2, and Shining Pearl.
+*** Electabuzz and Magmar are the only version-exclusive pair from {{game|Red and Blue|s}} to not be version-exclusive in {{LGPE}}.
+** Both appear to be based on beings from Japanese mythology: Electabuzz has similarities to the {{wp|oni}}, while Magmar has similarities to the {{wp|Karura}}.
+
+===Design variations===
+{{main|Pokémon controversies#Four-fingered hands|Pokémon controversies → Four-fingered hands}}
+In its {{game|Red and Blue|s}} artwork, Electabuzz has four fingers; however, it is typically depicted with five fingers in its sprites and artwork, as well as in the {{pkmn|animated series}}. In its {{g|Stadium}} model, which was reused for several subsequent [[side series]] titles, namely {{g|Colosseum}}, {{g|XD: Gale of Darkness}}, and {{g|Battle Revolution}}, it is depicted with six fingers.
+<gallery>
+125Electabuzz RG.png|{{game|Red and Green|s|Red and Green}} art
+125Electabuzz RB.png|{{game|Red and Blue|s|Red and Blue}} art
+125Electabuzz.png|Key art
+125Electabuzz AG anime.png|125Electabuzz AG anime.png|[[Pokémon the Series: Ruby and Sapphire|''Ruby and Sapphire'' series]] art
+Stadium125.png|{{pkmn|Stadium}} model
+</gallery>
+
+===Origin===
+Electabuzz seems to be based on the Japanese ''{{wp|oni}}'', a horned hairy {{wp|ogre}} that wears {{wp|tiger}} skin as clothing and sometimes has powers of thunder and lightning. Most notably, {{wp|Raijin}}, who is often depicted as an oni, is a god of lightning. Its tail resembles that of a tiger. Its horns may be based on {{wp|Tesla coil}}s.
+
+====Name origin====
+Electabuzz may be a combination of ''electric'' and ''buzz'' (possibly referring to the humming sound of electricity).
+
+Eleboo may be a combination of ''electric'' or エレキ ''eleki'' (electric) and ブンブン ''bunbun'' (buzz).
+
+==In other languages==
+{{Other languages|type=electric|type2=electric
+|ja=エレブー ''Eleboo''|jameaning=From エレキ ''eleki'' (electric) and possibly ブンブン ''bunbun'' (buzz)
+|fr=Élektek|frmeaning=A corruption of {{tt|électrique|electric}}
+|es=Electabuzz|esmeaning=Same as English name
+|de=Elektek|demeaning=From ''Elektrotechnik'' (electrical engineering)
+|it=Electabuzz|itmeaning=Same as English name
+|ko=에레브 ''Elev''|komeaning=Transcription of Japanese name
+|zh_cmn=電擊獸 / 电击兽<br>''Diànjíshòu / Diànjīshòu''|zh_cmnmeaning=From 電擊 / 电击 ''diànjí / diànjī'' (electric shock) and 獸 / 兽 ''shòu'' (beast)
+|zh_yue=電擊獸 ''Dihngīksau''|zh_yuemeaning=From 電擊 ''dihngīk'' (electric shock) and 獸 ''sau'' (beast)
+|pt_br=Electabuzz|pt_brmeaning=Same as English name
+|hi=इलेकटिक ''Electic''|himeaning=From ''electric'' or ''electricity''
+|ru=Электабазз ''Elektabazz''|rumeaning=Transcription of English name
+|th=เอเลบู ''Elebu''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Paul's Electivire|Paul's Electabuzz]]
+
+==External links==
+{{Links/1|ndex=0125|name=Electabuzz|url=electabuzz}}
+
+{{PokémonPrevNext/Head|type=Electric}}
+{{PokémonPrevNext/Pokémon|type=Electric|prevnum=0124|prev=Jynx|nextnum=0126|next=Magmar}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category:Pokémon that appear in Pokémon Snap]]
+[[Category:Shadow Pokémon in Pokémon XD]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Pokémon that evolve through trading]]
+[[Category:Pokémon that evolve through held items]]
+[[Category:Pokémon that evolve by trading with a held item]]
+[[Category:Pokémon that evolve by trading holding Electirizer]]
+
+[[de:Elektek]]
+[[es:Electabuzz]]
+[[fr:Élektek]]
+[[it:Electabuzz]]
+[[ja:エレブー]]
+[[zh:电击兽]]

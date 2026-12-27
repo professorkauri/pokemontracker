@@ -1,0 +1,888 @@
+{{#seo:|image=0550Basculin.png}}
+{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/GO|species=Basculin}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0549|prev=Lilligant|nextnum=0551|next=Sandile|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Basculin
+|jname=バスラオ
+|jtranslit=Basurao
+|tmname=Bassrao
+|forme=3
+|form1=Red-Striped Form
+|form2=Blue-Striped Form
+|form3=White-Striped Form
+|image=0550Basculin-Red.png
+|image2=0550Basculin-Blue.png
+|image3=0550Basculin-White.png
+|ndex=0550
+|type1=Water
+|category={{tt|Hostile|Red-Striped/Blue-Striped Basculin}} Pokémon<br/>{{tt|Mellow|White-Striped Basculin}}
+|height-ftin=3'03"
+|height-m=1.0
+|weight-lbs=39.7
+|weight-kg=18.0
+|abilityn=2d
+|abilitylayout=2+1
+|abilitycold=2
+|ability1=Reckless
+|ability2=Adaptability
+|ability1note={{tt|*|Also incorrectly assigned to Blue-Striped Form instead of Rock Head in Pokémon Black and White.}}
+|ability2-1=Rock Head
+|ability2-2=Adaptability
+|ability3-1=Rattled
+|ability3-2=Adaptability
+|abilityd=Mold Breaker
+|egggroupn=1
+|egggroup1=Water 2
+|eggcycles=40
+|expyield=161
+|lv100exp=1,000,000
+|gendercode=127
+|color=Green
+|catchrate=190
+|evforms=3
+|evtotal=2{{tt|*|1 for White-Striped Form in Generation VIII}}
+|evsp=2
+|evsp2=2
+|evsp3=2{{tt|*|1 in Generation VIII}}
+|body=03
+|generation=5
+|friendship=70
+}}
+'''Basculin''' ([[List of Japanese Pokémon names|Japanese]]: '''バスラオ''' ''Bassrao'') is a {{type|Water}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+Basculin has three [[#Form data|forms]]: '''Red-Striped Form''', '''Blue-Striped Form''', and '''White-Striped Form''', the final of which is sometimes considered a [[Hisuian form]]. Red-Striped and Blue-Striped Basculin were both introduced in {{game|Black and White|s}}, while White-Striped Basculin was introduced in {{g|Legends: Arceus}}.
+
+Red- and Blue-Striped Basculin are not known to [[Evolution|evolve]] into or from any other Pokémon. White-Striped Basculin evolves into {{p|Basculegion}} when [[level]]ed up after losing at least 294 [[HP]] from [[Recoil|recoil damage]] without fainting. The [[Basculegion (Pokémon)#Form data|form]] it evolves into depends on its [[gender]].
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.)
+
+==Biology==
+Basculin is a green aquatic {{OBP|Pokémon|species}} that comes in three forms, all of which share the same basic body structure: an ovoid body that tapers toward the rear into a trapezoidal tail fin. A thick black stripe runs along the top of the body from mouth to tail above a green underside, and it has a white dorsal fin with four spike-like protrusions. Its lower jaw juts ahead of the upper jaw, with a small indent near the edges of the mouth, and it has three black dots on both sides of the body behind the pectoral fins. All forms also share the same fin placement, with one fin on top of the body ahead of the tail fin, one below the body ahead of the tail fin, and two pectoral fins.
+
+Basculin has an extremely violent, hostile, and vicious temperament. Even its two forms are aggressive towards each other, and they generally start fighting on sight for territory, though they may occasionally swim with the other's school. It is unclear if there is any significant difference between Red-Striped and Blue-Striped Basculin. It was {{DL|Pokémon predation|Humans eating Pokémon|consumed}} by [[human]]s in the past, and was considered very delicious. The meat of Blue-Striped Basculin has an inoffensive, light flavor, while the meat of Red-Striped Basculin is fattier and was more popular with young people. It competes with {{p|Carvanha}} for food.
+
+===Forms===
+Basculin has three forms: Red-Striped Form, Blue-Striped Form, and White-Striped Form, the last of which is sometimes considered a [[regional form]].
+
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{water color}}; {{roundy|10px}} border: 3px solid #{{water color dark}}"
+|-
+| Red-Striped Form
+|-
+| style="{{roundy|96px}} border: 2px solid #{{water color dark}}; background: #{{water color light}}; width:96px; height:96px"| [[File:0550Basculin-Red.png|100px]]
+|}
+|
+{| style="background: #{{water color}}; {{roundy|10px}} border: 3px solid #{{water color dark}}"
+|-
+| Blue-Striped Form
+|-
+| style="{{roundy|96px}} border: 2px solid #{{water color dark}}; background: #{{water color light}}; width:96px; height:96px"| [[File:0550Basculin-Blue.png|100px]]
+|}
+|
+{| style="background: #{{water color}}; {{roundy|10px}} border: 3px solid #{{water color dark}}"
+|-
+| White-Striped Form
+|-
+| style="{{roundy|96px}} border: 2px solid #{{water color dark}}; background: #{{water color light}}; width:96px; height:96px"| [[File:0550Basculin-White.png|100px]]
+|}
+|}
+
+====Red-Striped Form====
+Red-Striped Basculin is distinguished by a red stripe separating the black and green portions of its body. It has jagged fins resembling tridents and circular, red eyes.
+
+Red-Striped Basculin is so violent that when a school of them appears in a lake, Pokémon other than {{p|Corphish}} and {{p|Crawdaunt}} flee, leading it to be referred to as the "Thug of the River". It is sought by anglers for the resistance it puts up on hooks, with many people illegally releasing them into lakes and causing its population to grow more abundant. Red-Striped Basculin is full of vitality and reproduces quickly. Its predators include {{p|Bombirdier}} and {{p|Dondozo}}.
+
+====Blue-Striped Form====
+The Blue-Striped Form is distinguished by a blue stripe in the same position. Its fins are smooth and rounded, and it has narrower, blue eyes.
+
+Blue-Striped Basculin is sometimes called the "thug of the lake", but it still becomes prey to stronger organisms despite its fierce reputation. It forms schools with other Basculin of the same color, and its greatest foe is its Red-Striped counterpart. It uses its jaws, which are strong enough to leave bite marks in iron sheets, to devour everything in its way.
+
+====White-Striped Form====
+In [[Hisui]], White-Striped Basculin has a similar appearance to the other two forms of Basculin. Despite its descriptor, the stripes above its eyes are actually a very pale shade of light blue, as are its irises. Its pectoral fins are smooth like Blue-Striped Basculin, but larger. Its dorsal fins are spiky and it has wide eyes, like Red-Striped Basculin. Its lower jaw is smaller than the jaws of the two other Basculin variants, and both its lower and upper jaws have beak-like protrusions at the front.
+
+In stark contrast to Red-Striped and Blue-Striped Basculin, White-Striped Basculin has a gentle demeanor. Though it is classified as a regional form, its ecology is different enough from other Basculin to spawn recent theories of it being a separate species. White-Striped Basculin form schools in cold seas and share food with each other, and when the time is right, they return to the river in which they were born. According to the [[Pokécology]] book, White-Striped Basculin retains the knowledge of where it was born even after entering the vast ocean.<ref>''"Even after entering the vast ocean, it knows where its birthplace is. Basculin retruns to the river it was born in."'' - ''[[Pokécology]]'', page 159</ref> However, the journey upstream is often perilous for them, and they sometimes don't live to see another day. As a result, the souls of those who die are often left behind in the waters of Hisui. However, when an injured White-Striped Basculin survives, it can unite with the ghosts of its fallen comrades to [[Evolution|evolve]] into {{p|Basculegion}}.<ref>[https://legends.arceus.pokemon.com/en-us/pokemon/basculegion/ Basculegion | Pokémon Legends: Arceus]</ref> In the present day, it is only known to be found in [[Kitakami]]'s [[Timeless Woods]] along with its evolved form.
+
+===Evolution===
+White-Striped Basculin evolves into {{p|Basculegion}}. Neither Red-Striped Basculin nor Blue-Striped Basculin can evolve.
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox/1branch2
+|type1=Water
+|art1=550Basculin-White
+|no1=0550
+|name1=Basculin
+|form1=White-Striped Form
+|type1-1=Water
+|evo1a=[[File:Male icon HOME.png|link=Gender|x20px]]<br><small>{{color2|000|Gender|Male}}</small>
+|no2a=0902
+|name2a=Basculegion
+|form2a=Male
+|art2a=0902Basculegion-Male
+|type1-2a=Water
+|type2-2a=Ghost
+|evo1b=[[File:Female icon HOME.png|link=Gender|x20px]]<br><small>{{color2|000|Gender|Female}}</small>
+|no2b=0902
+|name2b=Basculegion
+|form2b=Female
+|art2b=902Basculegion-Female
+|type1-2b=Water
+|type2-2b=Ghost}}</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Water}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/2|gen=V|reg1=Unova|num1=056|label1={{gameIcon|Bl}}{{gameIcon|W}}:|reg2=Unova|num2=104|label2={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry1|v=Black|t=FFF|entry=Red and blue Basculin get along so poorly, they'll start fighting instantly. These {{OBP|Pokémon|species}} are very hostile.}}
+{{Dex/Entry1|v=White|entry=Red and blue Basculin usually do not get along, but sometimes members of one school mingle with the other's school.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Red- and blue-striped Basculin are very violent and always fighting. They are also remarkably tasty.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=060|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Red- and blue-striped Basculin are very violent and always fighting. They are also remarkably tasty.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Red and blue Basculin usually do not get along, but sometimes members of one school mingle with the other's school.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Red- and blue-striped Basculin are very violent and always fighting. They are also remarkably tasty.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=Red and blue Basculin usually do not get along, but sometimes members of one school mingle with the other's school.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|num1=188|label1={{gameabbrev7|USUM}}:|reg2=Kanto}}
+{{Dex/NE|{{pkmn|Sun and Moon|Sun, Moon}}, {{LGPE|Let's Go, Pikachu! and Let's Go, Eevee!}}}}
+{{Dex/Form|Red-Striped Form}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Savage, violent Pokémon, red and blue Basculin are always fighting each other over territory.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=When a school of Basculin appears in a lake, everything else disappears, except for {{p|Corphish}} and {{p|Crawdaunt}}. That's how violent Basculin are.}}
+{{Dex/Form|Blue-Striped Form}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Even Basculin, which devours everything it can with its huge jaws, is nothing more than food to organisms stronger than itself.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=Some people call it “the thug of the lake.” Whether the differences in color are meaningful is not yet known.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|num1=154|reg2=Isle of Armor|reg3=Crown Tundra|num3=064|reg4=Sinnoh|reg5=Hisui|num5=166}}
+{{Dex/NE|{{pkmn|Brilliant Diamond and Shining Pearl|Brilliant Diamond and Shining Pearl}}}}
+{{Dex/Form|Red-Striped Form}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Anglers love the fight this Pokémon puts up on the hook. And there are always more to catch— many people release them into lakes illicitly.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=In the past, it often appeared on the dinner table. The meat of red-striped Basculin is on the fatty side, and it's more popular with the youth.}}
+{{Dex/Form|Blue-Striped Form}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Blue-striped Basculin used to be a common food source. They apparently have an inoffensive, light flavor.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=Known for their violence, these Pokémon have the most fights with schools of red-striped Basculin.}}
+{{Dex/Form|White-Striped Form}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=Though it differs from other Basculin in several respects, including demeanor—this one is gentle—[[Professor Laventon|I]] have categorized it as a [[regional form]] given the vast array of shared qualities.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=138|reg2=Kitakami|num2=194|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Form|Red-Striped Form}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=Its temperament is vicious and aggressive. This Pokémon is also full of vitality and can multiply rapidly before anyone notices.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=It's so vicious that it's called the Thug of the River. Yet Basculin is still targeted by predators, such as {{p|Dondozo}} and {{p|Bombirdier}}.}}
+{{Dex/Form|Blue-Striped Form}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=These Pokémon form schools with others of the same color. The greatest foe of a school of blue Basculin is a school of red Basculin.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=The power of its jaws is immense—enough to leave teeth marks in iron sheets. Its personality is also extremely vicious.}}
+{{Dex/Form|White-Striped Form}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=They live in frigid seas, forming schools and sharing food among themselves. When the time comes, they return to the river they were born in.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Its ecology is starkly different from that of other Basculin, so theories that it's a totally different species have gained traction in recent years.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{water color dark}}; background:#{{water color}}; font-size:80%; border-radius: 10px"
+|
+{| style="background: #{{water color}}; {{roundy}}; border: #{{water color}}; margin-left:auto; margin-right:auto;"
+|style="{{roundy|20px}} border:2px solid #{{water color dark}}; background:#{{water color light}}"| [[File:Pokédex Image Basculin USUM.png|x200px]]
+|style="{{roundy|20px}} border:2px solid #{{water color dark}}; background:#{{water color light}}| [[File:Pokédex Image Basculin-Blue USUM.png|x200px]]
+|-
+|Red-Striped Basculin in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+|Blue-Striped Basculin in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}<span class="whitelinks">{{sup/7|USUM}}</span>
+|}
+|-
+|
+{| style="background: #{{water color}}; {{roundy}}; border: #{{water color}}; margin-left:auto; margin-right:auto;"
+|style="border:2px solid #{{water color light}}; background:#{{water color light}}| [[File:Pokédex Image Basculin SV.png|x200px]]
+|style="border:2px solid #{{water color light}}; background:#{{water color light}}| [[File:Pokédex Image Basculin SV Kitakami.png|x200px]]
+|-
+|Red- and Blue-Striped Basculin in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|White-Striped Basculin in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+|}
+
+===Game locations===
+{{Availability/Header|type=Water}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Black|t=FFF|area=[[Route]]s {{rtn|1|Unova}}, {{rtn|3|Unova}}, {{rtn|6|Unova}}, {{rtn|11|Unova}}, {{rtn|14|Unova}}, [[Striaton City]], [[Wellspring Cave]], [[Pinwheel Forest]], [[Dragonspiral Tower]], [[Challenger's Cave]], {{OBP|Victory Road|Black and White}}, [[Village Bridge]], [[Giant Chasm]], [[Abundant Shrine]], [[Lostlorn Forest]] ({{m|Surf}}ing or [[fishing]]) <small>('''Red-Striped Form''')</small> ({{DL|Phenomenon|Rippling water}}) <small>('''Blue-Striped Form''')</small><br>Trade {{p|Minccino}} in [[Driftveil City]] <small>('''Red-Striped Form''')</small>}}
+{{Availability/Entry1|1|v=White|area=[[Route]]s {{rtn|1|Unova}}, {{rtn|3|Unova}}, {{rtn|6|Unova}}, {{rtn|11|Unova}}, {{rtn|14|Unova}}, [[Striaton City]], [[Wellspring Cave]], [[Pinwheel Forest]], [[Dragonspiral Tower]], [[Challenger's Cave]], {{OBP|Victory Road|Black and White}}, [[Village Bridge]], [[Giant Chasm]], [[Abundant Shrine]], [[Lostlorn Forest]] ({{m|Surf}}ing or [[fishing]]) <small>('''Blue-Striped Form''')</small> ({{DL|Phenomenon|Rippling water}}) <small>('''Red-Striped Form''')</small><br>Trade {{p|Minccino}} in [[Driftveil City]] <small>('''Blue-Striped Form''')</small>}}
+{{Availability/Entry1|1|v=Black 2|t=FFF|area=[[Route]]s {{rtn|1|Unova}}, {{rtn|3|Unova}}, {{rtn|6|Unova}}, {{rtn|11|Unova}}, {{rtn|13|Unova}}, {{rtn|14|Unova}}, {{rtn|19|Unova}}, {{rtn|20|Unova}}, {{rtn|22|Unova}}, {{rtn|23|Unova}}, [[Aspertia City]], [[Floccesy Ranch]], [[Relic Passage]], [[Clay Tunnel]], [[Dragonspiral Tower]], [[Striaton City]], [[Wellspring Cave]], [[Pinwheel Forest]], [[Undella Town]], [[Humilau City]], {{OBP|Victory Road|Black 2 and White 2}}, [[Village Bridge]], [[Giant Chasm]], [[Abundant Shrine]], [[Nature Preserve]], [[Lostlorn Forest]] ({{m|Surf}}ing or [[fishing]]) <small>('''Red-Striped Form''')</small> ({{DL|Phenomenon|Rippling water}}) <small>('''Blue-Striped Form''')</small>}}
+{{Availability/Entry1|1|v=White 2|area=[[Route]]s {{rtn|1|Unova}}, {{rtn|3|Unova}}, {{rtn|6|Unova}}, {{rtn|11|Unova}}, {{rtn|13|Unova}}, {{rtn|14|Unova}}, {{rtn|19|Unova}}, {{rtn|20|Unova}}, {{rtn|22|Unova}}, {{rtn|23|Unova}}, [[Aspertia City]], [[Floccesy Ranch]], [[Relic Passage]], [[Clay Tunnel]], [[Dragonspiral Tower]], [[Striaton City]], [[Wellspring Cave]], [[Pinwheel Forest]], [[Undella Town]], [[Humilau City]], {{OBP|Victory Road|Black 2 and White 2}}, [[Village Bridge]], [[Giant Chasm]], [[Abundant Shrine]], [[Nature Preserve]], [[Lostlorn Forest]] ({{m|Surf}}ing or [[fishing]]) <small>('''Blue-Striped Form''')</small> ({{DL|Phenomenon|Rippling water}}) <small>('''Red-Striped Form''')</small>}}
+{{Availability/Entry1|1|v=Dream World|color={{dream color}}|area={{dwa|Sparkling Sea}}{{tt|*|Only obtainable when using an account connected to Pokémon Black 2 or White 2}} <small>('''Red/Blue-Striped Forms''')</small>}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|v=X|t=FFF|area=[[Route]]s {{rtn|15|Kalos}} and {{rtn|16|Kalos}}, [[Laverre City]], [[Couriway Town]], [[Frost Cavern]], [[Pokémon Village]], {{kal|Victory Road}} ([[Good Rod]]) <small>('''Blue-Striped Form''')</small><br>[[Route]]s {{rtn|15|Kalos}} and {{rtn|16|Kalos}}, [[Laverre City]], [[Couriway Town]], [[Frost Cavern]], [[Pokémon Village]], {{kal|Victory Road}} ([[Super Rod]]) <small>('''Red-Striped Form''')</small><br>{{rt|21|Kalos}} (Good Rod or Super Rod) <small>('''Red-Striped Form''')</small>}}
+{{Availability/Entry1|v=Y|t=FFF|area=[[Route]]s {{rtn|15|Kalos}} and {{rtn|16|Kalos}}, [[Laverre City]], [[Couriway Town]], [[Frost Cavern]], [[Pokémon Village]], {{kal|Victory Road}} ([[Good Rod]]) <small>('''Red-Striped Form''')</small><br>[[Route]]s {{rtn|15|Kalos}} and {{rtn|16|Kalos}}, [[Laverre City]], [[Couriway Town]], [[Frost Cavern]], [[Pokémon Village]], {{kal|Victory Road}} ([[Super Rod]]) <small>('''Blue-Striped Form''')</small><br>{{rt|21|Kalos}} (Good Rod or Super Rod) <small>('''Red-Striped Form''')</small>}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon}}
+{{Availability/Entry1|v=Ultra Sun|t=FFF|area=[[Brooklet Hill]], [[Malie Garden]], [[Vast Poni Canyon]] ([[Fishing]]) <small>('''Red-Striped Form''')</small><br>[[Trade]] <small>('''Blue-Striped Form''')</small>}}
+{{Availability/Entry1|v=Ultra Moon|t=FFF|area=[[Brooklet Hill]], [[Malie Garden]], [[Vast Poni Canyon]] ([[Fishing]]) <small>('''Blue-Striped Form''')</small><br>[[Trade]] <small>('''Red-Striped Form''')</small>}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|v=Sword|t=FFF|area=[[Trade]] <small>('''Blue-Striped Form''')</small><br>[[Hulbury]], [[Motostoke Riverbank]], [[North Lake Miloch]] ([[fishing]]) <small>('''Red-Striped Form''')</small><br>[[Motostoke Riverbank]] ({{m|Surf}}ing) <small>('''Red-Striped Form''')</small><br>[[Bridge Field/Dens|Bridge Field]], [[Giant's Cap/Dens|Giant's Cap]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Lake of Outrage/Dens|Lake of Outrage]], [[East Lake Axewell/Dens|East Lake Axewell]], [[West Lake Axewell/Dens|West Lake Axewell]], [[South Lake Miloch/Dens|South Lake Miloch]], [[North Lake Miloch/Dens|North Lake Miloch]] ([[Max Raid Battle]]) <small>('''Red-Striped Form''')</small>}}
+{{Availability/Entry1|v=Shield|t=FFF|area=[[Trade]] <small>('''Red-Striped Form''')</small><br>[[Hulbury]], [[Motostoke Riverbank]], [[North Lake Miloch]] ([[fishing]]) <small>('''Blue-Striped Form''')</small><br>[[Motostoke Riverbank]] ({{m|Surf}}ing) <small>('''Blue-Striped Form''')</small><br>[[Bridge Field/Dens|Bridge Field]], [[Giant's Cap/Dens|Giant's Cap]], [[Giant's Mirror/Dens|Giant's Mirror]], [[Lake of Outrage/Dens|Lake of Outrage]], [[East Lake Axewell/Dens|East Lake Axewell]], [[West Lake Axewell/Dens|West Lake Axewell]], [[South Lake Miloch/Dens|South Lake Miloch]], [[North Lake Miloch/Dens|North Lake Miloch]] ([[Max Raid Battle]]) <small>('''Blue-Striped Form''')</small>}}
+{{Availability/Entry1|v=Sword Expansion Pass|color={{sword color dark}}|t=fff|link=Pokémon Sword and Shield Expansion Pass|area=[[Snowslide Slope]], [[Frigid Sea]] ([[fishing]]) <small>('''Red-Striped Form''')</small><br>[[Roaring-Sea Caves]] ({{m|Surf}}ing) <small>('''Red-Striped Form''')</small><br>[[Giant's Bed]], [[Giant's Foot]], [[Ballimere Lake]] ({{m|Surf}}ing and [[fishing]]) <small>('''Red-Striped Form''')</small><br>[[Giant's Bed/Dens|Giant's Bed]], [[Giant's Foot/Dens|Giant's Foot]], [[Ballimere Lake/Dens|Ballimere Lake]], [[Frigid Sea/Dens|Frigid Sea]] ([[Max Raid Battle]]) <small>('''Red'''/'''Blue-Striped Forms''')</small><br>[[Max Lair]] ([[Dynamax Adventure]]) <small>('''Red'''/'''Blue-Striped Forms''')</small>}}
+{{Availability/Entry1|v=Shield Expansion Pass|color={{shield color dark}}|t=fff|link=Pokémon Sword and Shield Expansion Pass|area=[[Snowslide Slope]], [[Frigid Sea]] ([[fishing]]) <small>('''Blue-Striped Form''')</small><br>[[Roaring-Sea Caves]] ({{m|Surf}}ing) <small>('''Blue-Striped Form''')</small><br>[[Giant's Bed]], [[Giant's Foot]], [[Ballimere Lake]] ({{m|Surf}}ing and [[fishing]]) <small>('''Blue-Striped Form''')</small><br>[[Giant's Bed/Dens|Giant's Bed]], [[Giant's Foot/Dens|Giant's Foot]], [[Ballimere Lake/Dens|Ballimere Lake]], [[Frigid Sea/Dens|Frigid Sea]] ([[Max Raid Battle]]) <small>('''Red'''/'''Blue-Striped Forms''')</small><br>[[Max Lair]] ([[Dynamax Adventure]]) <small>('''Red'''/'''Blue-Striped Forms''')</small>}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Cobalt Coastlands]]:''' [[Tranquility Cove]], near [[Islespy Shore]], near [[Firespit Island]], massive [[mass outbreak]]s <small>('''White-Striped Form''')</small><br>'''[[Coronet Highlands]]:''' [[Fabled Spring]] <small>('''White-Striped Form''')</small><br>'''[[Alabaster Icelands]]:''' near [[Avalugg's Legacy]], [[Heart's Crag]], [[Lake Acuity]], near [[Pearl Settlement]] <small>('''White-Striped Form''')</small><br>Unobtainable <small>('''Red/Blue-Striped Forms''')</small>}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=South Province: [[South Province (Area One)|Area One]], [[South Province (Area Two)|Area Two]], [[South Province (Area Three)|Area Three]], [[South Province (Area Four)|Area Four]], [[South Province (Area Five)|Area Five]], [[South Province (Area Six)|Area Six]] <small>('''Red/Blue-Striped Forms''')</small><br>East Province: [[East Province (Area Two)|Area Two]], [[East Province (Area Three)|Area Three]] <small>('''Red/Blue-Striped Forms''')</small><br>West Province: [[West Province (Area One)|Area One]], [[West Province (Area Two)|Area Two]], [[West Province (Area Three)|Area Three]] <small>('''Red/Blue-Striped Forms''')</small><br>North Province: [[Glaseado Mountain]] <small>('''Red/Blue-Striped Forms''')</small><br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Paldea)|Basculin|3★}}) <small>('''Red-Striped Form''')</small><br>[[Trade]] <small>('''White-Striped Form''')</small>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Timeless Woods]] <small>('''White-Striped Form''')</small><br>[[Tera Raid Battle]]s ({{DL|List of 3★ Tera Raid Battles (Kitakami)|Basculin - White-Striped Form
+|3★}}) <small>('''White-Striped Form''')</small>}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Water}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Lake: [[Soothing Shore]] <small>('''Blue-Striped Form''')</small><br>Lake: [[Shimmering Lake]] <small>('''Red-Striped Form''')</small>}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Arbor Area]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Frenzy Square#Make a Big Splash!|Frenzy Square: Make a Big Splash!]] <small>('''Red/Blue-Striped Forms''')</small>}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Infinite Ruins#Stage 2|Infinite Ruins: Stage 2]] <small>('''Red-Striped Form''')</small><br>[[Island of Haste#Stage 4|Island of Haste: Stage 4]] <small>('''Blue-Striped Form''')</small>}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Black Realm#Soothing Shore|Black Realm: Soothing Shore]] <small>(All Areas)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Snorlax Sea]] <small>('''Red/Blue-Striped Forms''')</small><br>[[Mimikyu Sea]]<sup>Final</sup> <small>('''Red-Striped Form''')</small>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/NA/Side|gen=VIII}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Prasino Woods|Prasino Woods: Stage 594]] <small>('''Red-Striped Form''')</small><br>[[Zaffiro Coast|Zaffiro Coast: Stage 607]] <small>('''Blue-Striped Form''')</small>}}
+{{Availability/Entry1|1|v=GO|color={{GO color}}|t=FFF|area={{wp|Western Hemisphere}} <small>('''Blue-Striped Form''')</small><br>{{wp|Eastern Hemisphere}} <small>('''Red-Striped Form''')</small><br>Events <small>('''White-Striped Form''')</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+===[[Held item]]s===
+====Red-Striped/Blue-Striped Basculin====
+{{HeldItems/header|type=Water}}
+{{HeldItems/Games2|Black|White|tcolor1=fff|Pokémon Black and White Versions}}
+{{HeldItems/Items3|DeepSeaTooth|5|DeepSeaScale|5|Sitrus Berry|100|availNote1=Red-Striped Basculin only,&#32;|availNote2=Blue-Striped Basculin only,&#32;|availNote3=[[In-game trade]],&#32;}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=fff|Pokémon Black and White Versions 2}}
+{{HeldItems/Items2|DeepSeaTooth|5|DeepSeaScale|5|availNote1=Red-Striped Basculin only,&#32;|availNote2=Blue-Striped Basculin only,&#32;}}
+{{HeldItems/Games2|X|Y|tcolor1=FFF|tcolor2=FFF|Pokémon X and Y}}
+{{HeldItems/Items2|Deep Sea Tooth|5|Deep Sea Scale|5|availNote1=Red-Striped Basculin only,&#32;|availNote2=Blue-Striped Basculin only,&#32;}}
+{{HeldItems/Games1|Ultra Sun|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Items1|Deep Sea Tooth|5}}
+{{HeldItems/Games1|Ultra Moon|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Items1|Deep Sea Scale|5}}
+|}
+====White-Striped Basculin====
+{{HeldItems/header|type=Water}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Pop Pod|35|Ball of Mud|15|Exp. Candy S|100|Seed of Mastery|10}}
+|}
+
+===[[Stat]]s===
+====[[Base stat]]s====
+{{Stats
+|type=Water
+|HP=70
+|Attack=92
+|Defense=65
+|SpAtk=80
+|SpDef=55
+|Speed=98
+}}
+
+===[[Type]] effectiveness===
+{{TypeEffectiveness
+|type1=Water
+|Normal=100
+|Fighting=100
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=100
+|Ghost=100
+|Steel=50
+|Fire=50
+|Water=50
+|Grass=200
+|Electric=200
+|Psychic=100
+|Ice=50
+|Dragon=100
+|Dark=100
+|Fairy=100
+}}
+
+===Learnset===
+Basculin is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+=====Red-Striped/Blue-Striped Basculin=====
+{{learnlist/levelh/9|Basculin|Water|Water|5}}
+{{learnlist/level9|1|Water Gun|Water|Special|40|100|25||'''}}
+{{learnlist/level9|1|Tail Whip|Normal|Status|—|100|30}}
+{{learnlist/level9|4|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|8|Flail|Normal|Physical|—|100|15}}
+{{learnlist/level9|12|Aqua Jet|Water|Physical|40|100|20||'''}}
+{{learnlist/level9|16|Bite|Dark|Physical|60|100|25}}
+{{learnlist/level9|20|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/level9|24|Headbutt|Normal|Physical|70|100|15}}
+{{learnlist/level9|28|Soak|Water|Status|—|100|20}}
+{{learnlist/level9|32|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/level9|36|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/level9|40|Final Gambit|Fighting|Special|—|100|5}}
+{{learnlist/level9|44|Wave Crash|Water|Physical|120|100|10||'''}}
+{{learnlist/level9|48|Thrash|Normal|Physical|120|100|10}}
+{{learnlist/level9|52|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/level9|56|Head Smash|Rock|Physical|150|80|5}}
+{{learnlist/levelf/9|Basculin|Water|Water|5}}
+
+=====White-Striped Basculin=====
+{{learnlist/levelh/9|Basculin|Water|Water|8}}
+{{learnlist/level9|1|Water Gun|Water|Special|40|100|25||'''}}
+{{learnlist/level9|1|Tail Whip|Normal|Status|—|100|30}}
+{{learnlist/level9|4|Tackle|Normal|Physical|40|100|35}}
+{{learnlist/level9|8|Flail|Normal|Physical|—|100|15}}
+{{learnlist/level9|12|Aqua Jet|Water|Physical|40|100|20||'''}}
+{{learnlist/level9|16|Bite|Dark|Physical|60|100|25}}
+{{learnlist/level9|20|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/level9|24|Headbutt|Normal|Physical|70|100|15}}
+{{learnlist/level9|28|Soak|Water|Status|—|100|20}}
+{{learnlist/level9|32|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/level9|36|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/level9|40|Uproar|Normal|Special|90|100|10}}
+{{learnlist/level9|44|Wave Crash|Water|Physical|120|100|10||'''}}
+{{learnlist/level9|48|Thrash|Normal|Physical|120|100|10}}
+{{learnlist/level9|52|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/level9|56|Head Smash|Rock|Physical|150|80|5}}
+{{learnlist/levelf/9|Basculin|Water|Water|8}}
+
+====By [[TM]]====
+=====Red-Striped/Blue-Striped Basculin=====
+{{learnlist/tmh/9|Basculin|Water|Water|5}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM010|Ice Fang|Ice|Physical|65|95|15}}
+{{learnlist/tm9|TM011|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM052|Snowscape|Ice|Status|—|—|10}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM063|Psychic Fangs|Psychic|Physical|85|100|10}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM077|Waterfall|Water|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10||'''}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10}}
+{{learnlist/tm9|TM142|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM196|Flip Turn|Water|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM200|Scale Shot|Dragon|Physical|25|90|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM208|Whirlpool|Water|Special|35|85|15||'''}}
+{{learnlist/tm9|TM209|Muddy Water|Water|Special|90|85|10||'''}}
+{{learnlist/tmf/9|Basculin|Water|Water|5}}
+
+=====White-Striped Basculin=====
+{{learnlist/tmh/9|Basculin|Water|Water|8}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20}}
+{{learnlist/tm9|TM004|Agility|Psychic|Status|—|—|30}}
+{{learnlist/tm9|TM006|Scary Face|Normal|Status|—|100|10}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM010|Ice Fang|Ice|Physical|65|95|15}}
+{{learnlist/tm9|TM011|Water Pulse|Water|Special|60|100|20||'''}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20||'''}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20}}
+{{learnlist/tm9|TM034|Icy Wind|Ice|Special|55|95|15}}
+{{learnlist/tm9|TM035|Mud Shot|Ground|Special|55|95|15}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM052|Snowscape|Ice|Status|—|—|10}}
+{{learnlist/tm9|TM059|Zen Headbutt|Psychic|Physical|80|90|15}}
+{{learnlist/tm9|TM063|Psychic Fangs|Psychic|Physical|85|100|10}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM077|Waterfall|Water|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM110|Liquidation|Water|Physical|85|100|10||'''}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15||'''}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10}}
+{{learnlist/tm9|TM142|Hydro Pump|Water|Special|110|80|5||'''}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10}}
+{{learnlist/tm9|TM196|Flip Turn|Water|Physical|60|100|20||'''}}
+{{learnlist/tm9|TM200|Scale Shot|Dragon|Physical|25|90|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tm9|TM208|Whirlpool|Water|Special|35|85|15||'''}}
+{{learnlist/tm9|TM209|Muddy Water|Water|Special|90|85|10||'''}}
+{{learnlist/tmf/9|Basculin|Water|Water|8}}
+
+====By {{pkmn|breeding}}====
+=====Red-Striped/Blue-Striped Basculin=====
+{{learnlist/breedh/9|Basculin|Water|Water|5}}
+{{learnlist/breed9|{{MSP/H|0170|Chinchou}}{{MSP/H|0171|Lanturn}}|Bubble Beam|Water|Special|65|100|20||'''||grid=2}}
+{{learnlist/breed9|{{bag/s|TM Normal|SV|TM203}}{{tt|*|No Pokémon in the Water 2 Group can learn Endeavor via level-up. However, the move is available via TM203 and can be passed down from Gyarados, Luvdisc, the Basculin lines, Palafin, and Veluza, or copied via Mirror Herb.}}|Endeavor|Normal|Physical|—|100|5|grid=2}}
+{{learnlist/breedf/9|Basculin|Water|Water|5}}
+
+=====White-Striped Basculin=====
+{{learnlist/breedh/9|Basculin|Water|Water|8}}
+{{learnlist/breed9|{{bag/s|TM Normal|SV|TM203}}{{tt|*|No Pokémon in the Water 2 Group can learn Endeavor via level-up. However, the move is available via TM203 and can be passed down from Gyarados, Luvdisc, the Basculin lines, Palafin, and Veluza, or copied via Mirror Herb.}}|Endeavor|Normal|Physical|—|100|5|grid=2}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Last Respects|Ghost|Physical|50|100|10||''|grid=2}}
+{{learnlist/breedf/9|Basculin|Water|Water|8}}
+
+===Side game data===
+====Red-Striped Basculin====
+{{Spindata/Head|type=Water}}
+{{Spindata/PSMD|col=6|type=Water|ndex=550
+|coset=9
+|conto={{p|Inkay}}
+|recruitment=Retrieve the Popular Ribbon from Basculin
+|P1=Those Blue-Striped Basculin… They make me so mad for some reason.
+|P2=Before I go belly-up… Gotta confess…I like that blue-striped one…
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Water
+|att=3
+|def=2
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Water|ndex=550
+|walk=2.33
+|hp=53
+|attack=77
+|defense=51
+|speed=60
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Water|ndex=550
+|pad=He likes the water where he lives, but he sometimes swims to [[Arcane Area|another Area]] for fun.
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Water|ndex=550
+|power=2
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Water|ndex=550|num=756
+|form=Red-Striped Form
+|min=60
+|max=125
+|raisemaxlevel=15
+|skill=Hitting Streak+
+|skilldesc=Increases damage when it is triggered in a row.
+|amelia=2
+}}
+|-
+{{Spindata/GO|col=6|type=Water|ndex=550
+|hatch=N/A
+|buddy=1
+|evolution=N/A
+|stamina=172
+|attack=189
+|defense=129
+|fast={{m|Tackle}}, {{m|Water Gun}}
+|special={{m|Aqua Jet}}, {{m|Aqua Tail}}, {{m|Muddy Water}}
+}}
+|}
+
+====Blue-Striped Basculin====
+{{Spindata/Head|type=Water}}
+{{Spindata/PSMD|col=6|type=Water|ndex=550B
+|coset=11
+|conto={{p|Golduck}}, {{p|Seadra}}, {{p|Omastar}}, {{p|Mantine}}, {{p|Sharpedo}}
+|recruitment=Battle {{p|Seadra}} alongside Basculin
+|P1=I cannot possibly forgive those Red-Striped Basculin! Now why was that…
+|P2=Oh red-striped one… I need you by my side…
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Water
+|att=3
+|def=2
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Water|ndex=550B
+|walk=2.33
+|hp=53
+|attack=77
+|defense=51
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Water|ndex=550B
+|power=2
+}}
+|-
+{{Spindata/Shuffle|col=6|type=Water|ndex=550B|num=756
+|form=Blue-Striped Form
+|min=60
+|max=125
+|raisemaxlevel=15
+|skill=Hitting Streak+
+|skilldesc=Increases damage when it is triggered in a row.
+|amelia=2
+}}
+|-
+{{Spindata/GO|col=6|type=Water|ndex=550B
+|hatch=N/A
+|buddy=1
+|evolution=N/A
+|stamina=172
+|attack=189
+|defense=129
+|fast={{m|Tackle}}, {{m|Water Gun}}
+|special={{m|Aqua Jet}}, {{m|Aqua Tail}}, {{m|Muddy Water}}
+}}
+|}
+
+====White-Striped Basculin====
+{{Spindata/Head|type=Water}}
+{{Spindata/GO|col=6|type=Water|ndex=0550W
+|hatch=N/A
+|buddy=1
+|candy=Basculin
+|evocandy=
+|stamina=172
+|attack=189
+|defense=129
+|fast={{m|Tackle}}, {{m|Water Gun}}
+|special={{m|Aqua Jet}}, {{m|Aqua Tail}}, {{m|Muddy Water}}
+}}
+|}
+
+===Form data===
+Basculin has three non-interchangeable forms: Red-Striped Form, Blue-Striped Form, and White-Striped Form. White-Striped Basculin is also considered to be a [[Hisuian form]] in some contexts (such as {{g|HOME}} and its {{g|Legends: Arceus}} [[Pokédex entry]]).
+
+Generally, Red-Striped Form and Blue-Striped Form are either available in opposite games, or one can be found commonly while the other is rarer or only found through specific methods. For example, in {{game|Black and White|s|Pokémon Black}}, Red-Striped Basculin can frequently be encountered while {{m|surf}}ing or [[fishing]], but Blue-Striped Basculin can only be found in {{DL|Phenomenon|rippling water}}; and in {{game|Black and White|s|Pokémon White}}, the opposite is true. By contrast, in {{g|Ultra Sun and Ultra Moon}}, Red-Striped Basculin is exclusive to Ultra Sun and Blue-Striped Basculin is exclusive to Ultra Moon. White-Striped Form is only available in [[Hisui]] ({{g|Legends: Arceus}}) and [[Kitakami]] ({{g|Scarlet and Violet}}: [[The Teal Mask]]).
+
+{{pkmn|breeding|Bred}} Basculin are the same form as their mother, or the same form as the Basculin parent if bred with {{p|Ditto}}. This includes White-Striped Basculin (which is not treated as a regional form for breeding, as it is not required for it to hold an [[Everstone]] to pass down its form). If {{p|Basculegion}} is the mother or is bred with Ditto, the offspring will be White-Striped Basculin. 
+
+====Red-Striped Form====
+Only Red-Striped Basculin can have the [[Ability]] {{a|Reckless}} and may hold a [[Deep Sea Tooth]] when encountered in the wild.
+{| style="margin: auto"
+| {{Compare|name=Basculin|forme=Red-Striped Form|type=Water|image=0550Basculin-Red|ab=Reckless|ab2=Adaptability|abd=Mold Breaker|HP=70|Attack=92|Defense=65|SpAtk=80|SpDef=55|Speed=98}}
+|}
+
+====Blue-Striped Form====
+Only Blue-Striped Basculin can have the Ability {{a|Rock Head}} and may hold a [[Deep Sea Scale]] when encountered in the wild.
+{| style="margin: auto"
+| {{Compare|name=Basculin|forme=Blue-Striped Form|type=Water|image=0550Basculin-Blue|ab=Rock Head|ab2=Adaptability|abd=Mold Breaker<!--|abo=Reckless-->|HP=70|Attack=92|Defense=65|SpAtk=80|SpDef=55|Speed=98}}
+|}
+
+Blue-Striped Basculin initially had access to another set of Abilities in {{game|Black and White|s}}, which is the same as Red-Striped Basculin's (having Reckless instead of Rock Head). However, a Blue-Striped Basculin available in an [[in-game trade]] in Pokémon White has the Ability Rock Head.
+
+Starting with {{B2W2}}, Blue-Striped Basculin's first Ability was changed to Rock Head. If a Blue-Striped Basculin with Reckless is [[transfer]]red from [[Generation V]] to {{g|Bank}}, its Ability is changed to Rock Head.
+
+[[Pokédex 3D]] shows Blue-Striped Basculin as having access to Reckless, while the subsequent [[Pokédex 3D Pro]] shows it as having access to Rock Head.
+
+====White-Striped Form====
+Only White-Striped Basculin can have the Ability {{a|Rattled}}. They also learn {{m|Uproar}} at level 40 instead of {{m|Final Gambit}} like the other forms and can [[Evolution|evolve]] into {{p|Basculegion}}.
+
+{| style="margin: auto"
+| {{Compare|name=Basculin|forme=White-Striped Form|type=Water|image=550Basculin-White|ab=Rattled|ab2=Adaptability|abd=Mold Breaker|HP=70|Attack=92|Defense=65|SpAtk=80|SpDef=55|Speed=98}}
+|}
+
+===Evolution data===
+Only White-Striped Basculin can evolve.
+
+====Red and Blue-Striped Form====
+{{evobox-1
+|type1=Water
+|no1=0550Basculin-Red
+|pictype=sprite
+|name1=Basculin
+|form1=Red-Striped Form
+|type1-1=Water
+}}
+{{evobox-1
+|type1=Water
+|no1=0550Basculin-Blue
+|pictype=sprite
+|name1=Basculin
+|form1=Blue-Striped Form
+|type1-1=Water
+}}
+
+====White-Striped Form====
+White-Striped Basculin evolves into {{p|Basculegion}} when leveled up after losing at least 294 [[HP]] from [[Recoil|recoil damage]]. This can be spread across multiple battles and is not affected by the use of recovery items. [[Fainting]] will reset progress. 
+
+In {{g|Legends: Arceus}}, White-Striped Basculin does not need to level up after losing at least 294 HP from recoil damage in order to evolve.
+{{Evobox/1branch2
+|type1=Water
+|art1=550Basculin-White
+|no1=0550
+|name1=Basculin
+|form1=White-Striped Form
+|type1-1=Water
+|evo1a={{bag/s|Rare Candy|SV}} + [[File:Bag TM Water SV Sprite.png|40px|link=Wave Crash (move)]] + [[File:Male icon HOME.png|link=Gender|32px]]<br>{{color2|000|Level|Level up}}<br>after losing at least 294 {{color2|000|HP}}<br>from recoil damage<br><small>({{color2|000|Gender|male}}) without fainting</small>
+|no2a=0902
+|name2a=Basculegion
+|form2a=Male
+|art2a=0902Basculegion-Male
+|type1-2a=Water
+|type2-2a=Ghost
+|evo1b={{bag/s|Rare Candy|SV}} + [[File:Bag TM Water SV Sprite.png|40px|link=Wave Crash (move)]] + [[File:Female icon HOME.png|link=Gender|32px]]<br>{{color2|000|Level|Level up}}<br>after losing at least 294 {{color2|000|HP}}<br>from recoil damage<br><small>({{color2|000|Gender|female}}) without fainting</small>
+|no2b=0902
+|name2b=Basculegion
+|form2b=Female
+|art2b=902Basculegion-Female
+|type1-2b=Water
+|type2-2b=Ghost}}
+
+===Sprites===
+{{Spritebox/Header|type=Water}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5/2Forms|ndex=550|form1=B|no_v2=y}}
+{{Spritebox/6/2Forms|ndex=550|form1=B|crop=69}}
+{{Spritebox/7/2Forms|ndex=550|form1=B|crop=76}}
+{{Spritebox/8/Basculin}}
+<!--{{Spritebox/9/3Forms|ndex=0550|form1=B|form2=W}}-->
+{{Spritebox/HOME/3Forms|ndex=0550|form1=B|form2=W}}
+{{Spritebox/Footer|550|Basculin}}
+
+==In animation==
+[[File:Basculin Blue-Striped anime.png|thumb|left|250px|A Blue-Striped Basculin in {{aniseries|XY}}]]
+[[File:Basculin Red-Striped anime.png|thumb|250px|A Red-Striped Basculin in {{aniseries|BW}}]]
+===Main series===
+====Major appearances====
+Two forms of Basculin debuted in ''[[BW037|A Fishing Connoisseur in a Fishy Competition!]]''. {{an|Cilan}} managed to capture a Blue-Striped one during a fake [[fishing]] competition set up by {{TRT}}, but a {{pkmn2|wild}} {{p|Frillish}} {{pkmn2|released}} it later. A Red-Striped and a Blue-Striped one were seen being reeled in by two {{pkmn|Trainer}}s. {{an|Iris}} managed to fish another Blue-Striped one with her bare hands but was penalized for it.
+
+A Red-Striped Basculin appeared in [[PK22]], where it played a major role.
+
+====Minor appearances====
+Two forms of Basculin appeared in [[M14|''White—Victini and Zekrom'' and ''Black—Victini and Reshiram'']]: the Blue-Striped form was exclusive to the former movie, and the Red-Striped form was exclusive to the latter.
+
+Multiple Basculin appeared in ''[[BW059|Stopping the Rage of Legends! Part 1]]'' and ''[[BW060|Part 2]]''.
+
+Multiple Blue-Striped Basculin appeared in ''[[M15|Kyurem VS. The Sword of Justice]]''.
+
+Multiple Red-Striped Basculin appeared in ''[[BW088|The Mystery of the Missing Cubchoo!]]''.
+
+In ''[[M16|Genesect and the Legend Awakened]]'', a Blue-Striped Basculin was living at [[Pokémon Hills]]. It tried to attack {{Ash}} and {{AP|Pikachu}} while they were riding the [[Genesect Army|Douse Drive Genesect]] over a pond.
+
+In ''[[XY022|Going for the Gold!]]'', multiple Red-Striped Basculin and one Blue-Striped Basculin were seen in the {{DL|Ambrette Town|Ambrette Aquarium}}.
+
+====Pokédex entries====
+{{Animedexheader|Unova}}
+{{Animedexbody|BW037|Basculin|Ash's Pokédex|Basculin, the Hostile Pokémon. Basculin can be very violent, and red and blue Basculin do not get along well, frequently resulting in battles.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+===Pokémon: Twilight Wings===
+In ''[[TW04|Early-Evening Waves]]'', multiple Red-Striped and Blue-Striped Basculin were living in a lake where [[Nessa]] was doing a photoshoot.
+
+===POKÉTOON===
+A {{pkmn2|wild}} Red-Striped and Blue-Striped Basculin appeared in ''[[PT10|Diary of an Angry Primeape]]''.
+
+==In the manga==
+[[File:Cheren Basculin PBW.png|thumb|125px|Red-striped Basculin in [[Be the Best! Pokémon B+W]]]]
+===Be the Best! Pokémon B+W===
+In ''[[PBW2|The Key to Triple Battles]]'', [[Cheren]] uses a Red-Striped Basculin against [[Monta]] in a [[Triple Battle]].
+{{-}}
+
+===Pocket Monsters BW: Good Partners===
+Two Basculin, each of a different form, appeared in [[BWGP04]].
+
+===Pokémon Adventures===
+[[File:Basculin Red-Striped Adventures.png|thumb|175px|left|Red-Striped Basculin in [[Pokémon Adventures]]]]
+[[File:Shadow Triad Basculin Adventures.png|thumb|175px|Blue-Striped Basculin in [[Pokémon Adventures]]]]
+A Red-Striped Basculin was first seen in ''[[PS493|Underground Showdown]]'' at {{rt|6|Unova}}, jumping out of the water as {{adv|Black}} and [[Clay]] traveled to [[Chargestone Cave]].
+
+A Red-Striped Basculin appeared in ''[[PS511|Dream a Little Dream]]''.
+
+A Blue-Striped Basculin is owned by one of the [[Shadow Triad]]. It was used to attack [[Lenora]] at [[Nacrene City]]. It first appeared in ''[[PS495|The Battle Within]]''.
+
+Two Basculin, each of a different form, appeared in ''[[PS541|Pink Slip]]''.
+{{-}}
+
+==In the TCG==
+{{main|Basculin (TCG)}}
+
+==Trivia==
+* Red- and Blue-Striped Basculin share their {{pkmn|category}} with {{p|Zweilous}}. They are both known as the Hostile {{OBP|Pokémon|species}}.
+* White-Striped Basculin is the only [[regional form]] of a Pokémon (if it is counted as one) to have exactly the same [[type]] as its original form.
+* Prior to Pokémon Scarlet and Violet v2.0.1, Basculin had a [[catch rate]] of 25.
+** Basculin is the first Pokémon whose catch rate was adjusted via a {{DL|Pokémon Scarlet and Violet|Version history|patch}} to the game.
+* Basculin's [[Pokédex entry|Pokédex entries]] in {{B2W2|Pokémon Black 2, White 2}}, {{pkmn|X and Y|X}}, {{pkmn|Omega Ruby and Alpha Sapphire|Omega Ruby}}, {{pkmn|Sword and Shield|Sword, and Shield}} describe the way they taste, one of the rare instances that hint at [[Pokémon predation#Humans eating Pokémon|Pokémon being used for food by humans]].
+* In [[Pokémon Scarlet and Violet]], having Red- or Blue-Striped Basculin registered in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}} will not register the White-Striped form in the Kitakami Pokédex and vice versa.
+* In {{g|GO}}, Red-Striped Basculin is a [[List of Pokémon by availability in Pokémon GO#Region-exclusive Pokémon|region-exclusive]] Pokémon generally found in the {{wp|Eastern Hemisphere}}, while Blue-Striped Basculin is generally found in the {{wp|Western Hemisphere}}.
+
+===Regional form status===
+The status of Basculin's White-Striped Form as a regional form is inconsistent between various [[Pokémon]] media.
+
+====Evidence for====
+* In {{g|Legends: Arceus}}, [[Professor Laventon]] refers to White-Striped Basculin as a regional form in its [[Pokédex entry]].
+* White-Striped Basculin is treated as a [[Hisuian form]] when filtering by form in the Pokédex in {{g|HOME}}.
+* In the [[Pokémon Trading Card Game]], [[Basculin (TCG)|Basculin cards]] featuring the White-Striped Form use the name "Hisuian Basculin".
+* In the video "[[Pokémon 1008 ENCOUNTERS]]", which was made to commemorate the number of Pokémon in the National Pokédex surpassing 1000, the segment showcasing the Pokémon of [[Hisui]] shows White-Striped Basculin alongside Hisuian forms.<ref>[https://www.youtube.com/watch?v=pa08Y-fhfTI&t=259 "One Thousand Pokémon]". [https://www.youtube.com/c/pokemon The Official Pokémon YouTube Channel]. ''YouTube''.</ref>
+
+====Evidence against====
+* White-Striped Basculin is not referred to as "Hisuian Basculin" or "Hisuian form" in the games, instead being referred to as "White-Striped Form".
+* White-Striped Basculin is not treated as a regional form when {{pkmn|breeding}}, as a White-Striped Basculin or {{p|Basculegion}} parent is not required to hold an [[Everstone]] for the offspring to hatch into White-Striped Basculin.
+* In the Pokémon Guidebook in the mobile version of Pokémon HOME, regional forms (and Bloodmoon {{p|Ursaluna}}) are listed separately from their original forms, but White-Striped Basculin is not listed separately from Basculin. It also does not appear when filtering for Hisuian forms, despite appearing when doing so in the [[Pokédex]].
+* In {{g|GO}}, White-Striped Basculin do not appear when [[Pokémon Box (GO)#Search queries|searching]] "Hisui", unlike other Hisuian forms.
+* White-Striped Basculin and its [[Evolution|evolved]] form, {{p|Basculegion}}, are found in the {{pkmn2|wild}} in [[Kitakami]]; conversely, all other regional forms and regional Evolutions are only naturally present in their home [[region]] (excluding [[Blueberry Academy]]'s artificial [[Terarium]]).
+* In the video "[[1025 Pokémon Countdown]]", the segment showcasing the Pokémon of Hisui includes all Hisuian forms but does not include White-Striped Basculin, which is instead shown with the other two Basculin forms later in the video.<ref>"[https://www.youtube.com/watch?v=WJFXUVg7j68 1025 Pokémon Countdown]". [https://youtube.com/c/pokemonasiaeng Pokémon Asia ENG]. ''YouTube''.</ref>
+
+===Concept and development===
+According to interviews with [[Ken Sugimori]] in ''Nintendo Dream'' Vol. 205, Basculin was created late in development when it was realized that there were few new fish-like Pokémon in [[Unova]]. It was given two forms to make up for this, and it was also based on a bass since there are wild bass in {{wp|New York (state)|New York}}, which Unova is based on.<ref name="ND205"/>
+
+===Origin===
+Basculin is based on a {{wp|bass (fish)|bass}},<ref name=ND205>''Nintendo Dream'' Vol. 205, May 2011 ([http://lavacutcontent.com/ken-sugimori-nintendo-dream/ Translation by Dr. Lava])</ref> most likely the {{wp|largemouth bass}} or the {{wp|peacock bass}} due to their greenish color, pattern of horizontal splotches, and vigorous resistance when being fished. It is likely also inspired by the {{wp|piranha}}, which has historically been viewed as violent. Its Red-Striped and Blue-Striped variations that are hostile to each other are similar to {{wp|Siamese fighting fish}}, which come in a variety of colors (including red and blue) and are extremely aggressive and territorial to others. It could also be compared to street gangs, where groups of affiliated people often fight rival groups over their own territory.
+
+While Basculin's White-Striped Form may likewise be inspired by a bass, its design is also reminiscent of the {{wp|salmon}} or the related itou ({{wp|Sakhalin taimen}}), due to its behavior and the shape of its mouth resembling the {{wp|kype}}s that develop in male salmon. Its [[Pokémon Scarlet and Violet|Pokémon Violet]] Pokédex entry suggesting that it may be a different species to Red- and Blue-Striped Basculin may be a reference to this.
+
+The selection of colored forms being red, white, and blue may reference the national {{wp|flag of the United States}}, as Unova, the region Basculin was first introduced in, is based on New York.
+
+====Name origin====
+Basculin may be a combination of ''bass'' and ''masculine''.
+
+Bassrao may be a combination of ''bass'' and 丈夫 ''masurao'' (warrior, referring to its {{a|Reckless|bold, violent nature}}) or バカラオ ''bakarao'' ({{wp|bacalhau}}).
+
+==In other languages==
+{{Other languages|type=Water|type2=Water
+|ja=バスラオ ''Bassrao''|jameaning=From ''bass'' and 丈夫 ''masurao'' (warrior, referring to its bold, violent nature) or ''bacalhau''
+|fr=Bargantua|frmeaning=From ''bar'' (bass) and {{wp|Gargantua and Pantagruel|''Gargantua''}}, a powerful giant in French literature
+|es=Basculin|esmeaning=Same as English name
+|de=Barschuft|demeaning=From ''Barsch'' (perch) and ''Schuft'' (rascal)
+|it=Basculin|itmeaning=Same as English name
+|ko=배쓰나이 ''Bessnai''|komeaning=From ''bass'' and 사나이 ''sana-i'' (man, hombre, bro (informal))
+|zh_cmn=野蠻鱸魚 / 野蛮鲈鱼 ''Yěmánlúyú''{{tt|*|Games}}<br>勇士鱸魚 / 勇士鲈鱼 ''Yǒngshìlúyú''{{tt|*|Pre-Gen VII media}}|zh_cmnmeaning=From 野蠻 ''yěmán'' (savage) and 鱸魚 ''lúyú'' (bass)<br>From 勇士 ''yǒngshì'' (warrior) and 鱸魚 ''lúyú'' (bass)
+|zh_yue=野蠻鱸魚 ''Yéhmàahnlòuhyùh''{{tt|*|Games}}<br>勇士鱸魚 ''Yúhngsihlòuhyùh''{{tt|*|Pre-Gen VII media}}|zh_yuemeaning=From 野蠻 ''yéhmàahn'' (savage) and 鱸魚 ''lòuhyùh'' (bass)<br>From 勇士 ''yúhngsih'' (warrior) and 鱸魚 ''lòuhyùh'' (bass)
+|pt_br=Basculin|pt_brmeaning=Same as English name
+|hi=मरडीन ''Mardeen''|himeaning=From मर ''mar'' (die) or ''murder'' and मीन ''Meen'' (Pisces (zodiac sign))
+|ru=Баскулин ''Baskulin''|rumeaning=Transcription of English name
+|th=บาสราโอ ''Basrao''|thmeaning=Transcription of Japanese name
+}}
+<br clear="left">
+<div style="display:inline-block">
+''Red-Striped Form''
+{{langtable|color={{water color}}|bordercolor={{red color dark}}
+|ja=あかすじのすがた ''{{tt|Akasuji no Sugata|Red-Striped Form}}''
+|zh_yue=紅條紋的樣子 ''{{tt|Hùhngtìuhmàhn dīk Yeuhngjí|Red-Striped Form}}''
+|zh_cmn=紅條紋的樣子 / 红条纹的样子 ''{{tt|Hóngtiáowén de Yàngzi|Red-Striped Form}}'' {{tt|*|Games}}<br>紅線 ''{{tt|Hóngxiàn|Red Stripe}}'' {{tt|*|Animated series, Manga}}
+|fr=Motif Rouge
+|de=Rotlinige Form
+|hi=रेड-स्ट्राइप फ़ॉर्म ''Red-Stripe Form''
+|id=Wujud Bergaris Merah{{tt|*|Pokémon GO}}<br>Bentuk Bergaris Merah{{tt|*|Official site}}
+|it=Forma Linearossa
+|ko=적색근의 모습 ''{{tt|Jeoksaekgeun-ui Moseup|Red-Striped Form}}''
+|ms=Bentuk Belang Merah
+|pl=Forma Czerwono Paskowana
+|pt_br=Listras Vermelhas
+|es=Forma Raya Roja
+|th=ร่างแถบสีแดง ''Rang Thaep Sidaeng''
+|tr=Kırmızı Çizgili
+}}
+</div>
+<div style="display:inline-block">
+''Blue-Striped Form''
+{{langtable|color={{water color}}|bordercolor={{blue color dark}}
+|ja=あおすじのすがた ''{{tt|Aosuji no Sugata|Blue-Striped Form}}''
+|zh_yue=藍條紋的樣子 ''{{tt|Làahmtìuhmàhn dīk Yeuhngjí|Blue-Striped Form}}''
+|zh_cmn=藍條紋的樣子 / 蓝条纹的样子 ''{{tt|Lántiáowén de Yàngzi|Blue-Striped Form}}'' {{tt|*|Games}}<br>藍線 ''{{tt|Lánxiàn|Blue Stripe}}'' {{tt|*|Animated series, Manga}}
+|fr=Motif Bleu
+|de=Blaulinige Form
+|hi=ब्लू-स्ट्राइप फ़ॉर्म ''Blue-Stripe Form''
+|id=Wujud Bergaris Biru{{tt|*|Pokémon GO}}<br>Bentuk Bergaris Biru{{tt|*|Official site}}
+|it=Forma Lineablu
+|ko=청색근의 모습 ''{{tt|Cheongsaekgeun-ui Moseup|Blue-Striped Form}}''
+|ms=Bentuk Belang Biru
+|pl=Forma Niebiesko Paskowana
+|pt_br=Listras Azuis
+|es=Forma Raya Azul
+|th=ร่างแถบสีฟ้า ''Rang Thaep Sifa''
+|tr=Mavi Çizgili
+}}
+</div>
+<div style="display:inline-block">
+''White-Striped Form''
+{{langtable|color={{water color}}|bordercolor={{white color}}
+|ja=しろすじのすがた ''{{tt|Shirosuji no Sugata|White-Striped Form}}''
+|zh_yue=白條紋的樣子 ''{{tt|Baahktìuhmàhn dīk Yeuhngjí|White-Striped Form}}''
+|zh_cmn=白條紋的樣子 / 白条纹的样子 ''{{tt|Báitiáowén de Yàngzi|White-Striped Form}}''
+|fr=Motif Blanc
+|de=Weißlinige Form
+|hi=वाइट-स्ट्राइप फ़ॉर्म ''White-Stripe Form''
+|id=Wujud Bergaris Putih
+|it=Forma Lineabianca
+|ko=백색근의 모습 ''{{tt|Baeksaekgun-ui Moseup|White-Striped Form}}''
+|ms=Bentuk Jalur Putih
+|pt_br=Listras Brancas
+|es=Forma Raya Blanca
+|th=ร่างแถบสีขาว ''Rang Thaep Sikhao''<br>ร่างแถบขาว ''Rang Thaep Khao''{{tt|*|Official Pokédex, prior to August 2, 2022}}
+|tr=Beyaz Çizgili
+}}
+</div>
+{{-}}
+
+==See also==
+* [[List of Pokémon with form differences]]
+
+==References==
+<references />
+
+==External links==
+{{Links/5|ndex=0550|name=Basculin|url=basculin}}
+
+{{regional forms}}
+
+{{PokémonPrevNext/Head|type=Water}}
+{{PokémonPrevNext/Pokémon|type=Water|prevnum=0549|prev=Lilligant|nextnum=0551|next=Sandile}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category: Pokémon in the Ula'ula Pokédex]]
+[[Category: Pokémon in the Poni Pokédex]]
+[[Category:F.E.A.R.-compatible Pokémon]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Pokémon whose EV yield changed]]
+
+[[de:Barschuft]]
+[[es:Basculin]]
+[[fr:Bargantua]]
+[[it:Basculin]]
+[[ja:バスラオ]]
+[[zh:野蛮鲈鱼]]

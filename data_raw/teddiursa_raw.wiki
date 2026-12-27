@@ -1,0 +1,732 @@
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/GO|species=Teddiursa}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0215|prev=Sneasel|nextnum=0217|next=Ursaring|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Teddiursa
+|jname=ヒメグマ
+|tmname=Himeguma
+|ndex=0216
+|typebox=1
+|type1=Normal
+|category={{tt|Little Bear|LITTLEBEAR in Gold and Silver}}
+|height-ftin=2'00"
+|height-m=0.6
+|weight-lbs=19.4
+|weight-kg=8.8
+|abilityn=d
+|ability1=Pickup
+|ability2=Quick Feet
+|ability2note=<sup>{{color2|000|Generation IV|Gen IV+}}</sup>
+|abilityd=Honey Gather
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=20
+|evtotal=1
+|evat=1
+|expyield=66
+|oldexp=124
+|lv100exp=1,000,000
+|gendercode=127
+|color=Brown
+|catchrate=120
+|body=06
+|generation=2
+|friendship=70
+}}
+'''Teddiursa''' ([[List of Japanese Pokémon names|Japanese]]: '''ヒメグマ''' ''Himeguma'') is a {{type|Normal}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolves]] into {{p|Ursaring}} starting at [[level]] 30, which evolves into {{p|Ursaluna}} when exposed to a [[Peat Block]] during a [[Time-based Evolution|full moon]].
+
+==Biology==
+Teddiursa is a bipedal, {{wp|bear|ursine}} {{OBP|Pokémon|species}} covered in short, orange-brown fur. Even though it is classified as bipedal, Teddiursa sometimes move around on all four limbs. Its muzzle is a light tan color with a small black nose and black eyes with white irises. There is a slightly paler tan crescent moon marking on its face, and it has round ears. It has three claws on its forepaws as well as two claws and yellow paw pads on its hind paws. Its tail is short, round, and puffy.
+
+Teddiursa is almost always seen licking its forepaws, which are soaked in [[honey]]—every Teddiursa has a different flavor on its paws. When it feels nervous, it will lick its paws to calm itself down. The marking on its face can glow when it finds honey. While Teddiursa is able to make its own honey by blending pollen collected by {{p|Beedrill}} with fruits, it is also known to steal honey from {{p|Combee}} nests, which it finds by stealthily following the Combee. Teddiursa lives in {{DL|List of Pokémon by habitat|Mountain Pokémon|mountainous forests}}, where it will hide food throughout its territory before food becomes scarce in winter.
+
+===Evolution===
+Teddiursa evolves into {{p|Ursaring}}, which evolves into {{p|Ursaluna}}.
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-3
+|type1=Normal
+|pictype=art
+|no1=0216
+|name1=Teddiursa
+|type1-1=Normal
+|evo1=
+|no2=0217
+|name2=Ursaring
+|type1-2=Normal
+|evo2=
+|no3=0901
+|name3=Ursaluna
+|type1-3=Ground
+|type2-3=Normal}}
+</div>
+
+==Game data==
+===NPC appearances===
+* {{g|Mystery Dungeon: Explorers of Time and Explorers of Darkness}}: Teddiursa is a resident of [[Treasure Town]]. She and her friend Ursaring also meet the hero and partner at the end of [[Mystifying Forest]], where they discover that the [[Luminous Spring]] has been restored. Teddiursa becomes the first Pokémon to evolve at the Luminous Spring since its restoration.
+
+===Pokédex entries===
+{{Dex/Header|type=Normal}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=193}}
+{{Dex/Entry1|v=Gold|entry=If it finds honey, its crescent mark glows. It always licks its paws because they are soaked with honey.}}
+{{Dex/Entry1|v=Silver|entry=Before food becomes scarce in wintertime, its habit is to hoard food in many hidden locations.}}
+{{Dex/Entry1|v=Crystal|entry=It always licks honey. Its palm tastes sweet because of all the honey it has absorbed.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=If it finds honey, its crescent mark glows. It always licks its paws because they are soaked with honey. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>Before food becomes scarce in wintertime, its habit is to hoard food in many hidden locations. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=This {{ScPkmn}} likes to lick its palms that are sweetened by being soaked in honey. <sc>Teddiursa</sc> concocts its own honey by blending fruits and pollen collected by <sc>Beedrill</sc>.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=It licks its palms that are sweetened by being soaked in honey. A <sc>Teddiursa</sc> makes its own honey by blending fruits and pollen collected by <sc>Beedrill</sc>.}}
+{{Dex/Entry1|v=FireRed|entry=Before food becomes scarce in wintertime, its habit is to hoard food in many hidden locations.}}
+{{Dex/Entry1|v=LeafGreen|entry=If it finds honey, its crescent mark glows. It always licks its paws because they are soaked with honey.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=198}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=It lets honey soak into its paws so it can lick them all the time. Every set of paws tastes unique.}}
+{{Dex/Entry1|v=HeartGold|entry=If it finds honey, its crescent mark glows. It always licks its paws because they're soaked with honey.}}
+{{Dex/Entry1|v=SoulSilver|entry=Before food becomes scarce in wintertime, its habit is to hoard food in many hidden locations.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It lets honey soak into its paws so it can lick them all the time. Every set of paws tastes unique.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It lets honey soak into its paws so it can lick them all the time. Every set of paws tastes unique.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|reg3=Mountain Kalos|num3=132|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=If it finds honey, its crescent mark glows. It always licks its paws because they're soaked with honey.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=Before food becomes scarce in wintertime, its habit is to hoard food in many hidden locations.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=This Pokémon likes to lick its palms that are sweetened by being soaked in honey. Teddiursa concocts its own honey by blending fruits and pollen collected by {{p|Beedrill}}.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=112}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword and Shield]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It lets honey soak into its paws so it can lick them all the time. Every set of paws tastes unique.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=It licks its paws because of the sweet honey that has soaked into them. It is cunning, stealing into the nests of Combee and taking for itself the honey that the Combee have amassed.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|num1=215|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=fff|entry=This Pokémon discreetly follows {{p|Combee}} to find their hive. It scoops up big dollops of honey in its palms to eat.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Its paws are soaked in oodles of honey. When nervous, Teddiursa will lick its paws and soon have a smile back on its face.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{normal color dark}}; background:#{{normal color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{normal color dark}}; background:#{{normal color light}}; {{roundy|5px}};" | [[File:Pokédex Image Teddiursa SV.png|x200px]]
+|-
+| Teddiursa in the {{color2|000|List of Pokémon by Paldea Pokédex number|Paldea Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry1|1|v=Gold|area={{rt|45|Johto}}{{tt|*|Exclusive to Silver in Japanese and Korean games}}}}
+{{Availability/Entry1/None|1|v=Silver|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|1|v=Crystal|area=[[Dark Cave]]{{Sup/t|M}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1|v=Emerald|t=FFF|area={{safari|Hoenn}} extension}}
+{{Availability/Entry2/None|v=FireRed|v2=LeafGreen|area=[[Trade]], [[#In events|Event]]}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1|v=XD|t=FFF|link=Pokémon XD: Gale of Darkness|area=[[Pokémon HQ Lab]] {{color2|{{shadow color}}|Shadow Pokémon|(Shadow)}}}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area={{rt|211|Sinnoh}}, [[Acuity Lakefront]] {{color2|{{emerald color dark}}|Dual-slot mode|(Emerald)}}}}
+{{Availability/Entry1|v=Platinum|area=[[Lake Acuity]] {{color2|{{emerald color dark}}|Dual-slot mode|(Emerald)}}}}
+{{Availability/Entry1/None|v=HeartGold}}
+{{Availability/Entry1|v=SoulSilver|area={{rt|45|Johto}}, [[Mt. Silver Cave]]}}
+{{Availability/Entry1|v=Pal Park|color=71AD64|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Forest}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2/None|v=Black|v2=White}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Trade]] with [[Yancy]] in [[Nimbasa City]] (male player character only)}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Rugged Mountain}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Friend Safari]] ([[Friend Safari#Normal-type Safari|Normal]]), [[Pokémon breeding|Breed]] {{p|Ursaring}}}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry1/None|v=Brilliant Diamond}}
+{{Availability/Entry1|v=Shining Pearl|area=[[Grand Underground]] - [[Grassland Cave]]{{tt|*|After obtaining the National Pokédex}}, [[Spacious Cave]]{{tt|*|After obtaining the National Pokédex}}, [[Rocky Cave]], [[Sunlit Cavern]], [[Whiteout Cave]], [[Glacial Cavern]], [[Icy Cave]]{{tt|*|After obtaining the National Pokédex}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Crimson Mirelands]]:''' near [[Golden Lowlands]] ([[mass outbreak]]s), [[Ursa's Ring]], near [[Droning Meadow]], massive mass outbreaks<br>'''[[Coronet Highlands]]:''' [[Sonorous Path]]}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2|v=Scarlet|v2=Violet|t=FFF|t2=FFF|area=East Province: [[East Province (Area One)|Area One]]<br>North Province: [[North Province (Area One)|Area One]], [[North Province (Area Two)|Area Two]], [[Glaseado Mountain]]<br>[[Tera Raid Battle]]s ({{DL|List of 2★ Tera Raid Battles (Paldea)|Teddiursa|2★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/NA/Side|gen=II}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Channel|color={{water color}}|area=[[Viridian Forest (Channel)|Camp Starlight]]{{dotw|Mo}}}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area={{PM|5|Phobos Walker}}, Endless Level 29, Trozei Battle, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Silent Chasm]] (1F-3F), [[Joyous Tower]] (26F-30F)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Mystifying Forest]] (1F-13F), {{OBP|Mystery Jungle|Explorers of Time, Darkness, and Sky}} (1F-29F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Mystifying Forest]] (1F-13F), {{OBP|Mystery Jungle|Explorers of Time, Darkness, and Sky}} (1F-29F)}}
+{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=[[Hero Pokémon#Pokémon Mystery Dungeon (WiiWare)|First Friend]], [[Fire Mountains]] (6F-15F)}}
+{{Availability/Entry2/None|v=MD Stormy|v2=MD Light|link=Pokémon Mystery Dungeon (WiiWare)|color={{water color}}|t={{water color dark}}|color2={{electric color}}|t2={{electric color dark}}|area=Linked save file}}
+{{Availability/Entry1|v=PokéPark Wii|link=PokéPark Wii: Pikachu's Adventure|color={{grass color}}|area=[[Iceberg Zone]], [[Cavern Zone]], [[Flower Zone]], [[Meeting Place]]{{tt|*|Cannot be befriended here}}}}
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Dolce Island]], [[Old Mansion]], [[Fire Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Forest: [[Misty Edgewater]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Dream Gate#Flame Dance|Dream Gate: Flame Dance]], [[Locomotive Café#Dash Race!|Locomotive Café: Dash Race!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Safari Jungle#Monday Stage 2|Safari Jungle: Stage 2]]{{dotw|Mo}}}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Pearl Marsh#Fluffy Meadow|Pearl Marsh: Fluffy Meadow]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 25|Area 25: Stage 07]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Charizard Sea]]<sup>2020</sup>, [[Entei Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|color={{MD red color}}|link=Pokémon Mystery Dungeon: Rescue Team DX|area=[[Silent Chasm]] (1F-3F), [[Joyous Tower]] (26F-30F), [[Purity Forest]] (27F-30F), [[Marvelous Sea]] (14F-15F), [[Fantasy Strait]] (14F-15F)<br/>Fainted Pokémon: [[Sinister Woods]], [[Stormy Sea]], [[Northern Range]], [[Remains Island]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Desert Umbra|Desert Umbra: Stage 329]]}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=Normal}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Sweet Scent Teddiursa|English|United States|5|January 31 to February 6, 2003|link=List of PCNY event Pokémon distributions in Generation II#Sweet Scent Teddiursa}}
+{{eventAvail|{{gameabbrev3|RSEFRLG}}|Gather More Pokémon! Sixth Campaign Teddiursa|Japanese|Japan|10|April 22 to May 8, 2006|link=List of Gather More Pokémon! Campaign event Pokémon#Teddiursa}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Normal}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=FFF|Pokémon Black and White Versions 2}}
+{{HeldItems/Items1|RageCandyBar|image=Bag Rage Candy Bar Sprite.png|100|availNote=[[In-game trade]],&#32;}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Dazzling Honey|35|Spoiled Apricorn|15|Exp. Candy S|100|Seed of Mastery|10}}
+{{HeldItems/Games2|Scarlet|Violet|tcolor1=fff|tcolor2=fff|Pokémon Scarlet and Violet}}
+{{HeldItems/Items1|Honey|5}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Normal
+|HP=60
+|Attack=80
+|Defense=50
+|SpAtk=50
+|SpDef=50
+|Speed=40}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Normal
+|Speed=3
+|SpeedMax=3
+|Power=3
+|PowerMax=3
+|Technique=4
+|TechniqueMax=4
+|Stamina=4
+|StaminaMax=5
+|Jump=2
+|JumpMax=3
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Normal
+|Normal=  100
+|Fighting=200
+|Flying=  100
+|Poison=  100
+|Ground=  100
+|Rock=    100
+|Bug=     100
+|Ghost=     0
+|Steel=   100
+|Fire=    100
+|Water=   100
+|Grass=   100
+|Electric=100
+|Psychic= 100
+|Ice=     100
+|Dragon=  100
+|Dark=    100
+|Fairy=   100
+|notes=yes
+|normal=yes
+|newghost=1}}
+
+===Learnset===
+Teddiursa is available in {{pkmn|Scarlet and Violet}}.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Teddiursa|Normal|Normal|2}}
+{{learnlist/level9|1|Fling|Dark|Physical|—|100|10}}
+{{learnlist/level9|1|Covet|Normal|Physical|60|100|25||'''}}
+{{learnlist/level9|1|Scratch|Normal|Physical|40|100|35||'''}}
+{{learnlist/level9|1|Baby-Doll Eyes|Fairy|Status|—|100|30}}
+{{learnlist/level9|1|Lick|Ghost|Physical|30|100|30}}
+{{learnlist/level9|8|Fury Swipes|Normal|Physical|18|80|15||'''}}
+{{learnlist/level9|13|Payback|Dark|Physical|50|100|10}}
+{{learnlist/level9|17|Sweet Scent|Normal|Status|—|100|20}}
+{{learnlist/level9|22|Slash|Normal|Physical|70|100|20||'''}}
+{{learnlist/level9|25|Play Nice|Normal|Status|—|—|20}}
+{{learnlist/level9|29|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/level9|33|Charm|Fairy|Status|—|100|20}}
+{{learnlist/level9|37|Rest|Psychic|Status|—|—|5}}
+{{learnlist/level9|37|Snore|Normal|Special|50|100|15||'''}}
+{{learnlist/level9|41|Thrash|Normal|Physical|120|100|10||'''}}
+{{learnlist/levelf/9|Teddiursa|Normal|Normal|2}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Teddiursa|Normal|Normal|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||'''}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20}}
+{{learnlist/tm9|TM003|Fake Tears|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM012|Low Kick|Fighting|Physical|—|100|20}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||'''}}
+{{learnlist/tm9|TM027|Aerial Ace|Flying|Physical|60|—|20}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20||''}}
+{{learnlist/tm9|TM031|Metal Claw|Steel|Physical|50|95|35}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||'''}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10}}
+{{learnlist/tm9|TM046|Avalanche|Ice|Physical|60|100|10}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10||''}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15}}
+{{learnlist/tm9|TM061|Shadow Claw|Ghost|Physical|70|100|15}}
+{{learnlist/tm9|TM064|Bulk Up|Fighting|Status|—|—|20}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15||'''}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15}}
+{{learnlist/tm9|TM080|Metronome|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20}}
+{{learnlist/tm9|TM088|Swords Dance|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM102|Gunk Shot|Poison|Physical|120|80|5}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10}}
+{{learnlist/tm9|TM108|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/tm9|TM117|Hyper Voice|Normal|Special|90|100|10||'''}}
+{{learnlist/tm9|TM127|Play Rough|Fairy|Physical|90|90|10}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||''}}
+{{learnlist/tm9|TM167|Close Combat|Fighting|Physical|120|100|5}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||'''}}
+{{learnlist/tm9|TM179|Smack Down|Rock|Physical|50|100|15}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10||'''}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15||'''}}
+{{learnlist/tmf/9|Teddiursa|Normal|Normal|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Teddiursa|Normal|Normal|2}}
+{{learnlist/breed9|{{MSP/H|0335|Zangoose}}|Belly Drum|Normal|Status|—|—|10}}
+{{learnlist/breed9|{{MSP/H|0056|Mankey}}{{MSP/H|0057|Primeape}}{{MSP/H|0979|Annihilape}}{{MSP/H|0128-Paldea Combat|Tauros}}{{MSP/H|0128-Paldea Blaze|Tauros}}{{MSP/H|0128-Paldea Aqua|Tauros}}{{MSP/H|0215-Hisui|Sneasel}}{{MSP/H|0903|Sneasler}}{{MSP/H|0335|Zangoose}}{{MSP/H|0391|Monferno}}{{MSP/H|0392|Infernape}}{{MSP/H|0448|Lucario}}{{MSP/H|0766|Passimian}}{{MSP/H|0923|Pawmot}}|Close Combat|Fighting|Physical|120|100|5}}
+{{learnlist/breed9|{{MSP/H|0287|Slakoth}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0289|Slaking}}{{MSP/H|0335|Zangoose}}{{MSP/H|0448|Lucario}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}{{MSP/H|0749|Mudbray}}{{MSP/H|0750|Mudsdale}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}{{MSP/H|0819|Skwovet}}{{MSP/H|0820|Greedent}}{{MSP/H|0979|Annihilape}}|Counter|Fighting|Physical|—|100|20}}
+{{learnlist/breed9|{{MSP/H|0056|Mankey}}{{MSP/H|0057|Primeape}}{{MSP/H|0979|Annihilape}}{{MSP/H|0727|Incineroar}}|Cross Chop|Fighting|Physical|100|80|5}}
+{{learnlist/breed9|{{MSP/H|0024|Arbok}}{{MSP/H|0058|Growlithe}}{{MSP/H|0058-Hisui|Growlithe}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059-Hisui|Arcanine}}{{MSP/H|0203|Girafarig}}{{MSP/H|0981|Farigiraf}}{{MSP/H|0209|Snubbull}}{{MSP/H|0210|Granbull}}{{MSP/H|0228|Houndour}}{{MSP/H|0229|Houndoom}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0336|Seviper}}{{MSP/H|0403|Shinx}}{{MSP/H|0404|Luxio}}{{MSP/H|0405|Luxray}}{{MSP/H|0419|Floatzel}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}{{MSP/H|0551|Sandile}}{{MSP/H|0552|Krokorok}}{{MSP/H|0553|Krookodile}}{{MSP/H|0559|Scraggy}}{{MSP/H|0560|Scrafty}}{{MSP/H|0667|Litleo}}{{MSP/H|0668|Pyroar}}{{MSP/H|0734|Yungoos}}{{MSP/H|0735|Gumshoos}}{{MSP/H|0744|Rockruff}}{{MSP/H|0745|Lycanroc}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}{{MSP/H|0877|Morpeko}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}{{MSP/H|0942|Maschiff}}{{MSP/H|0943|Mabosstiff}}{{MSP/H|0971|Greavard}}{{MSP/H|0972|Houndstone}}|Crunch|Dark|Physical|80|100|15}}
+{{learnlist/breed9|{{MSP/H|0128|Tauros}}{{MSP/H|0128|Tauros|form=-Paldea Combat}}{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0155|Cyndaquil}}{{MSP/H|0156|Quilava}}{{MSP/H|0157|Typhlosion}}{{MSP/H|0157|Typhlosion|form=-Hisui}}{{MSP/H|0161|Sentret}}{{MSP/H|0162|Furret}}{{MSP/H|0206|Dunsparce}}{{MSP/H|0982|Dudunsparce}}{{MSP/H|0231|Phanpy}}{{MSP/H|0234|Stantler}}{{MSP/H|0899|Wyrdeer}}{{MSP/H|0322|Numel}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}{{MSP/H|0585|Deerling}}{{MSP/H|0586|Sawsbuck}}{{MSP/H|0672|Skiddo}}{{MSP/H|0673|Gogoat}}{{MSP/H|0766|Passimian}}{{MSP/H|0813|Scorbunny}}{{MSP/H|0814|Raboot}}{{MSP/H|0815|Cinderace}}{{MSP/H|0915|Lechonk}}{{MSP/H|0916|Oinkologne}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}{{MSP/H|0942|Maschiff}}{{MSP/H|0943|Mabosstiff}}{{MSP/H|0967|Cyclizar}}{{MSP/H|0971|Greavard}}{{MSP/H|0972|Houndstone}}{{MSP/H|0974|Cetoddle}}{{MSP/H|0975|Cetitan}}|Double-Edge|Normal|Physical|120|100|15||'''}}
+{{learnlist/breed9|{{MSP/H|0217|Ursaring}}{{MSP/H|0901|Ursaluna}}{{MSP/H|0570|Zorua}}{{MSP/H|0571|Zoroark}}|Fake Tears|Dark|Status|—|100|20}}
+{{learnlist/breed9|{{MSP/H|0027|Sandshrew}}{{MSP/H|0027-Alola|Sandshrew}}{{MSP/H|0028|Sandslash}}{{MSP/H|0028-Alola|Sandslash}}{{MSP/H|0335|Zangoose}}{{MSP/H|0501|Oshawott}}{{MSP/H|0502|Dewott}}{{MSP/H|0503|Samurott}}{{MSP/H|0503-Hisui|Samurott}}|Fury Cutter|Bug|Physical|40|95|20}}
+{{learnlist/breed9|{{MSP/H|0027-Alola|Sandshrew}}{{MSP/H|0028-Alola|Sandslash}}{{MSP/H|0050-Alola|Diglett}}{{MSP/H|0051-Alola|Dugtrio}}{{MSP/H|0052-Galar|Meowth}}{{MSP/H|0863|Perrserker}}{{MSP/H|0215|Sneasel}}{{MSP/H|0215-Hisui|Sneasel}}{{MSP/H|0461|Weavile}}{{MSP/H|0903|Sneasler}}{{MSP/H|0335|Zangoose}}{{MSP/H|0394|Prinplup}}{{MSP/H|0395|Empoleon}}{{MSP/H|0448|Lucario}}{{MSP/H|0529|Drilbur}}{{MSP/H|0530|Excadrill}}|Metal Claw|Steel|Physical|50|95|35}}
+{{learnlist/breed9|{{MSP/H|0051|Dugtrio}}{{MSP/H|0051-Alola|Dugtrio}}{{MSP/H|0052-Alola|Meowth}}{{MSP/H|0053-Alola|Persian}}{{MSP/H|0335|Zangoose}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0461|Weavile}}{{MSP/H|0571|Zoroark}}{{MSP/H|0908|Meowscarada}}|Night Slash|Dark|Physical|70|100|15}}
+{{learnlist/breed9|{{MSP/H|0056|Mankey}}{{MSP/H|0057|Primeape}}{{MSP/H|0979|Annihilape}}|Seismic Toss|Fighting|Physical|—|100|20}}
+{{learnlist/breed9|{{MSP/H|0194|Wooper}}{{MSP/H|0194-Paldea|Wooper}}{{MSP/H|0195|Quagsire}}{{MSP/H|0980|Clodsire}}{{MSP/H|0206|Dunsparce}}{{MSP/H|0982|Dudunsparce}}{{MSP/H|0261|Poochyena}}{{MSP/H|0262|Mightyena}}{{MSP/H|0287|Slakoth}}{{MSP/H|0289|Slaking}}{{MSP/H|0323|Camerupt}}{{MSP/H|0449|Hippopotas}}{{MSP/H|0450|Hippowdon}}{{MSP/H|0734|Yungoos}}{{MSP/H|0735|Gumshoos}}{{MSP/H|0775|Komala}}{{MSP/H|0909|Fuecoco}}{{MSP/H|0910|Crocalor}}{{MSP/H|0911|Skeledirge}}{{MSP/H|0915|Lechonk}}{{MSP/H|0916|Oinkologne}}{{tt|*|Skeledirge learns Yawn on its own only Version 2.0.1 onwards}}|Yawn|Normal|Status|—|—|10}}
+{{learnlist/breedf/9|Teddiursa|Normal|Normal|2}}
+
+====[[Animated series move errors|Animated series-only moves]]====
+{| class="roundy" style="margin:auto; background: #{{normal color}}; border: 3px solid #{{normal color dark}}"
+|-
+! style="background: #{{normal color light}}; {{roundytl|5px}}" | Move
+! style="background: #{{normal color light}}" | Type
+! style="background: #{{normal color light}}; {{roundytr|5px}}" | Episode
+|-
+| style="background:#fff; {{roundybl|5px}}" | {{m|Pound}}
+| style="background:#{{normal color}}" | {{typecolor|Normal}}
+| style="background:#fff; {{roundybr|5px}}" | ''[[DP190|The Brockster Is In!]]''
+|}
+
+===Side game data===
+{{Spindata/Head|type=Normal}}
+{{Spindata/Trozei|col=6|type=Normal|ndex=216|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Normal|ndex=216
+|body=1
+|rate=11.4
+|area=Mt. Deepgreen
+|P1=My paws taste very sweet!
+|P2=What's going on? Why is my health down so low?
+|P3=I might not make it... I'm ready to drop...
+|PL=I went up a level! I'm so happy!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Normal|ndex=216
+|body=1
+|rate=8.2
+|IQ=B
+}}
+|-
+{{Spindata/PSMD|col=6|type=Normal|ndex=216
+|coset=8
+|conto={{p|Jigglypuff}}, {{p|Ursaring}}, {{p|Carracosta}}, {{p|Beartic}}
+|recruitment=Talk to in [[Serene Village]]
+|P1=I want to become bigger!
+|P2=I'm getting a little sleepy. This is no picnic...
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Normal
+|group=Normal
+|assist=Normal
+|field=Crush
+|fieldpower=1
+|num=017
+|pastnum=081
+|browser=It lets loose shock waves to attack.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Normal
+|att=2
+|def=2
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Normal|ndex=216
+|walk=2.08
+|hp=51
+|attack=71
+|defense=48
+|speed=60
+}}
+|-
+{{Spindata/PokéPark|col=6|type=Normal|ndex=216
+|Pad=Teddiursa often play in both the [[Iceberg Zone]] and the [[Cavern Zone]]. They agree that their favorite Attraction is {{DL|Attraction (PokéPark)|Empoleon's Snow Slide}}.
+}}
+|-
+{{Spindata/Picross|col=6|type=Normal|pokemon=Teddiursa
+|skill=Rising Reveal
+|maxsize=10
+|rank=Normal
+|activation=At Start
+|recovery=01:00
+|effect=It reveals squares vertically, centering around the activation square.
+|uses=1
+|activationsquare=Random
+|size=2 squares wide
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Normal|ndex=216
+|power=1
+}}
+{{Spindata/Shuffle|col=3|type=Normal|ndex=216|num=456
+|min=50
+|max=100
+|raisemaxlevel=5
+|skill=Swap
+|skilldesc=Sometimes replaces a disruption with this Pokémon.
+}}
+|-
+{{Spindata/GO|col=6|type=Normal|ndex=216
+|hatch=N/A
+|buddy=3
+|candy=Teddiursa
+|evocandy=50
+|stamina=155|attack=142|defense=93
+|fast={{m|Scratch}}, {{m|Lick}}
+|special={{m|Cross Chop}}, {{m|Crunch}}, {{m|Play Rough}}, {{m|Trailblaze}}{{tt|*|From September 1, 2023 onward}}, {{m|Swift}}{{tt|*|From June 3, 2024 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+Teddiursa evolves into {{p|Ursaring}}, which can only evolve into {{p|Ursaluna}} in {{g|Legends: Arceus}}.
+
+{{Evobox-3
+|type1=Normal
+|pictype=art
+|no1=0216
+|name1=Teddiursa
+|type1-1=Normal
+|evo1={{Bag/s|Rare Candy|SV}}<br>{{color2|000|Level|Level 30}}
+|no2=0217
+|name2=Ursaring
+|type1-2=Normal
+|evo2={{Bag/s|Peat Block|SV}} + [[File:Full Moon Icon.png|40px|link=Time]]<br>Use a {{color2|000|Peat Block}}<br>during a full moon
+|no3=0901
+|name3=Ursaluna
+|type1-3=Ground
+|type2-3=Normal}}
+
+===Sprites===
+{{Spritebox/Header|type=Normal}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2/JP|ndex=216}}
+{{Spritebox/3|ndex=216}}
+{{Spritebox/4|ndex=216}}
+{{Spritebox/5|ndex=216|no_v2=y}}
+{{Spritebox/6|ndex=216|crop=59}}
+{{Spritebox/7|ndex=216|crop=59}}
+{{Spritebox/8/LA|ndex=216|LAcrop=106}}
+<!--{{Spritebox/9|ndex=0216}}-->
+{{Spritebox/HOME|ndex=0216}}
+{{Spritebox/Footer|216|Teddiursa}}
+
+==In animation==
+===Main series===
+[[File:Katy Teddy Teddiursa.png|thumb|250px|Teddiursa in {{aniseries|HZ}}]]
+[[File:Katy Teddy Terastal Teddiursa.png|thumb|250px|{{Tera}}stallized Teddiursa in ''Pokémon Horizons: The Series'']]
+[[File:Teddiursa Egg.png|thumb|100px|A Teddiursa {{pkmn|Egg}} in {{aniseries|AG}}]]
+====Major appearances====
+Teddiursa debuted in ''[[M03|Spell of the Unown: Entei]]'', where [[Molly Hale]] used an illusion of one, created by the {{OBP|Unown|M03}}, as her second Pokémon in her {{pkmn|battle}} against {{an|Brock}}. It quickly defeated {{TP|Brock|Vulpix}} with a combination of {{m|Dynamic Punch}} and {{m|Fury Swipes}}. She was later seen playing with a real Teddiursa during the ending credits.
+
+Teddiursa made its animated series debut in ''[[EP186|UnBEARable]]''. It was a manipulative thief who would pretend to be cute to humans in order to steal their food and blame it on their Pokémon. Ultimately, after a battle with {{AP|Ash's Chikorita|Bayleef}}, it evolved into {{p|Ursaring}} and was thus no longer able to use its charm on humans with ease, though it would be able to hunt for food on its own.
+
+A Teddiursa is one of the best friends of the [[Pichu Brothers]]. It appeared in ''[[Trouble in Big Town]]'', ''[[HS06|Of Meowth]] [[HS07|and Pokémon]]'', ''[[HS09|Big Meowth]]'', ''[[HS10|Little Dreams]]'', ''[[Pichu Bros. in Party Panic]]'', and ''[[M11|Giratina and the Sky Warrior]]''.
+
+In ''[[AG057|Going For A Spinda]]'', a Teddiursa was disguised as a {{p|Spinda}} by {{TRT}}. It was tied up in order to lure a Spinda to them, but instead, its Ursaring parent came and blasted them away.
+
+In ''[[DP109|Leading a Stray!]]'', multiple Teddiursa helped a {{p|Luxio}} free a {{p|Wailmer}} trapped in the sewers.
+
+In ''[[DP190|The Brockster Is In!]]'', [[Normajean]]'s Teddiursa was badly poisoned by a {{p|Tentacruel}} alongside several of her other baby Pokémon. It was then healed when [[Brock's Chansey]] used {{m|Soft-Boiled}} on it.
+
+In ''[[XY046|The Clumsy Crier Quiets the Chaos!]]'', a {{tc|Pokémon Breeder}}'s Teddiursa was playing with a {{p|Bidoof}} and a {{p|Linoone}} when they were all attacked by a rampaging {{p|Salamence}}. Teddiursa was then taken to a [[Pokémon Center]] and healed with the help of [[Nurse Joy]] and her {{TP|Nurse Joy|Wigglytuff}}.
+
+In ''[[M21|The Power of Us]]'', a Teddiursa befriended by [[Margo]] was targeted alongside a {{p|Ditto}} by [[Pokémon hunter]]s looking for {{OBP|Zeraora|M21}}. They were then saved by Zeraora, {{OBP|Ash Ketchum|M20|Ash}}, and his friends.
+
+In ''[[HZ047|Put Your Heart Into It!]]'', [[Katy]] used her Teddiursa, [[nickname]]d {{DL|Katy|Teddy}}, in a [[Tera Training]] battle against [[Liko]]. It reappeared in a flashback in ''[[HZ063|Ice Battle! Cold-Eyed Grusha]]''. In ''[[HZ098|Reunion in Cortondo]]'', Teddy was revealed to have evolved into an Ursaring.
+
+====Minor appearances====
+In ''[[M04|Celebi: The Voice of the Forest]]'', a Teddiursa was living in {{OBP|Celebi|M04}}'s forest.
+
+In ''[[EP228|Extreme Pokémon!]]'', a baby Teddiursa was being cared for by [[Mr. Shellby]].
+
+A Teddiursa appeared in ''[[The Legend of Thunder!]]''.
+
+In ''[[AG015|Gonna Rule The School!]]'', the [[Pokémon Trainers' School]] lent a Teddiursa to the school's underage students for use in lessons.
+
+A {{pkmn|Coordinator}}'s Teddiursa appeared in ''[[AG050|Pros and Con Artists]]''.
+
+A Teddiursa appeared in ''[[AG077|A Fan with a Plan]]''.
+
+In ''[[AG086|Lights, Camerupt, Action!]]'', a Teddiursa was an actor in a film starring {{PPM|Red}} that {{Ash}} and {{Gary}} watched when they were younger.
+
+A Coordinator's Teddiursa appeared in ''[[AG122|Deceit and Assist]]''.
+
+A Teddiursa appeared in ''[[DP010|Not on MY Watch Ya Don't!]]''.
+
+A Teddiursa appeared in ''[[DP017|Wild in the Streets!]]''.
+
+In a flashback in ''[[DP020|Mutiny in the Bounty!]]'', a Teddiursa was captured by [[J]].
+
+Three Teddiursa appeared in ''[[DP028|Drifloon On the Wind!]]''.
+
+In ''[[M10|The Rise of Darkrai]]'', {{OBP|Darkrai|M10}} hit a Teddiursa with {{m|Dark Void}}.
+
+A Teddiursa appeared in ''[[DP049|Dawn's Early Night!]]''.
+
+A Teddiursa appeared in ''[[M11|Giratina and the Sky Warrior]]'', under the ownership of {{OBP|Kako|M11}}.
+
+In ''[[DP135|Beating the Bustle and Hustle!]]'', a Trainer's Teddiursa participated in the fake ''[[Sinnoh Pokémon Hustle]]'' that {{TRT}} had set up.
+
+In ''[[DP143|An Egg Scramble!]]'', a Teddiursa tried and failed to steal Team Rocket's food.
+
+In ''[[DP166|The Fleeing Tower of Sunyshore!]]'', a Teddiursa was at the [[Sunyshore City]] [[Pokémon Center]].
+
+A Teddiursa appeared in the opening sequence of ''[[M13|Zoroark: Master of Illusions]]''.
+
+A Teddiursa appeared in ''[[Mewtwo — Prologue to Awakening]]''.
+
+In ''[[M16|Genesect and the Legend Awakened]]'', {{OBP|Mewtwo|M16}}'s flashback featured a Teddiursa.
+
+In ''[[M17|Diancie and the Cocoon of Destruction]]'', a Teddiursa was living in [[Allearth Forest]].
+
+In ''[[PK27|Pikachu and the Pokémon Music Squad]]'', four Teddiursa were living in the forest.
+
+A {{pkmn|Trainer}}'s Teddiursa appeared in ''[[XY096|A Giga Battle with Mega Results!]]''.
+
+In ''[[XY101|A Dancing Debut!]]'', a {{pkmn|Performer}}'s Teddiursa competed in the {{to|Couriway}} {{pkmn|Showcase}}. It then competed in the {{ci|Fleurrh}} Showcase in ''[[XY109|Master Class Choices!]]'' and the {{ci|Gloire}} Showcase in ''[[XY112|Master Class is in Session!]]''. 
+
+A Trainer's Teddiursa attended [[Monsieur Pierre]]'s dance party in ''[[XY105|Party Dancecapades!]]''.
+
+A Trainer's Teddiursa appeared in a flashback in ''[[XY111|Unlocking Some Respect!]]''.
+
+Three Trainers' Teddiursa appeared in ''[[XY138|The First Day of the Rest of Your Life!]]''.
+
+Five Teddiursa appeared in ''[[XY140|Till We Compete Again!]]'', with four under the ownership of different Trainers and the fifth being wild.
+
+Five Teddiursa appeared in ''[[M21|The Power of Us]]'', under the ownership of different Trainers.
+
+A Trainer's Teddiursa appeared in ''[[SM128|League Offenders and Defenders!]]''.
+
+In ''[[JN024|A Little Rocket R & R!]]'', a Trainer's Teddiursa was captured by the [[Matori Matrix]] but later freed by Ash and his friends.
+
+A Teddiursa appeared in a flashback in ''[[JN032|Time After Time!]]''.
+
+Two Trainers' Teddiursa appeared in ''[[JN033|Trade, Borrow, and Steal!]]''.
+
+A Teddiursa appeared in ''[[JN140|Bearing Down Easy!]]''. It reappeared in a flashback in ''[[JN146|Ash and Latios]]''.
+
+A Trainer's Teddiursa appeared in ''[[HZ048|Sparkle! The Glow of Flame and Art]]''.
+
+A Teddiursa appeared in ''[[HZ092|Following Traces of Laquium]]''.
+
+A Trainer's Teddiursa appeared in [[HZ147]].
+
+====Pokédex entries====
+{{Animedexheader|Johto}}
+{{Animedexbody|EP186|Teddiursa|Ash's Pokédex|Teddiursa, the Little Bear Pokémon. This cute, cuddly Pokémon is easily frightened and frequently licks its paws, which are usually covered with sweet honey.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Paldea}}
+{{Animedexbody|HZ047|Teddiursa|Liko's Rotom Phone|Teddiursa, the Little Bear Pokémon. A {{t|Normal}} type. Its paws are soaked in oodles of honey. When nervous, Teddiursa licks its paws, which makes it smile.}}
+{{Animedexfooter/Pokémon|Paldea}}
+
+===Pokémon Evolutions===
+[[File:Katy Paldean Winds.png|thumb|250px|Teddiursa in [[Pokémon: Paldean Winds]]]]
+In ''[[PE07|The Show]]'', a Teddiursa briefly appeared under the ownership of a {{pkmn|Trainer}} in [[Ecruteak City]].
+
+===Pokémon: Paldean Winds===
+A Teddiursa briefly appeared in ''[[PPW04|Breathe Together]]'', under the ownership of [[Katy]].
+{{-}}
+
+==In the manga==
+[[File:Katy Teddiursa Adventures.png|thumb|200px|Teddiursa in [[Pokémon Adventures]]]]
+[[File:Katy Terastallized Teddiursa Adventures.png|thumb|200px|{{Tera}}stallized Teddiursa in [[Pokémon Adventures]]]]
+===Ash & Pikachu===
+A Teddiursa appeared in ''[[SP09|Searching For The Color Of Miracles]]''.
+
+===Movie adaptations===
+A Teddiursa appeared in ''{{ma|Celebi: a Timeless Encounter}}'' and ''{{ma|The Rise of Darkrai}}''.
+
+A Teddiursa appeared in the {{ma|Diancie and the Cocoon of Destruction|manga adaptation}} of ''[[M17|Diancie and the Cocoon of Destruction]]'' as a resident of [[Allearth Forest]].
+
+===Pokémon Adventures===
+In ''[[PS101|Teddiursa's Picnic]]'', {{adv|Gold}} helps [[Kurt]]'s granddaughter, [[Maizie]], {{pkmn2|caught|catch}} a Teddiursa with a [[Friend Ball]] as thanks for giving him food. They finally caught her in ''[[PS102|Ursaring Major]]''.
+
+A Teddiursa appeared in a flashback in ''[[PS158|Silly Scyther]]''.
+
+A Teddiursa appeared in ''[[PS179|The Last Battle XIII]]'' as one of the Pokémon sent to participate in the fight in [[Ilex Forest]].
+
+[[Thorton]] rented a Teddiursa for his {{pkmn|battle}} against {{adv|Platinum}} in ''[[PS427|Uprooting Seedot]]''.
+
+A student's Teddiursa appeared in ''[[PS530|Movie Panic]]''.
+
+[[Katy]]'s Teddiursa first appeared in ''[[PASV06|Skillful! The Mysterious Treasure Hunter!!]]''. During the battle against {{Scarlet}}, it was [[Terastal]]ized into a {{type|Bug}}.
+
+===Pokémon Gold & Silver: The Golden Boys===
+A Teddiursa appeared in ''[[GB14|Let's Fight! The Mini Pokémon Tournament]]''.
+
+Two Teddiursa appeared in ''[[GB16|The New Pokémon Is Hatched!!]]''.
+
+===Pokémon Pocket Monsters===
+A Teddiursa appeared in ''[[PM095|Clefairy, the Pop Star?!]]''.
+
+==In the TCG==
+{{main|Teddiursa (TCG)}}
+
+==In the TFG==
+One Teddiursa figure has been released.
+
+* {{TFG|Next Quest}}: {{TFG ID|Next Quest|Teddiursa|37}}
+
+
+==Trivia==
+* Teddiursa can be seen as a parallel to {{p|Phanpy}}: their [[evolution]]ary lines are exclusive to opposite versions of {{game|Gold and Silver|s}} and {{game|HeartGold and SoulSilver|s}} (and are the only Pokémon to swap version-exclusive status between localizations), they each have one evolved form prior to [[Pokémon Legends: Arceus]], and they both have {{a|Pickup}} as an [[Ability]] and lose it upon Evolution.
+* Teddiursa is one of the fourteen Pokémon for which [[foreign Pokédex entries]] can be collected in {{game|Diamond and Pearl|s}}.
+* Teddiursa is the only non-{{cat|Generation I Pokémon}} with a unique sprite in {{game|FireRed and LeafGreen|s}} (aside from the different [[form]]s of {{p|Deoxys}}). Despite this, it does not appear in the wild in those games.
+* Despite not being in {{g|Sword and Shield}}, an early [[Pokémon Sword and Shield beta|prototype build]] of the game featured a Teddiursa charm on {{ga|Gloria}}'s bag. This was removed in later prototype builds.
+* Despite its fondness for honey in its Pokédex entries and even dropping [[Dazzling Honey]], Dazzling Honey is not among the list of Teddiursa's preferred foods in Pokémon Legends: Arceus.
+
+===Origin===
+Teddiursa appears to be based on a bear {{wp|cub}}, such as the cub of an {{wp|Asian black bear}}, whose Japanese name (ツキノワグマ ''tsukinowaguma'') literally means "ring-of-the-moon bear". The fact that Teddiursa always licks its paws covered in honey mimics the bears' weakness for it. Teddiursa's appearance also resembles a {{wp|teddy bear}}, and possibly the cubs of other {{wp|honey bear}} species such as the {{wp|sun bear}} or {{wp|sloth bear}}. The marking on Teddiursa's face may come from the aforementioned Asian black bear and the {{wp|Lunar phase|crescent moon}} it is similar to. The connection between a bear and a {{wp|astronomical object|celestial body}} may also reference the {{wp|Ursa Minor}} and {{wp|Ursa Major}} constellations, Teddiursa being the former one.
+====Name origin====
+Teddiursa may be a combination of ''{{wp|teddy bear}}'', a stuffed bear toy named after President {{wp|Theodore Roosevelt}}, and ''ursa'' ({{wp|Latin}} for bear).
+
+Himeguma may be a combination of 姫 ''hime'' (princess; small; prefix for small in {{jwp|種名|Japanese nomenclature of species}}) or possibly 朏 ''hi'' (crescent moon) and 熊 ''kuma'' (bear).
+
+==In other languages==
+{{Other languages|type=Normal|type2=Normal
+|ja=ヒメグマ ''Himeguma''|jameaning=From 姫 ''hime'' (princess; small; prefix for small in species names), 朏 ''hi'' (crescent moon), and 熊 ''kuma'' (bear)
+|fr=Teddiursa|frmeaning=Same as English name
+|es=Teddiursa|esmeaning=Same as English name
+|de=Teddiursa|demeaning=Same as English name
+|it=Teddiursa|itmeaning=Same as English name
+|ko=깜지곰 ''Kkamjigom''|komeaning=From 깜찍하다 ''kkamjjikhada'' (to be small and cute) and 곰 ''gom'' (bear)
+|zh_cmn=熊寶寶 / 熊宝宝 ''Xióngbǎobao''|zh_cmnmeaning=From 熊 ''xióng'' (bear) and 寶寶 / 宝宝 ''bǎobao'' (baby)
+|zh_yue=熊寶寶 ''Hùhngbóubóu''|zh_yuemeaning=From 熊 ''hùhng'' (bear) and 寶寶 ''bóubóu'' (baby)
+|pt_br=Teddiursa|pt_brmeaning=Same as English name
+|he=טדיאורסה ''Tediursa''|hemeaning=Transcription of English name
+|hi=टेडीलू ''Teddylu''|himeaning=From ''Teddy''
+|ru=Теддиурса ''Teddiursa''|rumeaning=Transcription of English name
+|th=ฮิเมกุมะ ''Himekuma''|thmeaning=Transcription of Japanese name
+}}
+{{left clear}}
+
+==External links==
+{{Links/2|ndex=0216|name=Teddiursa|url=teddiursa}}
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0215|prev=Sneasel|nextnum=0217|next=Ursaring}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Shadow Pokémon in Pokémon XD]]
+[[Category:Shadow Pokémon in Pokémon Colosseum]]
+[[Category:Pokémon that run from battle]]
+[[Category:Pokémon with cross-generational Evolutions]]
+
+[[de:Teddiursa]]
+[[es:Teddiursa]]
+[[fr:Teddiursa]]
+[[it:Teddiursa]]
+[[ja:ヒメグマ]]
+[[zh:熊宝宝]]

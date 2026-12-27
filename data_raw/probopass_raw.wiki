@@ -1,0 +1,579 @@
+{{PokémonPrevNext/Head|type=Rock|type2=Steel}}
+{{PokémonPrevNext/GO|species=Probopass}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0475|prev=Gallade|nextnum=0477|next=Dusknoir|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Probopass
+|jname=ダイノーズ
+|jtranslit=Dainōzu
+|tmname=Dainose
+|ndex=0476
+|type1=Rock
+|type2=Steel
+|category=Compass
+|height-ftin=4'07"
+|height-m=1.4
+|weight-lbs=749.6
+|weight-kg=340.0
+|abilitylayout=2
+|ability1=Sturdy
+|ability2=Magnet Pull
+|abilityd=Sand Force
+|egggroupn=1
+|egggroup1=Mineral
+|eggcycles=20
+|evtotal=3
+|evde=1
+|evsd=2
+|expyield=184
+|oldexp=198
+|lv100exp=1,000,000
+|gendercode=127
+|color=Gray
+|catchrate=60
+|body=11
+|generation=4
+|friendship=70
+}}
+'''Probopass''' ([[List of Japanese Pokémon names|Japanese]]: '''ダイノーズ''' ''Dainose'') is a dual-type {{2t|Rock|Steel}} {{OBP|Pokémon|species}} introduced in [[Generation IV]].
+
+It [[Evolution|evolves]] from {{p|Nosepass}} when [[level]]ed up in a [[special magnetic field]] or when exposed to a [[Thunder Stone]].
+
+(Specifics may differ in past games. Refer to [[#Evolution data|Game data&rarr;Evolution data]] for these details.)
+
+==Biology==
+[[File:Cyrus Probopass Mini Noses Adventures.png|thumb|left|250px|Probopass's Mini-Noses]]
+Probopass is a mostly blue, rock-like {{OBP|Pokémon|species}}. It has small round eyes, a red nose that is large in proportion to its body, and a bushy black mustache that consists of {{wp|Ironsand|iron sand}}, which appears to be attracted by its magnetic nose. Probopass has three small objects on its sides and back, called Mini-Noses (Japanese: '''チビノーズ''' ''Chibinose''), which it is able to control. It has a big red hat-like magnet on top of its head, and exudes strong magnetism from all over its body. The stone comprising its body is {{a|Sturdy|very durable}}.
+
+Being able to command these Mini-Noses, Probopass is able to catch prey and attack opponents from all three directions. On occasion, its Mini-Noses can get lost and may never come back. It emits strong magnetic fields that enable it to levitate, and can damage nearby appliances. Probopass can use the iron sand to form rocks, which it uses to destroy its prey. It is rarely seen in the wild, but may be found in mountainous regions very occasionally.
+{{left clear}}
+
+===Evolution===
+Probopass evolves from {{p|Nosepass}}
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Rock
+|pictype=art
+|no1=0299
+|name1=Nosepass
+|type1-1=Rock
+|evo1=
+|no2=0476
+|name2=Probopass
+|type1-2=Rock
+|type2-2=Steel}}
+</div>
+
+==Game data==
+===Pokédex entries===
+{{Dex/Header|type=Rock|type2=Steel}}
+{{Dex/NA|gen=IV}}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|num1=156|label1={{gameIcon|Pt}}:|reg2=Johto}}
+{{Dex/Entry2|v=Diamond|v2=Pearl|entry=It exudes strong magnetism from all over. It controls three small units called Mini-Noses.}}
+{{Dex/Entry1|v=Platinum|entry=It freely controls three small units called Mini-Noses using magnetic force.}}
+{{Dex/Entry2|v=HeartGold|v2=SoulSilver|entry=It controls three units called Mini-Noses using magnetic force. With them, it can attack the foe from three directions.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova|num1=165|label1={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It freely controls three small units called Mini-Noses using magnetic force.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It freely controls three units called Mini-Noses using magnetic force.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|reg2=Coastal Kalos|num2=094|reg3=Mountain Kalos|reg4=Hoenn|num4=062}}
+{{Dex/Entry1|v=X|t=FFF|entry=It exudes strong magnetism from all over. It controls three small units called Mini-Noses.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It freely controls three small units called Mini-Noses using magnetic force.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=It exudes strong magnetism from all over. It controls three small units called Mini-Noses.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It freely controls three small units called Mini-Noses using magnetic force.}}
+|}
+|}
+{{Dex/Gen/3|gen=VII|reg1=Alola|num1=199|label1={{gameIcon|Su}}{{gameIcon|M}}:|reg2=Alola|num2=255|label2={{gameIcon|US}}{{gameIcon|UM}}:|reg3=Kanto}}
+{{Dex/NE|[[Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!|Let's Go, Pikachu! and Let's Go, Eevee!]]}}
+{{Dex/Entry1|v=Sun|entry=It radiates such a powerful magnetic field that nearby electrical appliances become unusable.}}
+{{Dex/Entry1|v=Moon|entry=The main body controls three mobile units called Mini-Noses, which it maneuvers to catch prey.}}
+{{Dex/Entry1|v=Ultra Sun|t=FFF|entry=Although it can control its units known as Mini-Noses, they sometimes get lost and don't come back.}}
+{{Dex/Entry1|v=Ultra Moon|t=FFF|entry=It uses three small units to catch prey and battle enemies. The main body mostly just gives orders.}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui|num5=191}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword and Shield]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=Its entire body exudes strong magnetism. Probopass controls three small units called Mini-Noses.}}
+{{Dex/Entry1|v=Legends: Arceus|t=FFF|entry=It is able to emit powerful magnetism, allowing it control over the iron sand that forms its luscious mustache. Using this iron sand, Probopass forms hard stones with which it smites its prey.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=108|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=It controls three units called Mini-Noses using magnetic force. With them, it can attack a foe from three directions.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=Probopass radiates such a powerful magnetic field that nearby electrical appliances are rendered useless while it's around.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{|style="margin:auto; text-align:center; border:3px solid #{{steel color dark}}; background:#{{rock color}}; font-size:80%; border-radius: 10px"
+|-
+| style="{{roundy|20px}} border:2px solid #{{steel color dark}}; background:#{{rock color light}}| [[File:Pokédex Image Probopass SM.png|x200px]]
+|style="border:2px solid #{{rock color light}}; background:#{{rock color light}} | [[File:Pokédex Image Probopass SV Kitakami.png|x200px]]
+|-
+| Probopass in the {{color2|000|List of Pokémon by Alola Pokédex number|Alola Pokédex}}
+| Probopass in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=Rock|type2=Steel}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area=[[Evolution|Evolve]] {{p|Nosepass}}}}
+{{Availability/Entry1|v=Platinum|area=[[Evolution|Evolve]] {{p|Nosepass}}}}
+{{Availability/Entry2/None|v=HeartGold|v2=SoulSilver|area=[[Trade]], [[Evolution|Evolve]] {{p|Nosepass}} in {{game|Diamond and Pearl|s|Pokémon Diamond, Pearl}} or {{game|Platinum||Platinum}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2/None|v=Black|v2=White}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Evolution|Evolve]] {{p|Nosepass}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Nosepass}}}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=fff|t2=fff|area=[[Evolution|Evolve]] {{p|Nosepass}}}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2|v=Sun|v2=Moon|area=[[Evolution|Evolve]] {{p|Nosepass}}}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Evolution|Evolve]] {{p|Nosepass}}}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area=[[Evolution|Evolve]] {{p|Nosepass}}}}
+{{Availability/Entry1|v=Legends: Arceus|t=FFF|area='''[[Coronet Highlands]]:''' near [[Primeval Grotto]]&nbsp;[[File:Alpha icon.png|link=Alpha Pokémon|14px]], massive [[mass outbreak]]s}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Tera Raid Battle]]s ({{DL|List of 5★ Tera Raid Battles (Kitakami)|Probopass|5★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Rock|type2=Steel}}
+{{Availability/NA|gen=IV}}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area=[[Sky Stairway]] (1F-49F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area=[[Sky Stairway]] (1F-49F)}}
+{{Availability/Entry1|v=Ranger: SoA|t=FFF|link=Pokémon Ranger: Shadows of Almia|color={{SoA color}}|area=[[Chroma Ruins]]}}
+{{Availability/Entry1|v=Rumble|color={{fire color}}|area={{OBP|Rocky Cave|Rumble}}}}
+<!--{{Availability/Entry1|v=MD Stormy|link=Pokémon Mystery Dungeon (WiiWare)|color={{water color}}area=}}-->
+{{Availability/Entry1|v=Ranger: GS|link=Pokémon Ranger: Guardian Signs|color={{GS color}}|area=[[Mitonga Road]], [[Fire Temple]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Cave: [[Everspring Valley]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Model Train Room#Working Gears|Model Train Room: Working Gears]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Pitch-Black Cavern#Stage 2|Pitch-Black Cavern: Stage 2]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Dark Land#Murky Cavern|Dark Land: Murky Cavern]] <small>(Back Boss)</small>}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Pinsir Sea]], [[Jirachi Sea]], [[Arceus Sea]], [[Jirachi Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=Fainted Pokémon: [[Pitfall Valley]]<br/>Mystery House: [[Magma Cavern]], [[Northern Range]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Roseus Center|Roseus Center: Stage 284]]}}
+{{Availability/Entry1|1|v=Masters EX|color={{masters color}}|area=[[Evolution]]: {{sync|Roxanne|Nosepass}}}}
+|}
+|}
+{{Availability/Footer}}
+
+===Held items===
+{{HeldItems/header|type=Rock|type2=Steel}}
+{{HeldItems/Games1|Legends: Arceus|tcolor=FFF|Pokémon Legends: Arceus}}
+{{HeldItems/ItemsLA|Iron Chunk|30|Ball of Mud|15|Exp. Candy M|100|Seed of Mastery|20}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=Rock
+|type2=Steel
+|HP=      60
+|Attack=  55
+|Defense=145
+|SpAtk=   75
+|SpDef=  150
+|Speed=   40}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Rock
+|type2=Steel
+|Speed=2
+|SpeedMax=2
+|Power=3
+|PowerMax=5
+|Technique=1
+|TechniqueMax=4
+|Stamina=4
+|StaminaMax=5
+|Jump=3
+|JumpMax=5
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=Rock
+|type2=Steel
+|Normal=   25
+|Fighting=400
+|Flying=   25
+|Poison=    0
+|Ground=  400
+|Rock=     50
+|Bug=      50
+|Ghost=   100
+|Steel=   100
+|Fire=    100
+|Water=   200
+|Grass=   100
+|Electric=100
+|Psychic=  50
+|Ice=      50
+|Dragon=   50
+|Dark=    100
+|Fairy=    50
+|notes=yes
+|steel=yes
+|newpoison=½
+|gen5dark=yes
+|gen5ghost=yes
+|olddark=½
+|oldghost2=½}}
+
+===Learnset===
+Probopass is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Probopass|Rock|Steel|4}}
+{{learnlist/level9|1|Magnetic Flux|Electric|Status|—|—|20||}}
+{{learnlist/level9|1|Magnet Rise|Electric|Status|—|—|10||}}
+{{learnlist/level9|1|Gravity|Psychic|Status|—|—|5||}}
+{{learnlist/level9|1|Wide Guard|Rock|Status|—|—|10||}}
+{{learnlist/level9|1|Tackle|Normal|Physical|40|100|35||}}
+{{learnlist/level9|1|Iron Defense|Steel|Status|—|—|15||}}
+{{learnlist/level9|1|Block|Normal|Status|—|—|5||}}
+{{learnlist/level9|{{tt|Evo.|Learned upon evolving}}|Tri Attack|Normal|Special|80|100|10||}}
+{{learnlist/level9|13|Thunder Wave|Electric|Status|—|90|20||}}
+{{learnlist/level9|16|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/level9|19|Spark|Electric|Physical|65|100|20||}}
+{{learnlist/level9|22|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/level9|25|Power Gem|Rock|Special|80|100|20||'''}}
+{{learnlist/level9|28|Rock Blast|Rock|Physical|25|90|10||'''}}
+{{learnlist/level9|31|Discharge|Electric|Special|80|100|15||}}
+{{learnlist/level9|34|Sandstorm|Rock|Status|—|—|10||}}
+{{learnlist/level9|37|Earth Power|Ground|Special|90|100|10||}}
+{{learnlist/level9|40|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/level9|43|Lock-On|Normal|Status|—|—|5||}}
+{{learnlist/level9|43|Zap Cannon|Electric|Special|120|50|5||}}
+{{learnlist/levelf/9|Probopass|Rock|Steel|4}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Probopass|Rock|Steel|4}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||}}
+{{learnlist/tm9|TM028|Bulldoze|Ground|Physical|60|100|20||}}
+{{learnlist/tm9|TM036|Rock Tomb|Rock|Physical|60|95|15||'''}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM048|Volt Switch|Electric|Special|70|100|20||}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm9|TM051|Sandstorm|Rock|Status|—|—|10||}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15||}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15||}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15||}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM076|Rock Blast|Rock|Physical|25|90|10||'''}}
+{{learnlist/tm9|TM079|Dazzling Gleam|Fairy|Special|80|100|10||}}
+{{learnlist/tm9|TM082|Thunder Wave|Electric|Status|—|90|20||}}
+{{learnlist/tm9|TM084|Stomping Tantrum|Ground|Physical|75|100|10||}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM086|Rock Slide|Rock|Physical|75|90|10||'''}}
+{{learnlist/tm9|TM087|Taunt|Dark|Status|—|100|20||}}
+{{learnlist/tm9|TM089|Body Press|Fighting|Physical|80|100|10||}}
+{{learnlist/tm9|TM093|Flash Cannon|Steel|Special|80|100|10||'''}}
+{{learnlist/tm9|TM099|Iron Head|Steel|Physical|80|100|15||'''}}
+{{learnlist/tm9|TM101|Power Gem|Rock|Special|80|100|20||'''}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM104|Iron Defense|Steel|Status|—|—|15||}}
+{{learnlist/tm9|TM116|Stealth Rock|Rock|Status|—|—|20||}}
+{{learnlist/tm9|TM121|Heavy Slam|Steel|Physical|—|100|10||'''}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM133|Earth Power|Ground|Special|90|100|10||}}
+{{learnlist/tm9|TM149|Earthquake|Ground|Physical|100|100|10||}}
+{{learnlist/tm9|TM150|Stone Edge|Rock|Physical|100|80|5||'''}}
+{{learnlist/tm9|TM152|Giga Impact|Normal|Physical|150|90|5||}}
+{{learnlist/tm9|TM163|Hyper Beam|Normal|Special|150|90|5||}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||}}
+{{learnlist/tm9|TM170|Steel Beam|Steel|Special|140|95|5||'''}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||}}
+{{learnlist/tm9|TM176|Sand Tomb|Ground|Physical|35|85|15||}}
+{{learnlist/tm9|TM178|Gravity|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM179|Smack Down|Rock|Physical|50|100|15||'''}}
+{{learnlist/tm9|TM186|High Horsepower|Ground|Physical|95|95|10||}}
+{{learnlist/tm9|TM202|Pain Split|Normal|Status|—|—|20}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15}}
+{{learnlist/tm9|TM210|Supercell Slam|Electric|Physical|100|95|15}}
+{{learnlist/tm9|TM220|Meteor Beam|Rock|Special|120|90|10||'''}}
+{{learnlist/tm9|TM223|Metal Sound|Steel|Status|—|85|40}}
+{{learnlist/tm9|TM224|Curse|Ghost|Status|—|—|10}}
+{{learnlist/tm9|TM225|Hard Press|Steel|Physical|—|100|10||'''}}
+{{learnlist/tmf/9|Probopass|Rock|Steel|4}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Probopass|Rock|Steel|4}}
+{{learnlist/breed9|{{MSP/H|0074|Geodude}}{{MSP/H|0074-Alola|Geodude}}{{MSP/H|0075|Graveler}}{{MSP/H|0075-Alola|Graveler}}{{MSP/H|0076|Golem}}{{MSP/H|0076-Alola|Golem}}{{MSP/H|0185|Sudowoodo}}{{MSP/H|0712|Bergmite}}{{MSP/H|0713|Avalugg}}{{MSP/H|0713-Hisui|Avalugg}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}|Double-Edge|Normal|Physical|120|100|15|||grid=6}}
+{{learnlist/breed9|{{MSP/H|0185|Sudowoodo}}|Head Smash|Rock|Physical|150|80|5||'''|grid=6}}
+{{learnlist/breed9|{{MSP/H|0074|Geodude}}{{MSP/H|0074-Alola|Geodude}}{{MSP/H|0075|Graveler}}{{MSP/H|0075-Alola|Graveler}}{{MSP/H|0878|Cufant}}{{MSP/H|0879|Copperajah}}|Rollout|Rock|Physical|30|90|20||'''|grid=6}}
+{{learnlist/breed9|{{MSP/H|0476|Probopass}}{{MSP/H|0713|Avalugg}}{{MSP/H|0713-Hisui|Avalugg}}{{MSP/H|0874|Stonjourner}}{{MSP/H|0934|Garganacl}}|Wide Guard|Rock|Status|—|—|10|||grid=6}}
+{{learnlist/breedf/9|Probopass|Rock|Steel|4}}
+
+====By a prior [[Evolution]]====
+{{learnlist/prevoh/9|Probopass|Rock|Steel|4}}
+{{learnlist/prevo9|0299|Nosepass|||||Harden|Normal|Status|—|—|30}}
+{{learnlist/prevo9|0299|Nosepass|||||Rock Throw|Rock|Physical|50|90|15|'''}}
+{{learnlist/prevof/9|Probopass|Rock|Steel|4}}
+
+===Side game data===
+{{Spindata/Head|type=Rock|type2=Steel}}
+{{Spindata/MDTDS|col=6|type=Rock|ndex=476
+|body=1
+|rate=8.2
+|IQ=E
+}}
+|-
+{{Spindata/PSMD|col=6|type=Rock|ndex=476
+|coset=30
+|conto={{p|Heatran}}
+|recruitment=Explore the last floor of a dungeon
+|P1=I have a question for you! What's growing under my nose, a mustache or nose hair? I'll tell you the answer if I take a lot of [[damage]]!
+|P2=The answer is... The correct answer is... Argh...
+}}
+|-
+{{Spindata/Ranger SoA|col=6|type=Rock
+|group=Rock
+|assist=Rock
+|field=Crush
+|fieldpower=4
+|num=045
+|browser=It hurls {{m|Magnet Bomb|magnetic hunks}}. It also triggers {{m|Rock Slide|rockfalls}} to attack.
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Rock
+|group=Rock
+|assist=Rock
+|field=Tackle
+|fieldpower=3
+|num=290
+|pastnum=107
+|browser=It triggers rockfalls around itself that make Pokémon Tired.
+}}
+|-
+{{Spindata/Rumble|col=3|type=Rock
+|att=2
+|def=5
+|speed=3
+}}
+{{Spindata/RumbleBlast|col=3|type=Rock
+|att=2
+|def=5
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Rock|ndex=476
+|walk=1.42
+|hp=51
+|attack=79
+|defense=67
+|speed=60
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Rock|ndex=476
+|power=3
+}}
+{{Spindata/Shuffle|col=3|type=Rock|ndex=476|num=407
+|min=70
+|max=110
+|raisemaxlevel=5
+|skill=Stabilize+
+|skilldesc=Sometimes erases two of the foe's disruptions on the board.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Rock|ndex=476
+|hatch=N/A
+|buddy=3
+|evolution=N/A
+|stamina=155
+|attack=135
+|defense=275
+|fast={{m|Rock Throw}}, {{m|Spark}}
+|special={{m|Magnet Bomb}}, {{m|Rock Slide}}, {{m|Thunderbolt}}, {{m|Zap Cannon}}{{tt|*|From June 1, 2023 onward}}, {{m|Frustration}}[[File:GO Shadow icon.png|24px|link=Shadow Pokémon (GO)|As Shadow Pokémon]], {{m|Return}}[[File:GO Purified icon.png|24px|link=Shadow Pokémon (GO)|As Purified Pokémon]]
+}}
+|}
+
+===Evolution data===
+Probopass [[Evolution|evolve]]s from {{p|Nosepass}} when [[level]]ed up in a [[special magnetic field]]. Nosepass cannot evolve into Probopass in {{game|HeartGold and SoulSilver|s}} because there is no area in [[Kanto]] nor [[Johto]] with a special magnetic field. From {{g|Legends: Arceus}} onwards, Nosepass is also able to evolve into Probopass when exposed to a [[Thunder Stone]].
+{{Evobox-2
+|type1=Rock
+|type2=Steel
+|pictype=art
+|no1=0299
+|name1=Nosepass
+|type1-1=Rock
+|evo1={{bag/s|Rare Candy|SV}} + [[File:Town Map Icon BDSP.png|40px]]<br>{{color2|000|Level|Level up}}<br><small>in areas with a<br>{{color2|000|special magnetic field}}</small><br><big><big>→</big></big><br>{{Bag/s|Thunder Stone|SV}}<br>{{color2|000|Thunder Stone}}<br><small>{{gameIcon|LA}} onwards</small>
+|no2=0476
+|name2=Probopass
+|type1-2=Rock
+|type2-2=Steel}}
+
+===Sprites===
+{{Spritebox/Header|type=Rock|type2=Steel}}
+{{Spritebox/NA|gen=IV}}
+{{Spritebox/4|ndex=476}}
+{{Spritebox/5|ndex=476|no_v2=y}}
+{{Spritebox/6|ndex=476|crop=96}}
+{{Spritebox/7|ndex=476|crop=100}}
+{{Spritebox/8/LA|ndex=476|LAcrop=142}}
+<!--{{Spritebox/9|ndex=0476}}-->
+{{Spritebox/HOME|ndex=0476}}
+{{Spritebox/Footer|476|Probopass}}
+
+==In animation==
+===Main series===
+[[File:Wikstrom Probopass.png|thumb|250px|Probopass in {{aniseries|JN}}]]
+====Major appearances====
+Probopass debuted in ''[[DP058|Nosing 'Round The Mountain!]]'', when [[Alan]]'s Nosepass evolved into one while {{pkmn|training}} near [[Mount Coronet]] due to the mountain's [[special magnetic field]]. Soon after, {{TRT}} brought Probopass under their control, but it was eventually freed by Alan with the help of {{Ash}} and {{ashfr}}. It reappeared in a flashback in ''[[DP093|Playing The Leveling Field!]]'', where it was revealed to have defeated [[Fantina]]'s {{p|Gengar}}, earning Alan the {{Badge|Relic}}.
+
+In the original timeline of ''[[M12|Arceus and the Jewel of Life]]'', three Probopass were used by Damos, who was under {{m|Hypnosis}}, to attack {{OBP|Arceus|M12}} with {{m|Shock Wave}}. When Ash and {{ashfr}} traveled to the past to prevent this, [[Marcus]], the one responsible for hypnotizing Damos, managed to use the Probopass again to attack Arceus.
+
+In ''[[SM036|Trials and Determinations!]]'', [[Olivia]] used a Probopass in the [[Island challenge|grand trial]] against Ash. It battled {{AP|Rockruff}} and {{AP|Rowlet}}, being defeated by the latter after it used {{m|Bloom Doom}}.
+
+A Probopass appeared in ''[[JN056|Searching for Chivalry!]]'', under the ownership of [[Wikstrom]].
+
+====Minor appearances====
+Multiple Probopass appeared in ''[[DP112|Cheers on Castaways Isle!]]''.
+
+In ''[[DP171|Dawn of a Royal Day!]]'', a {{pkmn|Coordinator}}'s Probopass competed in the [[Contest Battle|Battle Stage]] of the [[Arrowroot Town]] [[Pokémon Contest]].
+
+In ''[[DP182|An Old Family Blend!]]'', a {{pkmn|Trainer}}'s Probopass competed in the [[Lily of the Valley Conference]].
+
+====Pokédex entries====
+{{Animedexheader|Sinnoh}}
+{{Animedexbody|DP058|Probopass|Dawn's Pokédex|Probopass, the Compass Pokémon, and the evolved form of {{p|Nosepass}}. Its body acts as a powerful magnet. It controls three smaller units called Mini-Noses.}}
+{{Animedexfooter/Pokémon|Sinnoh}}
+{{Animedexheader|Alola}}
+{{Animedexbody|SM036|Probopass|Rotom Dex|Probopass, the Compass Pokémon. A {{t|Rock}} and {{t|Steel}} type. Probopass uses magnetic force to control the three Mini-Noses at its sides.}}
+{{Animedexfooter/Pokémon|Alola}}
+{{Animedexheader|Galar}}
+{{Animedexbody|JN056|Probopass|Goh's Rotom Phone|Probopass, the Compass Pokémon. A {{t|Rock}} and {{t|Steel}} type. Probopass puts out a strong magnetic field that lets it control its three units, called Mini-Noses, at will.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===Pokémon Generations===
+[[File:Probopass PG.png|thumb|250px|Probopass in [[Pokémon Generations]]]]
+In ''[[PG01|The Adventure]]'', [[Red's Pikachu]] encountered and battled a {{pkmn2|wild}} Probopass near the [[Snowpoint Temple]]. Their battle awakened {{p|Regigigas}}, who proceeded to easily smack Probopass aside.
+{{-}}
+
+==In the manga==
+[[File:Cyrus Probopass Adventures.png|thumb|200px|Probopass in [[Pokémon Adventures]]]]
+===Pokémon Adventures===
+In ''[[PS349|Passing by Probopass and Maneuvering around Magnezone]]'', {{adv|Diamond}} was separated from {{adv|Pearl}} and {{adv|Platinum}} in [[Mount Coronet]] because [[Cyrus]] deemed their presence as a nuisance and attempted to bury them alive in a {{m|Rock Slide}} with his Probopass and {{p|Magnezone}}. Diamond and Pearl would later fight to keep the criminal mastermind from taking his camera back to his headquarters, during which Cyrus used his Probopass' {{m|Magnet Bomb}} to injure the former.
+
+[[Wikstrom]]'s Probopass first appeared in ''[[PS587|Malamar Traps]]''.
+{{-}}
+
+==In the TCG==
+{{main|Probopass (TCG)}}
+
+==Trivia==
+* Probopass is the only non-{{type|Electric}} Pokémon that can be obtained via the use of a [[Thunder Stone]].
+* As there is no special magnetic field in {{game|HeartGold and SoulSilver|s}}, it is impossible to evolve Nosepass into a Probopass in these games. The same applies for {{p|Magnezone}}, {{p|Leafeon}}, and {{p|Glaceon}}. All have to be traded from {{game2|Diamond|Pearl|Platinum}} to be obtained.
+* Probopass is tied with {{p|Registeel}} and [[Hisuian form|Hisuian]] {{p|Goodra}} for the highest base {{stat|Special Defense}} stat of all {{type|Steel}} Pokémon.
+* Due to [[List of censored words in Generation V|the censor]] that prevents Pokémon with offensive [[nickname]]s being traded on the [[GTS]], an English language Probopass could not be traded on the GTS without a nickname in {{game|Black and White|s}}.
+* In ''[[XY104|A Windswept Encounter!]]'', {{an|Clemont}} uses [[Clemontic Gear|a machine]] that detects Pokémon flowers which resembles a Probopass, albeit without the mustache or the Mini-Noses.
+
+===Origin===
+{{bulbanews|On the Origin of Species: Nosepass and Probopass}}
+Like its pre-[[Evolution]] {{p|Nosepass}}, Probopass appears to be based on the {{wp|moai}} statues of {{wp|Easter Island}} and a compass magnet, with added {{wp|iron filings}} attached to it forming its mustache. Its red "hat" may be based on the {{wp|pukao}} formerly placed atop many moai, which were carved from reddish {{wp|scoria}}. Its eyes being opened, unlike Nosepass's, may reference the fact that, when originally built, more important moai would have had white coral eyes in their now-empty eye sockets. All of Probopass's noses are like the needles in a {{wp|compass rose}}, with the big nose pointing North (as in some compasses where the North needle is the biggest), and the Mini-Noses pointing to the East, South, and West.
+
+Its nasal compass may be based on the expression "{{wp|follow one's nose}}", meaning "to trust to one's instincts". Alternatively, it may be a pun on the English words "nose" (Japanese: ノーズ ''nōzu'') and "north" (Japanese: ノース ''nōsu''). It also could be based on the {{wp|ethmoid bone}} that is located between the {{wp|nasal cavity}} and the brain, and is known to give some species their sense of direction via {{wp|magnetoreception}}.
+
+====Name origin====
+Probopass may be a combination of ''{{wp|probe}}'', referencing its remote-controlled Mini-Noses, ''{{wp|proboscis}}'', and ''{{wp|compass}}''.
+
+Dainose may be a combination of 大 ''dai'' (big), ''north'', and ''nose''. This contrasts its Mini-Noses (Japanese: チビノーズ ''Chibinose''), whose Japanese name may be a combination of ちび ''chibi'' (small), ''north'', and ''nose''.
+
+==In other languages==
+{{Other languages|type=Rock|type2=Steel
+|ja=ダイノーズ ''Dainose''|jameaning=From 大 ''dai'' (big), ''nose'', and ''north''
+|fr=Tarinorme|frmeaning=From ''tarin'' (slang for nose) and ''énorme'' (huge)
+|es=Probopass|esmeaning=Same as English name
+|de=Voluminas|demeaning=From ''voluminös'' (voluminous) and ''Nase'' (nose)
+|it=Probopass|itmeaning=Same as English name
+|ko=대코파스 ''Daekopas''|komeaning=From 대 (大) ''dae'' (big, large), 코 ''ko'' ( nose), and 컴퍼스 ''compass''
+|zh_cmn=大朝北鼻 ''Dàcháoběibí''|zh_cmnmeaning=From 大 ''dà'' (big), 朝北 ''cháoběi'' (to face north), 鼻 ''bí'' (nose), and 朝北鼻 ''Cháoběibí'' (Nosepass)
+|zh_yue=大朝北鼻 ''Daaichìuhbākbeih''|zh_yuemeaning=From 大 ''daai'' (big), 朝北 ''chìuhbāk'' (to face north), 鼻 ''beih'' (nose), and 朝北鼻 ''Chìuhbākbeih'' (Nosepass)
+|pt_br=Probopass|pt_brmeaning=Same as English name
+|hi=श्रीमैगनाक ''Shrimagnaak''|himeaning=From श्री ''Shri''/''Shree'' (sir, lord, mister (honorific)) and मैगनाक ''Magnaak'' ({{p|Nosepass}})
+|ru=Пробопасс ''Probopass''|rumeaning=Transcription of English name
+|th=ไดโนซ ''Dainot''|thmeaning=Transcription of Japanese name
+}}
+{{-}}
+<br clear="left">
+''Mini-Noses''
+{{Other languages|type=Rock|type2=Steel
+|ja=チビノーズ ''Chibinose''|jameaning=From チビ ''chibi'' (small), ''nose'', and ''north''
+|fr=Mini-nez|frmeaning=From ''mini'' and ''nez'' (nose)
+|es=Mininarices|esmeaning=From ''mini'' and ''nariz'' (nose)
+|de=Mininasen|demeaning=From ''mini'' and ''Nase'' (nose)
+|it=Mininasi|itmeaning=From ''mini'' and ''naso'' (nose)
+|ko=꼬마코파스 ''Kkomakopas''|komeaning=From 꼬마 ''kkoma'' (little kid), 코 ''ko'' (nose), and 컴퍼스 ''compass''
+|zh_cmn=小朝北鼻 ''Xiǎocháoběibí''|zh_cmnmeaning=From 小 ''xiǎo'' (small), 朝北 ''cháoběi'' (to face north), and 鼻 ''bí'' (nose)
+|zh_yue=小朝北鼻 ''Síuchìuhbākbeih''|zh_yuemeaning=From 小 ''síu'' (small), 朝北 ''chìuhbāk'' (to face north), and 鼻 ''beih'' (nose)
+|pt_br=Mininarizes|pt_brmeaning=From ''mini'' and ''nariz'' (nose)
+}}
+
+==Related articles==
+* [[Pokémon fusion]]
+
+==External links==
+{{Links/4|ndex=0476|name=Probopass|url=probopass}}
+
+{{PokémonPrevNext/Head|type=Rock|type2=Steel}}
+{{PokémonPrevNext/Pokémon|type=Rock|prevnum=0475|prev=Gallade|nextnum=0477|next=Dusknoir}}
+|}
+{{Project Pokédex notice}}
+
+[[Category: Pokémon in the Akala Pokédex]]
+[[Category:Pokémon with cross-generational Evolutions]]
+[[Category:Pokémon that have had their Evolution method changed]]
+
+[[de:Voluminas]]
+[[es:Probopass]]
+[[fr:Tarinorme]]
+[[it:Probopass]]
+[[ja:ダイノーズ]]
+[[zh:大朝北鼻]]

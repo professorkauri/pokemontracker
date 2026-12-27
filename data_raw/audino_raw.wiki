@@ -1,0 +1,704 @@
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/GO|species=Audino}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0530|prev=Excadrill|nextnum=0532|next=Timburr|round=none}}
+{{PokémonPrevNext/Disambig|species=Audino}}
+|}
+{{Pokémon Infobox
+|name=Audino
+|jname=タブンネ
+|tmname=Tabunne
+|forme=2
+|form2=Mega Audino
+|image2=531Audino-Mega.png
+|mega=Audinite
+|ndex=0531
+|type1=Normal
+|form2type1=Normal
+|form2type2=Fairy
+|category=Hearing
+|height-ftin=3'07"
+|height-m=1.1
+|height-ftin2=4'11"
+|height-m2=1.5
+|weight-lbs=68.3
+|weight-kg=31.0
+|weight-lbs2=70.5
+|weight-kg2=32.0
+|abilitylayout=2+1
+|abilitycolm=2
+|ability1=Healer
+|ability2=Regenerator
+|abilityd=Klutz
+|abilitym=Healer
+|egggroupn=1
+|egggroup1=Fairy
+|eggcycles=20
+|expyield=390
+|lv100exp=800,000
+|gendercode=127
+|color=Pink
+|formcolors=yes
+|catchrate=255
+|evtotal=2
+|evhp=2
+|body=06
+|generation=5
+|friendship=70
+}}
+'''Audino''' ([[List of Japanese Pokémon names|Japanese]]: '''タブンネ''' ''Tabunne'') is a {{type|Normal}} {{OBP|Pokémon|species}} introduced in [[Generation V]].
+
+While it is not known to [[Evolution|evolve]] into or from any other Pokémon, Audino can [[Mega Evolution|Mega Evolve]] into '''Mega Audino''' using the [[Audinite]]. Mega Audino was introduced in {{g|Omega Ruby and Alpha Sapphire}}.
+
+==Biology==
+[[File:AudinoObsidianFlames173.jpg|thumb|170px|left|Audino using its feelers to listen to an {{pkmn|Egg}}]]
+Audino is a bipedal, pink-and-cream {{OBP|Pokémon|species}} with oval, blue eyes. The top of its head, its back, and arms are pink, while the lower half of its face, body, ears are cream-colored, as well as its front and fingers. The patterning of pink and cream on its chest resembles a jacket. There are three digits on its hands and two on its feet. It has a puffy, white tuft for a tail. Audino has floppy ears with thin, curled extensions on the underside. It can use these ears as radars, and it has an incredible hearing ability.
+
+The feelers on its ears act like {{wp|stethoscope}}s in that it can feel the beat of another Pokémon's heart, in order to assess the Pokémon's feelings and overall physical condition. The feelers are also able to determine when an {{pkmn|Egg}} is close to hatching. It has an incredible sense of hearing, where it can even hear a rolling pebble from a mile away. Audino is said to have a kind heart.
+
+Audino is the [[signature move|only known Pokémon]] capable of learning the move {{m|Secret Power}} by leveling up.
+
+===Forms===
+Audino can [[Mega Evolution|Mega Evolve]] into Mega Audino.
+
+When Audino [[Mega Evolution|Mega Evolves]] into Mega Audino, it becomes both heavier and taller. The patterning on its stomach, now completely cream, is covered by what resembles a flared lab coat. Most of its body becomes white with pink tips in four places, one on each ear and near the edges of its "coat". Its eyes turn pink and its ears stand upright with longer, curlier feelers. Its tail becomes larger and a smaller tuft of fur is centered on its chest. Two additional, curled feelers extend from under this extra tuft of fur. White fur covers its feet with two small tufts on the heels. Mega Audino can release pulses that reduce hostility, and the secondary feelers can put those who come in contact with them into a deep sleep.<ref>[https://web.archive.org/web/20150207094912/http://www.pokemonrubysapphire.com/en-us/pokemon/new-mega-evolutions/mega-audino Mega Audino]</ref> 
+
+{| style="margin:auto; text-align:center; font-size:80%"
+|
+{| style="background: #{{normal color}}; {{roundy|10px}} border: 3px solid #{{fairy color dark}}"
+|-
+| {{color2|000|Mega Evolution|Mega}} Audino
+|-
+| style="{{roundy|96px}} border: 2px solid #{{fairy color dark}}; background: #{{normal color light}}; width:96px; height:96px"| [[File:0531Audino-Mega.png|100px]]
+|}
+|}
+
+==Game data==
+===NPC appearances===
+* {{g|Super Mystery Dungeon}}: Audino serves as the nurse and health teacher of the [[Serene Village]] school, as well as the village doctor.
+
+===Pokédex entries===
+{{Dex/Header|type=Normal}}
+{{Dex/NA|gen=V}}
+{{Dex/Gen/2|gen=V|reg1=Unova|num1=037|label1={{gameIcon|Bl}}{{gameIcon|W}}:|reg2=Unova|num2=036|label2={{gameIcon|B2}}{{gameIcon|W2}}:}}
+{{Dex/Entry1|v=Black|t=FFF|entry=It touches others with the feelers on its ears, using the sound of their heartbeats to tell how they are feeling.}}
+{{Dex/Entry1|v=White|entry=Its auditory sense is astounding. It has a radarlike ability to understand its surroundings through slight sounds.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=Using the feelers on its ears, it can tell how someone is feeling or when an egg might hatch.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=123|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=Using the feelers on its ears, it can tell how someone is feeling or when an egg might hatch.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It touches others with the feelers on its ears, using the sound of their heartbeats to tell how they are feeling.}}
+{{Dex/Entry1|v=Omega Ruby|t=FFF|entry=Using the feelers on its ears, it can tell how someone is feeling or when an egg might hatch.}}
+{{Dex/Entry1|v=Alpha Sapphire|t=FFF|entry=It touches others with the feelers on its ears, using the sound of their heartbeats to tell how they are feeling.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|num3=021|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Brilliant Diamond and Shining Pearl|Brilliant Diamond, Shining Pearl]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry1|v=Sword|t=FFF|entry=Audino's sense of hearing is superb. Not even a pebble rolling along over a mile away will escape Audino's ears.}}
+{{Dex/Entry1|v=Shield|t=FFF|entry=This Pokémon has a kind heart. By touching with its feelers, Audino can gauge other creatures' feelings and physical conditions.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|reg3=Blueberry|reg4=Lumiose|num4=095|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Scarlet and Violet]]}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=It touches others with the feelers on its ears, using the sound of their heartbeats to check their emotions and physical health.}}
+{{Dex/Form|Mega Audino}}
+{{Dex/Entry1|v=Legends: Z-A|t=FFF|entry=Anyone who touches the secondary feelers that have sprouted from the base of its throat will fall into a deep sleep.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia|num1=131}}
+{{Dex/Entry1|v=Pokopia|t=FFF|entry=Audino's sense of hearing is superb. Not even a pebble rolling along over a mile away will escape Audino's ears.}}
+|}
+|}
+{{Dex/Footer}}
+
+===Game locations===
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=FFF|area=[[Route]]s {{rtn|1|Unova}}, {{rtn|2|Unova}}, {{rtn|3|Unova}}, {{rtn|5|Unova}}, {{rtn|6|Unova}}, {{rtn|7|Unova}}, {{rtn|9|Unova}}, {{rtn|10|Unova}}, {{rtn|11|Unova}}, {{rtn|12|Unova}}, {{rtn|13|Unova}}, {{rtn|14|Unova}}, {{rtn|15|Unova}}, {{rtn|16|Unova}}, and {{rtn|18|Unova}}, [[P2 Laboratory]], [[Dreamyard]], [[Pinwheel Forest]], [[Lostlorn Forest]], [[Dragonspiral Tower]], [[Village Bridge]], [[Giant Chasm]], [[Abundant Shrine]], [[Cold Storage]] ({{DL|Phenomenon|rustling grass}})}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=FFF|area=[[Route]]s {{rtn|1|Unova}}, {{rtn|2|Unova}}, {{rtn|3|Unova}}, {{rtn|5|Unova}}, {{rtn|6|Unova}}, {{rtn|7|Unova}}, {{rtn|9|Unova}}, {{rtn|11|Unova}}, {{rtn|12|Unova}}, {{rtn|13|Unova}}, {{rtn|14|Unova}}, {{rtn|15|Unova}}, {{rtn|16|Unova}}, {{rtn|18|Unova}}, {{rtn|20|Unova}}, {{rtn|22|Unova}}, and {{rtn|23|Unova}}, [[Floccesy Ranch]], [[Virbank Complex]], [[Pinwheel Forest]], [[Dreamyard]], [[P2 Laboratory]], [[Castelia City]], [[Lostlorn Forest]], [[Dragonspiral Tower]], [[Village Bridge]], [[Giant Chasm]], [[Abundant Shrine]], {{OBP|Victory Road|Black 2 and White 2}}, [[Reversal Mountain]], [[Nature Preserve]] ({{DL|Phenomenon|rustling grass}})}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{Dwa|Dream Park}}{{tt|*|Only obtainable when using an account connected to Pokémon Black 2 or White 2}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|6|Kalos}} (rustling bush)<br>[[Friend Safari]] ([[Friend Safari#Normal-type Safari|Normal]])}}
+{{Availability/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|area=[[Mirage Forests]] (south of {{rt|109|Hoenn}}, south of {{rt|132|Hoenn}}), [[Mirage Islands|Mirage Island]] (south of [[Pacifidlog Town]]), [[Mirage Mountains|Mirage Mountain]] (north of {{rt|125|Hoenn}})}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Trade]]}}
+{{Availability/Entry2|v=Ultra Sun|v2=Ultra Moon|t=FFF|t2=FFF|area=[[Ultra Space Wilds]] ({{DL|Ultra Space Wilds|Rocky World}})}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=[[Trade]]<sup>Version 1.3.0+</sup>}}
+{{Availability/Entry1|v=Expansion Pass|color={{Isle of Armor color}}|t={{Crown Tundra color dark}}|link=Pokémon Sword and Shield Expansion Pass|area=[[Slippery Slope]], [[Frostpoint Field]], [[Giant's Bed]], [[Old Cemetery]], [[Snowslide Slope]], [[Tunnel to the Top]], [[Path to the Peak]], [[Giant's Foot]], [[Roaring-Sea Caves]], [[Frigid Sea]], [[Three-Point Pass]], [[Ballimere Lake]], [[Lakeside Cave]]<br>[[Slippery Slope]], [[Frostpoint Field]], [[Giant's Bed]], [[Giant's Foot]], [[Ballimere Lake]] ([[Wanderer]])<br>[[Max Lair]] ([[Dynamax Adventure]])<br>[[Slippery Slope/Dens|Slippery Slope]], [[Frostpoint Field/Dens|Frostpoint Field]], [[Giant's Bed/Dens|Giant's Bed]], [[Old Cemetery/Dens|Old Cemetery]], [[Snowslide Slope/Dens|Snowslide Slope]], [[Path to the Peak/Dens|Path to the Peak]], [[Crown Shrine/Dens|Crown Shrine]], [[Giant's Foot/Dens|Giant's Foot]], [[Frigid Sea/Dens|Frigid Sea]], [[Three-Point Pass/Dens|Three-Point Pass]], [[Ballimere Lake/Dens|Ballimere Lake]], [[Dyna Tree Hill/Dens|Dyna Tree Hill]] ([[Max Raid Battle]])}}
+{{Availability/Entry2/None|v=Brilliant Diamond|v2=Shining Pearl|area=Unobtainable}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=Unobtainable}}
+{{Availability/Entry1|v=Legends: Z-A|color={{Legends Z-A color}}|t=fff|area='''[[Magenta District]]:''' [[Wild Zone 7]]<br>'''[[Jaune District]]:''' [[Wild Zone 19]]}}
+{{Availability/Entry1|v=Mega Dimension|area=[[Hyperspace Lumiose]] (3★ [[List of Normal-type hyperspace wild zones|Normal-type wild zones]])}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=V}}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Meadow: [[Trailhead Field]] (post ending), [[Challenger's Ground]], [[World Axle - B1F]]; Forest: [[Trailhead Field]] (post ending); Autumnwood: [[Firebreathing Mountain]]; Desert: [[Rugged Flats]]; Canyon: [[Volcanic Slope]], [[Rugged Flats]]}}
+{{Availability/Entry1|1|v=PokéPark 2|link=PokéPark 2: Wonders Beyond|color={{grass color}}|area=[[Cove Area]]}}
+{{Availability/Entry1|1|v=Conquest|color={{silver color}}|area=[[Aurora]] (special)}}
+{{Availability/Entry1|1|v=MD GTI|link=Pokémon Mystery Dungeon: Gates to Infinity|color={{silver color}}|area=[[Hazy Pass]] (1F-8F), [[Moonlit Forest]] (Uncharted Road), [[Rusty Mountain]] (Uncharted Road, Gilded Hall), [[Jaws of the Abyss]] (Gilded Hall), [[Treat Road]] (1F-19F)}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Adventure Area#Grab and Go!|Adventure Area: Grab and Go!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Dragon Hill#Stage 1|Dragon Hill: Stage 1]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Fairy Land#Pixie Glen|Fairy Land: Pixie Glen]] <small>(All Areas)</small>, [[Starlight Islands#Wishing Star Tower|Starlight Islands: Wishing Star Tower]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Picross|color={{skill color light}}|area=[[Pokémon Picross Stages#Area 18|Area 18: Stage 07]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Buzzwole Sea]], [[Buzzwole Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=New Snap|link=New Pokémon Snap|color={{orange color light}}|area=[[Laboratory of Ecology and Natural Sciences|Research Camp]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Puerto Blanco|Puerto Blanco: Stage 9]]<br>[[Blau Salon|Blau Salon: Stage 446]]<br>Event: ''[[Daily Pokémon#Special Daily Pokémon (third release)|Special Daily Pokémon]]'' <small>(Third release; Winking)</small><br>Event: ''[[Great Challenge|Audino Appears]]'' <small>(Winking)</small>}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|Language/Region|type=Normal}}
+{{eventAvail|{{gameabbrev5|BW}}|2010 Birthday Audino|Japanese|Japan|30|November 4, 2010 to November 3, 2011|link=List of local Japanese event Pokémon distributions in Generation V#2010 Birthday Audino}}
+{{eventAvail|{{gameabbrev5|BW}}|2011 Birthday Audino|Japanese|Japan|30|November 4, 2011 to November 3, 2012|link=List of local Japanese event Pokémon distributions in Generation V#2011 Birthday Audino}}
+{{eventAvail|{{gameabbrev5|BWB2W2}}|2012 Birthday Audino|Japanese|Japan|30|November 4, 2012 to October 11, 2013|link=List of local Japanese event Pokémon distributions in Generation V#2012 Birthday Audino}}
+{{eventAvail|{{gameabbrev6|ORAS}}|Mega Campaign Audino|All|Japan|100|January 1 to 31, 2016|link=List of local event Pokémon distributions in Generation VI#Audino}}
+{{eventAvail|{{gameabbrev9|ZA}}|2025-26 Birthday Audino|All|Online|5|November 1, 2025 to January 31, 2027|link=List of event Pokémon distributions in Pokémon Legends: Z-A#2025-26 Pokémon Center Birthday Audino}}
+{{eventAvail|{{gameabbrev9|ZA}}|2026-27 Birthday Audino|All|Online|5|November 1, 2026 to January 31, 2028|link=List of event Pokémon distributions in Pokémon Legends: Z-A#2026-27 Pokémon Center Birthday Audino}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Normal}}
+{{HeldItems/Games2|Black|White|tcolor1=fff|Pokémon Black and White Versions}}
+{{HeldItems/Items2|Oran Berry|50|Sitrus Berry|5|rows=4}}
+{{HeldItems/Games2|Black 2|White 2|tcolor1=fff|Pokémon Black and White Versions 2}}
+{{HeldItems/Games2|X|Y|tcolor1=FFF|tcolor2=FFF|Pokémon X and Y}}
+{{HeldItems/Games2|Ultra Sun|Ultra Moon|tcolor1=FFF|tcolor2=FFF|Pokémon Ultra Sun and Ultra Moon}}
+{{HeldItems/Games2|Sword|Shield|tcolor1=FFF|tcolor2=FFF|Pokémon Sword and Shield}}
+{{HeldItems/Items2|Oran Berry|50|Sitrus Berry|5|availNote1=[[Pokémon Sword and Shield Expansion Pass|Expansion Pass]] required,&#32;||availNote2=[[Pokémon Sword and Shield Expansion Pass|Expansion Pass]] required,&#32;}}
+|}
+
+===Stats===
+====Base stats====
+=====Audino=====
+{{Stats
+|type=Normal
+|type2=Normal
+|HP=103
+|Attack=60
+|Defense=86
+|SpAtk=60
+|SpDef=86
+|Speed=50
+}}
+
+=====Mega Audino=====
+{{Stats
+|type=Normal
+|type2=fairy
+|HP=103
+|Attack=60
+|Defense=126
+|SpAtk=80
+|SpDef=126
+|Speed=50
+}}
+
+===Type effectiveness===
+====Audino====
+{{TypeEffectiveness
+|type1=Normal
+|Normal=100
+|Fighting=200
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=100
+|Ghost=0
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|normal=yes
+|newghost=1
+}}
+
+====Mega Audino====
+{{TypeEffectiveness
+|type1=Normal
+|type2=Fairy
+|Normal=100
+|Fighting=100
+|Flying=100
+|Poison=200
+|Ground=100
+|Rock=100
+|Bug=50
+|Ghost=0
+|Steel=200
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=0
+|Dark=50
+|Fairy=100
+}}
+
+===Learnset===
+Audino is available in {{pkmn|Legends: Z-A}}.
+
+====By [[Level|leveling up]]====
+{{learnlist/levelh/ZA|Audino|Normal|Normal|5}}
+{{learnlist/levelZA|1|10|Tackle|Normal|Physical|40|4||'''}}
+{{learnlist/levelZA|1|10|Growl|Normal|Status|—|6}}
+{{learnlist/levelZA|7|10|Disarming Voice|Fairy|Special|40|6||''}}
+{{learnlist/levelZA|8|11|Icy Wind|Ice|Special|55|7}}
+{{learnlist/levelZA|16|19|Draining Kiss|Fairy|Special|50|7||''}}
+{{learnlist/levelZA|20|23|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/levelZA|24|27|Amnesia|Psychic|Status|—|9}}
+{{learnlist/levelZA|32|35|Take Down|Normal|Physical|90|8||'''}}
+{{learnlist/levelZA|36|39|Wish|Normal|Status|—|12}}
+{{learnlist/levelZA|40|43|Hyper Voice|Normal|Special|90|8||'''}}
+{{learnlist/levelZA|48|51|Double-Edge|Normal|Physical|120|10||'''}}
+{{learnlist/levelf/9|Audino|Normal|Normal|5}}
+
+====By [[TM]]====
+{{learnlist/tmh/ZA|Audino|Normal|Normal|5}}
+{{learnlist/tmZA|TM003|Psyshock|Psychic|Special|80|8}}
+{{learnlist/tmZA|TM006|Calm Mind|Psychic|Status|—|18}}
+{{learnlist/tmZA|TM008|Thunder Wave|Electric|Status|—|10}}
+{{learnlist/tmZA|TM013|Ice Beam|Ice|Special|90|8}}
+{{learnlist/tmZA|TM016|Light Screen|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM017|Protect|Normal|Status|—|15}}
+{{learnlist/tmZA|TM018|Power-Up Punch|Fighting|Physical|40|10}}
+{{learnlist/tmZA|TM023|Thunder Punch|Electric|Physical|75|7}}
+{{learnlist/tmZA|TM024|Ice Punch|Ice|Physical|75|7}}
+{{learnlist/tmZA|TM028|Dig|Ground|Physical|80|12}}
+{{learnlist/tmZA|TM029|Fire Punch|Fire|Physical|75|7}}
+{{learnlist/tmZA|TM031|Reflect|Psychic|Status|—|12}}
+{{learnlist/tmZA|TM033|Body Slam|Normal|Physical|85|8||'''}}
+{{learnlist/tmZA|TM035|Endure|Normal|Status|—|12}}
+{{learnlist/tmZA|TM038|Fire Blast|Fire|Special|110|10}}
+{{learnlist/tmZA|TM044|Hyper Beam|Normal|Special|150|20||'''}}
+{{learnlist/tmZA|TM049|Icy Wind|Ice|Special|55|7}}
+{{learnlist/tmZA|TM051|Safeguard|Normal|Status|—|12}}
+{{learnlist/tmZA|TM055|Giga Impact|Normal|Physical|150|20||'''}}
+{{learnlist/tmZA|TM056|Double-Edge|Normal|Physical|120|10||'''}}
+{{learnlist/tmZA|TM059|Zen Headbutt|Psychic|Physical|80|8}}
+{{learnlist/tmZA|TM062|Flamethrower|Fire|Special|90|8}}
+{{learnlist/tmZA|TM063|Psychic|Psychic|Special|90|8}}
+{{learnlist/tmZA|TM064|Solar Beam|Grass|Special|120|12}}
+{{learnlist/tmZA|TM067|Thunderbolt|Electric|Special|90|8}}
+{{learnlist/tmZA|TM071|Hyper Voice|Normal|Special|90|8||'''}}
+{{learnlist/tmZA|TM073|Surf|Water|Special|90|8}}
+{{learnlist/tmZA|TM074|Shadow Ball|Ghost|Special|80|8}}
+{{learnlist/tmZA|TM085|Substitute|Normal|Status|—|10}}
+{{learnlist/tmZA|TM086|Wild Charge|Electric|Physical|90|8}}
+{{learnlist/tmZA|TM087|Iron Tail|Steel|Physical|100|10}}
+{{learnlist/tmZA|TM092|Dazzling Gleam|Fairy|Special|80|8||''}}
+{{learnlist/tmZA|TM103|Work Up|Normal|Status|—|15}}
+{{learnlist/tmZA|TM105|Blizzard|Ice|Special|110|12}}
+{{learnlist/tmZA|TM106|Thunder|Electric|Special|110|10}}
+{{learnlist/tmZA|TM109|Facade|Normal|Physical|70|7||'''}}
+{{learnlist/tmZA|TM131|Drain Punch|Fighting|Physical|75|7}}
+{{learnlist/tmZA|TM147|Tri Attack|Normal|Special|40|7||'''}}
+{{learnlist/tmf/9|Audino|Normal|Normal|5}}
+
+===Side game data===
+====Audino====
+{{Spindata/Head|type=Normal}}
+{{Spindata/PSMD|col=6|type=Normal|ndex=531
+|coset=3
+|conto={{p|Pinsir}}, {{p|Pichu}}, {{p|Igglybuff}}, {{p|Simipour}}
+|recruitment=Talk to in [[Serene Village]]
+|P1=Let me know when you don't feel well. I'm a doctor, you see?
+|P2=It seems the one who needs care is me…
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Normal
+|att=2
+|def=3
+|speed=3
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Normal|ndex=531
+|walk=1.67
+|hp=60
+|attack=75
+|defense=57
+|speed=60
+}}
+|-
+{{Spindata/PokéPark2|col=6|type=Normal|ndex=531
+|pad=She is a reliable, big-sister type. She likes to let her imagination run wild.
+}}
+|-
+{{Spindata/Conquest|col=6|type=Normal|ndex=531
+|HP=4
+|atk=2
+|spd=2
+|def=3
+|range=3
+|move=Pound
+|ability1=Life Force
+|ability2=Healer
+|ability3=Medic
+|evo=Does not evolve into or from anything
+|link=[[Yukinaga]]
+}}
+|-
+{{Spindata/Picross|col=6|type=Normal|pokemon=Audino
+|skill=Rising Reveal
+|maxsize=10
+|rank=Normal
+|activation=At Start
+|recovery=01:00
+|effect=It reveals squares vertically, centering around the activation square.
+|uses=1
+|activationsquare=Random
+|size=2 squares wide
+}}
+|-
+{{Spindata/Battle Trozei|col=6|type=Normal|ndex=531
+|power=1
+}}
+|-
+{{Spindata/Shuffle|col=3|type=Normal|ndex=531|num=32
+|mega=1
+|stone=Audinite
+|min=50
+|max=120
+|raisemaxlevel=15
+|skill=Opportunist
+|skilldesc=Rarely increases damage.
+|swapper={{sk|Mega Boost+}}
+|megaspeedup=3
+|effectdesc=Erases all Pokémon within one space of the match.
+|amelia=1
+|psb=[[Blau Salon|Main stage 446]]
+}}
+{{Spindata/Shuffle|col=3|type=Normal|ndex=531Winking|num=32
+|form=Winking
+|mega=1
+|stone=Audinite
+|min=50
+|max=120
+|raisemaxlevel=15
+|skill=Mind Zap
+|skilldesc=Delays your opponent's disruptions.
+|megaspeedup=15
+|effectdesc=Clears one kind of Pokémon with the same type as Mega Audino (max 10).
+|amelia=2
+|psb=[[Daily Pokémon#Week 12 and 24|Daily Pokémon (Weeks 12 and 24, Tuesday)]]
+}}
+|-
+{{Spindata/GO|col=6|type=Normal|ndex=0531
+|hatch=N/A
+|buddy=3
+|candy=Audino
+|evolution={{Mega Energy|Audino}}{{tt|200|First time}}/{{tt|40|1st Mega Level}}/{{tt|20|2nd Mega Level}}/{{tt|10|3rd Mega Level}}
+|stamina=230
+|attack=114
+|defense=163
+|fast={{m|Pound}}, {{m|Zen Headbutt}}, {{m|Charge Beam}}{{tt|*|From September 8, 2026 onward}}
+|special={{m|Disarming Voice}}, {{m|Dazzling Gleam}}, {{m|Hyper Beam}}, {{m|Body Slam}}{{tt|*|From April 5, 2025 onward}}
+}}
+|-
+{{Spindata/NewSnap|col=6|type=Normal|ndex=531|pdex=036
+|dex=You’ve come across Audino plenty of times in [[Professor Mirror|my]] [[Laboratory of Ecology and Natural Sciences|lab]], I’m sure. It’s so sensitive to sound, it can pick up on the tiniest changes around it. It’s always the first to notice if I’m not feeling well.}}
+|-
+{{Spindata/Pokopia
+|col=6
+|type=Normal
+|ndex=0531
+|dex=Default
+|pokodex=131
+|specialty1=Trade
+|habitatdex=Default
+|habitat1=091
+|habitat1name=Working the register
+|idealhabitat=Bright
+|flavor=Bitter
+|favorite1=Soft stuff
+|favorite2=Fabric
+|favorite3=Healing
+|favorite4=Cute stuff
+|favorite5=Round stuff
+}}
+|}
+
+In {{g|GO}}, Audino can be obtained by completing the [[Special Research]], ''Throwback Challenge Champion 2020''. It can also be obtained by completing the {{OBP|Ticketed event|GO|Ticketed Special Research}}, ''Throwback Challenge Celebration 2020''.
+
+====Mega Audino====
+{{Spindata/Head|type=Normal|type2=Fairy}}
+{{Spindata/PSMD|col=6|type=Normal|ndex=531M
+|coset=3
+|conto={{p|Pinsir}}, {{p|Pichu}}, {{p|Igglybuff}}, {{p|Simipour}}
+|recruitment=Talk to in [[Serene Village]]
+|P1=Let me know when you don't feel well. I'm a doctor, you see?
+|P2=It seems the one who needs care is me…
+}}
+|-
+{{Spindata/Picross|col=6|type=Normal|pokemon=Mega Audino
+|skill=Rising Reveal
+|maxsize=15
+|rank=Expert
+|activation=At Start
+|recovery=01:30
+|effect=It reveals squares vertically, centering around the activation square.
+|uses=1
+|activationsquare=Specified
+|size=3 squares wide
+}}
+|-
+{{Spindata/GO|col=6|type=Normal|ndex=0531M
+|hatch=N/A
+|buddy=3
+|candy=Audino
+|evolution=N/A
+|stamina=230
+|attack=147
+|defense=239
+|fast={{m|Pound}}, {{m|Zen Headbutt}}, {{m|Charge Beam}}{{tt|*|From September 8, 2026 onward}}
+|special={{m|Disarming Voice}}, {{m|Dazzling Gleam}}, {{m|Hyper Beam}}, {{m|Body Slam}}{{tt|*|From April 5, 2025 onward}}
+}}
+|}
+
+===Form data===
+====Mega Evolution====
+{{Evobox/Formes
+|sprite1=0531Audino
+|name1=Audino
+|type1-1=Normal
+|forme1=Audino
+|loc1=Default
+|item1=Audinite
+|itemfile1=Bag Audinite Champs Sprite.png
+|itemsize1=40px
+|sprite2=0531Audino-Mega
+|type1-2=Normal
+|type2-2=Fairy
+|forme2=Mega Audino
+|loc2={{color2|000|Held item|Held}} Audinite
+}}
+
+===Evolution data===
+<div style="float:center; display:flex; flex-flow:row wrap;">{{evobox-1
+|pictype=art
+|type1=Normal
+|no1=0531
+|name1=Audino
+|type1-1=Normal}}</div>
+
+===Sprites===
+{{Spritebox/Header|type=Normal}}
+{{Spritebox/NA|gen=V}}
+{{Spritebox/5|ndex=531|no_v2=y}}
+{{Spritebox/6/2FormsORAS|ndex=531|form1=M|crop=97}}
+{{Spritebox/7/2Forms|ndex=531|form1=M|crop=97}}
+{{Spritebox/8|ndex=531}}
+{{Spritebox/NA|gen=IX|is=yes}}
+{{Spritebox/HOME/2Forms|ndex=0531|form1=M}}
+{{Spritebox/Footer|531|Audino}}
+
+==In animation==
+[[File:Nurse Joy Audino.png|thumb|250px|Audino in {{aniseries|BW}}]]
+[[File:Nurse Joy Mega Audino.png|thumb|250px|Mega Audino in {{aniseries|XY}}]]
+===Main series===
+====Major appearances====
+=====[[Nurse Joy's Audino]]=====
+Audino debuted in ''[[BW006|Dreams by the Yard Full!]]''. {{an|Cilan}} said that the [[Nurse Joy]]s of the [[Unova]] [[region]] use Audino instead of {{TP|Nurse Joy|Chansey}} as partners.
+
+An Audino that can [[Mega Evolution|Mega Evolve]] into Mega Audino appeared in ''[[XY096|A Giga Battle with Mega Results!]]'', under the ownership of a Nurse Joy from [[Kalos]]. Much of the episode depicted its search for an [[Audinite]] that it could use to Mega Evolve.
+{{left clear}}
+
+=====Other=====
+In ''[[BW035|Where Did You Go, Audino?]]'', five people's Audino, including {{OBP|Mimi|BW035}}'s, mysteriously went missing because of {{TRT}} and had to be found.
+
+====Minor appearances====
+An Audino appeared in [[M14|''White—Victini and Zekrom'' and ''Black—Victini and Reshiram'']].
+
+An Audino appeared in ''[[BW103|Curtain Up, Unova League!]]''.
+
+Multiple Audino appeared in ''[[BW118|Secrets From Out of the Fog!]]''. One of them was among the Pokémon living at [[N's hideout]].
+
+An Audino appeared in ''[[BW134|The Journalist from Another Region!]]''.
+
+An Audino appeared in ''[[XY005|A Blustery Santalune Gym Battle!]]''.
+
+An Audino appeared in ''[[XY026|A Battle by Any Other Name!]]''.
+
+An Audino appeared in ''[[XY028|The Bonds of Evolution!]]''.
+
+An Audino that can Mega Evolve into Mega Audino appeared in the ending segment of ''[[XYS02|Mega Evolution Special II]]''.
+
+A {{pkmn|Trainer}}'s Audino appeared in ''[[XY080|Performing with Fiery Charm!]]'' and ''[[XY113|Performing a Pathway to the Future!]]''.
+
+A Trainer's Audino appeared in ''[[XY127|Analysis Versus Passion!]]''.
+
+A Trainer's Audino appeared in ''[[HZ054|The Treasure of Eternity]]''.
+
+Two Audino appeared in [[HZ141]], one under the ownership of a Trainer and another one as a wild Pokémon during a [[Unite Battle]] at [[Remoat Stadium]].
+
+A Trainer's Audino appeared in [[HZ157]].
+
+====Pokédex entries====
+{{Animedexheader|Unova}}
+{{Animedexbody|BW006|Audino|Ash's Pokédex|Audino, the Hearing Pokémon. Audino can assess a Pokémon's overall physical condition and mood using its ears.}}
+{{Animedexbody|BW035|Audino|Ash's Pokédex|Audino, the Hearing Pokémon. Audino has incredibly sensitive hearing, using its ears like radar to pick up even the faintest sounds.}}
+{{Animedexfooter/Pokémon|Unova}}
+
+===Pokémon Omega Ruby and Alpha Sapphire Animated Trailer===
+[[File:May Mega Audino ORAS Trailer.png|thumb|250px|Mega Audino in the animated trailer]]
+In the [[Pokémon Omega Ruby and Pokémon Alpha Sapphire Animated Trailer]], {{ga|May}}'s [[Mega Evolution|Mega]] Audino was seen participating in a {{pkmn|Contest|Pokémon Contest Spectacular}} alongside May and Mega {{p|Altaria}}.
+
+===Pokémon Evolutions===
+An Audino briefly appeared in ''[[PE04|The Plan]]'', under the ownership of a Trainer who was listening to [[Ghetsis]]'s speech in [[Accumula Town]].
+
+===POKÉTOON===
+An Audino appeared in ''[[PT20|Sing! Dance! Altaria!]]'', under the ownership of [[René]].
+{{-}}
+
+==In the manga==
+[[File:Pauline Audino.png|thumb|200px|Audino in [[Pokémon RéBURST]]]]
+===Pocket Monsters BW: Good Partners===
+An Audino appeared in a fantasy in [[BWGP01]].
+
+===Pocket Monsters BW: The Heroes of Fire and Thunder===
+An Audino appeared in ''[[FAT2|The King's Identity...!!]]''.
+
+===Pokémon Adventures===
+===={{MangaArc|Black & White}}====
+A {{pkmn|Trainer}}'s Audino appeared in a fantasy in ''[[PS464|Black's First Trainer Battle]]''.
+
+A Trainer's Audino appeared in ''[[PS466|An Odd Speech]]'' and ''[[PS472|Wheeling and Dealing]]''.
+
+In ''[[PS469|Welcome To Striaton City!!]]'', a {{pkmn2|wild}} Audino battled {{adv|Bianca}}.
+
+An Audino appeared in ''[[PS494|Up in the Air]]''.
+
+===={{MangaArc|Black 2 & White 2}}====
+A {{tc|Team Plasma Grunt}}'s Audino was seen in ''[[PS545|Deduction Time]]''.
+
+===Pokémon RéBURST===
+Audino is one of the Pokémon [[Pauline]] uses to help run and maintain the Burst Heart Survival tournament.
+{{-}}
+
+==In the TCG==
+{{main|Audino (TCG)}}
+
+==Other appearances==
+[[File:Audino 3DS trophy SSB4.png|thumb|150px|Audino trophy in Super Smash Bros. for 3DS]]
+===[[Super Smash Bros. for Nintendo 3DS/Wii U|Super Smash Bros. for Nintendo 3DS]]===
+Audino appears as a trophy, exclusive to the 3DS version of the game.
+
+====Trophy information====
+''This Pokémon has huge ears and large feelers that look like stethoscopes. It's easy to guess what it's best at! It can pick up even the faintest of sounds perfectly with its feelers, including the heartbeats of other creatures. It can even tell how far away eggs are from hatching.''
+
+==={{DetPikMov}}===
+An Audino appeared in {{DetPikMov}}.
+{{-}}
+
+==Trivia==
+* Because of its availability and its high [[List of Pokémon by effort value yield|Exp. yield]], battling wild Audino in {{DL|Phenomenon|Rustling grass|rustling grass}} is a fast way for Pokémon to gain [[experience]] in the [[Generation V]] games, as well as {{g|Omega Ruby and Alpha Sapphire}}.
+** As all the Trainers that look like a {{Tc|Furisode Girl}} in the [[Battle Chateau]] use only Audino, they can be used to perform this trick with greater effectiveness in {{g|X and Y}}.
+* Audino is the only Pokémon with two unique [[List of Pokémon by effort value yield|base experience yields]].
+{{bulbanews|Mega Audino and Slowbro revealed}}
+* Mega Audino was first accidentally revealed on the official Korean Pokémon website on August 12, 2014, two days prior to its official release by [[Junichi Masuda]].
+* Prior to {{g|Legends: Z-A}}, Audino was the only Pokémon introduced in [[Generation V]] that was capable of [[Mega Evolution]].
+* Audino is the [[List of Pokémon with unique base stat totals|only Pokémon]] with a base stat total of 445.
+** Audino is also the only Pokémon to lose the distinction of having a unique base stat total upon Mega Evolution.
+* Mega Audino has the highest base {{stat|Defense}} stat of all {{type|Normal}} Pokémon.
+* Audino is available in all patches of {{DL|Phenomenon|rustling grass}} in {{game|Black and White|s}}.
+* In [[Pokémon GO]], Audino rewards 2,100 Stardust when caught under normal conditions. This is higher than any other Pokémon will give.
+
+===Concept and development===
+Audino was designed by [[Saya Tsuruta]].<ref name="Saya Tsuruta">[https://twitter.com/saya_tsuruta/status/1131920610995531776 Saya Tsuruta's Twitter account. Posted on May 24, 2019].</ref>
+
+According to [[Ken Sugimori]], Audino was designed with {{aniseries|BW}} in mind, to replace [[Nurse Joy's Chansey]] in the [[Unova]] [[region]].<ref>''Nintendo Dream'' Vol. 201, January 2011 ([http://lavacutcontent.com/ken-sugimori-nintendo-dream-3/ Translation by Dr. Lava])</ref>
+
+===Origin===
+Audino seems to be partially based on {{wp|rabbit}}s, with features similar to a {{wp|physician}} or {{wp|nurse}}. The {{wp|stethoscope}}-like feelers on its ears also resemble a {{wp|cochlea}}, a part of the inner ear involved in hearing, or a {{wp|butterfly}}'s antennae, or {{wp|proboscis}}. The ears themselves resemble wings, which may reference the {{wp|caduceus as a symbol of medicine}} in the United States. The ears also resemble butterfly wings, especially in its [[Mega Evolution|Mega Evolved]] form, making it similar to some depictions of a {{wp|fairy}}. Mega Audino could take some influence from {{wp|angel}}s, as well as {{wp|doctor}}s. Mega Audino may also have a resemblance to the {{wp|Lolita fashion|Sweet Lolita}} fashion style, having a flowing, white-and-pink "coat", "boots", and ears, or perhaps even the {{wp|Magical Girl}} subgenre seen in Japanese pop culture. Audino's rabbit-like traits and caregiver behavior may allude to the myth of [[wp:Moon_rabbit#East_Asian_folklore|the Moon Rabbit]] preparing the elixir of life, particularly its healing capabilities and Fairy typing in its Mega Evolved form.
+
+====Name origin====
+Audino may be derived from ''audio'' and a pun on the phrase "I dunno." 
+
+Tabunne may be derived from a pun of 多分ね ''tabun ne'' (maybe) or 多聞 ''tabun'' (hearing many things). It may also involve 耳朶 ''mimitabu'' (earlobe).
+
+==In other languages==
+{{Other languages|type=Normal|type2=Normal
+|ja=タブンネ ''Tabunne''|jameaning=From a pun of 多分ね ''tabun ne'' (maybe) or 多聞 ''tabun'' (hearing many things) and possibly 耳朶 ''mimitabu'' (earlobe)
+|fr=Nanméouïe|frmeaning=From ''ouïe'' (hearing) and a pun of ''{{tt|non mais oui|no but yes}}''
+|es=Audino|esmeaning=Same as English name
+|de=Ohrdoch|demeaning=From ''Ohr'' (ear), ''Doktor'' (doctor), and a pun of ''{{tt|oh, doch|oh, yes, actually}}''
+|it=Audino|itmeaning=Same as English name
+|ko=다부니 ''Dabunie''|komeaning=From a pun of 다분히 ''dabunhi'' (quite)
+|zh_cmn=差不多娃娃 ''Chàbùduōwáwa''|zh_cmnmeaning=From 差不多 ''chàbùduō'' (almost; more or less) and 娃娃 ''wáwa'' (doll)
+|zh_yue=差不多娃娃 ''Chābātdōwāwā''|zh_yuemeaning=From 差不多 ''chābātdō'' (almost; more or less) and 娃娃 ''wāwā'' (doll)
+|pt_br=Audino|pt_brmeaning=Same as English name
+|hi=ऑहैना ''Auhaina''|himeaning=From a pun of ओ, है&nbsp;ना? ''Oh, hai&nbsp;na?'' (Oh, isn't it?)
+|ru=Одино ''Odino''|rumeaning=Transcription of English name
+|th=ทาบุนเนะ ''Thabunne''|thmeaning=Transcription of Japanese name
+}}
+
+==Related articles==
+* [[Nurse Joy's Audino]]
+* [[Mega Evolution]]
+
+==References==
+<references />
+
+==External links==
+{{Links/5|ndex=0531|name=Audino|url=audino}}
+{{Mega Evolution}}{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/Pokémon|type=Normal|prevnum=0530|prev=Excadrill|nextnum=0532|next=Timburr}}
+|}
+{{Project Pokédex notice}}
+
+[[Category:Pokémon in the Mega Evolution Pokédex]]
+[[Category:Pokémon in the Lental Photodex]]
+
+[[Category:White-colored Pokémon]]<!--Mega Audino-->
+[[Category:Super Smash Bros. trophies]]
+
+[[de:Ohrdoch]]
+[[es:Audino]]
+[[fr:Nanméouïe]]
+[[it:Audino]]
+[[ja:タブンネ]]
+[[zh:差不多娃娃]]

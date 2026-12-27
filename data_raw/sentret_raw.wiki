@@ -1,0 +1,705 @@
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/GO|species=Sentret}}
+{{PokémonPrevNext/Pokémon|type=Normal|species=Sentret|prevnum=0160|prev=Feraligatr|nextnum=0162|next=Furret|roundleft=bl|roundright=br}}
+|}
+{{Pokémon Infobox
+|name=Sentret
+|jname=オタチ
+|tmname=Otachi
+|ndex=0161
+|typebox=1
+|type1=Normal
+|category=Scout
+|height-ftin=2'07"
+|height-m=0.8
+|weight-lbs=13.2
+|weight-kg=6.0
+|abilityn=d
+|ability1=Run Away
+|ability2=Keen Eye
+|abilityd=Frisk
+|egggroupn=1
+|egggroup1=Field
+|eggcycles=15
+|evtotal=1
+|evat=1
+|expyield=43
+|oldexp=57
+|lv100exp=1,000,000
+|gendercode=127
+|gender=both
+|female=50
+|male=50
+|color=Brown
+|catchrate=255
+|body=08
+|generation=2
+|friendship=70
+}}
+'''Sentret''' ([[List of Japanese Pokémon names|Japanese]]: '''オタチ''' ''Otachi'') is a {{type|Normal}} {{OBP|Pokémon|species}} introduced in [[Generation II]].
+
+It [[Evolution|evolve]]s into {{p|Furret}} starting at [[level]] 15.
+
+==Biology==
+Sentret is a small {{wp|mammal}}ian {{OBP|Pokémon|species}} covered in brown fur. It has long, dark brown ears with dark pink interiors, beady black eyes, and a small mouth. While it is capable of standing on its hind legs, it typically moves on all fours. It has a round body with wide arms and two small feet. On its belly is a white ring and there are dark brown stripes around its tail.
+
+Sentret has a cautious, timid nature and can often be seen standing on its tail to scout its surroundings. It will only sleep if there is another Sentret keeping watch and will be too frightened to sleep if separated from its pack. When it senses danger, it warns others by screeching and thumping its tail on the ground. Sentret can most commonly be found in {{DL|List of Pokémon by habitat|Grassland Pokémon|temperate grasslands}}.
+
+===Evolution===
+Sentret evolves into {{p|Furret}}
+
+(For specifics on this Pokémon's Evolution in the games, refer to [[#Evolution data|Game data&rarr;Evolution data]].)
+<div style="float:center; display:flex; flex-flow:row wrap;">
+{{Evobox-2
+|type1=Normal
+|pictype=art
+|no1=0161
+|name1=Sentret
+|type1-1=Normal
+|evo1=
+|no2=0162
+|name2=Furret
+|type1-2=Normal}}
+</div>
+
+==Game data==
+===NPC appearances===
+{{spoilers}}
+* {{g|Mystery Dungeon: Explorers of Sky}}: In the Special Episode [[Here Comes Team Charm!]], a Sentret appears before [[Boulder Quarry]], convincing [[Team Charm]] to go after [[Team AWD]] because the latter attacked Sentret and his friends while on an exploration. This Sentret is later revealed to be a disguise of {{p|Ditto}}, the guardian of [[Limestone Cavern]].
+{{endspoilers}}
+
+===Pokédex entries===
+{{Dex/Header|type=normal}}
+{{Dex/NA|gen=II}}
+{{Dex/Gen/1|gen=II|reg1=Johto|num1=019}}
+{{Dex/Entry1|v=Gold|entry=A very cautious {{ScPkmn}}, it raises itself up using its tail to get a better view of its surroundings.}}
+{{Dex/Entry1|v=Silver|entry=It stands on its tail so it can see a long way. If it spots an enemy, it cries loudly to warn its kind.}}
+{{Dex/Entry1|v=Crystal|entry=When acting as a lookout, it warns others of danger by screeching and hitting the ground with its tail.}}
+{{Dex/Entry1|v=Stadium 2|t=FFF|color=000|entry=A very cautious {{ScPkmn}}, it raises itself up using its tail to get a better view of its surroundings. <small>''(Pokémon Red, Silver, or Crystal inserted)''</small><br>It stands on its tail so it can see a long way. If it spots an enemy, it cries loudly to warn its kind. <small>''(Pokémon Blue, Gold, or Yellow inserted)''</small>}}
+|}
+|}
+{{Dex/Gen/2|gen=III|reg1=Hoenn|reg2=Kanto}}
+{{Dex/Entry2|v=Ruby|v2=Sapphire|t=FFF|t2=FFF|entry=When <sc>Sentret</sc> sleeps, it does so while another stands guard. The sentry wakes the others at the first sign of danger. When this {{ScPkmn}} becomes separated from its pack, it becomes incapable of sleep due to fear.}}
+{{Dex/Entry1|v=Emerald|t=FFF|entry=They take turns standing guard when it is time to sleep. The sentry awakens the others if it senses danger. If one becomes separated, it turns sleepless with fear.}}
+{{Dex/Entry1|v=FireRed|entry=It stands on its tail so it can see a long way. If it spots an enemy, it cries loudly to warn its kind.}}
+{{Dex/Entry1|v=LeafGreen|entry=A very cautious {{ScPkmn}}, it raises itself up using its tail to get a better view of its surroundings.}}
+|}
+|}
+{{Dex/Gen/2|gen=IV|reg1=Sinnoh|reg2=Johto|num2=019}}
+{{Dex/Entry3|v=Diamond|v2=Pearl|v3=Platinum|entry=It has a very nervous nature. It stands up high on its tail so it can scan wide areas.}}
+{{Dex/Entry1|v=HeartGold|entry=A very cautious Pokémon, it raises itself up using its tail to get a better view of its surroundings.}}
+{{Dex/Entry1|v=SoulSilver|entry=It stands on its tail so it can see a long way. If it spots an enemy, it cries loudly to warn its kind.}}
+|}
+|}
+{{Dex/Gen/1|gen=V|reg1=Unova}}
+{{Dex/Entry2|v=Black|v2=White|t=FFF|entry=It has a very nervous nature. It stands up high on its tail so it can scan wide areas.}}
+{{Dex/Entry2|v=Black 2|v2=White 2|t=FFF|entry=It has a very nervous nature. It stands up high on its tail so it can scan wide areas.}}
+|}
+|}
+{{Dex/Gen/4|gen=VI|reg1=Central Kalos|num1=109|reg2=Coastal Kalos|reg3=Mountain Kalos|reg4=Hoenn}}
+{{Dex/Entry1|v=X|t=FFF|entry=When acting as a lookout, it warns others of danger by screeching and hitting the ground with its tail.}}
+{{Dex/Entry1|v=Y|t=FFF|entry=It stands on its tail so it can see a long way. If it spots an enemy, it cries loudly to warn its kind.}}
+{{Dex/Entry2|v=Omega Ruby|v2=Alpha Sapphire|t=FFF|t2=FFF|entry=When Sentret sleeps, it does so while another stands guard. The sentry wakes the others at the first sign of danger. When this Pokémon becomes separated from its pack, it becomes incapable of sleep due to fear.}}
+|}
+|}
+{{Dex/Gen/2|gen=VII|reg1=Alola|reg2=Kanto}}
+{{Dex/NE|[[Generation VII]]}}
+|}
+|}
+{{Dex/Gen/5|gen=VIII|reg1=Galar|reg2=Isle of Armor|reg3=Crown Tundra|reg4=Sinnoh|reg5=Hisui}}
+{{Dex/NE|[[Pokémon Sword and Shield|Sword, Shield]], and [[Pokémon Legends: Arceus|Legends: Arceus]]}}
+{{Dex/Entry2|v=Brilliant Diamond|v2=Shining Pearl|entry=It has a very nervous nature. It stands up high on its tail so it can scan wide areas.}}
+|}
+|}
+{{Dex/Gen/5|gen=IX|reg1=Paldea|reg2=Kitakami|num2=26|reg3=Blueberry|reg4=Lumiose|reg5=Hyperspace}}
+{{Dex/NE|[[Pokémon Legends: Z-A|Legends: Z-A]]}}
+{{Dex/Entry1|v=Scarlet|t=FFF|entry=This Pokémon is extremely cautious. Its supple tail is well muscled and firm to the touch.}}
+{{Dex/Entry1|v=Violet|t=FFF|entry=If it encounters a foe, it will stand up on its tail, making itself look bigger than usual to intimidate them.}}
+|}
+|}
+{{Dex/Gen/1|reg1=Pokopia}}
+{{Dex/NE|{{pkmn|Pokopia}}}}
+|}
+|}
+{{Dex/Footer}}
+{| style="margin:auto; text-align:center; border:3px solid #{{normal color dark}}; background:#{{normal color}}; font-size:80%; {{roundy|10px}};"
+|-
+| style="border:2px solid #{{normal color dark}}; background:#{{normal color light}}; {{roundy|5px}};" | [[File:Pokédex Image Sentret SV Kitakami.png|x200px]]
+|-
+| Sentret in the {{color2|000|List of Pokémon by Kitakami Pokédex number|Kitakami Pokédex}}
+|-
+|}
+
+===Game locations===
+{{Availability/Header|type=normal}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry2|v=Gold|v2=Silver|area=[[Route]]s {{rtn|1|Kanto}} and {{rtn|29|Johto}}{{Sup/t|M}}{{Sup/t|D}}}}
+{{Availability/Entry1|v=Crystal|area=[[Route]]s {{rtn|1|Kanto}}, {{rtn|29|Johto}}, and {{rtn|43|Johto}}{{Sup/t|M}}{{Sup/t|D}}}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry2/None|v=Ruby|v2=Sapphire}}
+{{Availability/Entry1/None|v=Emerald}}
+{{Availability/Entry2|v=FireRed|v2=LeafGreen|area=[[Canyon Entrance]], [[Five Isle Meadow]], [[Water Path]]}}
+{{Availability/Entry1/None|v=Colosseum}}
+{{Availability/Entry1/None|v=XD|link=Pokémon XD: Gale of Darkness}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=Diamond|v2=Pearl|area={{rt|202|Sinnoh}} ([[Poké Radar]])}}
+{{Availability/Entry1|v=Platinum|area={{rt|202|Sinnoh}} ([[Poké Radar]])}}
+{{Availability/Entry2|v=HeartGold|v2=SoulSilver|area=[[Route]]s {{rtn|1|Kanto}} and {{rtn|29|Johto}}<br/>{{safari|Johto}} (tall grass in Swamp, default; tall grass in Wetland, default{{Sup/t|M}}{{Sup/t|D}})}}
+{{Availability/Entry1|v=Pal Park|color={{locationcolor/light|land}}|link=Pal Park|area={{DL|List of Pokémon by Pal Park location|Field}}}}
+{{Availability/Entry1|v=Pokéwalker|color=FF3333|link=Pokéwalker|area={{pw|Refreshing Field}}}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry2|v=Black|v2=White|t=fff|area={{rt|7|Unova}} ([[Mass outbreak|Swarm]])}}
+{{Availability/Entry2|v=Black 2|v2=White 2|t=fff|area=[[Pokémon breeding|Breed]] {{p|Furret}}}}
+{{Availability/Entry1|v=Dream World|color={{dream color}}|area={{dwa|Pleasant Forest}}}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry2|v=X|v2=Y|t=FFF|t2=FFF|area={{rt|6|Kalos}}}}
+{{Availability/Entry2/None|v=Omega Ruby|v2=Alpha Sapphire|area=[[Trade]]}}
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry2/None|v=Sun|v2=Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Ultra Sun|v2=Ultra Moon|area=[[Pokémon Bank]]}}
+{{Availability/Entry2/None|v=Let's Go Pikachu|v2=Let's Go Eevee|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry2/None|v=Sword|v2=Shield|area=Unobtainable}}
+{{Availability/Entry2|v=Brilliant Diamond|v2=Shining Pearl|area={{rt|202|Sinnoh}} ([[Poké Radar]])<br>[[Grand Underground]] - [[Spacious Cave]], [[Rocky Cave]], [[Volcanic Cave]], [[Whiteout Cave]], [[Big Bluff Cavern]], [[Typhlo Cavern]] (After obtaining the [[National Pokédex]])}}
+{{Availability/Entry1/None|v=Legends: Arceus|area=Unobtainable}}
+|}
+|}
+{{Availability/Gen|gen=IX}}
+{{Availability/Entry2/None|v=Scarlet|v2=Violet|area=[[Trade]]<sup>Version 2.0.1+</sup>}}
+{{Availability/Entry1|v=The Hidden Treasure of Area Zero|color={{Teal Mask color light}}|t={{Indigo Disk color}}|link=The Hidden Treasure of Area Zero|area=[[Kitakami Road]], [[Apple Hills]], [[Loyalty Plaza]], [[Reveler's Road]], [[Kitakami Hall]], [[Mossfell Confluence]]<br>[[Tera Raid Battle]]s ({{DL|List of 1★ Tera Raid Battles (Kitakami)|Sentret|1★}})}}
+{{Availability/Entry1/None|v=Legends: Z-A|area=Unobtainable}}
+|}
+|}
+{{Availability/Footer}}
+
+====In side games====
+{{Availability/Header|type=Normal}}
+{{Availability/NA|gen=II}}
+{{Availability/Gen|gen=II}}
+{{Availability/Entry1|1|v=Puzzle Challenge|color={{gold color}}|area=Defeat a {{tc|Beauty}} after performing a 7-block combo or higher in Challenge Mode}}
+|}
+|}
+{{Availability/Gen|gen=III}}
+{{Availability/Entry1|v=Trozei!|color={{yellow color}}|area=[[Secret Storage 11]], Endless Level 18, Pair Trozei, [[Mr. Who's Den]]}}
+{{Availability/Entry2|v=MD Red|v2=MD Blue|t=FFF|t2=FFF|link=Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|area=[[Sinister Woods]] (3F-6F)}}
+|}
+|}
+{{Availability/Gen|gen=IV}}
+{{Availability/Entry2|v=MD Time|v2=MD Darkness|t2=FFF|link=Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|area={{OBP|Mt. Travail|Explorers of Time, Darkness, and Sky}} (1F-19F), [[Shimmer Hill]] (1F-17F)}}
+{{Availability/Entry1|v=MD Sky|link=Pokémon Mystery Dungeon: Explorers of Sky|area={{OBP|Mt. Travail|Explorers of Time, Darkness, and Sky}} (1F-19F), [[Shimmer Hill]] (1F-17F)}}
+<!--{{Availability/Entry1|v=MD Blazing|link=Pokémon Mystery Dungeon (WiiWare)|color={{fire color}}|area=}}-->
+{{Availability/Entry1|v=Ranger: GS|color={{GS color}}|link=Pokémon Ranger: Guardian Signs|area=[[Dolce Island]], [[Mitonga Road]]}}
+|}
+|}
+{{Availability/Gen|gen=V}}
+{{Availability/Entry1|1|v=Rumble Blast|color={{fire color}}|area=Meadow: [[Challenger's Ground]]}}
+{{Availability/Entry1|1|v=Rumble U|color={{fire color}}|area=[[Jungle Area#Serperior Jungle|Jungle Area: Serperior Jungle]], [[Variety Battle#Get 1,000 Combos!|Variety Battle: Get 1,000 Combos!]]}}
+|}
+|}
+{{Availability/Gen|gen=VI}}
+{{Availability/Entry1|1|v=Battle Trozei|color={{defense color}}|area=[[Mysterious Fountain#Stage 4|Mysterious Fountain: Stage 4]]}}
+{{Availability/Entry1|1|v=Rumble World|color={{fire color}}|area=[[Gold Plateau#Verdant Grove|Gold Plateau: Verdant Grove]] <small>(All Areas)</small>, [[Origin Hideaway#Secluded Volcanic Chasm|Origin Hideaway: Secluded Volcanic Chasm]] <small>(All Areas)</small>}}
+{{Availability/Entry1|1|v=Super MD|link=Pokémon Super Mystery Dungeon|color={{gold color}}|area=[[Capim Town]]}}
+
+|}
+|}
+{{Availability/Gen|gen=VII}}
+{{Availability/Entry1|1|v=Rumble Rush|color={{fire color}}|area=[[Dragonite Sea]], [[Charizard Sea]]<sup>2020</sup>, [[Entei Sea]]<sup>Final</sup>}}
+|}
+|}
+{{Availability/Gen|gen=VIII}}
+{{Availability/Entry1|1|v=MD DX|t=FFF|link=Pokémon Mystery Dungeon: Rescue Team DX|color={{MD Red color}}|area=[[Sinister Woods]] (3F-6F), [[Purity Forest]] (19F-21F), [[Oddity Cave]] (7F-8F), [[Remains Island]] (7F-9F), [[Marvelous Sea]] (7F-9F), [[Fantasy Strait]] (7F-9F)<br/>Fainted Pokémon: [[Buried Relic]], [[Oddity Cave]], [[Fantasy Strait]]}}
+|}
+|}
+{{Availability/Cross}}
+{{Availability/Entry1|1|v=Shuffle|color={{beauty color}}|area=[[Desert Umbra|Desert Umbra: Stage 338]]}}
+|}
+|}
+{{Availability/Footer}}
+
+====In events====
+{{eventAvail/h|type=normal}}
+{{eventAvail|{{gameabbrev2|GSC}}|Gotta Catch 'Em All Station! Dizzy Punch Sentret|English|United States|5|January 10 to 16, 2003|link=List of PCNY event Pokémon distributions in Generation II#Dizzy Punch Sentret}}
+|}
+
+===Held items===
+{{HeldItems/header|type=Normal}}
+{{HeldItems/Games2|Gold|Silver|Pokémon Gold and Silver Versions}}
+{{HeldItems/Items1|Berry (item){{!}}Berry|2|rows=2|image=None.png}}
+{{HeldItems/Games1|Crystal|Pokémon Crystal Version}}
+{{HeldItems/Games2|FireRed|LeafGreen|Pokémon FireRed and LeafGreen Versions}}
+{{HeldItems/Items1|Oran Berry|5|rows=5}}
+{{HeldItems/Games2|Diamond|Pearl|Pokémon Diamond and Pearl Versions}}
+{{HeldItems/Games1|Platinum|Pokémon Platinum Version}}
+{{HeldItems/Games2|HeartGold|SoulSilver|Pokémon HeartGold and SoulSilver Versions}}
+{{HeldItems/Games2|Black|White|tcolor1=fff|Pokémon Black and White Versions}}
+|}
+
+===Stats===
+====Base stats====
+{{BaseStats
+|type=normal
+|HP=35
+|Attack=46
+|Defense=34
+|SpAtk=35
+|SpDef=45
+|Speed=20}}
+
+====Pokéathlon stats====
+{{Pokéthlon
+|type=Normal
+|Speed=4
+|SpeedMax=5
+|Power=2
+|PowerMax=3
+|Technique=2
+|TechniqueMax=4
+|Stamina=2
+|StaminaMax=4
+|Jump=3
+|JumpMax=4
+}}
+
+===Type effectiveness===
+{{TypeEffectiveness
+|type1=normal
+|Normal=100
+|Fighting=200
+|Flying=100
+|Poison=100
+|Ground=100
+|Rock=100
+|Bug=100
+|Ghost=0
+|Steel=100
+|Fire=100
+|Water=100
+|Grass=100
+|Electric=100
+|Psychic=100
+|Ice=100
+|Dragon=100
+|Dark=100
+|Fairy=100
+|notes=yes
+|normal=yes
+|newghost=1}}
+
+===Learnset===
+Sentret is available in {{pkmn|Scarlet and Violet}} Version 2.0.1+.
+====By [[Level|leveling up]]====
+{{learnlist/levelh/9|Sentret|Normal|Normal|2}}
+{{learnlist/level9|1|Scratch|Normal|Physical|40|100|35||'''}}
+{{learnlist/level9|4|Defense Curl|Normal|Status|—|—|40||}}
+{{learnlist/level9|7|Quick Attack|Normal|Physical|40|100|30||'''}}
+{{learnlist/level9|13|Fury Swipes|Normal|Physical|18|80|15||'''}}
+{{learnlist/level9|16|Helping Hand|Normal|Status|—|—|20||}}
+{{learnlist/level9|19|Follow Me|Normal|Status|—|—|20||}}
+{{learnlist/level9|25|Slam|Normal|Physical|80|75|20||'''}}
+{{learnlist/level9|28|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/level9|31|Sucker Punch|Dark|Physical|70|100|5||}}
+{{learnlist/level9|36|Amnesia|Psychic|Status|—|—|20||}}
+{{learnlist/level9|39|Baton Pass|Normal|Status|—|—|40||}}
+{{learnlist/level9|42|Double-Edge|Normal|Physical|120|100|15||'''}}
+{{learnlist/level9|47|Hyper Voice|Normal|Special|90|100|10||'''}}
+{{learnlist/levelf/9|Sentret|Normal|Normal|2}}
+
+====By [[TM]]====
+{{learnlist/tmh/9|Sentret|Normal|Normal|2}}
+{{learnlist/tm9|TM001|Take Down|Normal|Physical|90|85|20||'''}}
+{{learnlist/tm9|TM002|Charm|Fairy|Status|—|100|20||}}
+{{learnlist/tm9|TM007|Protect|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM011|Water Pulse|Water|Special|60|100|20||}}
+{{learnlist/tm9|TM018|Thief|Dark|Physical|60|100|25||}}
+{{learnlist/tm9|TM020|Trailblaze|Grass|Physical|50|100|20||}}
+{{learnlist/tm9|TM022|Chilling Water|Water|Special|50|100|20||}}
+{{learnlist/tm9|TM023|Charge Beam|Electric|Special|50|90|10||}}
+{{learnlist/tm9|TM025|Facade|Normal|Physical|70|100|20||'''}}
+{{learnlist/tm9|TM032|Swift|Normal|Special|60|—|20||'''}}
+{{learnlist/tm9|TM043|Fling|Dark|Physical|—|100|10||}}
+{{learnlist/tm9|TM047|Endure|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM049|Sunny Day|Fire|Status|—|—|5||}}
+{{learnlist/tm9|TM050|Rain Dance|Water|Status|—|—|5||}}
+{{learnlist/tm9|TM055|Dig|Ground|Physical|80|100|10||}}
+{{learnlist/tm9|TM058|Brick Break|Fighting|Physical|75|100|15||}}
+{{learnlist/tm9|TM060|U-turn|Bug|Physical|70|100|20||}}
+{{learnlist/tm9|TM061|Shadow Claw|Ghost|Physical|70|100|15||}}
+{{learnlist/tm9|TM066|Body Slam|Normal|Physical|85|100|15||'''}}
+{{learnlist/tm9|TM067|Fire Punch|Fire|Physical|75|100|15||}}
+{{learnlist/tm9|TM068|Thunder Punch|Electric|Physical|75|100|15||}}
+{{learnlist/tm9|TM069|Ice Punch|Ice|Physical|75|100|15||}}
+{{learnlist/tm9|TM070|Sleep Talk|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM071|Seed Bomb|Grass|Physical|80|100|15||}}
+{{learnlist/tm9|TM081|Grass Knot|Grass|Special|—|100|20||}}
+{{learnlist/tm9|TM085|Rest|Psychic|Status|—|—|5||}}
+{{learnlist/tm9|TM103|Substitute|Normal|Status|—|—|10||}}
+{{learnlist/tm9|TM109|Trick|Psychic|Status|—|100|10||}}
+{{learnlist/tm9|TM114|Shadow Ball|Ghost|Special|80|100|15||}}
+{{learnlist/tm9|TM117|Hyper Voice|Normal|Special|90|100|10||'''}}
+{{learnlist/tm9|TM123|Surf|Water|Special|90|100|15||}}
+{{learnlist/tm9|TM125|Flamethrower|Fire|Special|90|100|15||}}
+{{learnlist/tm9|TM126|Thunderbolt|Electric|Special|90|100|15||}}
+{{learnlist/tm9|TM127|Play Rough|Fairy|Physical|90|90|10||}}
+{{learnlist/tm9|TM128|Amnesia|Psychic|Status|—|—|20||}}
+{{learnlist/tm9|TM130|Helping Hand|Normal|Status|—|—|20||}}
+{{learnlist/tm9|TM132|Baton Pass|Normal|Status|—|—|40||}}
+{{learnlist/tm9|TM134|Reversal|Fighting|Physical|—|100|15||}}
+{{learnlist/tm9|TM135|Ice Beam|Ice|Special|90|100|10||}}
+{{learnlist/tm9|TM143|Blizzard|Ice|Special|110|70|5||}}
+{{learnlist/tm9|TM166|Thunder|Electric|Special|110|70|10||}}
+{{learnlist/tm9|TM168|Solar Beam|Grass|Special|120|100|10||}}
+{{learnlist/tm9|TM171|Tera Blast|Normal|Special|80|100|10||'''}}
+{{learnlist/tm9|TM181|Knock Off|Dark|Physical|65|100|20||}}
+{{learnlist/tm9|TM183|Super Fang|Normal|Physical|—|90|10||}}
+{{learnlist/tm9|TM191|Uproar|Normal|Special|90|100|10||'''}}
+{{learnlist/tm9|TM192|Focus Punch|Fighting|Physical|150|100|20||}}
+{{learnlist/tm9|TM204|Double-Edge|Normal|Physical|120|100|15||'''}}
+{{learnlist/tm9|TM205|Endeavor|Normal|Physical|—|100|5}}
+{{learnlist/tmf/9|Sentret|Normal|Normal|2}}
+
+====By {{pkmn|breeding}}====
+{{learnlist/breedh/9|Sentret|Normal|Normal|2}}
+{{learnlist/breed9|{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0216|Teddiursa}}{{MSP/H|0572|Minccino}}{{MSP/H|0573|Cinccino}}{{MSP/H|0728|Popplio}}{{MSP/H|0729|Brionne}}{{MSP/H|0730|Primarina}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}|Baby-Doll Eyes|Fairy|Status|—|100|30||}}
+{{learnlist/breed9|{{MSP/H|0056|Mankey}}{{MSP/H|0057|Primeape}}{{MSP/H|0979|Annihilape}}{{MSP/H|0255|Torchic}}{{MSP/H|0256|Combusken}}{{MSP/H|0257|Blaziken}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0322|Numel}}{{MSP/H|0323|Camerupt}}{{MSP/H|0434|Stunky}}{{MSP/H|0435|Skuntank}}{{MSP/H|0501|Oshawott}}{{MSP/H|0502|Dewott}}{{MSP/H|0503|Samurott}}{{MSP/H|0503-Hisui|Samurott}}{{MSP/H|0766|Passimian}}{{MSP/H|0963|Finizen}}{{MSP/H|0964|Palafin}}|Focus Energy|Normal|Status|—|—|30}}
+{{learnlist/breed9|{{MSP/H|0133|Eevee}}{{MSP/H|0134|Vaporeon}}{{MSP/H|0135|Jolteon}}{{MSP/H|0136|Flareon}}{{MSP/H|0196|Espeon}}{{MSP/H|0197|Umbreon}}{{MSP/H|0470|Leafeon}}{{MSP/H|0471|Glaceon}}{{MSP/H|0700|Sylveon}}{{MSP/H|0190|Aipom}}{{MSP/H|0424|Ambipom}}{{MSP/H|0209|Snubbull}}{{MSP/H|0210|Granbull}}{{MSP/H|0231|Phanpy}}{{MSP/H|0417|Pachirisu}}{{MSP/H|0572|Minccino}}{{MSP/H|0573|Cinccino}}{{MSP/H|0926|Fidough}}{{MSP/H|0927|Dachsbun}}|Last Resort|Normal|Physical|140|100|5||'''}}
+{{learnlist/breed9|{{MSP/H|0058|Growlithe}}{{MSP/H|0058-Hisui|Growlithe}}{{MSP/H|0059|Arcanine}}{{MSP/H|0059-Hisui|Arcanine}}{{MSP/H|0255|Torchic}}{{MSP/H|0256|Combusken}}{{MSP/H|0257|Blaziken}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0448|Lucario}}{{MSP/H|0619|Mienfoo}}{{MSP/H|0620|Mienshao}}{{MSP/H|0745-Midnight|Lycanroc}}{{MSP/H|0745-Dusk|Lycanroc}}{{MSP/H|0766|Passimian}}{{MSP/H|0942|Maschiff}}{{MSP/H|0943|Mabosstiff}}|Reversal|Fighting|Physical|—|100|15}}
+{{learnlist/breed9|{{MSP/H|0027|Sandshrew}}{{MSP/H|0027-Alola|Sandshrew}}{{MSP/H|0028|Sandslash}}{{MSP/H|0028-Alola|Sandslash}}{{MSP/H|0050|Diglett}}{{MSP/H|0051|Dugtrio}}{{MSP/H|0052|Meowth}}{{MSP/H|0052|Meowth|form=-Galar}}{{MSP/H|0053|Persian}}{{MSP/H|0863|Perrserker}}{{MSP/H|0215|Sneasel}}{{MSP/H|0215|Sneasel|form=-Hisui}}{{MSP/H|0461|Weavile}}{{MSP/H|0903|Sneasler}}{{MSP/H|0216|Teddiursa}}{{MSP/H|0217|Ursaring}}{{MSP/H|0901|Ursaluna}}{{MSP/H|0901-Bloodmoon|Ursaluna}}{{MSP/H|0255|Torchic}}{{MSP/H|0256|Combusken}}{{MSP/H|0257|Blaziken}}{{MSP/H|0288|Vigoroth}}{{MSP/H|0335|Zangoose}}{{MSP/H|0503|Samurott}}{{MSP/H|0503|Samurott|form=-Hisui}}{{MSP/H|0613|Cubchoo}}{{MSP/H|0614|Beartic}}{{MSP/H|0906|Sprigatito}}{{MSP/H|0907|Floragato}}{{MSP/H|0908|Meowscarada}}{{MSP/H|0944|Shroodle}}{{MSP/H|0945|Grafaiai}}|Slash|Normal|Physical|70|100|20||'''}}
+{{learnlist/breed9|{{bag/s|Mirror Herb|SV}}{{tt|*|The Pokémon must hold a Mirror Herb to copy this move from another Pokémon.}}|Tidy Up|Normal|Status|—|—|10||}}
+{{learnlist/breedf/9|Sentret|Normal|Normal|2}}
+
+===Side game data===
+{{Spindata/Head|type=Normal}}
+{{Spindata/Trozei|col=6|type=Normal|ndex=161|rarity=Common}}
+|-
+{{Spindata/MDRB|col=6|type=Normal|ndex=161
+|body=1
+|rate=7.3
+|area=Thunder Meadow
+|P1=Is it safe? Is it dangerous? All clear!
+|P2=Need to be careful. My health is down by half already.
+|P3=I'm bushed...I can't even stand on my tail anymore...
+|PL=Yes! Leveled up!
+}}
+|-
+{{Spindata/MDTDS|col=6|type=Normal|ndex=161
+|body=1
+|rate=6.4
+|IQ=D
+}}
+|-
+{{Spindata/PSMD|col=6|type=Normal|ndex=161
+|coset=3
+|conto={{p|Doduo}}, {{p|Rhyhorn}}, {{p|Murkrow}}, {{p|Wingull}}
+|recruitment=Talk to in [[Capim Town]]
+|P1=Let's do our best!
+|P2=Argh... This is too much...
+}}
+|-
+{{Spindata/Ranger GS|col=6|type=Normal
+|group=Normal
+|assist=Normal
+|field=Tackle
+|fieldpower=1
+|past=NA
+|num=012
+|browser=It lets loose shock waves to attack.
+}}
+|-
+{{Spindata/RumbleBlast|col=6|type=Normal
+|att=1
+|def=1
+|speed=2
+}}
+|-
+{{Spindata/RumbleRush|col=6|type=Normal|ndex=161
+|walk=1.67
+|hp=43
+|attack=62
+|defense=45
+|speed=50
+}}
+|-
+{{Spindata/Battle Trozei|col=3|type=Normal|ndex=161
+|power=1
+}}
+{{Spindata/Shuffle|col=6|type=Normal|ndex=161|num=426
+|min=30
+|max=85
+|raisemaxlevel=5
+|skill=Crowd Control
+|skilldesc=Increases damage when there are more Sentret in the puzzle area.
+|amelia=1
+}}
+|-
+{{Spindata/GO|col=6|type=Normal|ndex=161
+|buddy=1
+|candy=Sentret
+|hatch=N/A
+|evocandy=25
+|stamina=111
+|attack=79
+|defense=73
+|fast={{m|Scratch}}, {{m|Quick Attack}}
+|special={{m|Dig}}, {{m|Brick Break}}, {{m|Grass Knot}}
+}}
+|}
+
+===Evolution data===
+{{Evobox-2
+|type1=Normal
+|pictype=art
+|no1=0161
+|name1=Sentret
+|type1-1=Normal
+|evo1={{Bag/s|Rare Candy|SV}} <br>{{color2|000|Level|Level 15}}
+|no2=0162
+|name2=Furret
+|type1-2=Normal}}
+
+===Sprites===
+{{Spritebox/Header|type=normal}}
+{{Spritebox/NA|gen=II}}
+{{Spritebox/2|ndex=161}}
+{{Spritebox/3|ndex=161}}
+{{Spritebox/4|ndex=161}}
+{{Spritebox/5|ndex=161}}
+{{Spritebox/6|ndex=161|crop=71}}
+{{Spritebox/7|ndex=161|crop=61}}
+<!--{{Spritebox/8/BDSP|ndex=161}}
+{{Spritebox/9|ndex=0161}}-->
+{{Spritebox/HOME|ndex=0161}}
+{{Spritebox/Footer|0161|Sentret}}
+
+====Other sprites====
+{| style="margin:auto; text-align:center; font-size: 80%; {{roundy|20px}} border: 2px solid #{{normal color dark}}; background: #{{normal color}};"
+|-
+| style="{{roundy|80px}} border: 2px solid #{{normal color dark}}; background: #{{normal color light}}"| [[File:Spr 2g Sentret credits.png]]
+|-
+| Gold and Silver credits' sprite
+|}
+
+==In animation==
+[[File:Goh Sentret.png|thumb|250px|Sentret in {{aniseries|JN}}]]
+===Main series===
+====Major appearances====
+Multiple Sentret debuted in ''[[EP133|Tanks a Lot!]]''. A young Sentret and [[Misty's Togepi]] hijacked {{TRT}}'s [[Team Rocket's mechas|Arbo-Tank]]. Later, the two were rescued by {{Ash}} and {{ashfr}} with the help of the young Sentret's family.
+
+In ''[[AG013|All Things Bright and Beautifly!]]'', {{an|Chaz}} used a Sentret to demonstrate {{m|Iron Tail}} to [[Ash's Pikachu]].
+
+In ''[[XY035|The Forest Champion!]]'', a Sentret, a {{p|Patrat}}, and a {{p|Pachirisu}} were gathering food, only to be scared off by an {{p|Ursaring}}. They were then saved by the forest champion {{AP|Hawlucha}}.
+
+In ''[[JN009|Finding a Legend!]]'', [[Goh]] caught a {{DL|List of Goh's Pokémon|Sentret}} soon after he arrived in [[Ecruteak City]]. It has since made further appearances in {{aniseries|JN}}.
+
+====Minor appearances====
+[[File:Sentret Egg.png|thumb|250px|A Sentret {{pkmn|Egg}} in {{aniseries|GS}}]]
+In ''[[EP146|Tricks of the Trade]]'', a Sentret was at the [[Pokémon Swap Meet]] in [[Palmpona]].
+
+In ''[[EP157|The Fortune Hunters]]'', a Sentret was stolen by [[Butch]] and [[Cassidy]].
+
+In ''[[EP198|The Heartbreak of Brock]]'', a Sentret was living at [[Temacu]]'s father's lab.
+
+A Sentret appeared in ''[[M04|Celebi: The Voice of the Forest]]''.
+
+In ''[[EP207|Got Miltank?]]'', a Sentret was living in the Pokémon-exclusive oasis. It was responsible for scouting the desert around the oasis.
+
+In ''[[EP228|Extreme Pokémon!]]'', a baby Sentret was being cared for by [[Mr. Shellby]].
+
+A Sentret appeared in ''[[The Legend of Thunder!]]''.
+
+In ''[[EP252|Fangs for Nothin']]'', a Sentret was living in the [[Dragon Holy Land]]. More Sentret living there appeared in [[EP253|the follow-up episode]].
+
+In ''[[EP273|Gotta Catch Ya Later!]]'', {{an|Misty}}'s flashback featured three Sentret.
+
+A Sentret appeared in ''[[AG005|In the Knicker of Time!]]''.
+
+Multiple Sentret appeared in ''[[AG011|A Bite to Remember]]''.
+
+In ''[[AG015|Gonna Rule The School!]]'', the [[Pokémon Trainers' School]] lent a Sentret to the school's underage students for use in lessons.
+
+In ''[[AG086|Lights, Camerupt, Action!]]'', a Sentret was an actor in one of [[Elijah]]'s movies.
+
+In ''[[M09|Pokémon Ranger and the Temple of the Sea]]'', [[Solana]] saved a Sentret during a forest fire. Also, in a flashback, multiple other Sentret helped [[Jack Walker]] when he was a young boy lost in a blizzard.
+
+In ''[[M10|The Rise of Darkrai]]'', {{OBP|Darkrai|M10}} hit a Sentret with {{m|Dark Void}}.
+
+Multiple Sentret appeared in ''[[M11|Giratina and the Sky Warrior]]''.
+
+Multiple Sentret appeared in ''[[M12|Arceus and the Jewel of Life]]''.
+
+In ''[[DP146|Dressed for Jess Success!]]'', a {{pkmn|Coordinator}}'s Sentret competed in the {{to|Lilypad}} {{pkmn|Contest}}.
+
+In ''[[DP176|Coming Full-Festival Circle!]]'', multiple Sentret were listening to [[Nando]] as he played his music.
+
+A Sentret appeared in the opening sequence of ''[[M13|Zoroark: Master of Illusions]]''.
+
+A Sentret appeared in ''[[Mewtwo — Prologue to Awakening]]''.
+
+In ''[[M16|Genesect and the Legend Awakened]]'', multiple Sentret were living in [[Pokémon Hills]]. Another Sentret appeared in {{OBP|Mewtwo|M16}}'s flashback.
+
+A Sentret appeared in ''[[XY001|Kalos, Where Dreams and Adventures Begin!]]''.
+
+A Sentret appeared in ''[[XY005|A Blustery Santalune Gym Battle!]]''.
+
+In ''[[XY026|A Battle by Any Other Name!]]'', a {{pkmn|Trainer}}'s Sentret competed in the [[Poké Puff Contest]].
+
+A Sentret appeared in ''[[XY073|A Fashionable Battle!]]''.
+
+In ''[[PK27|Pikachu and the Pokémon Music Squad]]'', a Sentret was living in the forest.
+
+In ''[[XY119|A Full-Strength Battle Surprise!]]'', a Sentret fled from [[Team Flare]] as they were conducting an experiment.
+
+In ''[[XY121|Seeing the Forest for the Trees!]]'', a Sentret, {{p|Scatterbug}}, {{p|Oddish}}, {{p|Budew}}, and {{p|Zigzagoon}} were brought into a cave to join Ash in the [[Kalos Route 20|Winding Woods]]. It reappeared in flashbacks in ''[[XY139|Facing the Needs of the Many!]]'', ''[[XY140|Till We Compete Again!]]'', and ''[[JN108|Catching the Aura of Fate!]]''.
+
+A Trainer's Sentret appeared in ''[[XY125|A League of His Own!]]''.
+
+In ''[[M19|Volcanion and the Mechanical Marvel]]'', a wild Sentret was living at the [[Nebel Plateau]].
+
+A Trainer's Sentret appeared in ''[[XY138|The First Day of the Rest of Your Life!]]''.
+
+Three Sentret appeared in ''[[XY140|Till We Compete Again!]]'', with two of them under the ownership of two different Trainers and one of them being wild.
+
+Five Sentret appeared in ''[[M21|The Power of Us]]''. Three were under the ownership of different Trainers, {{OBP|Ash Ketchum|M20|Ash}} {{pkmn2|caught}} a fourth as part of the [[Pokémon Catch Race]], and the fifth was wild.
+
+A Trainer's Sentret appeared in ''[[JN014|Raid Battle in The Ruins!]]''.
+
+A Trainer's Sentret appeared in ''[[JN030|Betrayed, Bothered, and Beleaguered!]]''.
+
+A Sentret appeared in a flashback in ''[[JN032|Time After Time!]]''.
+
+Three Trainers' Sentret appeared in ''[[JN033|Trade, Borrow, and Steal!]]''.
+
+A Trainer's Sentret appeared in ''[[JN070|Take My Thief! Please!]]''.
+
+A Sentret appeared in ''[[JN079|Night and Day, You are the Ones!]]''.
+
+A Sentret appeared in ''[[HZ005|Found You, Fuecoco!]]'', during a fantasy.
+
+A Trainer's Sentret appeared in ''[[HZ049|Dot and Nidothing]]''.
+
+A Trainer's Sentret appeared in ''[[HZ050|Trending Terastallization! Dance, Dance, Quaxly!]]''.
+
+A Student's Sentret appeared in ''[[HZ055|Showdown! The Paldea Elite Four]]''.
+
+A Sentret appeared in ''[[HZ057|The Terapagos I Don't Know]]'', under the ownership of a student.
+
+A Sentret appeared in ''[[HZ077|Ludlow's Homecoming!]]''.
+
+A Sentret appeared in ''[[HZ094|The Pokémon Center Lady]]''.
+
+A Trainer's Sentret appeared in ''[[HZ095|The Strong Sphere]]''.
+
+====Pokédex entries====
+{{Animedexheader|Johto}}
+{{Animedexbody|EP133|Sentret|Ash's Pokédex|Sentret, the Scout Pokémon. Sentret is able to see great distances by rising up on its tail. When it spots an enemy or any kind of danger, it emits a loud, shrill [[cry]] as a warning.}}
+{{Animedexfooter/Pokémon|Johto}}
+{{Animedexheader|Galar}}
+{{Animedexbody|JN009|Sentret|Goh's Rotom Phone|Sentret, the Scout Pokémon. A {{t|Normal}} type. Sentret can lift itself up on its tail so it can see things far away.}}
+{{Animedexfooter/Pokémon|Galar}}
+
+===Pokémon Evolutions===
+In ''[[PE07|The Show]]'', a Sentret briefly appeared under the ownership of a {{pkmn|Trainer}} watching the [[Kimono Girl]]s' performance in [[Ecruteak City]].
+
+===POKÉTOON===
+A Sentret appeared in ''[[PT17|Murkrow and the Nighttime Adventure]]''.
+
+==In the manga==
+[[File:Team Rocket Sentret Adventures.png|thumb|250px|Sentret in [[Pokémon Adventures]]]]
+===Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon===
+A Sentret appeared in [[Pocket Monsters HeartGold & SoulSilver Go! Go! Pokéathlon]].
+
+===Pokémon Adventures===
+In ''[[PS090|The Legend]]'', two Sentret were by a tree standing on their tails when {{adv|Green}} had finished her message to {{adv|Silver}} in [[Johto]].
+
+A Sentret appeared in ''[[PS092|Who Gives a Hoothoot?]]'', under the ownership of [[Professor Elm]].
+
+In ''[[PS117|Slugging It Out With Slugma]]'', a Sentret was at Earl's Pokémon Academy in [[Violet City]]. {{adv|Crystal}} uses it to illustrate the concept of held items, such as {{Berries}}, to one of the children. Later, in ''[[PS179|The Last Battle XIII]]'', Sentret was one of the Pokémon sent to participate in the fight in Ilex Forest.
+
+In ''[[PS118|Three Cheers for Chikorita]]'', Crystal {{pkmn2|caught}} a Sentret on her way to {{adv|Professor Oak}}'s Lab.
+
+In ''[[PS331|The Final Battle IV]]'', a Sentret helped {{adv|Emerald}} with his disabilities.
+
+A {{pkmn|Trainer}}'s Sentret appeared in ''[[PS421|Clobbering Claydol]]''.
+
+A Sentret appeared in ''[[PS442|Out-Odding Oddish]]'', under the ownership of a [[Pokéathlon]] participant.
+
+{{tc|Team Rocket Grunt}}s were revealed to own multiple Sentret in ''[[PS460|All About Arceus IX]]''.
+
+===Pokémon Gold & Silver: The Golden Boys===
+A Sentret appeared in ''[[GB03|The Legendary Pokémon Appears!]]''.
+
+A Sentret appeared in ''[[GB16|The New Pokémon Is Hatched!!]]''.
+
+===Pokémon: Yeah! I Got Pokémon!===
+[[Shu]] {{pkmn2|caught}} a Sentret, as seen in [[GDZ42]].
+
+===Pokémon HeartGold SoulSilver: Pokédex Completion Comic===
+A Sentret appeared in [[Pokémon HeartGold SoulSilver: Pokédex Completion Comic]], under the ownership of {{ga|Lyra|a female Trainer}}.
+
+===Pokémon Pocket Monsters===
+In ''[[PM069|Demanding Tests at the Pokémon School!]]'', a Sentret evolved into a Furret.
+
+==In the TCG==
+{{main|Sentret (TCG)}}
+
+==In the TFG==
+One Sentret figure has been released.
+* {{TFG|Next Quest}}: {{TFG ID|Next Quest|Sentret|33}}
+
+==Trivia==
+* Sentret shares its {{pkmn|category}} with {{p|Patrat}} and {{rf|Hisuian}} {{p|Growlithe}}. They are all known as the Scout Pokémon.
+* Sentret is the only {{OBP|Pokémon|species}} with a base stat total of 215.
+* While Sentret is usually depicted as having fully brown feet, in the {{pkmn|animated series}}, {{pkmn|Stadium 2}} model, and some artworks, it is shown as having tanned toes.
+
+===Origin===
+Despite its name, Sentret's behavior and markings are more similar to {{wp|meerkat}}s than {{wp|ferret}}s. Its appearance has traits of the ''{{wp|bake-danuki}}'', a kind of ''{{wp|yōkai}}'' that have big bellies and are commonly associated with the {{wp|Japanese raccoon dog}} or ''tanuki''. It also shares traits with {{wp|rabbit}}s, {{wp|flying squirrel}}s (more specifically, the {{wp|Japanese giant flying squirrel}}s), and {{wp|sugar glider}}s. Its striped tail may be based on that of a {{wp|ring-tailed ground squirrel}}, {{wp|raccoon}}, or the aforementioned tanuki.
+
+====Name origin====
+Sentret may be a combination of ''sentry'' and ''{{wp|ferret}}''.
+
+Otachi may be a combination of 尾 ''o'' (tail) and 立ち ''tachi'' (stand) or 鼬 ''itachi'' (weasel).
+
+==In other languages==
+{{Other languages|type=normal|type2=normal
+|ja=オタチ ''Otachi''|jameaning=From 尾 ''o'' (tail) and 立ち ''tachi'' (stand) or 鼬 ''itachi'' (weasel)
+|fr=Fouinette|frmeaning=From ''fouine'' ({{wp|beech marten}}), ''fouiner'' (to snoop), and ''belette'' ({{wp|least weasel}})<!--, and the feminine {{wp|diminutive}} suffix ''{{wp|wiktionary:-ette|-ette}}''-->
+|es=Sentret|esmeaning=Same as English name
+|de=Wiesor|demeaning=From ''Wiesel'' (weasel) and ''Junior'' or ''Sensor''
+|it=Sentret|itmeaning=Same as English name
+|ko=꼬리선 ''Kkoriseon''|komeaning=From 꼬리 ''kkori'' (tail) and 선 ''seon'' (standing)
+|zh_cmn=尾立 ''Wĕilì''|zh_cmnmeaning=From 尾 ''wĕi'' (tail) and 立 ''lì'' (to stand)
+|zh_yue=尾立 ''Méihlahp''|zh_yuemeaning=From 尾 ''méih'' (tail) and 立 ''lahp'' (to stand)
+|pt_br=Sentret|pt_brmeaning=Same as English name
+|hi=नेवरी ''Nevri''|himeaning=From नेवला ''nevla'' (mongoose, weasel) and ''sentry''
+|ru=Сентрет ''Sentret''|rumeaning=Transcription of English name
+|th=โอทาจิ ''Othachi''|thmeaning=Transcription of Japanese name
+}}
+<br clear="left">
+
+==External links==
+{{Links/2|ndex=0161|name=Sentret|url=sentret}}
+
+{{PokémonPrevNext/Head|type=Normal}}
+{{PokémonPrevNext/Pokémon|type=Normal|species=Sentret|prevnum=0160|prev=Feraligatr|nextnum=0162|next=Furret|round=yes}}
+|}
+{{Project Pokédex notice}}
+
+[[de:Wiesor]]
+[[es:Sentret]]
+[[fr:Fouinette]]
+[[it:Sentret]]
+[[ja:オタチ]]
+[[zh:尾立]]
