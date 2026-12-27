@@ -1322,16 +1322,90 @@ main {
   font-size: 0.68rem;
 
   &.missing {
-    color: var(--placeholder);
+    color: var(--tile-label);
+
+    &.selected {
+      border-color:var(--tile-label);
+      background:var(--panel);
+    }
 
     & .status {
-      border-color: var(--placeholder);
+      border-color: var(--tile-label);
     }
 
     &:hover {
-      background:var(--placeholder);
+      background:var(--tile-label);
       color:white;
-      border-color:var(--placeholder);
+      border-color:var(--tile-label);
+
+      & .status {
+        border-color:white;
+      }
+    }
+  }
+
+  &.target {
+    color: var(--target-ring);
+
+    &.selected {
+      border-color:var(--target-ring);
+      background:var(--target-bg);
+    }
+
+    & .status {
+      border-color: var(--target-ring);
+    }
+
+    &:hover {
+      background:var(--target-ring);
+      color:white;
+      border-color:var(--target-ring);
+
+      & .status {
+        border-color:white;
+      }
+    }
+  }
+
+  &.caught {
+    color: var(--caught-ring);
+
+    &.selected {
+      border-color:var(--caught-ring);
+      background:var(--caught-bg);
+    }
+
+    & .status {
+      border-color: var(--caught-ring);
+    }
+
+    &:hover {
+      background:var(--caught-ring);
+      color:white;
+      border-color:var(--caught-ring);
+
+      & .status {
+        border-color:white;
+      }
+    }
+  }
+
+  &.home {
+    color: var(--home-ink);
+
+    &.selected {
+      border-color:var(--home-ink);
+      background:var(--home-bg);
+    }
+
+    & .status {
+      border-color: var(--home-ink);
+    }
+
+    &:hover {
+      background:var(--home-ink);
+      color:white;
+      border-color:var(--home-ink);
 
       & .status {
         border-color:white;
