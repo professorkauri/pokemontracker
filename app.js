@@ -104,6 +104,25 @@
       const variant = variantKey !== species.baseFormKey ? species.formData?.[variantKey] : null;
       const separateForm = Boolean(regionalAlias) || regionalFormKeys.has(formKey) || Boolean(taurosBreed)
         || (species.id === 'floette' && variantKey === 'eternal-flower');
+      if (species.id === 'basculin' && variant) {
+        const variantGames = new Set(Object.values(species.formData).flatMap(data =>
+          (data.pokedexEntries || []).map(entry => entry.game)));
+        const sharedEntries = species.pokedexEntries.filter(entry => !variantGames.has(entry.game));
+        const labelledGames = new Set(Object.values(species.formData).flatMap(data =>
+          Object.keys(data.locationsByGame || {})));
+        form.locationsByGame = {
+          ...Object.fromEntries(Object.entries(species.locationsByGame)
+            .filter(([game]) => !labelledGames.has(game))),
+          ...(variant.locationsByGame || {})
+        };
+        form.games = Object.entries(form.locationsByGame)
+          .filter(([game, places]) => game !== 'pal-park' && places.some(locationIsObtainable))
+          .map(([game]) => game);
+        form.pokedexEntries = [...sharedEntries, ...(variant.pokedexEntries || [])];
+        form.dexNumbers = species.dexNumbers;
+        form.regionalDexNumbers = species.regionalDexNumbers;
+        continue;
+      }
       form.locationsByGame = separateForm && variant
         ? variant.locationsByGame || {}
         : { ...species.locationsByGame, ...(variant?.locationsByGame || {}) };

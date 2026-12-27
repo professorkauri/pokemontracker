@@ -16223,6 +16223,30 @@ window.POKEMON_FORM_BOXES = [
           {
             "game": "alpha-sapphire",
             "text": "Red and blue Basculin usually do not get along, but sometimes members of one school mingle with the other's school."
+          },
+          {
+            "game": "ultra-sun",
+            "text": "Savage, violent Pokémon, red and blue Basculin are always fighting each other over territory."
+          },
+          {
+            "game": "ultra-moon",
+            "text": "When a school of Basculin appears in a lake, everything else disappears, except for Corphish and Crawdaunt. That's how violent Basculin are."
+          },
+          {
+            "game": "sword",
+            "text": "Anglers love the fight this Pokémon puts up on the hook. And there are always more to catch— many people release them into lakes illicitly."
+          },
+          {
+            "game": "shield",
+            "text": "In the past, it often appeared on the dinner table. The meat of red-striped Basculin is on the fatty side, and it's more popular with the youth."
+          },
+          {
+            "game": "scarlet",
+            "text": "Its temperament is vicious and aggressive. This Pokémon is also full of vitality and can multiply rapidly before anyone notices."
+          },
+          {
+            "game": "violet",
+            "text": "It's so vicious that it's called the Thug of the River. Yet Basculin is still targeted by predators, such as Dondozo and Bombirdier."
           }
         ],
         "regionalDexNumbers": {
@@ -16289,11 +16313,93 @@ window.POKEMON_FORM_BOXES = [
           ],
           "legends-za": [
             "Unobtainable"
+          ],
+          "black": [
+            "Routes 1, 3, 6, 11, 14, Striaton City, Wellspring Cave, Pinwheel Forest, Dragonspiral Tower, Challenger's Cave, Black and White, Village Bridge, Giant Chasm, Abundant Shrine, Lostlorn Forest: Surfing or fishing) (Red-Striped Form)",
+            "Trade Minccino in Driftveil City (Red-Striped Form)"
+          ],
+          "white": [
+            "Routes 1, 3, 6, 11, 14, Striaton City, Wellspring Cave, Pinwheel Forest, Dragonspiral Tower, Challenger's Cave, Black and White, Village Bridge, Giant Chasm, Abundant Shrine, Lostlorn Forest: (Rippling water) (Red-Striped Form)"
+          ],
+          "black-2": [
+            "Routes 1, 3, 6, 11, 13, 14, 19, 20, 22, 23, Aspertia City, Floccesy Ranch, Relic Passage, Clay Tunnel, Dragonspiral Tower, Striaton City, Wellspring Cave, Pinwheel Forest, Undella Town, Humilau City, Black 2 and White 2, Village Bridge, Giant Chasm, Abundant Shrine, Nature Preserve, Lostlorn Forest: Surfing or fishing) (Red-Striped Form)"
+          ],
+          "white-2": [
+            "Routes 1, 3, 6, 11, 13, 14, 19, 20, 22, 23, Aspertia City, Floccesy Ranch, Relic Passage, Clay Tunnel, Dragonspiral Tower, Striaton City, Wellspring Cave, Pinwheel Forest, Undella Town, Humilau City, Black 2 and White 2, Village Bridge, Giant Chasm, Abundant Shrine, Nature Preserve, Lostlorn Forest: (Rippling water) (Red-Striped Form)"
+          ],
+          "dream-world": [
+            "Sparkling SeaOnly obtainable when using an account connected to Pokémon Black 2 or White 2 (Red/Blue-Striped Forms)"
+          ],
+          "x": [
+            "Routes 15 and 16, Laverre City, Couriway Town, Frost Cavern, Pokémon Village, Victory Road (Super Rod) (Red-Striped Form)",
+            "Kalos (Good Rod or Super Rod) (Red-Striped Form)"
+          ],
+          "y": [
+            "Routes 15 and 16, Laverre City, Couriway Town, Frost Cavern, Pokémon Village, Victory Road (Good Rod) (Red-Striped Form)",
+            "Kalos (Good Rod or Super Rod) (Red-Striped Form)"
+          ],
+          "ultra-sun": [
+            "Brooklet Hill, Malie Garden, Vast Poni Canyon (Fishing) (Red-Striped Form)"
+          ],
+          "ultra-moon": [
+            "Trade (Red-Striped Form)"
+          ],
+          "sword": [
+            "Hulbury, Motostoke Riverbank, North Lake Miloch (fishing) (Red-Striped Form)",
+            "Motostoke Riverbank (Surfing) (Red-Striped Form)",
+            "Bridge Field, Giant's Cap, Giant's Mirror, Lake of Outrage, East Lake Axewell, West Lake Axewell, South Lake Miloch, North Lake Miloch (Max Raid Battle) (Red-Striped Form)"
+          ],
+          "shield": [
+            "Trade (Red-Striped Form)"
+          ],
+          "sword-expansion-pass": [
+            "Snowslide Slope, Frigid Sea (fishing) (Red-Striped Form)",
+            "Roaring-Sea Caves (Surfing) (Red-Striped Form)",
+            "Giant's Bed, Giant's Foot, Ballimere Lake (Surfing and fishing) (Red-Striped Form)",
+            "Giant's Bed, Giant's Foot, Ballimere Lake, Frigid Sea (Max Raid Battle) (Red/Blue-Striped Forms)",
+            "Max Lair (Dynamax Adventure) (Red/Blue-Striped Forms)"
+          ],
+          "shield-expansion-pass": [
+            "Giant's Bed, Giant's Foot, Ballimere Lake, Frigid Sea (Max Raid Battle) (Red/Blue-Striped Forms)",
+            "Max Lair (Dynamax Adventure) (Red/Blue-Striped Forms)"
+          ],
+          "legends-arceus": [
+            "Unobtainable (Red/Blue-Striped Forms)"
+          ],
+          "scarlet": [
+            "South Province: Area One, Area Two, Area Three, Area Four, Area Five, Area Six (Red/Blue-Striped Forms)",
+            "East Province: Area Two, Area Three (Red/Blue-Striped Forms)",
+            "West Province: Area One, Area Two, Area Three (Red/Blue-Striped Forms)",
+            "North Province: Glaseado Mountain (Red/Blue-Striped Forms)",
+            "Tera Raid Battles (3★) (Red-Striped Form)"
+          ],
+          "violet": [
+            "South Province: Area One, Area Two, Area Three, Area Four, Area Five, Area Six (Red/Blue-Striped Forms)",
+            "East Province: Area Two, Area Three (Red/Blue-Striped Forms)",
+            "West Province: Area One, Area Two, Area Three (Red/Blue-Striped Forms)",
+            "North Province: Glaseado Mountain (Red/Blue-Striped Forms)",
+            "Tera Raid Battles (3★) (Red-Striped Form)"
           ]
         },
         "games": [
           "omega-ruby",
-          "alpha-sapphire"
+          "alpha-sapphire",
+          "black",
+          "white",
+          "black-2",
+          "white-2",
+          "dream-world",
+          "x",
+          "y",
+          "ultra-sun",
+          "ultra-moon",
+          "sword",
+          "shield",
+          "sword-expansion-pass",
+          "shield-expansion-pass",
+          "legends-arceus",
+          "scarlet",
+          "violet"
         ],
         "imageId": "basculin-red-striped"
       },
@@ -16369,6 +16475,30 @@ window.POKEMON_FORM_BOXES = [
           {
             "game": "alpha-sapphire",
             "text": "Red and blue Basculin usually do not get along, but sometimes members of one school mingle with the other's school."
+          },
+          {
+            "game": "ultra-sun",
+            "text": "Savage, violent Pokémon, red and blue Basculin are always fighting each other over territory."
+          },
+          {
+            "game": "ultra-moon",
+            "text": "When a school of Basculin appears in a lake, everything else disappears, except for Corphish and Crawdaunt. That's how violent Basculin are."
+          },
+          {
+            "game": "sword",
+            "text": "Anglers love the fight this Pokémon puts up on the hook. And there are always more to catch— many people release them into lakes illicitly."
+          },
+          {
+            "game": "shield",
+            "text": "In the past, it often appeared on the dinner table. The meat of red-striped Basculin is on the fatty side, and it's more popular with the youth."
+          },
+          {
+            "game": "scarlet",
+            "text": "Its temperament is vicious and aggressive. This Pokémon is also full of vitality and can multiply rapidly before anyone notices."
+          },
+          {
+            "game": "violet",
+            "text": "It's so vicious that it's called the Thug of the River. Yet Basculin is still targeted by predators, such as Dondozo and Bombirdier."
           }
         ],
         "regionalDexNumbers": {
@@ -16435,11 +16565,93 @@ window.POKEMON_FORM_BOXES = [
           ],
           "legends-za": [
             "Unobtainable"
+          ],
+          "black": [
+            "Routes 1, 3, 6, 11, 14, Striaton City, Wellspring Cave, Pinwheel Forest, Dragonspiral Tower, Challenger's Cave, Black and White, Village Bridge, Giant Chasm, Abundant Shrine, Lostlorn Forest: Surfing or fishing) (Red-Striped Form)",
+            "Trade Minccino in Driftveil City (Red-Striped Form)"
+          ],
+          "white": [
+            "Routes 1, 3, 6, 11, 14, Striaton City, Wellspring Cave, Pinwheel Forest, Dragonspiral Tower, Challenger's Cave, Black and White, Village Bridge, Giant Chasm, Abundant Shrine, Lostlorn Forest: (Rippling water) (Red-Striped Form)"
+          ],
+          "black-2": [
+            "Routes 1, 3, 6, 11, 13, 14, 19, 20, 22, 23, Aspertia City, Floccesy Ranch, Relic Passage, Clay Tunnel, Dragonspiral Tower, Striaton City, Wellspring Cave, Pinwheel Forest, Undella Town, Humilau City, Black 2 and White 2, Village Bridge, Giant Chasm, Abundant Shrine, Nature Preserve, Lostlorn Forest: Surfing or fishing) (Red-Striped Form)"
+          ],
+          "white-2": [
+            "Routes 1, 3, 6, 11, 13, 14, 19, 20, 22, 23, Aspertia City, Floccesy Ranch, Relic Passage, Clay Tunnel, Dragonspiral Tower, Striaton City, Wellspring Cave, Pinwheel Forest, Undella Town, Humilau City, Black 2 and White 2, Village Bridge, Giant Chasm, Abundant Shrine, Nature Preserve, Lostlorn Forest: (Rippling water) (Red-Striped Form)"
+          ],
+          "dream-world": [
+            "Sparkling SeaOnly obtainable when using an account connected to Pokémon Black 2 or White 2 (Red/Blue-Striped Forms)"
+          ],
+          "x": [
+            "Routes 15 and 16, Laverre City, Couriway Town, Frost Cavern, Pokémon Village, Victory Road (Super Rod) (Red-Striped Form)",
+            "Kalos (Good Rod or Super Rod) (Red-Striped Form)"
+          ],
+          "y": [
+            "Routes 15 and 16, Laverre City, Couriway Town, Frost Cavern, Pokémon Village, Victory Road (Good Rod) (Red-Striped Form)",
+            "Kalos (Good Rod or Super Rod) (Red-Striped Form)"
+          ],
+          "ultra-sun": [
+            "Brooklet Hill, Malie Garden, Vast Poni Canyon (Fishing) (Red-Striped Form)"
+          ],
+          "ultra-moon": [
+            "Trade (Red-Striped Form)"
+          ],
+          "sword": [
+            "Hulbury, Motostoke Riverbank, North Lake Miloch (fishing) (Red-Striped Form)",
+            "Motostoke Riverbank (Surfing) (Red-Striped Form)",
+            "Bridge Field, Giant's Cap, Giant's Mirror, Lake of Outrage, East Lake Axewell, West Lake Axewell, South Lake Miloch, North Lake Miloch (Max Raid Battle) (Red-Striped Form)"
+          ],
+          "shield": [
+            "Trade (Red-Striped Form)"
+          ],
+          "sword-expansion-pass": [
+            "Snowslide Slope, Frigid Sea (fishing) (Red-Striped Form)",
+            "Roaring-Sea Caves (Surfing) (Red-Striped Form)",
+            "Giant's Bed, Giant's Foot, Ballimere Lake (Surfing and fishing) (Red-Striped Form)",
+            "Giant's Bed, Giant's Foot, Ballimere Lake, Frigid Sea (Max Raid Battle) (Red/Blue-Striped Forms)",
+            "Max Lair (Dynamax Adventure) (Red/Blue-Striped Forms)"
+          ],
+          "shield-expansion-pass": [
+            "Giant's Bed, Giant's Foot, Ballimere Lake, Frigid Sea (Max Raid Battle) (Red/Blue-Striped Forms)",
+            "Max Lair (Dynamax Adventure) (Red/Blue-Striped Forms)"
+          ],
+          "legends-arceus": [
+            "Unobtainable (Red/Blue-Striped Forms)"
+          ],
+          "scarlet": [
+            "South Province: Area One, Area Two, Area Three, Area Four, Area Five, Area Six (Red/Blue-Striped Forms)",
+            "East Province: Area Two, Area Three (Red/Blue-Striped Forms)",
+            "West Province: Area One, Area Two, Area Three (Red/Blue-Striped Forms)",
+            "North Province: Glaseado Mountain (Red/Blue-Striped Forms)",
+            "Tera Raid Battles (3★) (Red-Striped Form)"
+          ],
+          "violet": [
+            "South Province: Area One, Area Two, Area Three, Area Four, Area Five, Area Six (Red/Blue-Striped Forms)",
+            "East Province: Area Two, Area Three (Red/Blue-Striped Forms)",
+            "West Province: Area One, Area Two, Area Three (Red/Blue-Striped Forms)",
+            "North Province: Glaseado Mountain (Red/Blue-Striped Forms)",
+            "Tera Raid Battles (3★) (Red-Striped Form)"
           ]
         },
         "games": [
           "omega-ruby",
-          "alpha-sapphire"
+          "alpha-sapphire",
+          "black",
+          "white",
+          "black-2",
+          "white-2",
+          "dream-world",
+          "x",
+          "y",
+          "ultra-sun",
+          "ultra-moon",
+          "sword",
+          "shield",
+          "sword-expansion-pass",
+          "shield-expansion-pass",
+          "legends-arceus",
+          "scarlet",
+          "violet"
         ],
         "imageId": "basculin-blue-striped"
       },
@@ -48011,6 +48223,30 @@ window.POKEMON_FORM_BOXES = [
           {
             "game": "alpha-sapphire",
             "text": "Red and blue Basculin usually do not get along, but sometimes members of one school mingle with the other's school."
+          },
+          {
+            "game": "ultra-sun",
+            "text": "Savage, violent Pokémon, red and blue Basculin are always fighting each other over territory."
+          },
+          {
+            "game": "ultra-moon",
+            "text": "When a school of Basculin appears in a lake, everything else disappears, except for Corphish and Crawdaunt. That's how violent Basculin are."
+          },
+          {
+            "game": "sword",
+            "text": "Anglers love the fight this Pokémon puts up on the hook. And there are always more to catch— many people release them into lakes illicitly."
+          },
+          {
+            "game": "shield",
+            "text": "In the past, it often appeared on the dinner table. The meat of red-striped Basculin is on the fatty side, and it's more popular with the youth."
+          },
+          {
+            "game": "scarlet",
+            "text": "Its temperament is vicious and aggressive. This Pokémon is also full of vitality and can multiply rapidly before anyone notices."
+          },
+          {
+            "game": "violet",
+            "text": "It's so vicious that it's called the Thug of the River. Yet Basculin is still targeted by predators, such as Dondozo and Bombirdier."
           }
         ],
         "regionalDexNumbers": {
@@ -48077,11 +48313,93 @@ window.POKEMON_FORM_BOXES = [
           ],
           "legends-za": [
             "Unobtainable"
+          ],
+          "black": [
+            "Routes 1, 3, 6, 11, 14, Striaton City, Wellspring Cave, Pinwheel Forest, Dragonspiral Tower, Challenger's Cave, Black and White, Village Bridge, Giant Chasm, Abundant Shrine, Lostlorn Forest: Surfing or fishing) (Red-Striped Form)",
+            "Trade Minccino in Driftveil City (Red-Striped Form)"
+          ],
+          "white": [
+            "Routes 1, 3, 6, 11, 14, Striaton City, Wellspring Cave, Pinwheel Forest, Dragonspiral Tower, Challenger's Cave, Black and White, Village Bridge, Giant Chasm, Abundant Shrine, Lostlorn Forest: (Rippling water) (Red-Striped Form)"
+          ],
+          "black-2": [
+            "Routes 1, 3, 6, 11, 13, 14, 19, 20, 22, 23, Aspertia City, Floccesy Ranch, Relic Passage, Clay Tunnel, Dragonspiral Tower, Striaton City, Wellspring Cave, Pinwheel Forest, Undella Town, Humilau City, Black 2 and White 2, Village Bridge, Giant Chasm, Abundant Shrine, Nature Preserve, Lostlorn Forest: Surfing or fishing) (Red-Striped Form)"
+          ],
+          "white-2": [
+            "Routes 1, 3, 6, 11, 13, 14, 19, 20, 22, 23, Aspertia City, Floccesy Ranch, Relic Passage, Clay Tunnel, Dragonspiral Tower, Striaton City, Wellspring Cave, Pinwheel Forest, Undella Town, Humilau City, Black 2 and White 2, Village Bridge, Giant Chasm, Abundant Shrine, Nature Preserve, Lostlorn Forest: (Rippling water) (Red-Striped Form)"
+          ],
+          "dream-world": [
+            "Sparkling SeaOnly obtainable when using an account connected to Pokémon Black 2 or White 2 (Red/Blue-Striped Forms)"
+          ],
+          "x": [
+            "Routes 15 and 16, Laverre City, Couriway Town, Frost Cavern, Pokémon Village, Victory Road (Super Rod) (Red-Striped Form)",
+            "Kalos (Good Rod or Super Rod) (Red-Striped Form)"
+          ],
+          "y": [
+            "Routes 15 and 16, Laverre City, Couriway Town, Frost Cavern, Pokémon Village, Victory Road (Good Rod) (Red-Striped Form)",
+            "Kalos (Good Rod or Super Rod) (Red-Striped Form)"
+          ],
+          "ultra-sun": [
+            "Brooklet Hill, Malie Garden, Vast Poni Canyon (Fishing) (Red-Striped Form)"
+          ],
+          "ultra-moon": [
+            "Trade (Red-Striped Form)"
+          ],
+          "sword": [
+            "Hulbury, Motostoke Riverbank, North Lake Miloch (fishing) (Red-Striped Form)",
+            "Motostoke Riverbank (Surfing) (Red-Striped Form)",
+            "Bridge Field, Giant's Cap, Giant's Mirror, Lake of Outrage, East Lake Axewell, West Lake Axewell, South Lake Miloch, North Lake Miloch (Max Raid Battle) (Red-Striped Form)"
+          ],
+          "shield": [
+            "Trade (Red-Striped Form)"
+          ],
+          "sword-expansion-pass": [
+            "Snowslide Slope, Frigid Sea (fishing) (Red-Striped Form)",
+            "Roaring-Sea Caves (Surfing) (Red-Striped Form)",
+            "Giant's Bed, Giant's Foot, Ballimere Lake (Surfing and fishing) (Red-Striped Form)",
+            "Giant's Bed, Giant's Foot, Ballimere Lake, Frigid Sea (Max Raid Battle) (Red/Blue-Striped Forms)",
+            "Max Lair (Dynamax Adventure) (Red/Blue-Striped Forms)"
+          ],
+          "shield-expansion-pass": [
+            "Giant's Bed, Giant's Foot, Ballimere Lake, Frigid Sea (Max Raid Battle) (Red/Blue-Striped Forms)",
+            "Max Lair (Dynamax Adventure) (Red/Blue-Striped Forms)"
+          ],
+          "legends-arceus": [
+            "Unobtainable (Red/Blue-Striped Forms)"
+          ],
+          "scarlet": [
+            "South Province: Area One, Area Two, Area Three, Area Four, Area Five, Area Six (Red/Blue-Striped Forms)",
+            "East Province: Area Two, Area Three (Red/Blue-Striped Forms)",
+            "West Province: Area One, Area Two, Area Three (Red/Blue-Striped Forms)",
+            "North Province: Glaseado Mountain (Red/Blue-Striped Forms)",
+            "Tera Raid Battles (3★) (Red-Striped Form)"
+          ],
+          "violet": [
+            "South Province: Area One, Area Two, Area Three, Area Four, Area Five, Area Six (Red/Blue-Striped Forms)",
+            "East Province: Area Two, Area Three (Red/Blue-Striped Forms)",
+            "West Province: Area One, Area Two, Area Three (Red/Blue-Striped Forms)",
+            "North Province: Glaseado Mountain (Red/Blue-Striped Forms)",
+            "Tera Raid Battles (3★) (Red-Striped Form)"
           ]
         },
         "games": [
           "omega-ruby",
-          "alpha-sapphire"
+          "alpha-sapphire",
+          "black",
+          "white",
+          "black-2",
+          "white-2",
+          "dream-world",
+          "x",
+          "y",
+          "ultra-sun",
+          "ultra-moon",
+          "sword",
+          "shield",
+          "sword-expansion-pass",
+          "shield-expansion-pass",
+          "legends-arceus",
+          "scarlet",
+          "violet"
         ],
         "imageId": "basculin-white-striped"
       },

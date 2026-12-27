@@ -709,6 +709,13 @@ def main():
         evolution_graphs[pokemon["id"]] = apply_evolution(pokemon, source)
         if not apply_locations(pokemon, source):
             no_locations.append(pokemon["id"])
+        if pokemon["id"] == "basculin":
+            red = pokemon["formData"]["red-striped"]
+            pokemon["pokedexEntries"] = list({entry["game"]: entry for entry in
+                pokemon["pokedexEntries"] + red["pokedexEntries"]}.values())
+            pokemon["locationsByGame"].update(red["locationsByGame"])
+            pokemon["games"] = [game for game, places in pokemon["locationsByGame"].items()
+                if game != "pal-park" and not all(location_is_unobtainable(place) for place in places)]
         pokemon_list.append(pokemon)
     pokemon_list.sort(key=lambda pokemon: pokemon["dex"])
     if len({pokemon["dex"] for pokemon in pokemon_list}) != len(pokemon_list):
