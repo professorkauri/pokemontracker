@@ -1265,6 +1265,11 @@ main {
 .pokemon-info-artwork .pokemon {
   width: 92px;
   aspect-ratio: 0.86;
+
+  & img {
+    opacity:1;
+    filter:none;
+  }
 }
 .pokemon-info-status {
   position: relative;
