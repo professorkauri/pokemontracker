@@ -446,31 +446,84 @@
     emptyEl.hidden = hasBoxes || (view === 'search' && !hasSearchQuery);
   }
 
-  function updatePokemonStatus(button, box, pokemon, mode, queueStatus, favouriteMode = false) {
-    const status = getStatus(box.id, pokemon.id, mode);
-    const nextStatus = queueStatus === null ? (status + 1) % STATUS_NAMES.length : status + 1;
-    state[key(box.id, pokemon.id, mode)] = nextStatus;
-    if (nextStatus === 0) delete state[key(box.id, pokemon.id, mode)];
-    saveState();
+  function closeStatusMenu() {
+    const menu = document.querySelector('#pokemon-status-menu');
+    menu?.dismissListeners?.();
+    menu?.remove();
+    document.querySelector('#pokemon-status-backdrop')?.remove();
+  }
 
-    document.querySelectorAll('.pokemon').forEach(candidate => {
-      if (candidate === button || candidate.dataset.boxId !== box.id || candidate.dataset.pokemonId !== pokemon.id || candidate.dataset.mode !== mode) return;
-      candidate.replaceWith(card(box, pokemon, mode, queueStatus, favouriteMode));
+  function showStatusMenu(button, box, pokemon, mode) {
+    closeStatusMenu();
+    const backdrop = document.createElement('div');
+    backdrop.id = 'pokemon-status-backdrop';
+    backdrop.className = 'pokemon-status-backdrop';
+    backdrop.addEventListener('pointerdown', event => { event.preventDefault(); event.stopPropagation(); });
+    backdrop.addEventListener('pointerup', event => { event.preventDefault(); event.stopPropagation(); });
+    backdrop.addEventListener('click', event => { event.preventDefault(); event.stopPropagation(); closeStatusMenu(); });
+    backdrop.addEventListener('contextmenu', event => { event.preventDefault(); closeStatusMenu(); });
+    document.body.append(backdrop);
+    const menu = document.createElement('div');
+    menu.id = 'pokemon-status-menu';
+    menu.className = 'pokemon-status-menu';
+    menu.setAttribute('role', 'group');
+    menu.setAttribute('aria-label', `Set ${pokemon.name} status`);
+    const current = getStatus(box.id, pokemon.id, mode);
+    menu.innerHTML = STATUS_NAMES.map((name, index) => `<button type="button" class="pokemon-status-option ${name}${index === current ? ' selected' : ''}" data-status="${index}" aria-label="${name}" aria-pressed="${index === current}"><span class="status">${index === 0 ? '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>' : statusIcon(index)}</span><span>${name}</span></button>`).join('');
+    document.body.append(menu);
+    const rect = button.getBoundingClientRect();
+    const menuRect = menu.getBoundingClientRect();
+    menu.style.left = `${Math.max(8, Math.min(window.innerWidth - menuRect.width - 8, rect.left + rect.width / 2 - menuRect.width / 2))}px`;
+    menu.style.top = `${Math.max(8, rect.top >= menuRect.height + 12 ? rect.top - menuRect.height - 8 : Math.min(window.innerHeight - menuRect.height - 8, rect.bottom + 8))}px`;
+    const dismiss = event => { if (event.key === 'Escape') closeStatusMenu(); };
+    menu.dismissListeners = () => {
+      document.removeEventListener('keydown', dismiss, true);
+    };
+    document.addEventListener('keydown', dismiss, true);
+    menu.querySelectorAll('[data-status]').forEach(option => option.addEventListener('click', () => {
+      const status = Number(option.dataset.status);
+      if (status === 0) delete state[key(box.id, pokemon.id, mode)];
+      else state[key(box.id, pokemon.id, mode)] = status;
+      saveState();
+      closeStatusMenu();
+      render();
+      if (button.closest('#pokemon-info-modal')) {
+        button.className = `pokemon ${STATUS_NAMES[status]}`;
+        button.querySelector('.status').innerHTML = statusIcon(status);
+        button.setAttribute('aria-label', `${mode} status: ${STATUS_NAMES[status]}`);
+      }
+    }));
+    menu.querySelector('[data-status]')?.focus();
+  }
+
+  function bindStatusMenu(button, box, pokemon, mode, openOnClick = false) {
+    let timer = null;
+    let pressed = false;
+    let originX = 0;
+    let originY = 0;
+    button.addEventListener('pointerdown', event => {
+      if (event.pointerType === 'mouse' && event.button !== 0) return;
+      originX = event.clientX;
+      originY = event.clientY;
+      pressed = false;
+      timer = window.setTimeout(() => {
+        timer = null;
+        pressed = true;
+        showStatusMenu(button, box, pokemon, mode);
+      }, 550);
     });
-
-    const section = button.closest('.box');
-    const remainsVisible = queueStatus !== null || view !== 'pokedex' || pokemonPassesDexVisibilityFilter(box, pokemon);
-
-    if (remainsVisible) button.replaceWith(card(box, pokemon, mode, queueStatus, favouriteMode));
-    else if (box.dexEdition) button.replaceWith(emptySlot());
-    else {
-      const grid = button.closest('.pokemon-grid');
-      button.remove();
-      if (grid && !grid.querySelector('.pokemon')) removeEmptySection(section);
-    }
-    if (section?.isConnected) removeQueueSectionWithoutMatches(section, queueStatus);
-    refreshVisibleBoxMeta(box);
-    syncEmptyState();
+    const cancel = () => { if (timer !== null) window.clearTimeout(timer); timer = null; };
+    button.addEventListener('pointermove', event => {
+      if (Math.hypot(event.clientX - originX, event.clientY - originY) > 8) cancel();
+    });
+    button.addEventListener('pointerup', cancel);
+    button.addEventListener('pointercancel', cancel);
+    button.addEventListener('contextmenu', event => { event.preventDefault(); cancel(); pressed = true; showStatusMenu(button, box, pokemon, mode); });
+    button.addEventListener('click', event => {
+      if (pressed) { pressed = false; event.preventDefault(); return; }
+      if (openOnClick) showStatusMenu(button, box, pokemon, mode);
+      else showPokemonInfo(pokemon, mode, box);
+    });
   }
 
   function closePokemonInfo() {
@@ -578,11 +631,9 @@
       const next = findPokemonBox(button.dataset.pokemonId);
       if (next) showPokemonInfo(next.pokemon, mode, next.box);
     }));
-    modal.querySelectorAll('[data-info-mode]').forEach(button => button.addEventListener('click', () => {
-      if (!infoBox) return;
-      const statusMode = button.dataset.infoMode;
-      updatePokemonStatus(button, infoBox, pokemon, statusMode, null, false);
-    }));
+    modal.querySelectorAll('[data-info-mode]').forEach(button => {
+      if (infoBox) bindStatusMenu(button, infoBox, pokemon, button.dataset.infoMode, true);
+    });
     document.body.append(modal);
     const formsContainer = modal.querySelector('.pokemon-info-forms');
     if (formsContainer) {
@@ -733,31 +784,7 @@
     updateCardVisual(button, pokemon, status, favouriteMode, mode);
     const dexNumber = cardDexNumber(box, pokemon);
     if (dexNumber != null) button.insertAdjacentHTML('afterbegin', `<span class="dex-slot-number">${dexNumber}</span>`);
-    let longPressTimer = null;
-    let longPressHandled = false;
-    button.addEventListener('pointerdown', event => {
-      if (event.pointerType === 'mouse' && event.button !== 0) return;
-      longPressHandled = false;
-      longPressTimer = window.setTimeout(() => {
-        longPressHandled = true;
-        showPokemonInfo(pokemon, mode, box);
-      }, 550);
-    });
-    const cancelLongPress = () => { if (longPressTimer !== null) window.clearTimeout(longPressTimer); longPressTimer = null; };
-    button.addEventListener('pointermove', event => { if (Math.hypot(event.movementX, event.movementY) > 8) cancelLongPress(); });
-    button.addEventListener('pointerup', cancelLongPress);
-    button.addEventListener('pointercancel', cancelLongPress);
-    button.addEventListener('contextmenu', event => event.preventDefault());
-    if (favouriteMode) button.addEventListener('click', event => {
-      if (longPressHandled) { longPressHandled = false; event.preventDefault(); return; }
-      if (favourites[mode][pokemon.id]) delete favourites[mode][pokemon.id];
-      else favourites[mode][pokemon.id] = pokemon.id;
-      saveFavourites(); render();
-    });
-    else if (queueStatus === null || status === queueStatus) button.addEventListener('click', event => {
-      if (longPressHandled) { longPressHandled = false; event.preventDefault(); return; }
-      updatePokemonStatus(button, box, pokemon, mode, queueStatus, favouriteMode);
-    });
+    bindStatusMenu(button, box, pokemon, mode);
     return button;
   }
 
@@ -779,7 +806,7 @@
     const dexNumber = cardDexNumber(box, pokemon);
     button.innerHTML = `${dexNumber != null ? `<span class="dex-slot-number">${dexNumber}</span>` : ''}${imageMarkup(pokemon, mode, 'alt=""')}<span class="lock-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 10V7a5 5 0 0 1 10 0v3"/><rect x="5" y="10" width="14" height="11" rx="2"/><circle cx="12" cy="15.5" r="1"/></svg></span><small>${escapeHtml(pokemon.name)}</small>`;
     addImageFallbacks(button);
-    button.addEventListener('click', () => showPokemonInfo(pokemon, mode, box));
+    bindStatusMenu(button, box, pokemon, mode);
     return button;
   }
 

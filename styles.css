@@ -1291,6 +1291,78 @@ main {
 .dock b[hidden] {
   display: none;
 }
+.pokemon-status-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+}
+.pokemon-status-menu {
+  position: fixed;
+  z-index: 1000;
+  display: flex;
+  gap: 4px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-float);
+  box-shadow: var(--dock-shadow);
+}
+.pokemon-status-option {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  min-width: 59px;
+  padding: 6px 4px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--navy);
+  cursor: pointer;
+  text-transform: capitalize;
+  font-size: 0.68rem;
+
+  &.missing {
+    color: var(--placeholder);
+
+    & .status {
+      border-color: var(--placeholder);
+    }
+
+    &:hover {
+      background:var(--placeholder);
+      color:white;
+      border-color:var(--placeholder);
+
+      & .status {
+        border-color:white;
+      }
+    }
+  }
+}
+.pokemon-status-option:hover,
+.pokemon-status-option:focus-visible,
+.pokemon-status-option.selected {
+  border-color: var(--green);
+  background: var(--field);
+}
+.pokemon-status-option .status {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 1rem;
+}
+.pokemon-status-option .status svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .pokemon-info-backdrop {
   align-items: end;
   padding: 14px;
