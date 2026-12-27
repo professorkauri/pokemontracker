@@ -1792,19 +1792,42 @@ main {
   display: grid;
   gap: 7px;
 }
-.pokemon-info-regional-dex {
-  margin: 8px 0;
-  color: var(--muted);
-  font-size: 0.68rem;
-  line-height: 1.45;
-}
-.pokemon-info-locations div,
-.pokemon-info-entries div {
+.pokemon-info-game-row {
   display: grid;
   grid-template-columns: minmax(82px, 0.4fr) 1fr;
   gap: 8px;
   font-size: 0.72rem;
 }
+.pokemon-info-entries .pokemon-info-game-row {
+  grid-template-columns: minmax(82px, 0.4fr) minmax(52px, 0.35fr) minmax(0, 1fr);
+}
+.pokemon-info-entries .pokemon-info-entry-number {
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  color: var(--green);
+  font-weight: 600;
+}
+.pokemon-info-unowned-toggle {
+  justify-self: start;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-float);
+  color: var(--green);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.72rem;
+}
+.pokemon-info-unowned-toggle:hover,
+.pokemon-info-unowned-toggle:focus-visible {
+  border-color: var(--green);
+}
+.pokemon-info-unowned-games {
+  display: grid;
+  gap: 7px;
+}
+.pokemon-info-unowned-games[hidden] { display: none; }
 .pokemon-info-locations span,
 .pokemon-info-entries span { color: var(--muted); }
 .pokemon-info-main img {

@@ -79,7 +79,45 @@
   const allGames = listedGames.length
     ? [...new Set([...listedGames.filter(game => availableGameIds.has(game)), ...availableGameIds])]
     : [...availableGameIds].sort();
+  const managedGameOrder = [...GAME_GROUPS.flatMap(group => group.regions.flat()),
+    ...allGames.filter(game => !GAME_GROUPS.some(group => group.regions.some(region => region.includes(game))))];
+  const gameOrder = new Map(managedGameOrder.map((game, index) => [game, index]));
   const speciesIds = new Set(nationalSpecies.map(pokemon => pokemon.id));
+  const speciesById = new Map(nationalSpecies.map(pokemon => [pokemon.id, pokemon]));
+  const regionalFormKeys = new Set(['alolan', 'galarian', 'hisuian', 'paldean']);
+  const defaultEvolutionLineSpecies = new Set(['scatterbug', 'spewpa', 'vivillon', 'pumpkaboo', 'gourgeist']);
+  const locationIsObtainable = place => !/^(?:unobtainable|unreleased)(?:\s+\([^()]* (?:form|flower)\))?$/i.test(place.trim());
+  for (const box of DATA.boxes.filter(box => box.id.startsWith('forms-'))) {
+    for (const form of box.pokemon) {
+      const species = speciesById.get(baseSpeciesId(form));
+      if (!species) continue;
+      const formKey = form.name.toLowerCase().replace(species.name.toLowerCase(), '')
+        .replace(/\bform\b/g, '').trim().replace(/\s+/g, '-');
+      const taurosBreed = form.id.match(/^tauros-paldea-(combat|blaze|aqua)-breed$/)?.[1];
+      const regionalSuffix = form.id.slice(species.id.length + 1).split('-')[0];
+      const regionalAlias = { alola: 'alolan', galar: 'galarian', hisui: 'hisuian', paldea: 'paldean' }[regionalSuffix];
+      const formDataKeys = Object.keys(species.formData || {});
+      const variantKey = taurosBreed ? `paldean-form-${taurosBreed}-breed`
+        : regionalAlias && formDataKeys.includes(regionalAlias) ? regionalAlias
+        : formDataKeys.find(key => key === formKey)
+          || formDataKeys.find(key => formKey && (key.startsWith(`${formKey}-`) || formKey.startsWith(`${key}-`)));
+      const variant = variantKey !== species.baseFormKey ? species.formData?.[variantKey] : null;
+      const separateForm = Boolean(regionalAlias) || regionalFormKeys.has(formKey) || Boolean(taurosBreed)
+        || (species.id === 'floette' && variantKey === 'eternal-flower');
+      form.locationsByGame = separateForm && variant
+        ? variant.locationsByGame || {}
+        : { ...species.locationsByGame, ...(variant?.locationsByGame || {}) };
+      form.games = Object.entries(form.locationsByGame)
+        .filter(([game, places]) => game !== 'pal-park' && places.some(locationIsObtainable))
+        .map(([game]) => game);
+      form.pokedexEntries = separateForm && variant
+        ? variant.pokedexEntries || []
+        : [...new Map([...(species.pokedexEntries || []), ...(variant?.pokedexEntries || [])]
+          .map(entry => [entry.game, entry])).values()];
+      form.dexNumbers = species.dexNumbers;
+      form.regionalDexNumbers = species.regionalDexNumbers;
+    }
+  }
   const favouriteGroups = await loadFavouriteGroups();
   const excludedFavouriteGroupIds = new Set(favouriteGroups.filter(group => group.exclude).flatMap(group => group.pokemon || []));
   const FORM_BOX_REGIONS = new Map(DATA.boxes
@@ -117,18 +155,17 @@
     if (gameFilter.source === 'owned') return 'All Games I Own (National) Pokedex';
     return `${titleCaseGame(gameFilter.source)} Pokedex`;
   }
-  function dexEditionLabel(edition) {
-    if (edition === 'pokopia') return 'Pokopia';
-    const match = edition.match(/^(.*)-(i|ii|iii|iv|v|vi|vii|viii|ix)(?:-(original|updated|platinum))?$/);
-    if (!match) return titleCaseGame(edition);
-    const region = match[1].split('-').filter(Boolean).map(word => word[0].toUpperCase() + word.slice(1)).join(' ');
-    return `${region} (Gen ${match[2].toUpperCase()}${match[3] ? `, ${titleCaseGame(match[3])}` : ''})`;
-  }
   function sortGames(games) {
-    const order = new Map(allGames.map((game, index) => [game, index]));
     return [...games].sort((first, second) =>
-      (order.get(first) ?? 9999) - (order.get(second) ?? 9999) || first.localeCompare(second)
+      (gameOrder.get(gameChoiceId(first)) ?? 9999) - (gameOrder.get(gameChoiceId(second)) ?? 9999)
+      || first.localeCompare(second)
     );
+  }
+
+  function sortGameEntries(items, gameOf) {
+    return [...items].sort((first, second) =>
+      (gameOrder.get(gameChoiceId(gameOf(first))) ?? 9999)
+      - (gameOrder.get(gameChoiceId(gameOf(second))) ?? 9999));
   }
   async function loadFavouriteGroups() {
     try {
@@ -288,7 +325,7 @@
       return sources.some(source => {
         if (!pokemon.games?.includes(source)) return false;
         const locations = pokemon.locationsByGame?.[source] || [];
-        return !locations.length || locations.some(location => location.trim().toLowerCase() !== 'unobtainable');
+        return !locations.length || locations.some(locationIsObtainable);
       });
     });
   }
@@ -540,6 +577,36 @@
       : '<p class="pokemon-info-types">Type information unavailable</p>';
   }
 
+  function ownedGameEntriesMarkup(items, gameOf, rowMarkup, emptyMessage) {
+    if (!items.length) return `<p>${emptyMessage}</p>`;
+    const owned = new Set(gameFilter.owned);
+    const ownedItems = items.filter(item => owned.has(gameChoiceId(gameOf(item))));
+    const unownedItems = items.filter(item => !owned.has(gameChoiceId(gameOf(item))));
+    return `${ownedItems.length ? ownedItems.map(rowMarkup).join('') : '<p>No entries for games you own.</p>'}`
+      + (unownedItems.length
+        ? `<button type="button" class="pokemon-info-unowned-toggle" aria-expanded="false">${unownedItems.length} Other Unowned Games</button><div class="pokemon-info-unowned-games" hidden>${unownedItems.map(rowMarkup).join('')}</div>`
+        : '');
+  }
+
+  function regionalDexNumberMarkup(pokemon, game) {
+    const species = pokemon.dexNumbers ? pokemon : nationalSpecies.find(entry => entry.id === baseSpeciesId(pokemon)) || pokemon;
+    const numbers = species.dexNumbers || {};
+    const editions = DATA.gameDexes?.[gameChoiceId(game)] || [];
+    const matches = editions.filter(edition => numbers[edition.id] != null)
+      .map(edition => ({ label: edition.label, number: numbers[edition.id] }));
+    if (gameChoiceId(game) === 'pokopia') {
+      for (const [edition, number] of Object.entries(numbers)) {
+        if (edition !== 'pokopia' && edition.startsWith('pokopia-')) {
+          matches.push({ label: titleCaseGame(edition.slice('pokopia-'.length)), number });
+        } else if (edition === 'pokopia') {
+          matches.push({ label: 'Pokopia', number });
+        }
+      }
+    }
+    if (!matches.length) return '<span class="pokemon-info-entry-number" aria-label="No regional Pokédex number">—</span>';
+    return `<span class="pokemon-info-entry-number" title="${escapeHtml(matches.map(match => `${match.label} Pokédex`).join(', '))}">${matches.map(match => `<span>${matches.length > 1 ? `${escapeHtml(match.label)} ` : ''}#${escapeHtml(match.number)}</span>`).join('')}</span>`;
+  }
+
   function findPokemonBox(pokemonId) {
     const box = DATA.boxes.find(candidate => candidate.pokemon.some(entry => entry.id === pokemonId));
     return box ? { box, pokemon: box.pokemon.find(entry => entry.id === pokemonId) } : null;
@@ -583,13 +650,8 @@
       const status = infoBox ? getStatus(infoBox.id, pokemon.id, statusMode) : 0;
       return `<div class="pokemon-info-artwork-choice"><span>${label}</span><button type="button" class="pokemon ${STATUS_NAMES[status]}" data-info-mode="${statusMode}" data-mode="${statusMode}" data-box-id="${escapeHtml(infoBox?.id || '')}" data-pokemon-id="${escapeHtml(pokemon.id)}" aria-label="${label} status: ${STATUS_NAMES[status]}"><span class="status">${statusIcon(status)}</span><img src="${artworkPath(pokemon.id, statusMode)}" alt="${label} ${escapeHtml(pokemon.name)}"></button></div>`;
     };
-    const locations = Object.entries(pokemon.locationsByGame || {});
-    const entries = pokemon.pokedexEntries || [];
-    const regionalDexLabel = pokemon.dexNumbers
-      ? [`National #${pokemon.dex}`, ...Object.entries(pokemon.dexNumbers)
-        .map(([edition, number]) => `${dexEditionLabel(edition)} #${number}`)].join(' · ')
-      : Object.entries(pokemon.regionalDexNumbers || {})
-        .map(([dex, number]) => `${titleCaseGame(dex)} #${number}`).join(' · ');
+    const locations = sortGameEntries(Object.entries(pokemon.locationsByGame || {}), ([game]) => game);
+    const entries = sortGameEntries(pokemon.pokedexEntries || [], entry => entry.game);
     const statDefinitions = [
       ['hp', 'HP'], ['attack', 'Attack'], ['defense', 'Defense'],
       ['special-attack', 'Sp. Atk'], ['special-defense', 'Sp. Def'], ['speed', 'Speed']
@@ -621,12 +683,17 @@
       ${evolutionMarkup}
       ${formGroups.length ? `<section class="pokemon-info-forms-section"><div class="pokemon-info-forms-head"><h3>Collected Forms</h3><div class="pokemon-info-forms-mode"><button type="button" data-forms-mode="regular" class="${mode === 'regular' ? 'active' : ''}">Regular</button><button type="button" data-forms-mode="shiny" class="${mode === 'shiny' ? 'active' : ''}">Shiny</button></div></div><div class="pokemon-info-forms"></div></section>` : ''}
       <section class="pokemon-info-stats-section"><h3>Stats</h3><div class="pokemon-info-stats">${statRows}</div><div class="pokemon-info-metadata">${metadata}</div></section>
-      <section><h3>Game locations</h3><div class="pokemon-info-locations">${locations.length ? locations.map(([game, places]) => `<div><strong>${escapeHtml(titleCaseGame(game))}</strong><span>${places.map(escapeHtml).join(' · ')}</span></div>`).join('') : '<p>Location information unavailable.</p>'}</div></section>
-      <section><h3>Pokédex Entries</h3>${regionalDexLabel ? `<p class="pokemon-info-regional-dex"><strong>Regional Dex</strong> ${escapeHtml(regionalDexLabel)}</p>` : ''}<div class="pokemon-info-entries">${entries.length ? entries.map(entry => `<div><strong>${escapeHtml(titleCaseGame(entry.game))}</strong><span>${escapeHtml(entry.text)}</span></div>`).join('') : '<p>No Pokédex entries available.</p>'}</div></section>
+      <section><h3>Game locations</h3><div class="pokemon-info-locations">${ownedGameEntriesMarkup(locations, ([game]) => game, ([game, places]) => `<div class="pokemon-info-game-row"><strong>${escapeHtml(titleCaseGame(game))}</strong><span>${places.map(escapeHtml).join(' · ')}</span></div>`, 'Location information unavailable.')}</div></section>
+      <section><h3>Pokédex Entries</h3><div class="pokemon-info-entries">${ownedGameEntriesMarkup(entries, entry => entry.game, entry => `<div class="pokemon-info-game-row"><strong>${escapeHtml(titleCaseGame(entry.game))}</strong>${regionalDexNumberMarkup(pokemon, entry.game)}<span>${escapeHtml(entry.text)}</span></div>`, 'No Pokédex entries available.')}</div></section>
     </div>`;
     const close = () => closePokemonInfo();
     modal.querySelector('.chooser-close').addEventListener('click', close);
     modal.addEventListener('click', event => { if (event.target === modal) close(); });
+    modal.querySelectorAll('.pokemon-info-unowned-toggle').forEach(toggle => toggle.addEventListener('click', () => {
+      const rows = toggle.nextElementSibling;
+      rows.hidden = !rows.hidden;
+      toggle.setAttribute('aria-expanded', String(!rows.hidden));
+    }));
     modal.querySelectorAll('.evolution-target').forEach(button => button.addEventListener('click', () => {
       const next = findPokemonBox(button.dataset.pokemonId);
       if (next) showPokemonInfo(next.pokemon, mode, next.box);
@@ -659,11 +726,21 @@
 
   function evolutionBySpeciesForPopup(pokemon) {
     const base = baseSpeciesId(pokemon);
+    const formBranches = (pokemon.evolutionBranches || []).filter(branch => branch.includes(pokemon.id));
+    if (pokemon.id !== base && formBranches.length) {
+      const roots = new Set(formBranches.map(branch => branch[0]));
+      return [...new Map(allPokemon.flatMap(entry => entry.evolutionBranches || [])
+        .filter(branch => roots.has(branch[0]))
+        .map(branch => [branch.join('|'), branch])).values()];
+    }
+    if (defaultEvolutionLineSpecies.has(base)) {
+      return nationalSpecies.find(entry => entry.id === base)?.evolutionBranches || [];
+    }
     const family = base === 'milcery' || base === 'alcremie'
       ? new Set(allPokemon.filter(entry => entry.id === 'milcery' || entry.imageId === 'alcremie').map(entry => entry.id))
       : EVOLUTION_FAMILY_OVERRIDES.get(base)
         || [...EVOLUTION_FAMILY_OVERRIDES.values()].find(ids => ids.has(base))
-        || new Set([base]);
+        || new Set(evolutionLineBySpecies.get(base) || [base]);
     const branches = allPokemon
       .filter(entry => family.has(entry.id) || family.has(baseSpeciesId(entry)))
       .flatMap(entry => entry.evolutionBranches || []);
@@ -683,6 +760,7 @@
     while (branches.every(branch => branch[sharedLength] && branch[sharedLength] === branches[0][sharedLength])) sharedLength++;
     const rows = Math.max(1, branches.length);
     const cells = [];
+    const hasExactForm = branches.some(branch => branch.includes(pokemon.id));
     const nodeMarkup = id => {
       const target = findPokemonBox(id)?.pokemon || allPokemon.find(entry => entry.id === id);
       const image = `<img src="${imagePath(target?.imageId || id, 'regular')}" alt="" loading="lazy">`;
@@ -690,7 +768,7 @@
       const typeSymbols = target?.types?.length
         ? `<span class="evolution-types">${target.types.map(type => `<img src="images/types/scarlet-violet/symbols/${type}.png" alt="${titleCaseGame(type)} type" loading="lazy">`).join('')}</span>`
         : '';
-      return pokemon.id === id || !target
+      return pokemon.id === id || (!hasExactForm && baseSpeciesId(pokemon) === id) || !target
         ? `<span class="evolution-current">${image}<span>${escapeHtml(name)}</span>${typeSymbols}</span>`
         : `<button type="button" class="evolution-target" data-pokemon-id="${escapeHtml(target.id)}">${image}<span>${escapeHtml(name)}</span>${typeSymbols}</button>`;
     };
@@ -699,6 +777,10 @@
       if (!methods.length) return '<span class="evolution-method"><span class="evolution-trigger">Evolves</span></span>';
       const groups = new Map();
       for (const method of methods) {
+        if (method.description) {
+          if (!groups.has(method.description)) groups.set(method.description, []);
+          continue;
+        }
         const trigger = method.trigger ? titleCaseGame(method.trigger) : 'Special method';
         const details = [];
         if (method.item) details.push(titleCaseGame(method.item));
